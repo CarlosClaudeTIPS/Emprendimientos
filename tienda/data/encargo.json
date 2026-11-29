@@ -1,6 +1,6 @@
 {
   "nota": "Copia de respaldo de la pestaña 'Vitrina (pública)' del Google Sheet 'Catálogo Nivytek (tienda)'. Se usa cuando la hoja no responde. No editar a mano.",
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-29T23:10:00Z",
   "productos": [
     {
       "id": "ya-cargador-usbc-20w",
@@ -487,6 +487,27 @@
         "img/productos/control-ps5-dualsense-cosmic-red/3.jpg",
         "img/productos/control-ps5-dualsense-cosmic-red/4.jpg",
         "img/productos/control-ps5-dualsense-cosmic-red/5.jpg"
+      ]
+    },
+    {
+      "id": "enc-nivea-muy-seca-500",
+      "precio": 42900,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Cuidado personal y belleza",
+      "nombre": "NIVEA loción Essentially Enriched 500 ml para piel muy seca",
+      "descripcion": "Loción hidratante de larga duración para piel seca a muy seca",
+      "descripcionLarga": "Marca: NIVEA (Alemania)\nLoción corporal Essentially Enriched de 500 ml para piel muy seca.\n- Hidratación de hasta 72 horas.\n- Fórmula con ácido hialurónico y aceite de almendras.\n- Botella grande con dosificador.\nCómo se usa:\n- Aplícala todos los días en todo el cuerpo, de preferencia después del baño.\nPrecauciones:\n- Solo uso externo. Evita el contacto con los ojos.\n- No la apliques sobre heridas abiertas.\n- Suspende el uso si aparece irritación. Si eres alérgico a las almendras, revísala antes de usarla.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "img/productos/nivea-locion-500ml-piel-muy-seca/1.jpg",
+      "ofertaHasta": "29/10/2026",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://m.media-amazon.com/images/I/61bQzK-+2OL._AC_SL1500_.jpg",
+      "fotosOrigen": [
+        "https://m.media-amazon.com/images/I/61bQzK-+2OL._AC_SL1500_.jpg"
+      ],
+      "fotos": [
+        "img/productos/nivea-locion-500ml-piel-muy-seca/1.jpg"
       ]
     }
   ]
