@@ -136,13 +136,16 @@ for p in catalogo['productos']:
 print('Productos de la hoja (data/encargo.json)')
 for p in encargo['productos']:
     print(p['id'])
-    origen = p.get('fotoOrigen') or p.get('foto')
-    if not origen: print('  (sin foto)'); continue
-    slug, imgs = procesar(p['id'], p['nombre'], [origen])
+    # Varias fotos por producto: "fotosOrigen" (lista de URLs; la hoja las trae en la columna "Foto (URL)" separadas por espacios o saltos de línea)
+    origenes = [o for o in (p.get('fotosOrigen') or [p.get('fotoOrigen') or p.get('foto')]) if o]
+    if not origenes: print('  (sin foto)'); continue
+    slug, imgs = procesar(p['id'], p['nombre'], origenes)
     if imgs:
-        p['fotoOrigen'] = next((i['origen'] for i in imgs if not i['origen'].endswith('1-es.jpg')), imgs[0]['origen'])
+        externas = [i['origen'] for i in imgs if not i['origen'].endswith('1-es.jpg')]
+        p['fotoOrigen'] = externas[0] if externas else imgs[0]['origen']
+        if len(externas) > 1: p['fotosOrigen'] = externas
         p['foto'] = imgs[0]['archivo']
-        p['fotos'] = [i['archivo'] for i in imgs]  # todas las fotos locales (traducida primero, original después)
+        p['fotos'] = [i['archivo'] for i in imgs]  # todas las fotos locales (traducida primero, originales después)
         manifiesto['productos'].append({'slug': slug, 'id': p['id'], 'nombre': p['nombre'], 'og': f'img/og/{slug}.jpg', 'descargado': HOY, 'imagenes': imgs})
 
 # Combos: foto montada con los componentes lado a lado sobre blanco (1500x1500), luego el mismo tratamiento
