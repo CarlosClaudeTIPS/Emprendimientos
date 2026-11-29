@@ -147,6 +147,7 @@
   };
 
   T.agregarEncargo = (catalogo, enc) => {
+    catalogo.ofertasActualizadas = (enc && enc.actualizado) || '';
     const lista = (enc && Array.isArray(enc.productos)) ? enc.productos : [];
     catalogo.productos = catalogo.productos || [];
     catalogo.categorias = catalogo.categorias || [];
@@ -198,6 +199,7 @@
         modalidad: enStock ? 'stock' : 'encargo',
         consultar: estado.startsWith('consultar'),
         disponible: !agotado, visible: true, nuevo: T.esReciente(e.publicado), destacado: !agotado, orden: 500 + i,
+        oferta: !agotado && !enStock, // «Ofertas de hoy»: lo que traemos por encargo cambia a diario (Carlos, 29/11/2026)
         stock: enStock ? (agotado ? 0 : (unidades > 0 ? unidades : null)) : null,
         fechaCreacion: e.publicado || '', ofertaHasta: e.ofertaHasta || ''
       });

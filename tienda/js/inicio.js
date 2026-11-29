@@ -34,6 +34,11 @@
     seccion('#sec-populares', '#populares', vis.filter(p => p.popular && comprable(p)));
     seccion('#sec-nuevos', '#nuevos', vis.filter(p => p.nuevo && comprable(p)).sort((a, b) => (b.fechaCreacion || '').localeCompare(a.fechaCreacion || '')));
     seccion('#sec-ofertas', '#ofertas', vis.filter(p => p.oferta && p.disponible).sort(T.ordenRelevancia));
+    if (catalogo.ofertasActualizadas && T.$('#ofertas-sub')) {
+      const f = new Date(catalogo.ofertasActualizadas + 'T12:00:00');
+      const txt = isNaN(f) ? catalogo.ofertasActualizadas : f.toLocaleDateString('es-CO', { day: 'numeric', month: 'long' });
+      T.$('#ofertas-sub').textContent = `Ofertas que conseguimos en el exterior; cambian a diario y se actualizan automáticamente. Pide hoy y la separamos. Actualizado el ${txt}.`;
+    }
     const mostrados = new Set([...T.$$('.tarjeta')].map(t => t.dataset.id));
     seccion('#sec-recomendados', '#recomendados', vis.filter(p => p.disponible && !mostrados.has(p.id)).slice(0, 4));
 
