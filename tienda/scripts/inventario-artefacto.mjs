@@ -46,6 +46,7 @@ async function incrustar(url) {
 async function incrustarTodo(lista, campo) { for (let i = 0; i < lista.length; i += 8) await Promise.all(lista.slice(i, i + 8).map(async (x) => { x[campo] = await incrustar(x[campo]); })); }
 await incrustarTodo(ranking.filas || [], 'imagen');
 await incrustarTodo(candidatos, 'foto');
+await incrustarTodo(pendientes.productos || [], 'foto');
 
 
 const noop = () => { };
