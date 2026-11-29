@@ -171,7 +171,7 @@ h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline}
 .pill.ok{color:var(--ok);background:var(--okbg)}.pill.enc{color:var(--enc);background:var(--encbg)}.pill.combo{color:var(--combo);background:var(--combobg)}.pill.off{color:var(--off);background:var(--offbg)}.pill.pend{color:var(--pend);background:var(--pendbg)}
 .precio{font-weight:800;font-variant-numeric:tabular-nums}
 .uni,.costo{font-size:.85rem;color:var(--muted)}.costo{flex-basis:100%}
-.lnk{font-size:.85rem;color:var(--accent)}.verif{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;margin-top:.45rem}.btn-ver{display:inline-flex;align-items:center;gap:.3rem;padding:.45rem .8rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:.85rem;text-decoration:none}.btn-ver.sec{background:transparent;border:1px solid var(--accent);color:var(--accent)}.verif .uni{flex-basis:100%}
+.lnk{font-size:.85rem;color:var(--accent)}.recordatorio{position:fixed;right:1rem;bottom:1rem;max-width:min(560px,92vw);background:#fff8e1;border:2px solid #e9b949;border-radius:12px;padding:.8rem 1rem;box-shadow:0 8px 30px rgba(0,0,0,.18);z-index:50;font-size:.9rem}.recordatorio pre{white-space:pre-wrap;font:inherit;font-size:.82rem;background:#fff;border:1px solid #eee;border-radius:8px;padding:.5rem;max-height:40vh;overflow:auto;margin:.5rem 0}.recordatorio button{padding:.4rem .8rem;border-radius:999px;border:0;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}.recordatorio button.sec{background:transparent;color:var(--accent);border:1px solid var(--accent)}.verif{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;margin-top:.45rem}.btn-ver{display:inline-flex;align-items:center;gap:.3rem;padding:.45rem .8rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:.85rem;text-decoration:none}.btn-ver.sec{background:transparent;border:1px solid var(--accent);color:var(--accent)}.verif .uni{flex-basis:100%}
 .it[data-estado="vendido"] .foto,.it[data-estado="agotado"] .foto{filter:grayscale(1);opacity:.7}
 .vacio{color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:1rem}
 .decision{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:.5rem;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.85rem}
@@ -270,7 +270,35 @@ ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'ven
   function marcar(dec,txt,ok){var s=dec.querySelector('.d-estado');s.textContent=txt;s.classList.toggle('ok',!!ok);}
   function guardarDecision(dec){if(!db||!puedeEscribir)return;var data={tipo:dec.dataset.tipo,nombre:dec.dataset.nombre,publicar:dec.querySelector('.d-pub').checked,aplicado:false,cuando:Date.now()};
     var p=dec.querySelector('.d-precio');if(p)data.precio=Number(p.value)||null;var m=dec.querySelector('.d-mod:checked');if(m){data.modalidad=m.value;var u=dec.querySelector('.d-uni');data.unidades=m.value==='disponible'?(Number(u&&u.value)||1):null;}var d=dec.querySelector('.d-desc');if(d)data.descuento=Number(d.value);if(dec.dataset.fila)data.fila=Number(dec.dataset.fila);
-    marcar(dec,'Guardando…');db.collection('decisiones').doc(dec.dataset.key).set(data).then(function(){marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada.',true);}).catch(function(e){marcar(dec,'No se pudo guardar: '+(e&&e.message||e));});}
+    marcar(dec,'Guardando…');db.collection('decisiones').doc(dec.dataset.key).set(data).then(function(){
+      if(data.publicar&&(data.tipo==='ranking'||data.tipo==='catalogo')){marcar(dec,'Guardado. Avisando a la rutina…',true);avisarPublicar(dec,data);}else marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada.',true);
+    }).catch(function(e){marcar(dec,'No se pudo guardar: '+(e&&e.message||e));});}
+  /* Publicar de una: manda un comentario a Claude para que la rutina arranque ya (espera ~3 min por fotos) y recuerda el prompt del otro chat */
+  var elegidos=[];
+  function avisarPublicar(dec,data){
+    var id=data.tipo==='catalogo'?dec.dataset.key.replace(/^ct-/,''):'';
+    if(!elegidos.some(function(x){return x.key===dec.dataset.key}))elegidos.push({key:dec.dataset.key,nombre:data.nombre,id:id,tipo:data.tipo});
+    pintarRecordatorio();
+    var texto='PUBLICAR YA ('+data.tipo+'): '+data.nombre+(id?' · id '+id:'')+(data.precio?' · precio '+data.precio:'')+(data.modalidad?' · '+data.modalidad:'')+'. Carlos lo marcó en el panel: espera 3 minutos por si llegan fotos al Drive y publícalo en la tienda.';
+    if(!(window.claude&&window.claude.use)){marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada.',true);return;}
+    window.claude.use('comments').then(function(cm){
+      if(!cm||!cm.canSendToClaude){marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada (sin aviso directo en esta vista).',true);return;}
+      return cm.canSendToClaude().then(function(ok){
+        if(ok!=='available'){marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada (aviso directo no disponible: '+ok+').',true);return;}
+        return cm.anchorFor(dec).then(function(a){return cm.sendToClaude({anchor:a,text:texto})}).then(function(){marcar(dec,'Guardado y avisado: la rutina lo publica en unos minutos (espera 3 min por fotos). Recuerda el prompt del otro chat ↓',true);});
+      });
+    }).catch(function(e){marcar(dec,'Guardado; el aviso directo falló ('+(e&&e.code||e&&e.message||e)+'): la rutina lo aplica en su próxima pasada.',true);});
+  }
+  function pintarRecordatorio(){
+    var box=document.getElementById('recordatorio');if(!box){box=document.createElement('div');box.id='recordatorio';box.className='recordatorio';document.body.appendChild(box);}
+    if(!elegidos.length){box.hidden=true;return;}
+    var NL=String.fromCharCode(10);var lineas=elegidos.map(function(x){return '- '+x.nombre+(x.id?' → archivos '+x.id+'_1.jpg, '+x.id+'_2.jpg…':' → el id (enc-…) sale en el panel, pestaña Por encargo, cuando la rutina lo publique')});
+    var prompt='Sube a la carpeta de Google Drive «Fotos tienda Nivytek» (id 1NhJyb8LRwfW-bAzQYVpe-cJkBGmqlo45) más fotos del producto (Amazon: galería del listado, y mis propias fotos si las tengo), nombradas <id>_<n>.jpg (1 = principal), para:'+NL+lineas.join(NL)+NL+'No repitas fotos ni subas publicidad de marca. La rutina de la tienda las publica sola y anota en «_PUBLICADAS - ya se pueden borrar.txt» cuáles ya usó; esas sí puedes borrarlas.';
+    box.hidden=false;box.innerHTML='<b>📸 Recuerda mandar este prompt al otro chat (fotos)</b><pre></pre><div><button type="button" id="rec-copiar">Copiar prompt</button> <button type="button" id="rec-cerrar" class="sec">Listo</button></div>';
+    box.querySelector('pre').textContent=prompt;
+    document.getElementById('rec-copiar').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(prompt).then(function(){document.getElementById('rec-copiar').textContent='Copiado ✓'});};
+    document.getElementById('rec-cerrar').onclick=function(){elegidos=[];box.hidden=true;};
+  }
   document.querySelectorAll('.decision').forEach(function(dec){dec.querySelectorAll('input').forEach(function(i){i.addEventListener('change',function(){var l=dec.querySelector('.d-uni-l');if(l){var m=dec.querySelector('.d-mod:checked');l.hidden=!(m&&m.value==='disponible');}guardarDecision(dec)});});});
   /* actualizar ofertas de los canales (solicitud que la rutina atiende en su próxima pasada) */
   var ba=document.getElementById('btn-actualizar'),ae=document.getElementById('act-estado'),ta=document.getElementById('canales'),bc=document.getElementById('btn-canales'),ce2=document.getElementById('can-estado');
