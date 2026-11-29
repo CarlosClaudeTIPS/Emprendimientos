@@ -70,6 +70,15 @@ def obtener_original(origen, destino):
     if not os.path.exists(local): raise RuntimeError(f'No existe el archivo local {local}')
     shutil.copy2(local, destino); return 'copiada del archivo local'
 
+def huella(ruta):
+    """Huella visual (16x16 en gris, umbral por la media) para detectar fotos repetidas aunque cambie el tamaño o la compresión."""
+    with Image.open(ruta) as im:
+        im = ImageOps.exif_transpose(im).convert('L').resize((16, 16))
+        px = list(im.getdata()); m = sum(px) / len(px)
+        return ''.join('1' if x > m else '0' for x in px)
+
+def distancia(a, b): return sum(x != y for x, y in zip(a, b))
+
 def optimizar(original, base_sin_ext):
     with Image.open(original) as im:
         im = ImageOps.exif_transpose(im)
@@ -102,17 +111,24 @@ def procesar(pid, nombre, origenes):
     es = f'img/originales/{slug}/1-es.jpg'
     if os.path.exists(es):
         origenes = [es] + [o for o in origenes if not o.endswith('1-es.jpg')]
-    for n, origen in enumerate(origenes, 1):
+    huellas = []  # huellas visuales de las fotos ya aceptadas (Carlos, 29/11/2026: nunca repetir imágenes en una galería)
+    n = 0
+    for k, origen in enumerate(origenes, 1):
         # Si el dato ya es la ruta local optimizada, el origen real está en el manifiesto anterior
         if re.match(rf'^img/productos/{re.escape(slug)}/\d+\.jpg$', origen):
             previo = next((x for x in prev.get(slug, {}).get('imagenes', []) if x['archivo'] == origen), None)
             origen = previo['origen'] if previo else origen
         ext = '.png' if origen.lower().endswith('.png') else '.jpg'
-        original = origen if origen.endswith('1-es.jpg') else f'img/originales/{slug}/{n - (1 if os.path.exists(es) else 0)}{ext}'
+        original = origen if origen.endswith('1-es.jpg') else (origen if origen.startswith('img/originales/') else f'img/originales/{slug}/{k - (1 if os.path.exists(es) else 0)}{ext}')
         try:
             estado = obtener_original(origen, original)
         except RuntimeError as e:
             print(f'  ✗ {e}'); continue
+        hu = huella(original)
+        if any(distancia(hu, x) < 6 for x in huellas):
+            print(f'  = {original} repite una foto ya incluida; se omite'); continue
+        huellas.append(hu)
+        n += 1
         os.makedirs(f'img/productos/{slug}', exist_ok=True)
         w, h = optimizar(original, f'img/productos/{slug}/{n}')
         if n == 1: imagen_og(original, f'img/og/{slug}.jpg')
