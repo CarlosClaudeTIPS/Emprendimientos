@@ -17,7 +17,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-forza-horizon-6.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/control-xbox-forza-horizon-6/2.jpg",
@@ -27,7 +27,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-forza-horizon-6-mesa.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/control-xbox-forza-horizon-6/3.jpg",
@@ -37,7 +37,7 @@
           "ancho": 1000,
           "alto": 1000,
           "origen": "img/productos/control-xbox-forza-horizon-6-estudio.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-robot-white.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/control-xbox-robot-white/2.jpg",
@@ -66,7 +66,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-robot-white-mesa.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/control-xbox-robot-white/3.jpg",
@@ -76,7 +76,7 @@
           "ancho": 1024,
           "alto": 765,
           "origen": "img/productos/control-xbox-robot-white-caja.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -95,7 +95,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "tienda/img/productos/flyruit-tag-x4.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/rastreadores-apple-buscar-x4/2.jpg",
@@ -105,7 +105,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "tienda/img/productos/flyruit-tag-x4-mesa.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -123,8 +123,88 @@
           "original": "img/originales/cargador-usb-c-20w-iphone-mfi/1.jpg",
           "ancho": 1200,
           "alto": 1204,
-          "origen": "https://m.media-amazon.com/images/I/618-MJqshTL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/2.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/2.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/2-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/3.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/3.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/3-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/4.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/4.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/4-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/5.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/5.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/5-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/6.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/6.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/6-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/7.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/7.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/7-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/8.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/8.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/8-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/8.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/9.jpg",
+          "webp": "img/productos/cargador-usb-c-20w-iphone-mfi/9.webp",
+          "chica": "img/productos/cargador-usb-c-20w-iphone-mfi/9-400.jpg",
+          "original": "img/originales/cargador-usb-c-20w-iphone-mfi/9.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/9.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -143,17 +223,97 @@
           "ancho": 1032,
           "alto": 1204,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/2.jpg",
           "webp": "img/productos/camara-seguridad-wifi-2k-interior/2.webp",
           "chica": "img/productos/camara-seguridad-wifi-2k-interior/2-400.jpg",
           "original": "img/originales/camara-seguridad-wifi-2k-interior/1.jpg",
-          "ancho": 1032,
-          "alto": 1204,
-          "origen": "https://m.media-amazon.com/images/I/61tfGvrxoDL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "ancho": 1200,
+          "alto": 1165,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/3.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/3.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/3-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/4.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/4.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/4-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/5.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/5.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/5-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/6.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/6.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/6-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/7.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/7.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/7-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/8.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/8.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/8-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/9.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/9.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/9-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/8.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/camara-seguridad-wifi-2k-interior/10.jpg",
+          "webp": "img/productos/camara-seguridad-wifi-2k-interior/10.webp",
+          "chica": "img/productos/camara-seguridad-wifi-2k-interior/10-400.jpg",
+          "original": "img/originales/camara-seguridad-wifi-2k-interior/9.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/camara-seguridad-wifi-2k-interior/9.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -172,7 +332,7 @@
           "ancho": 1200,
           "alto": 1329,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/2.jpg",
@@ -181,8 +341,88 @@
           "original": "img/originales/medicube-crema-capsula-vitamina-c/1.jpg",
           "ancho": 1200,
           "alto": 1329,
-          "origen": "https://m.media-amazon.com/images/I/71m8aGBgXqL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/3.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/3.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/3-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/4.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/4.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/4-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/5.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/5.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/5-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/4.jpg",
+          "ancho": 1200,
+          "alto": 1056,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/6.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/6.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/6-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/7.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/7.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/7-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/8.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/8.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/8-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/9.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/9.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/9-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/8.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-crema-capsula-vitamina-c/10.jpg",
+          "webp": "img/productos/medicube-crema-capsula-vitamina-c/10.webp",
+          "chica": "img/productos/medicube-crema-capsula-vitamina-c/10-400.jpg",
+          "original": "img/originales/medicube-crema-capsula-vitamina-c/9.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-crema-capsula-vitamina-c/9.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -201,7 +441,7 @@
           "ancho": 1200,
           "alto": 1302,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/2.jpg",
@@ -210,8 +450,78 @@
           "original": "img/originales/medicube-exosome-shot-acido-azelaico/1.jpg",
           "ancho": 1200,
           "alto": 1302,
-          "origen": "https://m.media-amazon.com/images/I/71TFpArxslL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/3.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/3.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/3-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/4.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/4.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/4-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/5.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/5.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/5-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/6.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/6.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/6-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/7.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/7.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/7-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/8.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/8.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/8-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/7.jpg",
+          "ancho": 1200,
+          "alto": 1279,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/9.jpg",
+          "webp": "img/productos/medicube-exosome-shot-acido-azelaico/9.webp",
+          "chica": "img/productos/medicube-exosome-shot-acido-azelaico/9-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-acido-azelaico/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-acido-azelaico/8.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -230,7 +540,7 @@
           "ancho": 1015,
           "alto": 1500,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/2.jpg",
@@ -239,8 +549,78 @@
           "original": "img/originales/medicube-exosome-shot-zero-poros/1.jpg",
           "ancho": 1015,
           "alto": 1500,
-          "origen": "https://m.media-amazon.com/images/I/71bfHCGMlEL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/3.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/3.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/3-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/2.jpg",
+          "ancho": 1200,
+          "alto": 1173,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/4.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/4.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/4-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/5.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/5.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/5-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/6.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/6.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/6-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/7.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/7.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/7-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/6.jpg",
+          "ancho": 1200,
+          "alto": 1164,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/8.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/8.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/8-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/medicube-exosome-shot-zero-poros/9.jpg",
+          "webp": "img/productos/medicube-exosome-shot-zero-poros/9.webp",
+          "chica": "img/productos/medicube-exosome-shot-zero-poros/9-400.jpg",
+          "original": "img/originales/medicube-exosome-shot-zero-poros/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/medicube-exosome-shot-zero-poros/8.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -259,7 +639,7 @@
           "ancho": 1172,
           "alto": 1500,
           "origen": "img/originales/cerave-pm-locion-noche/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/2.jpg",
@@ -268,8 +648,88 @@
           "original": "img/originales/cerave-pm-locion-noche/1.jpg",
           "ancho": 1172,
           "alto": 1500,
-          "origen": "https://m.media-amazon.com/images/I/61TuwUQ-qvL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/cerave-pm-locion-noche/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/3.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/3.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/3-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/4.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/4.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/4-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/5.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/5.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/5-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/4.jpg",
+          "ancho": 991,
+          "alto": 1500,
+          "origen": "img/originales/cerave-pm-locion-noche/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/6.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/6.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/6-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/7.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/7.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/7-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/8.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/8.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/8-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/9.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/9.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/9-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/8.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-pm-locion-noche/10.jpg",
+          "webp": "img/productos/cerave-pm-locion-noche/10.webp",
+          "chica": "img/productos/cerave-pm-locion-noche/10-400.jpg",
+          "original": "img/originales/cerave-pm-locion-noche/9.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-pm-locion-noche/9.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -288,7 +748,7 @@
           "ancho": 1200,
           "alto": 1249,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/2.jpg",
@@ -297,8 +757,78 @@
           "original": "img/originales/cerave-protector-solar-mineral-spf30/1.jpg",
           "ancho": 1200,
           "alto": 1249,
-          "origen": "https://m.media-amazon.com/images/I/71zMpOIe51L._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/3.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/3.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/3-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/4.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/4.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/4-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/5.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/5.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/5-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/4.jpg",
+          "ancho": 1200,
+          "alto": 871,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/6.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/6.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/6-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/5.jpg",
+          "ancho": 1000,
+          "alto": 1000,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/7.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/7.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/7-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/8.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/8.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/8-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/7.jpg",
+          "ancho": 1200,
+          "alto": 1044,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cerave-protector-solar-mineral-spf30/9.jpg",
+          "webp": "img/productos/cerave-protector-solar-mineral-spf30/9.webp",
+          "chica": "img/productos/cerave-protector-solar-mineral-spf30/9-400.jpg",
+          "original": "img/originales/cerave-protector-solar-mineral-spf30/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cerave-protector-solar-mineral-spf30/8.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -317,7 +847,7 @@
           "ancho": 1168,
           "alto": 1398,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/2.jpg",
@@ -326,8 +856,78 @@
           "original": "img/originales/cetaphil-limpiador-facial-473ml/1.jpg",
           "ancho": 1168,
           "alto": 1398,
-          "origen": "https://m.media-amazon.com/images/I/61wJk3BTsrL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/3.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/3.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/3-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/4.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/4.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/4-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/5.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/5.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/5-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/6.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/6.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/6-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/7.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/7.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/7-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/8.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/8.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/8-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/cetaphil-limpiador-facial-473ml/9.jpg",
+          "webp": "img/productos/cetaphil-limpiador-facial-473ml/9.webp",
+          "chica": "img/productos/cetaphil-limpiador-facial-473ml/9-400.jpg",
+          "original": "img/originales/cetaphil-limpiador-facial-473ml/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/cetaphil-limpiador-facial-473ml/8.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -346,17 +946,117 @@
           "ancho": 506,
           "alto": 1500,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/2.jpg",
           "webp": "img/productos/nivea-locion-corporal-piel-seca/2.webp",
           "chica": "img/productos/nivea-locion-corporal-piel-seca/2-400.jpg",
           "original": "img/originales/nivea-locion-corporal-piel-seca/1.jpg",
+          "ancho": 896,
+          "alto": 1500,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/3.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/3.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/3-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/4.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/4.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/4-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/5.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/5.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/5-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/6.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/6.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/6-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/5.jpg",
           "ancho": 506,
           "alto": 1500,
-          "origen": "https://m.media-amazon.com/images/I/61nIWVHSZzL._AC_SL500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/7.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/7.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/7-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/8.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/8.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/8-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/9.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/9.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/9-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/8.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/10.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/10.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/10-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/9.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/9.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/11.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/11.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/11-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/10.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/10.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/nivea-locion-corporal-piel-seca/12.jpg",
+          "webp": "img/productos/nivea-locion-corporal-piel-seca/12.webp",
+          "chica": "img/productos/nivea-locion-corporal-piel-seca/12-400.jpg",
+          "original": "img/originales/nivea-locion-corporal-piel-seca/11.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/nivea-locion-corporal-piel-seca/11.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -374,8 +1074,78 @@
           "original": "img/originales/secador-ionico-difusor-rizos/1.jpg",
           "ancho": 1044,
           "alto": 1481,
-          "origen": "https://m.media-amazon.com/images/I/61RBxtljGtL._AC_SL1500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/secador-ionico-difusor-rizos/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/2.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/2.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/2-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/3.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/3.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/3-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/4.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/4.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/4-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/5.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/5.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/5-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/5.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/6.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/6.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/6-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/6.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/7.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/7.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/7-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/7.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/8.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/secador-ionico-difusor-rizos/8.jpg",
+          "webp": "img/productos/secador-ionico-difusor-rizos/8.webp",
+          "chica": "img/productos/secador-ionico-difusor-rizos/8-400.jpg",
+          "original": "img/originales/secador-ionico-difusor-rizos/8.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/secador-ionico-difusor-rizos/9.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -394,7 +1164,7 @@
           "ancho": 1200,
           "alto": 1162,
           "origen": "img/originales/tira-luces-led-rgbic-5m-app/1-es.jpg",
-          "descargado": "2026-11-17"
+          "descargado": "2026-11-29"
         },
         {
           "archivo": "img/productos/tira-luces-led-rgbic-5m-app/2.jpg",
@@ -403,8 +1173,78 @@
           "original": "img/originales/tira-luces-led-rgbic-5m-app/1.jpg",
           "ancho": 1200,
           "alto": 1162,
-          "origen": "https://m.media-amazon.com/images/I/71tjdZg28vL._AC_SL1500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/3.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/3.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/3-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/2.jpg",
+          "ancho": 1172,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/4.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/4.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/4-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/3.jpg",
+          "ancho": 1150,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/5.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/5.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/5-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/4.jpg",
+          "ancho": 1150,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/6.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/6.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/6-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/5.jpg",
+          "ancho": 1150,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/7.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/7.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/7-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/6.jpg",
+          "ancho": 1150,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/6.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/8.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/8.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/8-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/7.jpg",
+          "ancho": 1150,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/7.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/tira-luces-led-rgbic-5m-app/9.jpg",
+          "webp": "img/productos/tira-luces-led-rgbic-5m-app/9.webp",
+          "chica": "img/productos/tira-luces-led-rgbic-5m-app/9-400.jpg",
+          "original": "img/originales/tira-luces-led-rgbic-5m-app/8.jpg",
+          "ancho": 1150,
+          "alto": 1500,
+          "origen": "img/originales/tira-luces-led-rgbic-5m-app/8.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -422,8 +1262,48 @@
           "original": "img/originales/plancha-alisadora-revlon-ceramica/1.jpg",
           "ancho": 1200,
           "alto": 1209,
-          "origen": "https://m.media-amazon.com/images/I/516MBTnxaaL._AC_SL1500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/plancha-alisadora-revlon-ceramica/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/plancha-alisadora-revlon-ceramica/2.jpg",
+          "webp": "img/productos/plancha-alisadora-revlon-ceramica/2.webp",
+          "chica": "img/productos/plancha-alisadora-revlon-ceramica/2-400.jpg",
+          "original": "img/originales/plancha-alisadora-revlon-ceramica/2.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/plancha-alisadora-revlon-ceramica/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/plancha-alisadora-revlon-ceramica/3.jpg",
+          "webp": "img/productos/plancha-alisadora-revlon-ceramica/3.webp",
+          "chica": "img/productos/plancha-alisadora-revlon-ceramica/3-400.jpg",
+          "original": "img/originales/plancha-alisadora-revlon-ceramica/3.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/plancha-alisadora-revlon-ceramica/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/plancha-alisadora-revlon-ceramica/4.jpg",
+          "webp": "img/productos/plancha-alisadora-revlon-ceramica/4.webp",
+          "chica": "img/productos/plancha-alisadora-revlon-ceramica/4-400.jpg",
+          "original": "img/originales/plancha-alisadora-revlon-ceramica/4.jpg",
+          "ancho": 1200,
+          "alto": 1200,
+          "origen": "img/originales/plancha-alisadora-revlon-ceramica/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/plancha-alisadora-revlon-ceramica/5.jpg",
+          "webp": "img/productos/plancha-alisadora-revlon-ceramica/5.webp",
+          "chica": "img/productos/plancha-alisadora-revlon-ceramica/5-400.jpg",
+          "original": "img/originales/plancha-alisadora-revlon-ceramica/5.jpg",
+          "ancho": 1200,
+          "alto": 1310,
+          "origen": "img/originales/plancha-alisadora-revlon-ceramica/5.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -441,8 +1321,58 @@
           "original": "img/originales/control-ps5-dualsense-marathon/1.jpg",
           "ancho": 1200,
           "alto": 843,
-          "origen": "https://m.media-amazon.com/images/I/611LeN-YLJL._AC_SL1500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/control-ps5-dualsense-marathon/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-marathon/2.jpg",
+          "webp": "img/productos/control-ps5-dualsense-marathon/2.webp",
+          "chica": "img/productos/control-ps5-dualsense-marathon/2-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-marathon/2.jpg",
+          "ancho": 1200,
+          "alto": 610,
+          "origen": "img/originales/control-ps5-dualsense-marathon/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-marathon/3.jpg",
+          "webp": "img/productos/control-ps5-dualsense-marathon/3.webp",
+          "chica": "img/productos/control-ps5-dualsense-marathon/3-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-marathon/3.jpg",
+          "ancho": 1200,
+          "alto": 1081,
+          "origen": "img/originales/control-ps5-dualsense-marathon/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-marathon/4.jpg",
+          "webp": "img/productos/control-ps5-dualsense-marathon/4.webp",
+          "chica": "img/productos/control-ps5-dualsense-marathon/4-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-marathon/4.jpg",
+          "ancho": 1200,
+          "alto": 594,
+          "origen": "img/originales/control-ps5-dualsense-marathon/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-marathon/5.jpg",
+          "webp": "img/productos/control-ps5-dualsense-marathon/5.webp",
+          "chica": "img/productos/control-ps5-dualsense-marathon/5-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-marathon/5.jpg",
+          "ancho": 1200,
+          "alto": 1403,
+          "origen": "img/originales/control-ps5-dualsense-marathon/5.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-marathon/6.jpg",
+          "webp": "img/productos/control-ps5-dualsense-marathon/6.webp",
+          "chica": "img/productos/control-ps5-dualsense-marathon/6-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-marathon/6.jpg",
+          "ancho": 1200,
+          "alto": 462,
+          "origen": "img/originales/control-ps5-dualsense-marathon/6.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
@@ -460,8 +1390,48 @@
           "original": "img/originales/control-ps5-dualsense-cosmic-red/1.jpg",
           "ancho": 1200,
           "alto": 722,
-          "origen": "https://m.media-amazon.com/images/I/61n1J5O9tpL._AC_SL1500_.jpg",
-          "descargado": "2026-11-17"
+          "origen": "img/originales/control-ps5-dualsense-cosmic-red/1.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-cosmic-red/2.jpg",
+          "webp": "img/productos/control-ps5-dualsense-cosmic-red/2.webp",
+          "chica": "img/productos/control-ps5-dualsense-cosmic-red/2-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-cosmic-red/2.jpg",
+          "ancho": 1200,
+          "alto": 798,
+          "origen": "img/originales/control-ps5-dualsense-cosmic-red/2.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-cosmic-red/3.jpg",
+          "webp": "img/productos/control-ps5-dualsense-cosmic-red/3.webp",
+          "chica": "img/productos/control-ps5-dualsense-cosmic-red/3-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-cosmic-red/3.jpg",
+          "ancho": 1200,
+          "alto": 861,
+          "origen": "img/originales/control-ps5-dualsense-cosmic-red/3.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-cosmic-red/4.jpg",
+          "webp": "img/productos/control-ps5-dualsense-cosmic-red/4.webp",
+          "chica": "img/productos/control-ps5-dualsense-cosmic-red/4-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-cosmic-red/4.jpg",
+          "ancho": 1200,
+          "alto": 682,
+          "origen": "img/originales/control-ps5-dualsense-cosmic-red/4.jpg",
+          "descargado": "2026-11-29"
+        },
+        {
+          "archivo": "img/productos/control-ps5-dualsense-cosmic-red/5.jpg",
+          "webp": "img/productos/control-ps5-dualsense-cosmic-red/5.webp",
+          "chica": "img/productos/control-ps5-dualsense-cosmic-red/5-400.jpg",
+          "original": "img/originales/control-ps5-dualsense-cosmic-red/5.jpg",
+          "ancho": 1200,
+          "alto": 638,
+          "origen": "img/originales/control-ps5-dualsense-cosmic-red/5.jpg",
+          "descargado": "2026-11-29"
         }
       ]
     },
