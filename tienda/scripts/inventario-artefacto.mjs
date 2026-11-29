@@ -118,7 +118,8 @@ const rkFila = (r) => `<article class="it rk" data-cat="${esc(r.categoria)}" dat
   <div class="info"><span class="cat">${esc(r.categoria)} · puesto ${r.puesto ?? ''}${r.semaforo ? ` · <span class="sem sem-${esc(r.semaforo.toLowerCase())}">${esc(r.semaforo)}</span>` : ''}</span><h3>${esc(r.producto)}</h3>
   <p class="comp">${esc(r.porque)}</p>
   <div class="meta"><span class="precio">Sugerido ${precio(r.sugerido)}</span><span class="costo">Costo ${precio(r.costo)}${r.sugerido && r.costo ? ` · Ganancia <b>${precio(r.sugerido - r.costo)}</b>` : ''}${r.precioCo ? ` · En Colombia ~${precio(r.precioCo)}` : ''}</span>
-  ${r.link ? `<a class="lnk" href="${esc(r.link)}" target="_blank" rel="noopener">Ver oferta</a>` : ''}${r.estado ? `<span class="uni">${esc(r.estado)}</span>` : ''}${r.publicado ? `<span class="pill pend">${esc(r.publicado)}</span>` : ''}</div>
+  ${r.publicado ? `<span class="pill pend">${esc(r.publicado)}</span>` : ''}</div>
+  <div class="verif">${r.link ? `<a class="btn-ver" href="${esc(r.link)}" target="_blank" rel="noopener">🔗 Abrir la oferta${r.canal ? ` (${esc(r.canal)})` : ''}</a>` : ''}<a class="btn-ver sec" href="https://www.amazon.com/s?k=${encodeURIComponent(r.producto)}" target="_blank" rel="noopener">🔎 Buscar en Amazon</a><span class="uni">${r.precioOferta ? `Oferta: US$${esc(String(r.precioOferta))}` : ''}${r.cupon ? ` · cupón <b>${esc(r.cupon)}</b>` : ''}${r.estado ? ` · ${esc(r.estado)}` : ''}</span></div>
   <div class="decision" data-tipo="ranking" data-key="rk-${slug(r.producto)}" data-fila="${r.fila}" data-nombre="${esc(r.producto)}"><label><input type="checkbox" class="d-pub"${r.publicar ? ' checked' : ''}> Publicar en la tienda</label><label>Lo ofrezco a $<input type="number" class="d-precio" min="0" step="100" value="${r.ofrezco ?? ''}" placeholder="${r.sugerido ?? ''}"></label><span class="modal"><label><input type="radio" name="m-${slug(r.producto)}" class="d-mod" value="encargo" checked> Por encargo</label><label><input type="radio" name="m-${slug(r.producto)}" class="d-mod" value="disponible"> Ya lo tengo</label><label class="d-uni-l" hidden>Unidades<input type="number" class="d-uni" min="1" value="1"></label></span><span class="d-estado"></span></div></div>
 </article>`;
 
@@ -166,7 +167,7 @@ h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline}
 .pill.ok{color:var(--ok);background:var(--okbg)}.pill.enc{color:var(--enc);background:var(--encbg)}.pill.combo{color:var(--combo);background:var(--combobg)}.pill.off{color:var(--off);background:var(--offbg)}.pill.pend{color:var(--pend);background:var(--pendbg)}
 .precio{font-weight:800;font-variant-numeric:tabular-nums}
 .uni,.costo{font-size:.85rem;color:var(--muted)}.costo{flex-basis:100%}
-.lnk{font-size:.85rem;color:var(--accent)}
+.lnk{font-size:.85rem;color:var(--accent)}.verif{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;margin-top:.45rem}.btn-ver{display:inline-flex;align-items:center;gap:.3rem;padding:.45rem .8rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:.85rem;text-decoration:none}.btn-ver.sec{background:transparent;border:1px solid var(--accent);color:var(--accent)}.verif .uni{flex-basis:100%}
 .it[data-estado="vendido"] .foto,.it[data-estado="agotado"] .foto{filter:grayscale(1);opacity:.7}
 .vacio{color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:1rem}
 .decision{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:.5rem;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.85rem}
