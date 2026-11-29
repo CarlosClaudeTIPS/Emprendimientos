@@ -296,6 +296,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-nivea-muy-seca-500"
+        }
+      ],
+      "destination": "/p/nivea-locion-500ml-piel-muy-seca.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],
