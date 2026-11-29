@@ -22,7 +22,7 @@
   --radio-sm: 8px;
   --sombra: 0 1px 2px rgba(15, 23, 42, .06), 0 4px 16px rgba(15, 23, 42, .06);
   --sombra-alta: 0 10px 30px rgba(15, 23, 42, .14);
-  --ancho: 1480px;
+  --ancho: min(96vw, 1900px);
   --fuente: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
@@ -52,7 +52,7 @@ ul, ol { padding-left: 1.25rem; margin: 0 0 .75rem; }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; border-radius: 4px; }
 
 .contenedor { width: 100%; max-width: var(--ancho); margin: 0 auto; padding: 0 16px; }
-@media (min-width: 900px) { .contenedor { padding: 0 28px; } }
+@media (min-width: 900px) { .contenedor { padding: 0 24px; } }
 .seccion { padding: 2.25rem 0; }
 .seccion-cabecera { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.1rem; }
 .seccion-cabecera p { color: var(--texto-suave); margin: 0; }
@@ -170,6 +170,7 @@ ul, ol { padding-left: 1.25rem; margin: 0 0 .75rem; }
 @media (min-width: 640px) { .grid-productos { grid-template-columns: repeat(3, 1fr); gap: 1rem; } }
 @media (min-width: 1000px) { .grid-productos { grid-template-columns: repeat(3, 1fr); gap: 1.3rem; } }
 @media (min-width: 1300px) { .grid-productos { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; } }
+@media (min-width: 1700px) { .grid-productos { grid-template-columns: repeat(5, 1fr); gap: 1.6rem; } }
 .tarjeta {
   background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden;
   display: flex; flex-direction: column; position: relative;
