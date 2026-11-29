@@ -301,6 +301,15 @@
   };
   T.visibles = () => T.datos.catalogo.productos.filter(p => p.visible !== false).sort((a, b) => (a.orden || 0) - (b.orden || 0));
   T.categoria = (id) => T.datos.catalogo.categorias.find(c => c.id === id);
+  /* Fila de categorías (chips con ícono y conteo) para portada, catálogo y menú del celular. Carlos, 29/11/2026: en el celular siempre debe verse cómo buscar por categoría. */
+  T.railCategorias = (activa, opciones) => {
+    const o = opciones || {}; const vis = T.visibles();
+    const cats = T.datos.catalogo.categorias.filter(c => c.visible !== false && vis.some(p => p.categoria === c.id));
+    if (!cats.length) return '';
+    const chip = (href, ico, txt, n, act) => `<a class="cat-chip${act ? ' activo' : ''}" href="${T.esc(href)}">${ico}<span>${T.esc(txt)}</span>${n != null && o.conteo !== false ? `<small>${n}</small>` : ''}</a>`;
+    return (o.todas === false ? '' : chip(T.ruta('catalogo.html'), T.icono('svg:etiqueta', 'svg:etiqueta'), 'Todo', null, !activa && o.marcarTodo)) +
+      cats.map(c => chip(T.ruta('catalogo.html?cat=' + encodeURIComponent(c.id)), T.icono(c.icono, 'svg:etiqueta'), c.nombre, vis.filter(p => p.categoria === c.id).length, activa === c.id)).join('');
+  };
   T.producto = (id) => T.datos.catalogo.productos.find(p => p.id === id);
 
   /* Temporada (Navidad, etc.): activa mientras config.temporada.activo y la fecha no pase de `hasta`. */
@@ -600,7 +609,7 @@
           ${buscador('buscar-escritorio')}
           <button class="icono-btn" id="btn-carrito" aria-label="Abrir carrito">${T.ico.carrito}<span class="contador"></span></button>
         </div>
-        <div class="menu-movil" id="menu-movil">${buscador('buscar-movil')}${enlaces}</div>
+        <div class="menu-movil" id="menu-movil">${buscador('buscar-movil')}${enlaces}<div class="menu-categorias"><span class="menu-titulo">Ver por categoría</span><div class="cat-rail">${T.railCategorias('', { conteo: true })}</div></div></div>
       </div>`;
     $('#btn-menu').addEventListener('click', () => {
       const m = $('#menu-movil'); const ab = m.classList.toggle('abierto');

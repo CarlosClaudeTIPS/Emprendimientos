@@ -17,8 +17,8 @@
 
     const chips = () => {
       const def = [['', 'Todo'], ['destacados', 'Destacados'], ['populares', 'Populares'], ['nuevos', 'Novedades'], ['ofertas', 'Ofertas']].concat(T.visibles().some(T.esEncargo) ? [['encargo', 'Por encargo']] : []);
-      T.$('#chips').innerHTML = def.map(([k, t]) => `<a class="chip ${estado.f === k && !estado.cat ? 'activo' : ''}" href="catalogo.html${k ? '?f=' + k : ''}">${t}</a>`).join('') +
-        cats.map(c => `<a class="chip ${estado.cat === c.id ? 'activo' : ''}" href="catalogo.html?cat=${encodeURIComponent(c.id)}">${T.esc(c.nombre)}</a>`).join('');
+      T.$('#chips').innerHTML = def.map(([k, t]) => `<a class="chip ${estado.f === k && !estado.cat ? 'activo' : ''}" href="catalogo.html${k ? '?f=' + k : ''}">${t}</a>`).join('');
+      const cr = T.$('#cat-chips'); if (cr) cr.innerHTML = T.railCategorias(estado.cat, { marcarTodo: true });
     };
 
     const aplicar = () => {

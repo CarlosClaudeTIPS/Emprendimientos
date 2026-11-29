@@ -583,3 +583,30 @@ html[data-tema="navidad"] .orden select, html[data-tema="navidad"] .resultados {
 .regalo strong { font-size: 1.05rem; line-height: 1.3; }
 .regalo-desde { color: #166534; font-weight: 800; font-size: .92rem; }
 @media (max-width: 640px) { html[data-tema="navidad"] .logo-texto::after { content: none; } }
+
+/* ---------- Categorías siempre a la vista (celular y PC) ---------- */
+.cat-rail { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding: .2rem 2px .5rem; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
+.cat-rail::-webkit-scrollbar { display: none; }
+@media (max-width: 899px) { .cat-rail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; overflow: visible; margin: 0; padding: .2rem 0 .5rem; } .cat-rail .cat-chip { min-width: 0; white-space: normal; justify-content: flex-start; padding: .55rem .75rem; font-size: .9rem; line-height: 1.15; } .cat-rail .cat-chip span { flex: 1 1 auto; min-width: 0; } .cat-rail .cat-chip small { flex: 0 0 auto; margin-left: auto; } .cat-rail .cat-chip span { overflow-wrap: break-word; } .cat-rail-grande .cat-chip { padding: .55rem .75rem; font-size: .9rem; } }
+.menu-movil .cat-chip { display: inline-flex; align-items: center; padding: .55rem .75rem; }
+@media (min-width: 900px) { .cat-rail { flex-wrap: wrap; overflow: visible; } }
+.cat-chip { flex: 0 0 auto; scroll-snap-align: start; display: inline-flex; align-items: center; gap: .45rem; padding: .6rem 1rem; border-radius: 999px; border: 1px solid var(--borde); background: var(--superficie); color: var(--texto); font-weight: 700; font-size: .95rem; text-decoration: none !important; white-space: nowrap; min-height: 44px; }
+.cat-chip svg { width: 20px; height: 20px; color: var(--primario); flex: 0 0 auto; }
+.cat-chip small { margin-left: auto; font-size: .78rem; font-weight: 600; color: var(--texto-suave); background: rgba(0,0,0,.05); border-radius: 999px; padding: .1rem .5rem; }
+.cat-chip:hover { border-color: var(--primario); }
+.cat-chip.activo { background: var(--primario); border-color: var(--primario); color: #fff; }
+.cat-chip.activo svg, .cat-chip.activo small { color: #fff; }
+.cat-chip.activo small { background: rgba(255,255,255,.2); }
+.cat-rail-grande .cat-chip { padding: .75rem 1.15rem; font-size: 1.02rem; }
+.seccion-cat-rapidas { padding-top: .5rem; padding-bottom: .5rem; }
+.seccion-cat-rapidas .seccion-cabecera { margin-bottom: .5rem; }
+.cat-bloque { margin-bottom: .8rem; }
+.menu-titulo { display: block; font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--texto-suave); margin: .2rem 0 .4rem; }
+.menu-categorias { border-top: 1px solid var(--borde); margin-top: .6rem; padding-top: .8rem; }
+.menu-categorias .cat-rail { flex-wrap: wrap; margin: 0; padding: 0; overflow: visible; }
+html[data-tema="navidad"] .cat-chip { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.14); color: var(--nav-texto); }
+html[data-tema="navidad"] .cat-chip svg { color: var(--oro); }
+html[data-tema="navidad"] .cat-chip small { background: rgba(255,255,255,.12); color: var(--nav-texto); }
+html[data-tema="navidad"] .cat-chip.activo { background: var(--oro); border-color: var(--oro); color: #1a1a1a; }
+html[data-tema="navidad"] .cat-chip.activo svg, html[data-tema="navidad"] .cat-chip.activo small { color: #1a1a1a; }
+html[data-tema="navidad"] .menu-categorias { border-top-color: rgba(255,255,255,.12); }

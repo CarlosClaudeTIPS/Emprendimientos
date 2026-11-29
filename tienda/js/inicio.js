@@ -20,6 +20,13 @@
 
     const vis = T.visibles();
     const conteo = (id) => vis.filter(p => p.categoria === id).length;
+    /* Fila «Explora por categoría» justo debajo del hero: visible siempre, también en celular y con la guía de regalos activa */
+    (() => {
+      const hero = T.$('#hero'); if (!hero || T.$('#cat-rapidas')) return;
+      const sec = document.createElement('section'); sec.className = 'seccion seccion-cat-rapidas'; sec.id = 'cat-rapidas';
+      sec.innerHTML = `<div class="contenedor"><div class="seccion-cabecera"><div><h2>Explora por categoría</h2></div><a href="catalogo.html">Ver todo →</a></div><div class="cat-rail cat-rail-grande">${T.railCategorias('', { todas: false })}</div></div>`;
+      const heroSec = hero.closest('section') || hero; heroSec.insertAdjacentElement('afterend', sec);
+    })();
     T.$('#categorias').classList.add('rail', 'rail-cat');
     T.$$('#destacados, #populares, #nuevos, #ofertas, #recomendados, #sec-vistos .grid-productos').forEach(g => g.classList.add('rail'));
     T.$('#categorias').innerHTML = catalogo.categorias.filter(c => c.visible !== false && conteo(c.id) > 0).map(c => `
