@@ -71,7 +71,7 @@ const items = catalogo.productos.filter(p => p.visible !== false).map(p => {
   const costo = p.esCombo ? (p.componentes.every(c => costoDe(c) != null) ? p.componentes.reduce((s, c) => s + costoDe(c), 0) : null) : costoDe(p.id);
   return { id: p.id, nombre: p.nombre, cat: (T.categoria(p.categoria) || {}).nombre || 'Otros', precio: p.precio, costo, unidades: p.stock, estado, foto: dataUri((p.imagenes || [])[0] || ''), url: 'https://tienda.nivytek.com/p/' + (p.slug || p.id) + '.html', componentes: p.esCombo ? p.incluye : null, descuento: p.esCombo ? ((combos.combos.find(k => k.id === p.id) || {}).descuento || 10) : null,
     partes: p.esCombo ? p.componentes.map(c => { const q = catalogo.productos.find(x => x.id === c) || {}; return { id: c, nombre: q.nombre || c, precio: q.precio || 0 }; }) : null };
-}).concat((pendientes.productos || []).map(p => ({ id: p.id, nombre: p.nombre, cat: p.categoria || 'Otros', precio: Number(String(p.precio).replace(/\D/g, '')), costo: costoDe(p.id), unidades: null, estado: 'pendiente', foto: '', url: '', componentes: null })));
+}).concat((pendientes.productos || []).map(p => ({ id: p.id, nombre: p.nombre, cat: p.categoria || 'Otros', precio: Number(String(p.precio).replace(/\D/g, '')), costo: costoDe(p.id), unidades: null, estado: 'pendiente', foto: p.foto || '', url: '', componentes: null })));
 
 const E = { stock: ['En stock', 'ok'], combo: ['Combo', 'combo'], encargo: ['Por encargo', 'enc'], pendiente: ['Por encargo · sin publicar', 'pend'], vendido: ['Vendido', 'off'], agotado: ['Agotado', 'off'] };
 const enStock = items.filter(f => f.estado === 'stock');
@@ -113,9 +113,12 @@ const sgFila = (c) => `<article class="it" data-estado="sugerido" data-cat="Comb
 
 /* Ranking: ofertas candidatas */
 const catsRk = [...new Set(ranking.filas.map(r => r.categoria).filter(Boolean))].sort();
-const rkFila = (r) => `<article class="it rk" data-cat="${esc(r.categoria)}" data-txt="${esc((r.producto + ' ' + r.categoria + ' ' + r.porque).toLowerCase())}" data-puntaje="${r.puntaje || 0}">
+/* «Comprar ya»: oferta reciente (publicada o verificada en los últimos 4 días), buena ganancia y costo moderado → conviene invertir y tenerlo en stock; el resto va por encargo */
+const ahora = new Date(); const diasDesde = (txt) => { const m = String(txt || '').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/) || String(txt || '').match(/(\d{4})-(\d{2})-(\d{2})/); if (!m) return 999; const d = m[0].includes('-') ? new Date(m[1], m[2] - 1, m[3]) : new Date(m[3], m[2] - 1, m[1]); return (ahora - d) / 864e5; };
+const comprarYa = (r) => { const sug = r.sugerido || (r.costo ? Math.ceil((r.costo + 30000) / 1000) * 1000 - 100 : 0); const gan = sug - (r.costo || 0); const rec = Math.min(diasDesde(r.estado), diasDesde(r.porque)); return !r.publicado && (r.puntaje || 0) >= 75 && gan >= 25000 && (r.costo || 0) > 0 && (r.costo || 0) <= 160000 && rec <= 4 && !/vencid|subió|ya no/i.test(r.estado || ''); };
+const rkFila = (r) => `<article class="it rk${comprarYa(r) ? ' ya' : ''}" data-cat="${esc(r.categoria)}" data-modo="${comprarYa(r) ? 'comprar' : 'encargo'}" data-txt="${esc((r.producto + ' ' + r.categoria + ' ' + r.porque).toLowerCase())}" data-puntaje="${r.puntaje || 0}">
   <div class="foto"><b class="punt">${r.puntaje ?? ''}</b>${r.imagen ? `<img src="${esc(r.imagen)}" alt="" loading="lazy" width="120" height="120" referrerpolicy="no-referrer">` : '<span class="sinfoto">sin imagen</span>'}</div>
-  <div class="info"><span class="cat">${esc(r.categoria)} · puesto ${r.puesto ?? ''}${r.semaforo ? ` · <span class="sem sem-${esc(r.semaforo.toLowerCase())}">${esc(r.semaforo)}</span>` : ''}</span><h3>${esc(r.producto)}</h3>
+  <div class="info"><span class="cat">${comprarYa(r) ? '<b class="pill ya">💰 Comprar ya · se vende rápido</b> · ' : ''}${esc(r.categoria)} · puesto ${r.puesto ?? ''}${r.semaforo ? ` · <span class="sem sem-${esc(r.semaforo.toLowerCase())}">${esc(r.semaforo)}</span>` : ''}</span><h3>${esc(r.producto)}</h3>
   <p class="comp">${esc(r.porque)}</p>
   <div class="meta"><span class="precio">Sugerido ${precio(r.sugerido)}</span><span class="costo">Costo ${precio(r.costo)}${r.sugerido && r.costo ? ` · Ganancia <b>${precio(r.sugerido - r.costo)}</b>` : ''}${r.precioCo ? ` · En Colombia ~${precio(r.precioCo)}` : ''}</span>
   ${r.publicado ? `<span class="pill pend">${esc(r.publicado)}</span>` : ''}</div>
@@ -158,7 +161,7 @@ h2{font-size:1.1rem;font-weight:800;margin:0 0 .6rem}
 .punt{font-size:1.6rem;font-weight:800;color:#1e3a5f}
 .info{min-width:0}
 .cat{font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
-.sem{padding:0 .4rem;border-radius:4px;font-weight:700}.sem-verde{background:var(--okbg);color:var(--ok)}.sem-amarillo{background:var(--encbg);color:var(--enc)}.sem-rojo{background:var(--offbg);color:var(--rojo)}
+.pill.ya{background:#fff3c4;color:#7a4b00;border:1px solid #f0c94f}.it.ya{border-color:#e9b949;box-shadow:0 0 0 2px #fff3c4 inset}.sem{padding:0 .4rem;border-radius:4px;font-weight:700}.sem-verde{background:var(--okbg);color:var(--ok)}.sem-amarillo{background:var(--encbg);color:var(--enc)}.sem-rojo{background:var(--offbg);color:var(--rojo)}
 h3{margin:.1rem 0 .25rem;font-size:1rem;font-weight:600;line-height:1.3}
 h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline}
 .comp{margin:0 0 .3rem;font-size:.82rem;color:var(--muted)}
@@ -206,7 +209,7 @@ td button{font:inherit;font-size:.78rem;background:none;border:1px solid var(--l
 <p class="sub">Actualizado el ${esc(hoy)} · ${items.length} referencias en la tienda · ${ranking.filas.length} ofertas en el ranking</p>
 <div class="resumen">${resumen.map(([t, v]) => `<div><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join('')}</div>
 <nav class="tabs" aria-label="Secciones">${[['inventario', 'Inventario'], ['combos', 'Combos'], ['encargo', 'Por encargo'], ['ranking', 'Ranking de ofertas'], ['piel', 'Cuidado de la piel'], ['vendidos', 'Vendidos'], ['pedidos', 'Pedidos'], ['clientes', 'Clientes']].map(([k, t]) => `<a href="#${k}" data-tab="${k}">${t}</a>`).join('')}</nav>
-<div class="filtros" id="filtros"><select id="f-cat" aria-label="Categoría"><option value="">Todas las categorías</option></select><input id="q" type="search" placeholder="Buscar" aria-label="Buscar"></div>
+<div class="filtros" id="filtros"><select id="f-cat" aria-label="Categoría"><option value="">Todas las categorías</option></select><select id="f-modo" aria-label="Modo" hidden><option value="">Comprar ya y por encargo</option><option value="comprar">💰 Solo «Comprar ya» (invertir, oferta vigente)</option><option value="encargo">Solo para ofrecer por encargo</option></select><input id="q" type="search" placeholder="Buscar" aria-label="Buscar"></div>
 ${seccion('inventario', 'En stock (entrega inmediata)', items.filter(f => f.estado === 'stock'), 'No hay productos en stock.')}
 <section id="sec-combos" class="sec" data-sec="combos"><h2>Combos publicados</h2><p class="aviso">Cambia el descuento o desmarca «Publicado» y la rutina lo aplica en la hoja y en la tienda en su próxima pasada (cada hora, de 7 am a 9 pm).</p><details class="nuevo"><summary>Armar un combo nuevo</summary>
 <form class="pedido" id="f-combo">
@@ -220,7 +223,7 @@ ${seccion('inventario', 'En stock (entrega inmediata)', items.filter(f => f.esta
 ${items.filter(f => f.estado === 'combo').length ? `<div class="lista">${items.filter(f => f.estado === 'combo').map(fila).join('\n')}</div>` : '<p class="vacio">No hay combos publicados.</p>'}
 ${sugeridos.length ? `<h2 style="margin-top:1.2rem">Combos sugeridos (sin publicar)</h2><p class="aviso">Armados con lo que ya tienes para dejar entre $50.000 y $60.000. Marca «Publicar» y la rutina arma la ficha y lo sube en su próxima pasada; el descuento se puede cambiar.</p><div class="lista">${sugeridos.map(sgFila).join('\n')}</div>` : ''}</section>
 <section id="sec-encargo" class="sec" data-sec="encargo"><h2>Por encargo (llegan en máximo 15 días)</h2>${items.some(f => f.estado === 'encargo' || f.estado === 'pendiente') ? `<div class="lista">${items.filter(f => f.estado === 'encargo' || f.estado === 'pendiente').map(fila).join('\n')}</div>` : '<p class="vacio">Nada por encargo todavía.</p>'}</section>
-<section id="sec-ranking" class="sec" data-sec="ranking"><h2>Ranking de ofertas (de mayor a menor puntaje)</h2>
+<section id="sec-ranking" class="sec" data-sec="ranking"><h2>Ranking de ofertas (de mayor a menor puntaje)</h2><p class="aviso">Las tarjetas con «💰 Comprar ya» son ofertas vigentes (de los últimos 4 días), con buena ganancia y costo moderado: conviene comprarlas de una con inversión propia y venderlas desde stock (marca «Ya lo tengo» al publicar). Las demás se ofrecen por encargo. Usa el filtro de arriba para ver solo unas u otras. Los botones «Abrir la oferta» y «Buscar en Amazon» sirven para confirmar precio y cupón antes de comprar.</p>
 <div class="actualizar"><button type="button" id="btn-actualizar">Actualizar ofertas de los canales</button><span class="estado-db" id="act-estado">Cargando…</span>
 <details><summary>Canales que se revisan</summary><label>Canales públicos de Telegram (uno por línea, el nombre que va después de t.me/)<textarea id="canales" rows="4" placeholder="promocajita&#10;DescuentosTech"></textarea></label><button type="button" id="btn-canales">Guardar canales</button><span class="estado-db" id="can-estado"></span></details></div>
 <p class="aviso">Marca «Publicar», escribe el precio y di si ya lo tienes o es por encargo. La rutina (cada hora, de 7 am a 9 pm) lo pasa a la hoja, trae las fotos y arma la ficha; sin precio no se publica.</p>${ranking.filas.length ? `<div class="lista">${ranking.filas.slice().sort((a, b) => (b.puntaje || 0) - (a.puntaje || 0)).map(rkFila).join('\n')}</div>` : '<p class="vacio">Sin datos del ranking.</p>'}</section>
@@ -249,17 +252,17 @@ ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'ven
 <script>
 (function(){
   var OPC=${opcionesPorCat};
-  var tabs=document.querySelectorAll('.tabs a'),secs=document.querySelectorAll('.sec'),q=document.getElementById('q'),fc=document.getElementById('f-cat'),filtros=document.getElementById('filtros');
+  var tabs=document.querySelectorAll('.tabs a'),secs=document.querySelectorAll('.sec'),q=document.getElementById('q'),fc=document.getElementById('f-cat'),filtros=document.getElementById('filtros');var fm=document.getElementById('f-modo');
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   var fmt=function(n){return '$'+Math.round(Number(n)||0).toLocaleString('es-CO')};
   function catsDe(sec){var s={};sec.querySelectorAll('.it[data-cat]').forEach(function(it){s[it.dataset.cat]=1});return Object.keys(s).sort();}
   function mostrar(){var h=(location.hash||'#inventario').slice(1);var sec=document.getElementById('sec-'+h);if(!sec){h='inventario';sec=document.getElementById('sec-inventario');}
     tabs.forEach(function(a){a.setAttribute('aria-current',a.dataset.tab===h?'page':'false')});secs.forEach(function(s){s.classList.toggle('activa',s.dataset.sec===h)});
-    var conFiltro=!!sec.querySelector('.it[data-cat]');filtros.hidden=!conFiltro;
+    var conFiltro=!!sec.querySelector('.it[data-cat]');filtros.hidden=!conFiltro;fm.hidden=!sec.querySelector('.it[data-modo]');
     if(conFiltro){var cur=fc.value;fc.innerHTML='<option value="">Todas las categorías</option>'+catsDe(sec).map(function(c){return '<option'+(c===cur?' selected':'')+'>'+esc(c)+'</option>'}).join('');}
     filtrar();}
-  function filtrar(){var v=q.value.trim().toLowerCase(),c=fc.value;document.querySelectorAll('.sec.activa .it[data-cat]').forEach(function(it){it.hidden=(!!c&&it.dataset.cat!==c)||(!!v&&(it.dataset.txt||'').indexOf(v)<0);});}
-  window.addEventListener('hashchange',mostrar);mostrar();q.addEventListener('input',filtrar);fc.addEventListener('change',filtrar);
+  function filtrar(){var v=q.value.trim().toLowerCase(),c=fc.value,m=fm.value;document.querySelectorAll('.sec.activa .it[data-cat]').forEach(function(it){it.hidden=(!!c&&it.dataset.cat!==c)||(!!v&&(it.dataset.txt||'').indexOf(v)<0)||(!!m&&it.dataset.modo&&it.dataset.modo!==m);});}
+  window.addEventListener('hashchange',mostrar);mostrar();q.addEventListener('input',filtrar);fc.addEventListener('change',filtrar);fm.addEventListener('change',filtrar);
   /* base de datos compartida */
   var db=null,puedeEscribir=false,est=document.getElementById('db-estado');
   var timer=setTimeout(function(){if(!db){est.textContent='No se pudo conectar con el registro (inicia sesión en claude.ai o vuelve a abrir la página).';}},10000);
