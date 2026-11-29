@@ -85,8 +85,12 @@ const fuentes = `<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="css/estilos.css">`;
+/* Temporada (Navidad…): data-tema en <html> y etiqueta junto al logo; se apaga con temporada.activo=false o al pasar `hasta`. */
+const temporada = (() => { const t = config.temporada; if (!t || t.activo === false) return null; if (t.hasta && new Date().toISOString().slice(0, 10) > t.hasta) return null; return t; })();
+const htmlTag = temporada ? `<html lang="es" data-tema="${esc(temporada.tema || 'navidad')}">` : '<html lang="es">';
+const oro = (txt) => esc(txt).replace(/\*([^*]+)\*/g, '<em class="oro">$1</em>');
 const encabezado = `<div class="contenedor"><div class="encabezado-barra">
-  <a class="logo" href="index.html"><img src="${esc(n.logo || 'img/logo-nivytek.svg')}" alt="Nivytek" width="32" height="32"><span class="logo-texto">${esc(n.nombre || '')}</span></a>
+  <a class="logo" href="index.html"><img src="${esc(n.logo || 'img/logo-nivytek.svg')}" alt="Nivytek" width="32" height="32"><span class="logo-texto"${temporada && temporada.etiqueta ? ` data-temporada="${esc(temporada.etiqueta)}"` : ''}>${esc(n.nombre || '')}</span></a>
   <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a> <a href="catalogo.html">Catálogo</a> <a href="catalogo.html?f=ofertas">Ofertas</a> <a href="catalogo.html?f=nuevos">Novedades</a> <a href="preguntas.html">Preguntas</a></nav>
 </div></div>`;
 const categoriasConProductos = catalogo.categorias.filter(c => c.visible !== false && visibles.some(p => p.categoria === c.id));
@@ -133,7 +137,7 @@ for (const p of visibles) {
   const estado = T.esEncargo(p) ? (p.disponible ? (p.consultar ? '● Por encargo · consulta si la oferta sigue activa' : '● Disponible por encargo') : '○ Agotado por ahora') : p.disponible ? '● Disponible (sujeto a confirmación)' + (T.textoStock(p) ? ' · ' + T.textoStock(p) : '') : T.vendido(p) ? '○ Vendido' : '○ Agotado por ahora';
 
   const html = `<!doctype html>
-<html lang="es">
+${htmlTag}
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -231,12 +235,13 @@ function inyectar(archivo, bloques) {
     if (!re.test(html)) { console.warn(`  (aviso) ${archivo} no tiene la marca generado:${clave}`); continue; }
     html = html.replace(re, `<!-- generado:${clave} -->${contenido}<!-- /generado:${clave} -->`);
   }
+  html = html.replace(/<html lang="es"[^>]*>/, htmlTag);
   escribir(archivo, html);
 }
 
 { // index.html
-  const h = config.portada || {};
-  const hero = `<div>${h.etiqueta ? `<span class="hero-etiqueta">${esc(h.etiqueta)}</span>` : ''}<h1>${esc(h.titulo || n.eslogan || '')}</h1><p>${esc(h.subtitulo || n.descripcion || '')}</p><div class="hero-acciones"><a class="btn btn-acento" href="catalogo.html">Explorar todos los productos</a><a class="btn btn-contorno" href="catalogo.html?f=ofertas">Ver ofertas</a></div></div>${h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${esc(h.imagen.replace(/\.png$/, '.webp'))}"><img src="${esc(h.imagen)}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
+  const h = Object.assign({}, config.portada || {}, (temporada && temporada.portada) || {});
+  const hero = `<div>${h.etiqueta ? `<span class="hero-etiqueta">${esc(h.etiqueta)}</span>` : ''}<h1>${oro(h.titulo || n.eslogan || '')}</h1><p>${esc(h.subtitulo || n.descripcion || '')}</p><div class="hero-acciones"><a class="btn btn-acento" href="catalogo.html">Explorar todos los productos</a><a class="btn btn-contorno" href="catalogo.html?f=ofertas">Ver ofertas</a></div></div>${h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${esc(h.imagen.replace(/\.png$/, '.webp'))}"><img src="${esc(h.imagen)}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
   const cats = categoriasConProductos.map(c => { const k = visibles.filter(p => p.categoria === c.id).length; return `<a class="tarjeta-categoria" href="catalogo.html?cat=${encodeURIComponent(c.id)}"><span class="icono">${T.icono(c.icono, 'svg:etiqueta')}</span><strong>${esc(c.nombre)}</strong><span>${k} producto${k === 1 ? '' : 's'}</span></a>`; }).join('');
   const confianza = (config.confianza || []).map(x => `<div class="confianza-item"><span class="icono">${T.icono(x.icono, 'svg:escudo')}</span><div><strong>${esc(x.titulo)}</strong><span>${esc(x.texto)}</span></div></div>`).join('');
   const pasos = (config.pasosCompra || []).map((p, i) => `<div class="paso"><span class="paso-num">${i + 1}</span><strong>${esc(p.titulo)}</strong><span>${esc(p.texto)}</span></div>`).join('');

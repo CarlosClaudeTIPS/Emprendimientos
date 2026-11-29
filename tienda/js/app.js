@@ -303,9 +303,20 @@
   T.categoria = (id) => T.datos.catalogo.categorias.find(c => c.id === id);
   T.producto = (id) => T.datos.catalogo.productos.find(p => p.id === id);
 
+  /* Temporada (Navidad, etc.): activa mientras config.temporada.activo y la fecha no pase de `hasta`. */
+  T.temporada = (config) => {
+    const t = (config || (T.datos && T.datos.config) || {}).temporada;
+    if (!t || t.activo === false) return null;
+    if (t.hasta && new Date().toISOString().slice(0, 10) > t.hasta) return null;
+    return t;
+  };
+  /* «*palabras*» → <em class="oro">palabras</em> (resaltado dorado del tema). */
+  T.oro = (txt) => T.esc(txt).replace(/\*([^*]+)\*/g, '<em class="oro">$1</em>');
   T.aplicarMarca = (config) => {
     const m = config.marca || {};
     const r = document.documentElement.style;
+    const temp = T.temporada(config);
+    if (temp) document.documentElement.setAttribute('data-tema', temp.tema || 'navidad');
     if (m.colorPrimario) {
       r.setProperty('--primario', m.colorPrimario);
       r.setProperty('--primario-oscuro', T.oscurecer(m.colorPrimario, 14));
@@ -584,7 +595,7 @@
       <div class="contenedor">
         <div class="encabezado-barra">
           <button class="icono-btn solo-movil" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">${T.ico.menu}</button>
-          <a class="logo" href="${T.ruta('index.html')}">${n.logo ? `<img src="${T.esc(T.ruta(n.logo))}" alt="Nivytek" width="32" height="32">` : T.ico.tienda}<span class="logo-texto">${T.esc(n.nombre || 'Mi Tienda')}</span></a>
+          <a class="logo" href="${T.ruta('index.html')}">${n.logo ? `<img src="${T.esc(T.ruta(n.logo))}" alt="Nivytek" width="32" height="32">` : T.ico.tienda}<span class="logo-texto"${(T.temporada() || {}).etiqueta ? ` data-temporada="${T.esc(T.temporada().etiqueta)}"` : ''}>${T.esc(n.nombre || 'Mi Tienda')}</span></a>
           <nav class="nav" aria-label="Principal">${enlaces}</nav>
           ${buscador('buscar-escritorio')}
           <button class="icono-btn" id="btn-carrito" aria-label="Abrir carrito">${T.ico.carrito}<span class="contador"></span></button>
@@ -679,7 +690,8 @@
       p.disponible && p.oferta && d === 0 && '<span class="etiqueta etiqueta-oferta">Oferta</span>',
       T.esEncargo(p) && '<span class="etiqueta etiqueta-encargo">Por encargo</span>',
       p.nuevo && !T.esEncargo(p) && '<span class="etiqueta etiqueta-nuevo">Nuevo</span>',
-      p.popular && '<span class="etiqueta etiqueta-popular">Popular</span>'
+      p.popular && '<span class="etiqueta etiqueta-popular">Popular</span>',
+      (() => { const t = T.temporada(); if (!t || !p.disponible || T.esEncargo(p)) return ''; const kit = /^combo-/.test(String(p.id)) || /^Kit /.test(p.nombre || ''); return `<span class="etiqueta etiqueta-regalo">🎁 ${T.esc(kit ? (t.etiquetaKit || 'Kit de regalo') : (t.etiquetaRegalo || 'Regalo listo'))}</span>`; })()
     ].filter(Boolean).join('');
     const url = T.urlProducto(p);
     return `<article class="tarjeta aparece ${p.disponible ? '' : 'agotada'}" data-id="${T.esc(p.id)}">

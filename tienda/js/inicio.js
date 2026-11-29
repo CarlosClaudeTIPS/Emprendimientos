@@ -1,18 +1,22 @@
 (function () {
   const T = window.Tienda;
   T.iniciar('inicio', ({ config, catalogo }) => {
-    const n = config.negocio || {}, h = config.portada || {};
+    const n = config.negocio || {};
+    const temp = T.temporada(config);
+    const h = Object.assign({}, config.portada || {}, (temp && temp.portada) || {});
+    const visAntes = T.visibles();
+    const collage = h.collage ? visAntes.filter(p => p.disponible && (p.imagenes || [])[0]).sort(T.ordenRelevancia).slice(0, 4) : [];
     T.$('#hero').innerHTML = `
       <div>
         ${h.etiqueta ? `<span class="hero-etiqueta">${T.esc(h.etiqueta)}</span>` : ''}
-        <h1>${T.esc(h.titulo || n.eslogan || 'Bienvenido')}</h1>
+        <h1>${T.oro(h.titulo || n.eslogan || 'Bienvenido')}</h1>
         <p>${T.esc(h.subtitulo || n.descripcion || '')}</p>
         <div class="hero-acciones">
           <a class="btn btn-acento" href="catalogo.html">Explorar todos los productos</a>
           <a class="btn btn-contorno" href="catalogo.html?f=ofertas">Ver ofertas</a>
         </div>
       </div>
-      ${h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${T.esc(T.ruta(h.imagen.replace(/\.png$/, '.webp')))}"><img src="${T.esc(T.ruta(h.imagen))}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
+      ${collage.length === 4 ? `<div class="hero-collage">${collage.map(p => `<a href="${T.esc(T.urlProducto ? T.urlProducto(p) : 'p/' + p.slug + '.html')}"><img src="${T.esc(T.ruta(p.imagenes[0]))}" alt="${T.esc(p.nombre)}" loading="eager" width="200" height="200"></a>`).join('')}</div>` : h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${T.esc(T.ruta(h.imagen.replace(/\.png$/, '.webp')))}"><img src="${T.esc(T.ruta(h.imagen))}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
 
     const vis = T.visibles();
     const conteo = (id) => vis.filter(p => p.categoria === id).length;
@@ -24,6 +28,26 @@
         <span>${conteo(c.id)} producto${conteo(c.id) === 1 ? '' : 's'}</span></a>`).join('') ||
       '<div class="vacio" style="grid-column:1/-1">Aún no hay categorías con productos.</div>';
 
+    /* Guía de regalos de temporada: reemplaza la rejilla de categorías */
+    if (temp && temp.regalos && (temp.regalos.items || []).length) {
+      const g = temp.regalos; const cab = T.$('#sec-categorias .seccion-cabecera');
+      if (cab) cab.innerHTML = `<div><h2>${T.oro(g.titulo || '¿Para quién es el regalo?')}</h2><p>${T.esc(g.subtitulo || '')}</p></div><a href="catalogo.html">Ver todo →</a>`;
+      const comprables = vis.filter(p => p.disponible && (p.imagenes || [])[0]);
+      const tiles = g.items.map(it => {
+        let lista = comprables.filter(p => p.categoria === it.categoria);
+        if (it.soloCombos) { const k = lista.filter(p => /^combo-/.test(String(p.id))); if (k.length) lista = k; }
+        const prod = (it.producto && comprables.find(p => p.id === it.producto)) || lista.sort(T.ordenRelevancia)[0];
+        if (!prod) return '';
+        const min = Math.min(...lista.map(p => p.precio).filter(Boolean), prod.precio);
+        const href = it.producto ? (T.urlProducto ? T.urlProducto(prod) : 'p/' + prod.slug + '.html') : `catalogo.html?cat=${encodeURIComponent(it.categoria)}`;
+        return `<a class="regalo aparece" href="${T.esc(href)}"><span class="regalo-img"><img src="${T.esc(T.ruta(prod.imagenes[0]))}" alt="${T.esc(prod.nombre)}" loading="lazy" width="300" height="300"></span><strong>${T.esc(it.titulo)}</strong><span class="regalo-desde">${T.esc(it.desde || 'Desde')} ${T.formatoPrecio(min)}</span></a>`;
+      }).join('');
+      if (tiles) { const c = T.$('#categorias'); c.className = 'grid-regalos'; c.innerHTML = tiles; }
+    }
+    if (temp && temp.pasos) {
+      const cab = T.$('#sec-pasos .seccion-cabecera div');
+      if (cab) cab.innerHTML = `${temp.pasos.cabecera ? `<span class="cabecera-mini">${T.esc(temp.pasos.cabecera)}</span>` : ''}<h2>${T.oro(temp.pasos.titulo || 'Cómo comprar')}</h2><p>${T.esc(temp.pasos.nota || '')}</p>`;
+    }
     const seccion = (idSec, idGrid, lista) => {
       const s = T.$(idSec); if (!lista.length) { s.hidden = true; return; }
       s.hidden = false; T.renderGrid(idGrid, lista.slice(0, 8));

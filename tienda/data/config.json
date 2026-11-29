@@ -177,5 +177,53 @@
     "csv": "",
     "csvPendientePublicar": "https://docs.google.com/spreadsheets/d/1m1vI1PVkYpc2KIuLPcT_rlCTLbAcxF7hPgxuHE19x5s/pub?gid=778&single=true&output=csv",
     "nota": "Lectura en vivo desactivada: la pestaña 'Vitrina (pública)' no está publicada en la web (Google devuelve la página de inicio de sesión y el navegador muestra un error en consola). La tienda usa data/encargo.json, que la rutina automática sincroniza desde la hoja 3 veces al día. Si publicas la pestaña en la web (Archivo → Compartir → Publicar en la web → esa pestaña, CSV), pasa la URL de csvPendientePublicar a csv."
+  },
+  "temporada": {
+    "nota": "Tema de temporada de la tienda. Para apagarlo: \"activo\": false (o espera a \"hasta\"). Los asteriscos *así* marcan las palabras en dorado.",
+    "activo": true,
+    "tema": "navidad",
+    "etiqueta": "Navidad 2026",
+    "hasta": "2026-12-26",
+    "portada": {
+      "etiqueta": "Llegó la temporada de regalar",
+      "titulo": "Esta Navidad, regala algo que *sí van a usar.*",
+      "subtitulo": "Tecnología, cuidado personal y detalles útiles. Escríbenos y te ayudamos a escoger.",
+      "collage": true
+    },
+    "regalos": {
+      "titulo": "¿Para quién es *el regalo?*",
+      "subtitulo": "Guía de regalos Nivytek.",
+      "items": [
+        {
+          "categoria": "cuidado-personal",
+          "titulo": "Para la que ama su rutina de piel",
+          "desde": "Kits desde",
+          "soloCombos": true
+        },
+        {
+          "categoria": "videojuegos",
+          "titulo": "Para el gamer de la casa",
+          "desde": "Controles desde"
+        },
+        {
+          "categoria": "tecnologia",
+          "producto": "rastreadores-apple-buscar-x4",
+          "titulo": "Para el que todo lo pierde",
+          "desde": "Desde"
+        },
+        {
+          "categoria": "hogar",
+          "titulo": "Para darle vida a su cuarto",
+          "desde": "Desde"
+        }
+      ]
+    },
+    "etiquetaRegalo": "Regalo listo",
+    "etiquetaKit": "Kit de regalo",
+    "pasos": {
+      "cabecera": "Así de fácil",
+      "titulo": "Pide tu regalo en *3 pasos.*",
+      "nota": "Pide con tiempo: así tu regalo llega antes del 24."
+    }
   }
 }
