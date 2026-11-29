@@ -197,7 +197,7 @@
         guia: textoGuia,
         modalidad: enStock ? 'stock' : 'encargo',
         consultar: estado.startsWith('consultar'),
-        disponible: !agotado, visible: true, nuevo: T.esReciente(e.publicado), destacado: enStock && !agotado, orden: (enStock ? 500 : 1000) + i,
+        disponible: !agotado, visible: true, nuevo: T.esReciente(e.publicado), destacado: !agotado, orden: 500 + i,
         stock: enStock ? (agotado ? 0 : (unidades > 0 ? unidades : null)) : null,
         fechaCreacion: e.publicado || '', ofertaHasta: e.ofertaHasta || ''
       });
