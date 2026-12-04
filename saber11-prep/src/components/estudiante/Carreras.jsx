@@ -72,6 +72,15 @@ export default function Carreras({ usuario, inicial = false }) {
           ? <p className="text-sm text-gray-400">Todavía no has elegido ninguna. Toca una carrera de la lista.</p>
           : <div className="flex flex-wrap gap-2">{elegidas.map(id => { const c = CARRERAS.find(x => x.id === id); return c && (
               <button key={id} onClick={() => alternar(id)} className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 text-brand-blue border border-sky-200 pl-3 pr-2 py-1 text-sm font-medium">{c.nombre} <X size={14} /></button>) })}</div>}
+        {!inicial && elegidas.length > 0 && (
+          <div className="rounded-xl bg-dark-900 border border-dark-700 p-3">
+            <p className="text-xs text-gray-400 mb-1.5">¿Dónde estudiarla y cómo entrar? Para cada carrera, la Guía te muestra las universidades que la ofrecen y su proceso de admisión paso a paso.</p>
+            <div className="flex flex-wrap gap-2">
+              {elegidas.map(id => { const c = CARRERAS.find(x => x.id === id); return c && (
+                <button key={id} type="button" onClick={() => ir('guia', { seccion: 'carreras', carrera: id })} className="btn-secondary !py-1.5 text-xs"><GraduationCap size={14} /> {c.nombre}: dónde estudiarla</button>) })}
+            </div>
+          </div>
+        )}
         <div className="relative">
           <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
           <input className="input !pl-9" placeholder="Buscar carrera o área (medicina, ingeniería, derecho…)" value={busqueda} onChange={e => setBusqueda(e.target.value)} />

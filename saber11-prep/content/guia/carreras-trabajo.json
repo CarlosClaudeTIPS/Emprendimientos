@@ -94,7 +94,7 @@
           },
           {
             "programa": "Medicina",
-            "valor_pct": 93.0,
+            "valor_pct": 93,
             "anio": 2022,
             "fuente": "https://ole.mineducacion.gov.co/1769/articles-421348_recurso_1.pdf",
             "nota": "Tasa de cotizantes oficial del informe OLE (incluye dependientes e independientes)."
@@ -111,7 +111,7 @@
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
           "1 SMMLV": 5.4,
-          "Entre 1 y 1,5 SMMLV": 5.0,
+          "Entre 1 y 1,5 SMMLV": 5,
           "Entre 1,5 y 2,5 SMMLV": 7.8,
           "Entre 2,5 y 4 SMMLV": 41.1,
           "Entre 4 y 6 SMMLV": 30.1,
@@ -189,7 +189,7 @@
           "Entre 2,5 y 4 SMMLV": 44.7,
           "Entre 4 y 6 SMMLV": 10.1,
           "Entre 6 y 9 SMMLV": 0.9,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 2883,
         "programas_incluidos": [
@@ -298,7 +298,7 @@
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
           "1 SMMLV": 13.6,
-          "Entre 1 y 1,5 SMMLV": 37.0,
+          "Entre 1 y 1,5 SMMLV": 37,
           "Entre 1,5 y 2,5 SMMLV": 32.8,
           "Entre 2,5 y 4 SMMLV": 13.3,
           "Entre 4 y 6 SMMLV": 2.5,
@@ -417,7 +417,7 @@
           "Entre 2,5 y 4 SMMLV": 32.8,
           "Entre 4 y 6 SMMLV": 2.2,
           "Entre 6 y 9 SMMLV": 0.5,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 366,
         "programas_incluidos": [
@@ -473,7 +473,7 @@
           "Entre 2,5 y 4 SMMLV": 11.2,
           "Entre 4 y 6 SMMLV": 0.6,
           "Entre 6 y 9 SMMLV": 0.1,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 994,
         "programas_incluidos": [
@@ -504,7 +504,7 @@
         "Inteligencia artificial y aprendizaje automático"
       ],
       "empleabilidad": {
-        "valor_pct": 74.0,
+        "valor_pct": 74,
         "anio": 2023,
         "nivel": "programa",
         "nbc": "Ingeniería de sistemas, telemática y afines",
@@ -517,7 +517,7 @@
         "tasa_cotizantes_informe_ole": [
           {
             "programa": "Ingeniería de Sistemas y Computación",
-            "valor_pct": 90.0,
+            "valor_pct": 90,
             "anio": 2023,
             "fuente": "https://ole.mineducacion.gov.co/1769/articles-425924_recurso_1.pdf",
             "nota": "Tasa de cotizantes oficial del informe OLE (incluye dependientes e independientes)."
@@ -613,7 +613,7 @@
           "Entre 2,5 y 4 SMMLV": 14.5,
           "Entre 4 y 6 SMMLV": 2.4,
           "Entre 6 y 9 SMMLV": 0.4,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 4755,
         "programas_incluidos": [
@@ -664,7 +664,7 @@
         "tipo": "rango_mediano",
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
-          "1 SMMLV": 8.0,
+          "1 SMMLV": 8,
           "Entre 1 y 1,5 SMMLV": 25.3,
           "Entre 1,5 y 2,5 SMMLV": 33.9,
           "Entre 2,5 y 4 SMMLV": 23.8,
@@ -847,7 +847,7 @@
         "tipo": "rango_mediano",
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
-          "1 SMMLV": 17.0,
+          "1 SMMLV": 17,
           "Entre 1 y 1,5 SMMLV": 41.3,
           "Entre 1,5 y 2,5 SMMLV": 28.8,
           "Entre 2,5 y 4 SMMLV": 10.3,
@@ -909,7 +909,7 @@
           "Entre 1 y 1,5 SMMLV": 22.3,
           "Entre 1,5 y 2,5 SMMLV": 39.1,
           "Entre 2,5 y 4 SMMLV": 22.4,
-          "Entre 4 y 6 SMMLV": 7.0,
+          "Entre 4 y 6 SMMLV": 7,
           "Entre 6 y 9 SMMLV": 1.6,
           "Más de 9 SMMLV": 0.2
         },
@@ -969,7 +969,7 @@
           "Entre 2,5 y 4 SMMLV": 23.1,
           "Entre 4 y 6 SMMLV": 1.8,
           "Entre 6 y 9 SMMLV": 0.2,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 619,
         "programas_incluidos": [
@@ -1021,7 +1021,7 @@
         "tipo": "rango_mediano",
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
-          "1 SMMLV": 11.0,
+          "1 SMMLV": 11,
           "Entre 1 y 1,5 SMMLV": 41.4,
           "Entre 1,5 y 2,5 SMMLV": 30.9,
           "Entre 2,5 y 4 SMMLV": 12.3,
@@ -1084,10 +1084,10 @@
           "1 SMMLV": 15.1,
           "Entre 1 y 1,5 SMMLV": 38.1,
           "Entre 1,5 y 2,5 SMMLV": 28.3,
-          "Entre 2,5 y 4 SMMLV": 16.0,
+          "Entre 2,5 y 4 SMMLV": 16,
           "Entre 4 y 6 SMMLV": 2.2,
           "Entre 6 y 9 SMMLV": 0.3,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 318,
         "programas_incluidos": [
@@ -1144,7 +1144,7 @@
           "Entre 2,5 y 4 SMMLV": 22.9,
           "Entre 4 y 6 SMMLV": 5.8,
           "Entre 6 y 9 SMMLV": 0.7,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 275,
         "programas_incluidos": [
@@ -1174,7 +1174,7 @@
         "Docencia en colegios"
       ],
       "empleabilidad": {
-        "valor_pct": 47.0,
+        "valor_pct": 47,
         "anio": 2023,
         "nivel": "programa",
         "nbc": "Física",
@@ -1251,7 +1251,7 @@
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
           "1 SMMLV": 5.2,
-          "Entre 1 y 1,5 SMMLV": 13.0,
+          "Entre 1 y 1,5 SMMLV": 13,
           "Entre 1,5 y 2,5 SMMLV": 22.2,
           "Entre 2,5 y 4 SMMLV": 39.6,
           "Entre 4 y 6 SMMLV": 14.1,
@@ -1308,10 +1308,10 @@
         "tipo": "rango_mediano",
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
-          "1 SMMLV": 9.0,
+          "1 SMMLV": 9,
           "Entre 1 y 1,5 SMMLV": 33.3,
           "Entre 1,5 y 2,5 SMMLV": 31.2,
-          "Entre 2,5 y 4 SMMLV": 19.0,
+          "Entre 2,5 y 4 SMMLV": 19,
           "Entre 4 y 6 SMMLV": 5.1,
           "Entre 6 y 9 SMMLV": 1.6,
           "Más de 9 SMMLV": 0.7
@@ -1369,7 +1369,7 @@
           "Entre 1 y 1,5 SMMLV": 43.4,
           "Entre 1,5 y 2,5 SMMLV": 33.6,
           "Entre 2,5 y 4 SMMLV": 12.1,
-          "Entre 4 y 6 SMMLV": 2.0,
+          "Entre 4 y 6 SMMLV": 2,
           "Entre 6 y 9 SMMLV": 0.4,
           "Más de 9 SMMLV": 0.1
         },
@@ -1482,7 +1482,7 @@
           "Entre 1 y 1,5 SMMLV": 26.8,
           "Entre 1,5 y 2,5 SMMLV": 32.2,
           "Entre 2,5 y 4 SMMLV": 23.5,
-          "Entre 4 y 6 SMMLV": 6.0,
+          "Entre 4 y 6 SMMLV": 6,
           "Entre 6 y 9 SMMLV": 1.4,
           "Más de 9 SMMLV": 0.7
         },
@@ -1540,7 +1540,7 @@
           "1 SMMLV": 9.3,
           "Entre 1 y 1,5 SMMLV": 27.8,
           "Entre 1,5 y 2,5 SMMLV": 33.6,
-          "Entre 2,5 y 4 SMMLV": 21.0,
+          "Entre 2,5 y 4 SMMLV": 21,
           "Entre 4 y 6 SMMLV": 4.7,
           "Entre 6 y 9 SMMLV": 2.2,
           "Más de 9 SMMLV": 1.4
@@ -1600,7 +1600,7 @@
           "Entre 1 y 1,5 SMMLV": 26.9,
           "Entre 1,5 y 2,5 SMMLV": 25.7,
           "Entre 2,5 y 4 SMMLV": 20.3,
-          "Entre 4 y 6 SMMLV": 12.0,
+          "Entre 4 y 6 SMMLV": 12,
           "Entre 6 y 9 SMMLV": 3.4,
           "Más de 9 SMMLV": 0.5
         },
@@ -1657,7 +1657,7 @@
           "Entre 1 y 1,5 SMMLV": 18.3,
           "Entre 1,5 y 2,5 SMMLV": 31.6,
           "Entre 2,5 y 4 SMMLV": 32.4,
-          "Entre 4 y 6 SMMLV": 7.0,
+          "Entre 4 y 6 SMMLV": 7,
           "Entre 6 y 9 SMMLV": 1.2,
           "Más de 9 SMMLV": 0.8
         },
@@ -1720,7 +1720,7 @@
           "Entre 2,5 y 4 SMMLV": 8.3,
           "Entre 4 y 6 SMMLV": 0.9,
           "Entre 6 y 9 SMMLV": 0.1,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 1973,
         "programas_incluidos": [
@@ -1834,9 +1834,9 @@
           "1 SMMLV": 14.2,
           "Entre 1 y 1,5 SMMLV": 36.6,
           "Entre 1,5 y 2,5 SMMLV": 25.7,
-          "Entre 2,5 y 4 SMMLV": 18.0,
+          "Entre 2,5 y 4 SMMLV": 18,
           "Entre 4 y 6 SMMLV": 4.3,
-          "Entre 6 y 9 SMMLV": 1.0,
+          "Entre 6 y 9 SMMLV": 1,
           "Más de 9 SMMLV": 0.2
         },
         "cotizantes_con_ibc": 494,
@@ -1894,8 +1894,8 @@
           "Entre 1,5 y 2,5 SMMLV": 27.9,
           "Entre 2,5 y 4 SMMLV": 19.3,
           "Entre 4 y 6 SMMLV": 4.5,
-          "Entre 6 y 9 SMMLV": 3.0,
-          "Más de 9 SMMLV": 0.0
+          "Entre 6 y 9 SMMLV": 3,
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 269,
         "programas_incluidos": [
@@ -1928,7 +1928,7 @@
         "Coordinación académica (con experiencia)"
       ],
       "empleabilidad": {
-        "valor_pct": 61.0,
+        "valor_pct": 61,
         "anio": 2023,
         "nivel": "programa",
         "nbc": "Educación",
@@ -1950,11 +1950,11 @@
         "distribucion_pct": {
           "1 SMMLV": 10.2,
           "Entre 1 y 1,5 SMMLV": 33.5,
-          "Entre 1,5 y 2,5 SMMLV": 36.0,
+          "Entre 1,5 y 2,5 SMMLV": 36,
           "Entre 2,5 y 4 SMMLV": 18.3,
           "Entre 4 y 6 SMMLV": 1.8,
           "Entre 6 y 9 SMMLV": 0.2,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 1037,
         "programas_incluidos": [
@@ -2014,7 +2014,7 @@
           "Entre 2,5 y 4 SMMLV": 10.2,
           "Entre 4 y 6 SMMLV": 0.4,
           "Entre 6 y 9 SMMLV": 0.1,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 1138,
         "programas_incluidos": [
@@ -2133,8 +2133,8 @@
           "Entre 1,5 y 2,5 SMMLV": 16.5,
           "Entre 2,5 y 4 SMMLV": 4.9,
           "Entre 4 y 6 SMMLV": 0.5,
-          "Entre 6 y 9 SMMLV": 0.0,
-          "Más de 9 SMMLV": 0.0
+          "Entre 6 y 9 SMMLV": 0,
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 985,
         "programas_incluidos": [
@@ -2191,8 +2191,8 @@
           "Entre 1 y 1,5 SMMLV": 47.6,
           "Entre 1,5 y 2,5 SMMLV": 20.5,
           "Entre 2,5 y 4 SMMLV": 10.4,
-          "Entre 4 y 6 SMMLV": 1.0,
-          "Entre 6 y 9 SMMLV": 0.0,
+          "Entre 4 y 6 SMMLV": 1,
+          "Entre 6 y 9 SMMLV": 0,
           "Más de 9 SMMLV": 0.1
         },
         "cotizantes_con_ibc": 992,
@@ -2248,13 +2248,13 @@
         "tipo": "rango_mediano",
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
-          "1 SMMLV": 17.0,
+          "1 SMMLV": 17,
           "Entre 1 y 1,5 SMMLV": 36.8,
           "Entre 1,5 y 2,5 SMMLV": 34.6,
           "Entre 2,5 y 4 SMMLV": 10.2,
           "Entre 4 y 6 SMMLV": 1.3,
           "Entre 6 y 9 SMMLV": 0.1,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 2059,
         "programas_incluidos": [
@@ -2309,9 +2309,9 @@
           "Entre 1 y 1,5 SMMLV": 35.7,
           "Entre 1,5 y 2,5 SMMLV": 38.6,
           "Entre 2,5 y 4 SMMLV": 10.7,
-          "Entre 4 y 6 SMMLV": 2.0,
+          "Entre 4 y 6 SMMLV": 2,
           "Entre 6 y 9 SMMLV": 0.5,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 596,
         "programas_incluidos": [
@@ -2406,7 +2406,7 @@
         "Industrias creativas: ilustración, producción musical, audiovisual"
       ],
       "empleabilidad": {
-        "valor_pct": 37.0,
+        "valor_pct": 37,
         "anio": 2023,
         "nivel": "programa",
         "nbc": "Artes plásticas, visuales y afines",
@@ -2427,7 +2427,7 @@
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
           "1 SMMLV": 18.6,
-          "Entre 1 y 1,5 SMMLV": 37.0,
+          "Entre 1 y 1,5 SMMLV": 37,
           "Entre 1,5 y 2,5 SMMLV": 26.6,
           "Entre 2,5 y 4 SMMLV": 15.2,
           "Entre 4 y 6 SMMLV": 1.3,
@@ -2486,13 +2486,13 @@
         "tipo": "rango_mediano",
         "indicador": "Mediana del Ingreso Base de Cotización (IBC) estimado de los graduados en 2022 que en 2023 cotizaban como dependientes, en rangos de SMMLV. El OLE no publica el IBC en pesos desde 2017, solo por rangos; valor_cop es el piso del rango mediano convertido con el SMMLV de 2023 ($1.160.000, Decreto 2613 de 2022) y valor_cop_max su techo.",
         "distribucion_pct": {
-          "1 SMMLV": 19.0,
+          "1 SMMLV": 19,
           "Entre 1 y 1,5 SMMLV": 39.8,
           "Entre 1,5 y 2,5 SMMLV": 27.5,
           "Entre 2,5 y 4 SMMLV": 10.4,
           "Entre 4 y 6 SMMLV": 2.8,
           "Entre 6 y 9 SMMLV": 0.5,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 211,
         "programas_incluidos": [
@@ -2527,7 +2527,7 @@
         "Localización de software y contenidos"
       ],
       "empleabilidad": {
-        "valor_pct": 67.0,
+        "valor_pct": 67,
         "anio": 2023,
         "nivel": "programa",
         "nbc": "Lenguas modernas, literatura, linguística y afines",
@@ -2609,9 +2609,9 @@
           "1 SMMLV": 15.1,
           "Entre 1 y 1,5 SMMLV": 35.6,
           "Entre 1,5 y 2,5 SMMLV": 35.6,
-          "Entre 2,5 y 4 SMMLV": 11.0,
+          "Entre 2,5 y 4 SMMLV": 11,
           "Entre 4 y 6 SMMLV": 2.1,
-          "Entre 6 y 9 SMMLV": 0.0,
+          "Entre 6 y 9 SMMLV": 0,
           "Más de 9 SMMLV": 0.7
         },
         "cotizantes_con_ibc": 292,
@@ -2670,8 +2670,8 @@
           "Entre 1,5 y 2,5 SMMLV": 19.2,
           "Entre 2,5 y 4 SMMLV": 4.2,
           "Entre 4 y 6 SMMLV": 0.6,
-          "Entre 6 y 9 SMMLV": 0.0,
-          "Más de 9 SMMLV": 0.0
+          "Entre 6 y 9 SMMLV": 0,
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 167,
         "programas_incluidos": [
@@ -2718,9 +2718,9 @@
           "Entre 1 y 1,5 SMMLV": 48.3,
           "Entre 1,5 y 2,5 SMMLV": 6.9,
           "Entre 2,5 y 4 SMMLV": 3.4,
-          "Entre 4 y 6 SMMLV": 0.0,
-          "Entre 6 y 9 SMMLV": 0.0,
-          "Más de 9 SMMLV": 0.0
+          "Entre 4 y 6 SMMLV": 0,
+          "Entre 6 y 9 SMMLV": 0,
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 29,
         "programas_incluidos": [
@@ -2778,7 +2778,7 @@
           "Entre 2,5 y 4 SMMLV": 22.5,
           "Entre 4 y 6 SMMLV": 6.2,
           "Entre 6 y 9 SMMLV": 1.2,
-          "Más de 9 SMMLV": 0.0
+          "Más de 9 SMMLV": 0
         },
         "cotizantes_con_ibc": 160,
         "programas_incluidos": [
@@ -2799,6 +2799,564 @@
         "https://snies.mineducacion.gov.co/1778/articles-416247_recurso.xlsx",
         "https://ole.mineducacion.gov.co/1769/articles-425924_recurso_1.pdf",
         "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2613_2022.htm"
+      ]
+    },
+    "zootecnia": {
+      "que_hace": "Produce y maneja animales de granja (ganado, cerdos, aves, peces) cuidando su alimentación, reproducción, sanidad y el negocio detrás: costos, mercados y bienestar animal. Trabaja en fincas, empresas agropecuarias, plantas de alimentos para animales y asistencia técnica rural; programa de 5 años.",
+      "campos": [
+        "Asistencia técnica en ganadería y avicultura",
+        "Empresas de alimentos balanceados y genética",
+        "Acuicultura y producción de especies menores",
+        "Gestión de fincas y agronegocios",
+        "Investigación y docencia"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "fonoaudiologia": {
+      "que_hace": "Evalúa y trata problemas de comunicación: habla, lenguaje, voz, audición y deglución, en niños y adultos. Trabaja en clínicas, colegios, programas de inclusión, empresas (salud ocupacional auditiva) y consulta particular; programa de 4 a 5 años.",
+      "campos": [
+        "Terapia del lenguaje infantil",
+        "Rehabilitación de voz y deglución en hospitales",
+        "Audiología y salud ocupacional",
+        "Inclusión educativa en colegios",
+        "Consulta particular"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "terapia_ocupacional": {
+      "que_hace": "Ayuda a personas con discapacidad, lesiones o enfermedades a recuperar la autonomía en su vida diaria, estudio o trabajo, adaptando actividades, herramientas y entornos. Trabaja en hospitales, centros de rehabilitación, colegios, empresas y programas comunitarios; programa de 4 a 5 años.",
+      "campos": [
+        "Rehabilitación física y neurológica",
+        "Salud mental y psiquiatría",
+        "Inclusión escolar y laboral",
+        "Ergonomía y salud ocupacional en empresas",
+        "Atención a personas mayores"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "bacteriologia": {
+      "que_hace": "Analiza muestras biológicas (sangre, orina, tejidos, cultivos) para diagnosticar enfermedades y controlar la calidad de alimentos, aguas e industrias. Trabaja en laboratorios clínicos, bancos de sangre, hospitales, industria farmacéutica y de alimentos, y salud pública; programa de 4 a 5 años.",
+      "campos": [
+        "Laboratorio clínico y banco de sangre",
+        "Microbiología industrial y de alimentos",
+        "Control de calidad farmacéutico",
+        "Vigilancia epidemiológica y salud pública",
+        "Investigación y biotecnología"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "instrumentacion_quirurgica": {
+      "que_hace": "Prepara, maneja y controla el instrumental y los equipos en cirugía, asiste al equipo quirúrgico y garantiza la esterilidad. Trabaja en quirófanos de clínicas y hospitales, centrales de esterilización y empresas de dispositivos médicos; programa de 4 años.",
+      "campos": [
+        "Quirófanos de clínicas y hospitales",
+        "Centrales de esterilización",
+        "Asesoría de dispositivos e insumos médicos",
+        "Coordinación de salas de cirugía",
+        "Docencia"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "optometria": {
+      "que_hace": "Examina la salud visual, prescribe lentes y detecta enfermedades oculares para remitir al oftalmólogo. Trabaja en ópticas, clínicas de ojos, salud ocupacional y programas de salud visual; programa de 5 años.",
+      "campos": [
+        "Consulta en ópticas y clínicas",
+        "Salud visual ocupacional y escolar",
+        "Lentes de contacto y baja visión",
+        "Industria óptica y laboratorios",
+        "Consulta propia"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "quimica_farmaceutica": {
+      "que_hace": "Diseña, fabrica, controla y dispensa medicamentos y cosméticos, y asesora su uso seguro. Trabaja en la industria farmacéutica, laboratorios de control de calidad, droguerías y farmacias hospitalarias, y entidades regulatorias (INVIMA); programa de 5 años.",
+      "campos": [
+        "Industria farmacéutica y cosmética (producción, calidad, asuntos regulatorios)",
+        "Farmacia hospitalaria y clínica",
+        "Droguerías y cadenas",
+        "Investigación y desarrollo de medicamentos",
+        "Vigilancia sanitaria"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "seguridad_salud_trabajo": {
+      "que_hace": "Previene accidentes y enfermedades laborales: identifica riesgos, diseña programas de seguridad, capacita y hace cumplir la ley (Sistema de Gestión SST, obligatorio en todas las empresas). Trabaja en empresas de cualquier sector, ARL, consultoras y construcción; hay tecnología (3 años) y profesional (4 a 5).",
+      "campos": [
+        "Coordinación del SG-SST en empresas",
+        "Administradoras de riesgos laborales (ARL)",
+        "Seguridad en construcción, minería e industria",
+        "Consultoría y auditoría",
+        "Higiene industrial y ergonomía"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "administracion_salud": {
+      "que_hace": "Gestiona hospitales, clínicas, EPS/IPS y programas de salud: recursos, contratación, calidad, facturación y cumplimiento normativo. Trabaja en el sector salud público y privado, aseguradoras y secretarías de salud; programa de 4 a 5 años.",
+      "campos": [
+        "Gerencia y coordinación de IPS y clínicas",
+        "Auditoría y calidad en salud",
+        "Facturación y contratación con EPS",
+        "Secretarías de salud y programas públicos",
+        "Consultoría"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "ing_software": {
+      "que_hace": "Diseña, construye y mantiene aplicaciones y sistemas: web, móviles, nube, datos. Es la rama de sistemas más enfocada en programar y en metodologías de desarrollo; muchos empleos permiten trabajo remoto y para el exterior. Trabaja en empresas de tecnología, bancos, comercio, startups y como independiente; programa de 4 a 5 años (hay tecnologías de 2 a 3).",
+      "campos": [
+        "Desarrollador web, móvil o backend",
+        "Ingeniería de datos e inteligencia artificial",
+        "Pruebas y calidad de software (QA)",
+        "Arquitectura de software y nube",
+        "Emprendimiento y trabajo remoto para el exterior"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "ing_telecomunicaciones": {
+      "que_hace": "Diseña y opera redes de comunicación: fibra óptica, telefonía móvil (4G/5G), internet, satélites, redes empresariales y seguridad de redes. Trabaja en operadores (Claro, Movistar, Tigo), integradores, empresas con grandes redes y entidades públicas; programa de 5 años.",
+      "campos": [
+        "Operadores de telecomunicaciones",
+        "Redes empresariales y ciberseguridad",
+        "Internet de las cosas e industria 4.0",
+        "Radiodifusión y satélites",
+        "Regulación y consultoría"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "ing_electrica": {
+      "que_hace": "Diseña y opera sistemas de generación, transmisión y distribución de energía, instalaciones eléctricas e integración de energías renovables. Trabaja en empresas de energía (EPM, ISA, Celsia, Enel), industria, construcción, minería y consultoría; programa de 5 años.",
+      "campos": [
+        "Empresas de generación y distribución de energía",
+        "Energías renovables (solar, eólica) y eficiencia energética",
+        "Diseño de instalaciones eléctricas (edificios, industria)",
+        "Automatización y control industrial",
+        "Interventoría y consultoría"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "ing_mecatronica": {
+      "que_hace": "Combina mecánica, electrónica y programación para diseñar máquinas automáticas, robots y sistemas de control. Trabaja en industria manufacturera, automatización de plantas, empresas de tecnología y mantenimiento de equipos; programa de 5 años.",
+      "campos": [
+        "Automatización industrial y robótica",
+        "Diseño de máquinas y prototipos",
+        "Mantenimiento de equipos automatizados",
+        "Industria automotriz y manufactura",
+        "Internet de las cosas y sistemas embebidos"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "ing_biomedica": {
+      "que_hace": "Diseña, mantiene y gestiona equipos y tecnologías para la salud: monitores, imágenes diagnósticas, prótesis, dispositivos. Trabaja en hospitales (ingeniería clínica), empresas de equipos médicos, entidades regulatorias e investigación; programa de 5 años.",
+      "campos": [
+        "Ingeniería clínica en hospitales",
+        "Empresas de equipos y dispositivos médicos (ventas, soporte)",
+        "Asuntos regulatorios (INVIMA)",
+        "Investigación en biomateriales y prótesis",
+        "Imágenes diagnósticas"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "ing_alimentos": {
+      "que_hace": "Transforma materias primas agrícolas en alimentos seguros: procesos, conservación, calidad, nuevos productos y normas sanitarias. Trabaja en la industria de alimentos y bebidas, agroindustria, control de calidad y plantas de producción; programa de 5 años (agroindustrial incluye más gestión del campo).",
+      "campos": [
+        "Plantas de alimentos y bebidas (producción, calidad)",
+        "Desarrollo de nuevos productos",
+        "Agroindustria: lácteos, cárnicos, frutas, café, cacao",
+        "Aseguramiento de calidad e inocuidad (INVIMA, BPM, HACCP)",
+        "Emprendimiento agroindustrial"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "administracion_logistica": {
+      "que_hace": "Organiza el movimiento de mercancías e información: compras, inventarios, bodegas, transporte, puertos, comercio exterior y distribución. Trabaja en empresas de transporte y logística, puertos, comercio, manufactura y comercio electrónico; hay tecnología (3 años) y profesional (4 a 5).",
+      "campos": [
+        "Logística y distribución en empresas de comercio",
+        "Puertos, aduanas y comercio exterior",
+        "Transporte y última milla",
+        "Gestión de inventarios y compras",
+        "Comercio electrónico"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "geografia": {
+      "que_hace": "Estudia el territorio: cómo se distribuyen la población, los recursos, los riesgos y las actividades, con mapas y sistemas de información geográfica (SIG). Trabaja en planeación territorial, gestión del riesgo, ambiente, catastro y empresas que usan datos georreferenciados; programa de 4 a 5 años.",
+      "campos": [
+        "Sistemas de información geográfica y cartografía",
+        "Ordenamiento territorial y planeación municipal",
+        "Gestión del riesgo de desastres",
+        "Catastro y análisis de datos espaciales",
+        "Investigación ambiental y social"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "finanzas": {
+      "que_hace": "Administra el dinero de empresas y personas: inversiones, créditos, presupuestos, riesgo, valoración y mercados de capitales. Trabaja en bancos, fiduciarias, bolsa, áreas financieras de empresas, aseguradoras y fintech; programa de 4 a 5 años.",
+      "campos": [
+        "Banca y entidades financieras",
+        "Tesorería y planeación financiera en empresas",
+        "Inversiones y mercado de capitales",
+        "Riesgo y cumplimiento",
+        "Fintech y análisis de datos financieros"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "administracion_publica": {
+      "que_hace": "Gestiona el Estado: diseña y ejecuta políticas públicas, administra entidades y recursos públicos, contratación y control. Trabaja en alcaldías, gobernaciones, ministerios, entidades de control y organizaciones sociales; la ESAP es la universidad pública especializada; programa de 4 a 5 años.",
+      "campos": [
+        "Alcaldías, gobernaciones y ministerios",
+        "Entidades de control (contralorías, procuraduría)",
+        "Formulación y evaluación de políticas públicas",
+        "Contratación pública",
+        "Organizaciones sociales y cooperación internacional"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "antropologia": {
+      "que_hace": "Estudia las culturas, las comunidades y la diversidad humana con trabajo de campo, entrevistas y análisis social; también la arqueología y la antropología forense. Trabaja en proyectos sociales, consultas previas con comunidades, patrimonio, investigación y entidades públicas; programa de 4 a 5 años.",
+      "campos": [
+        "Consultoría social y consultas previas con comunidades",
+        "Arqueología y patrimonio",
+        "Antropología forense (Medicina Legal, búsqueda de desaparecidos)",
+        "Investigación y docencia",
+        "ONG y cooperación"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "historia": {
+      "que_hace": "Investiga y explica el pasado a partir de archivos, documentos y testimonios; forma en lectura crítica, escritura y análisis. Trabaja en archivos, museos, centros de memoria, educación, editoriales, medios y entidades públicas; programa de 4 a 5 años.",
+      "campos": [
+        "Archivos y gestión documental",
+        "Museos y centros de memoria histórica",
+        "Docencia e investigación",
+        "Editoriales, medios y divulgación",
+        "Patrimonio y turismo cultural"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "publicidad": {
+      "que_hace": "Crea campañas y mensajes para marcas: estrategia, creatividad, redes sociales, medios y análisis de audiencias. Trabaja en agencias, áreas de mercadeo de empresas, medios digitales y como independiente; programa de 4 a 5 años.",
+      "campos": [
+        "Agencias de publicidad y medios",
+        "Marketing digital y redes sociales",
+        "Dirección creativa y redacción publicitaria",
+        "Planeación estratégica de marca",
+        "Producción de contenidos"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "teologia": {
+      "que_hace": "Estudia las religiones, la Biblia, la ética y la filosofía de lo religioso, y la acción pastoral y social. Trabaja en comunidades religiosas, colegios (educación religiosa y ética), organizaciones sociales, capellanías e investigación; programa de 4 a 5 años.",
+      "campos": [
+        "Docencia en educación religiosa y ética",
+        "Pastoral y acompañamiento en comunidades",
+        "Organizaciones sociales y humanitarias",
+        "Capellanías en hospitales, cárceles y empresas",
+        "Investigación y publicaciones"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "criminalistica": {
+      "que_hace": "Recoge y analiza evidencias en escenas del delito (huellas, balística, documentos, evidencia digital) para apoyar investigaciones judiciales. Trabaja en Policía Judicial, CTI de la Fiscalía, Medicina Legal, seguridad privada y peritaje independiente; hay tecnología (3 años) y profesional (4 a 5).",
+      "campos": [
+        "Policía Judicial y CTI",
+        "Laboratorios forenses y Medicina Legal",
+        "Peritaje privado y seguridad corporativa",
+        "Investigación de fraudes y evidencia digital",
+        "Docencia"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "lic_sociales": {
+      "que_hace": "Forma docentes de ciencias sociales, historia, geografía y democracia para básica y media. Trabaja en colegios públicos (concurso docente) y privados, programas de educación popular y organizaciones sociales; programa de 4 a 5 años.",
+      "campos": [
+        "Docente de sociales en colegios",
+        "Concurso docente del Estado (nombramiento en propiedad)",
+        "Educación comunitaria y popular",
+        "Coordinación académica",
+        "Diseño de materiales educativos"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "lic_ciencias_naturales": {
+      "que_hace": "Forma docentes de biología, química, física y educación ambiental para básica y media, con fuerte componente de laboratorio y proyectos. Trabaja en colegios, programas ambientales y divulgación científica; programa de 4 a 5 años.",
+      "campos": [
+        "Docente de ciencias naturales en colegios",
+        "Concurso docente del Estado",
+        "Educación ambiental en entidades y ONG",
+        "Divulgación científica y museos",
+        "Coordinación académica"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "lic_artes": {
+      "que_hace": "Forma docentes de artes plásticas, música, teatro o danza. Trabaja en colegios, casas de la cultura, programas de formación artística y proyectos comunitarios; programa de 4 a 5 años.",
+      "campos": [
+        "Docente de artes o música en colegios",
+        "Casas de cultura y escuelas de formación artística",
+        "Programas comunitarios y de primera infancia",
+        "Gestión cultural",
+        "Creación artística propia"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "lic_especial": {
+      "que_hace": "Forma docentes para la inclusión de estudiantes con discapacidad o necesidades educativas particulares, y en pedagogía general. Trabaja en colegios (docente de apoyo), instituciones especializadas, fundaciones y programas de atención a la primera infancia; programa de 4 a 5 años.",
+      "campos": [
+        "Docente de apoyo a la inclusión en colegios",
+        "Instituciones de educación especial",
+        "Fundaciones y programas de rehabilitación",
+        "Atención a la primera infancia",
+        "Asesoría pedagógica"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "musica": {
+      "que_hace": "Forma intérpretes, compositores, productores y gestores musicales. Trabaja en orquestas y agrupaciones, producción musical y audiovisual, docencia (conservatorios, academias), industria del entretenimiento y proyectos propios; los ingresos suelen combinar varias fuentes; programa de 4 a 5 años.",
+      "campos": [
+        "Interpretación en orquestas, bandas y agrupaciones",
+        "Producción musical y sonido",
+        "Composición para medios y audiovisual",
+        "Docencia en academias y colegios",
+        "Gestión y emprendimiento cultural"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "diseno_modas": {
+      "que_hace": "Diseña prendas y colecciones, desde el boceto hasta la producción: patronaje, textiles, tendencias y negocio de la moda. Trabaja en marcas y empresas de confección (Medellín es el principal polo), emprendimientos propios, vestuario para medios y comercio; programa de 4 años.",
+      "campos": [
+        "Diseño para marcas y empresas de confección",
+        "Marca propia y emprendimiento",
+        "Compras y producto en comercio de moda",
+        "Vestuario para cine, televisión y espectáculo",
+        "Consultoría de imagen y tendencias"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
+      ]
+    },
+    "literatura": {
+      "que_hace": "Estudia la literatura y la escritura: lectura crítica, teoría, creación literaria y edición. Trabaja en editoriales, medios, docencia, gestión cultural, guion y redacción de contenidos; programa de 4 a 5 años.",
+      "campos": [
+        "Edición y corrección en editoriales",
+        "Escritura, guion y contenidos",
+        "Docencia e investigación",
+        "Periodismo cultural y medios",
+        "Gestión cultural y bibliotecas"
+      ],
+      "empleabilidad": null,
+      "salario_enganche": null,
+      "demanda": null,
+      "pendiente": "Empleabilidad y salario de enganche del OLE por calcular para esta carrera (cruce Base IBC 2023 + Graduados 2022, como en las demás). Mientras tanto no se muestran cifras: consulta el OLE por programa e institución.",
+      "fuentes": [
+        "https://ole.mineducacion.gov.co/portal/",
+        "https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/"
       ]
     }
   }
