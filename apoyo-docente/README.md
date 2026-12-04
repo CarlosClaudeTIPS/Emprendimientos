@@ -15,7 +15,7 @@ apoyo-docente/
 │   ├── css/styles.css  ← diseño
 │   ├── js/app.js       ← funcionamiento (pestañas, portafolio, formulario, WhatsApp)
 │   ├── js/calculadora.js ← precios y reglas de la calculadora de precio estimado
-│   ├── img/            ← favicon, imagen para compartir, foto de la profesional
+│   ├── img/            ← favicon, imagen para compartir, foto del equipo
 │   └── portafolio/     ← aquí van las capturas o PDF de ejemplos reales
 └── README.md
 ```
@@ -47,7 +47,7 @@ Todo está en `config.js`, organizado por bloques numerados. Solo se editan los 
 
 Los textos de la portada, el proceso de 4 pasos, las condiciones y la política de privacidad están directamente en `index.html` (busca el texto y cámbialo).
 
-### Poner la foto de la profesional
+### Poner la foto del equipo
 1. Guarda la foto (o la ilustración basada en ella) en `assets/img/`, por ejemplo `perfil.png` (cuadrada, mínimo 600×600 px).
 2. En `config.js`: `foto: "assets/img/perfil.png"`.
 Si `foto` queda vacío, se muestra la ilustración incluida.
@@ -78,7 +78,7 @@ Si agregas un ejemplo nuevo, llena esos campos para que aparezca en los filtros.
 La sección «Pedir un material» no produce documentos: ayuda al docente a especificar su pedido. Elige el tipo
 (plan de clase, guía, taller, evaluación, rúbrica, actividad diferenciada o refuerzo), llena los datos de su grupo,
 cuenta los detalles con sus palabras y obtiene un resumen listo para enviar por WhatsApp (o copiar). El material lo
-elabora la profesional después de acordar alcance, plazo y precio.
+elabora el equipo después de acordar alcance, plazo y precio.
 Los tipos y los datos que se piden para cada uno están en `assets/js/plantillas.js`.
 
 ## 2d. WhatsApp pendiente
