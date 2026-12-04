@@ -2,7 +2,7 @@
    Apoyo Docente — catálogo de materiales que se pueden pedir
    Define los tipos de material, los datos que conviene pedir para cada
    uno y arma el resumen del pedido que viaja por WhatsApp.
-   NO genera documentos: el material lo elabora la profesional.
+   NO genera documentos: el material lo elabora el equipo de Nivytek.
    Se usa en la página (window.Plantillas) y en las pruebas (Node).
    ========================================================= */
 (function (root, factory) {
@@ -14,7 +14,7 @@
 
   const CAMPOS_BASE = [
     { id: "area", etiqueta: "Asignatura o área", tipo: "text", placeholder: "Ej.: Matemáticas", requerido: true },
-    { id: "grado", etiqueta: "Grado", tipo: "text", placeholder: "Ej.: 5°", requerido: true },
+    { id: "grado", etiqueta: "Grado", tipo: "text", placeholder: "Ej.: 5.°", requerido: true },
     { id: "tema", etiqueta: "Tema", tipo: "text", placeholder: "Ej.: Fracciones equivalentes", requerido: true },
     { id: "objetivo", etiqueta: "Objetivo de aprendizaje", tipo: "textarea", placeholder: "Lo que el estudiante debe lograr al final" },
     { id: "duracion", etiqueta: "Duración", tipo: "text", placeholder: "Ej.: 2 horas de clase" }

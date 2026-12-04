@@ -66,7 +66,7 @@
     return "";
   }
 
-  const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/(\d)\.°/g, "$1°");
 
   /** Filtra recursos del portafolio por texto, categoría, área, grado y tipo. */
   function filtrarRecursos(items, f = {}) {

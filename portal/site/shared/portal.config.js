@@ -7,6 +7,9 @@
    `node portal/build.mjs`. La pestaña aparece sola en la portada y en la barra.
    ===================================================================== */
 window.PORTAL_CONFIG = {
+  // Píxel de Meta (Facebook/Instagram). Pega aquí el ID numérico del píxel, entre comillas.
+  // Mientras esté vacío, ninguna sección carga el píxel ni envía eventos.
+  META_PIXEL_ID: "",
   marca: {
     nombre: "Nivytek",                     // Marca del sitio (dominio nivytek.com)
     lema: "Servicios y productos, en un solo lugar.",

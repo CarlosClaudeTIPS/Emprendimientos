@@ -45,14 +45,15 @@
     documento: `<svg viewBox="0 0 200 150"><rect width="200" height="150" rx="8" fill="#fff" stroke="#D6DEEE"/><rect x="16" y="14" width="168" height="20" rx="4" fill="#2F4D8C"/><rect x="24" y="20" width="70" height="8" rx="3" fill="#fff" opacity=".8"/><g fill="#C9D3E8"><rect x="16" y="44" width="80" height="5" rx="2"/><rect x="104" y="44" width="80" height="5" rx="2"/><rect x="16" y="56" width="168" height="5" rx="2"/><rect x="16" y="68" width="140" height="5" rx="2"/></g><rect x="16" y="84" width="168" height="1.5" fill="#E2E8F2"/><g fill="#F6F8FC" stroke="#E2E8F2"><rect x="16" y="92" width="168" height="14"/><rect x="16" y="108" width="168" height="14"/><rect x="16" y="124" width="168" height="14"/></g><g fill="#C9D3E8"><rect x="22" y="96" width="60" height="5" rx="2"/><rect x="22" y="112" width="48" height="5" rx="2"/><rect x="22" y="128" width="56" height="5" rx="2"/></g><rect x="150" y="95" width="28" height="8" rx="2" fill="#2BB58A"/><rect x="150" y="111" width="28" height="8" rx="2" fill="#FFD166"/></svg>`,
     presentacion: `<svg viewBox="0 0 200 150"><rect width="200" height="150" rx="8" fill="#fff" stroke="#D6DEEE"/><rect x="16" y="16" width="168" height="94" rx="8" fill="#2F4D8C"/><rect x="30" y="30" width="90" height="12" rx="3" fill="#FFD166"/><rect x="30" y="50" width="70" height="5" rx="2" fill="#fff" opacity=".8"/><rect x="30" y="60" width="60" height="5" rx="2" fill="#fff" opacity=".6"/><circle cx="150" cy="60" r="22" fill="#F4845F"/><path d="M150 38v22h22" stroke="#fff" stroke-width="3" fill="none"/><g fill="#E7EEFB"><rect x="16" y="118" width="38" height="20" rx="3"/><rect x="59" y="118" width="38" height="20" rx="3"/><rect x="102" y="118" width="38" height="20" rx="3"/><rect x="145" y="118" width="39" height="20" rx="3"/></g></svg>`
   };
-  const preview = (item) => item.imagen ? `<img src="${esc(item.imagen)}" alt="Vista previa: ${esc(item.nombre)}" loading="lazy">` : (PREVIEWS[item.tipo] || PREVIEWS.documento);
+  const altRecurso = (item) => [item.tipoRecurso || item.categoria, item.nombre, item.contexto].filter(Boolean).join(" · ");
+  const preview = (item) => item.imagen ? `<img src="${esc(item.imagen)}" alt="${esc(altRecurso(item))}" loading="lazy" width="1632" height="1224">` : (PREVIEWS[item.tipo] || PREVIEWS.documento);
 
   /* ---------- Textos desde config ---------- */
   $$("[data-cfg]").forEach((el) => { const v = get(el.dataset.cfg); if (v) el.textContent = v; });
   $("#year").textContent = new Date().getFullYear();
   document.title = `${get("marca.nombre") || "Nivytek · Apoyo docente"} | Planeaciones, guías, rúbricas y PIAR`;
 
-  // Foto de la profesional (si está configurada)
+  // Foto del equipo (si está configurada)
   if (get("marca.foto")) {
     $("#heroVisual").innerHTML = `<img class="hero-photo" src="${esc(get("marca.foto"))}" alt="${esc(get("marca.profesional") || "Profesional")}">`;
   }
@@ -81,7 +82,7 @@
     let aviso = $("#waAviso");
     if (!aviso) { aviso = document.createElement("div"); aviso.id = "waAviso"; aviso.className = "wa-aviso"; aviso.setAttribute("role", "status"); document.body.appendChild(aviso); }
     let copiado = false; try { await navigator.clipboard.writeText(a.dataset.waTexto || ""); copiado = true; } catch (_) { }
-    aviso.innerHTML = `<strong>El número de WhatsApp aún no está configurado.</strong> ${copiado ? "Copiamos el mensaje al portapapeles para que lo envíes por el medio que prefieras." : "Usa el formulario «Cuéntame qué necesitas» y copia el resumen."} <button type="button" class="btn btn-link btn-sm" data-cerrar-aviso>Cerrar</button>`;
+    aviso.innerHTML = `<strong>El número de WhatsApp aún no está configurado.</strong> ${copiado ? "Copiamos el mensaje al portapapeles para que lo envíes por el medio que prefieras." : "Usa el formulario «Cuéntanos qué necesitas» y copia el resumen."} <button type="button" class="btn btn-link btn-sm" data-cerrar-aviso>Cerrar</button>`;
     aviso.hidden = false; clearTimeout(aviso._t); aviso._t = setTimeout(() => { aviso.hidden = true; }, 7000);
   });
   document.addEventListener("click", (e) => { if (e.target.closest("[data-cerrar-aviso]")) $("#waAviso").hidden = true; });
@@ -144,7 +145,7 @@
   $("#portfolioFilters").innerHTML = cats.map((c, i) => `<button class="filter" type="button" aria-pressed="${i === 0}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
   const fill = (sel, vals) => { $(sel).insertAdjacentHTML("beforeend", vals.map((v) => `<option>${esc(v)}</option>`).join("")); };
   fill("#cfArea", L.opciones(port, "area")); fill("#cfTipo", L.opciones(port, "tipoRecurso"));
-  const ordenGrado = ["Preescolar", "1°", "2°", "3°", "4°", "5°", "6°", "7°", "8°", "9°", "10°", "11°"];
+  const ordenGrado = ["Preescolar", "1.°", "2.°", "3.°", "4.°", "5.°", "6.°", "7.°", "8.°", "9.°", "10.°", "11.°"];
   fill("#cfGrado", L.opciones(port, "grados").sort((a, b) => ordenGrado.indexOf(a) - ordenGrado.indexOf(b)));
   let catActiva = "Todos";
   function renderCatalogo() {
@@ -187,7 +188,7 @@
       <span class="eyebrow">${esc(p.categoria)}</span>
       <h3 id="modalTitle">${esc(p.nombre)}</h3>
       ${Array.isArray(p.paginas) && p.paginas.length
-        ? `<div class="modal-pages" aria-label="Páginas de la muestra">${p.paginas.map((src, i) => `<figure><img src="${esc(src)}" alt="${esc(p.nombre)}, página ${i + 1}" loading="lazy"><figcaption>Página ${i + 1} de ${p.paginas.length}</figcaption></figure>`).join("")}</div>`
+        ? `<div class="modal-pages" aria-label="Páginas de la muestra">${p.paginas.map((src, i) => `<figure><img src="${esc(src)}" alt="${esc(altRecurso(p))}, página ${i + 1}" loading="lazy" width="1224" height="1584"><figcaption>Página ${i + 1} de ${p.paginas.length}</figcaption></figure>`).join("")}</div>`
         : `<div class="modal-preview">${preview(p)}</div>`}
       <dl class="modal-meta">
         <dt>Necesidad que resuelve</dt><dd>${esc(p.necesidad)}</dd>
@@ -309,7 +310,7 @@
   }
 
   /* ---------- Vistas: la portada muestra el mapa; cada sección se abre sola ---------- */
-  const VISTAS = { home: "Inicio", servicios: "Servicios", proceso: "Cómo trabajamos", portafolio: "Ejemplos", plantillas: "Cuéntame qué necesitas", cotizacion: "Cotización", faq: "Preguntas y condiciones" };
+  const VISTAS = { home: "Inicio", servicios: "Servicios", proceso: "Cómo trabajamos", portafolio: "Ejemplos", plantillas: "Cuéntanos qué necesitas", cotizacion: "Cotización", faq: "Preguntas y condiciones" };
   const ALIAS = { inicio: "home", mapa: "home", personalizado: "proceso", confianza: "faq", simulador: "proceso", summary: "plantillas", formulario: "plantillas", calculadora: "cotizacion" };
   function vistaDesdeHash() { const h = (location.hash || "").replace("#", ""); const v = ALIAS[h] || h; return VISTAS[v] ? v : "home"; }
   function setView(v) {
@@ -327,6 +328,9 @@
     setTimeout(observeAll, 60);
   }
   window.addEventListener("hashchange", irAVista);
+  // Enlace directo a #condiciones (texto que vive en una ventana emergente)
+  const abrirCondicionesDesdeHash = () => { if (location.hash === "#condiciones") { const t = $("#tpl-condiciones"); if (t) openModal(t.innerHTML); } };
+  window.addEventListener("hashchange", abrirCondicionesDesdeHash); abrirCondicionesDesdeHash();
 
   /* ---------- Pedir un material: tipo + datos del grupo + detalles con sus palabras → resumen para WhatsApp ---------- */
   (function () {
@@ -353,12 +357,13 @@
     pform.addEventListener("submit", (e) => {
       e.preventDefault();
       const d = datos(), faltan = P.validar(tipo, d);
-      if (d.detalles.trim().split(/\s+/).filter(Boolean).length < 6) faltan.push("Cuéntame un poco más en los detalles: con dos o tres frases basta.");
+      if (d.detalles.trim().split(/\s+/).filter(Boolean).length < 6) faltan.push("Cuéntanos un poco más en los detalles: con dos o tres frases basta.");
       if (!(d.nombre || "").trim()) faltan.push("Escribe tu nombre o una forma de contacto.");
       if (!$("#pl_consent").checked) faltan.push("Necesitamos tu autorización para usar los datos y responderte.");
       $$("[required]", pform).forEach((el) => el.classList.toggle("invalid", el.type === "checkbox" ? !el.checked : !el.value.trim()));
       err.textContent = faltan.join(" "); err.hidden = !faltan.length; if (faltan.length) return;
       const resumen = P.resumenPedido(tipo, d);
+      window.nivytekEvento && window.nivytekEvento("Lead", { content_name: P.TIPOS[tipo].nombre, content_category: "formulario" });
       try { localStorage.removeItem(BORRADOR); } catch (_) { }
       $(".pl-wrap").hidden = true;
       mostrarResumen(resumen, () => { $(".pl-wrap").hidden = false; pform.scrollIntoView({ behavior: "smooth" }); });
@@ -421,6 +426,7 @@
       const texto = C.mensaje(get("marca.profesional") || "Nivytek", pedido, r);
       $("#calcTexto").textContent = texto;
       const wa = $("#calcWa"); wa.classList.remove("disabled");
+      wa.dataset.lead = JSON.stringify({ content_name: r.lineas.map((l) => l.nombre).join(", "), content_category: "calculadora", value: r.desde, currency: "COP" });
       if (WA_OK) { wa.href = waUrl(texto); wa.target = "_blank"; wa.rel = "noopener"; wa.classList.remove("wa-pendiente"); }
       else { wa.dataset.waTexto = texto; wa.classList.add("wa-pendiente"); wa.href = "#contacto"; }
     }
@@ -438,6 +444,7 @@
     items.addEventListener("click", (e) => { const b = e.target.closest(".calc-quitar"); if (!b) return; b.closest(".calc-item").remove(); if (!$(".calc-item", items)) fila(); pintar(); });
     $("#calcAgregar").addEventListener("click", () => { const d = fila("rubrica", 1); d.querySelector("select").focus(); pintar(); });
     [rev, fecha, complejo].forEach((el) => { el.addEventListener("input", pintar); el.addEventListener("change", pintar); });
+    $("#calcWa").addEventListener("click", () => { try { window.nivytekEvento && window.nivytekEvento("Lead", JSON.parse($("#calcWa").dataset.lead || "{}")); } catch (_) { } });
     $("#calcCopiar").addEventListener("click", async () => {
       const t = $("#calcTexto").textContent; if (!t) return;
       const b = $("#calcCopiar"); try { await navigator.clipboard.writeText(t); b.textContent = "¡Copiado!"; } catch (_) { window.prompt("Copia el resumen:", t); }
@@ -445,10 +452,29 @@
     });
     // Ejemplo inicial: una guía (se marca como ejemplo hasta que el docente toque algo)
     fila("guia", 1); pintar();
-    const marca = document.createElement("p"); marca.className = "calc-ejemplo"; marca.id = "calcEjemplo"; marca.textContent = "Ejemplo cargado: una guía para 5°. Cámbialo por lo que necesitas.";
+    const marca = document.createElement("p"); marca.className = "calc-ejemplo"; marca.id = "calcEjemplo"; marca.textContent = "Ejemplo cargado: una guía para 5.°. Cámbialo por lo que necesitas.";
     items.before(marca);
     $("#calcForm").addEventListener("input", () => { marca.hidden = true; }, { once: true });
     $("#calcForm").addEventListener("change", () => { marca.hidden = true; }, { once: true });
+  })();
+
+  /* ---------- Píxel de Meta (solo si hay ID en portal/site/shared/portal.config.js → META_PIXEL_ID) ----------
+     Eventos: PageView al cargar; Contact al tocar WhatsApp o el correo; Lead al enviar el formulario o el pedido de la calculadora. */
+  (function () {
+    const ID = String(((window.PORTAL_CONFIG || {}).META_PIXEL_ID) || "").trim();
+    window.nivytekEvento = () => {};
+    if (!/^\d{5,}$/.test(ID)) return;
+    /* eslint-disable */
+    !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+    /* eslint-enable */
+    window.fbq("init", ID); window.fbq("track", "PageView");
+    window.nivytekEvento = (nombre, datos) => { try { window.fbq("track", nombre, datos || {}); } catch (_) { } };
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest("a[href]"); if (!a) return;
+      const h = a.getAttribute("href") || "";
+      if (/^https:\/\/wa\.me\//.test(h) || a.classList.contains("wa-link")) window.nivytekEvento("Contact", { content_name: a.id === "calcWa" ? "calculadora" : a.id === "summaryWa" ? "formulario" : "whatsapp" });
+      else if (/^mailto:/.test(h)) window.nivytekEvento("Contact", { content_name: "correo" });
+    });
   })();
 
   /* ---------- Animaciones al hacer scroll ---------- */
