@@ -178,6 +178,11 @@ const rkFila = (r) => `<article class="it rk${comprarYa(r) ? ' ya' : ''}" data-c
 const cats = [...new Set(items.filter(f => f.estado !== 'vendido' && f.estado !== 'agotado').map(f => f.cat))].sort();
 const opcionesPorCat = JSON.stringify(Object.fromEntries(cats.map(c => [c, items.filter(f => f.cat === c && f.estado !== 'vendido' && f.estado !== 'agotado').map(f => ({ n: f.nombre, p: f.precio }))])));
 
+const esEncargo = (id) => { const q = catalogo.productos.find(x => x.id === id); return !!(q && q.modalidad === 'encargo'); };
+const combosEnc = items.filter(f => f.estado === 'combo' && f.partes && f.partes.some(x => esEncargo(x.id)));
+const sugeridosEnc = sugeridos.filter(c => String(c.componentes || '').split(/\s*,\s*/).some(esEncargo));
+const ideasEnc = ideas.slice(0, 24).filter(c => c.ids.some(id => /^rk-/.test(id) || esEncargo(id)));
+
 const html = `<title>Administración Nivytek</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
@@ -256,11 +261,13 @@ td button{font:inherit;font-size:.78rem;background:none;border:1px solid var(--l
 <div class="wrap">
 <h1>Administración Nivytek</h1>
 <p class="sub">Actualizado el ${esc(hoy)} · ${items.length} referencias en la tienda · ${ranking.filas.length} ofertas en el ranking</p>
+<div class="actualizar"><button type="button" id="btn-actualizar">🔄 Actualizar: buscar ofertas nuevas en Telegram</button><span class="estado-db" id="act-estado">Cargando…</span>
+<details><summary>Canales que se revisan</summary><label>Canales públicos de Telegram (uno por línea, el nombre que va después de t.me/)<textarea id="canales" rows="4" placeholder="promocajita&#10;DescuentosTech"></textarea></label><button type="button" id="btn-canales">Guardar canales</button><span class="estado-db" id="can-estado"></span></details></div>
 <div class="resumen">${resumen.map(([t, v]) => `<div><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join('')}</div>
 <nav class="tabs" aria-label="Secciones">${[['inventario', 'Inventario'], ['combos', 'Combos'], ['encargo', 'Por encargo'], ['ranking', 'Ranking de ofertas'], ['piel', 'Cuidado de la piel'], ['vendidos', 'Vendidos'], ['pedidos', 'Pedidos'], ['clientes', 'Clientes']].map(([k, t]) => `<a href="#${k}" data-tab="${k}">${t}</a>`).join('')}</nav>
 <div class="filtros" id="filtros"><select id="f-cat" aria-label="Categoría"><option value="">Todas las categorías</option></select><select id="f-modo" aria-label="Modo" hidden><option value="">Comprar ya y por encargo</option><option value="comprar">💰 Solo «Comprar ya» (invertir, oferta vigente)</option><option value="encargo">Solo para ofrecer por encargo</option></select><input id="q" type="search" placeholder="Buscar" aria-label="Buscar"></div>
 ${seccion('inventario', 'En stock (entrega inmediata)', items.filter(f => f.estado === 'stock'), 'No hay productos en stock.')}
-<section id="sec-combos" class="sec" data-sec="combos"><h2>Combos publicados</h2><p class="aviso">Cambia el descuento o desmarca «Publicado» y la rutina lo aplica en la hoja y en la tienda en su próxima pasada (cada hora, de 7 am a 9 pm).</p><details class="nuevo"><summary>Armar un combo nuevo</summary>
+<section id="sec-combos" class="sec" data-sec="combos"><h2>Combos publicados</h2><p class="aviso">Cambia el descuento o desmarca «Publicado» y la rutina lo aplica en la hoja y en la tienda en su próxima pasada (7 am y 7 pm, o al instante con el botón «Actualizar» de arriba).</p><details class="nuevo"><summary>Armar un combo nuevo</summary>
 <form class="pedido" id="f-combo">
   <label>Nombre del combo<input type="text" id="c-nombre" maxlength="70" placeholder="Ej. Rutina de mañana" required></label>
   <label>Categoría<select id="c-cat"><option value="">Elige…</option>${cats.map(c => `<option>${esc(c)}</option>`).join('')}</select></label>
@@ -272,11 +279,11 @@ ${seccion('inventario', 'En stock (entrega inmediata)', items.filter(f => f.esta
 ${items.filter(f => f.estado === 'combo').length ? `<div class="lista">${items.filter(f => f.estado === 'combo').map(fila).join('\n')}</div>` : '<p class="vacio">No hay combos publicados.</p>'}
 ${ideas.length ? `<h2 style="margin-top:1.2rem">Ideas de combos: cosas que se venden juntas</h2><p class="aviso">Parejas armadas automáticamente con lo que ya está publicado y con las ofertas del ranking que podrías comprar (marcadas 💰), por compatibilidad: rutinas de piel que no se pelean, cargador con cámara o rastreadores, luces con control, etc. El descuento viene calculado para dejar unos $50.000 y nunca pasa del 20 % (regla de Carlos); cámbialo si quieres. «Guardar como sugerido» lo deja en la pestaña Combos de la hoja sin publicar; «Publicar ya» lo sube a la tienda en la próxima pasada. Cada tarjeta dice si todo está disponible ya o si lleva algo por encargo.</p><div class="lista">${ideas.slice(0, 24).map(ideaFila).join('\n')}</div>` : ''}
 ${sugeridos.length ? `<h2 style="margin-top:1.2rem">Combos sugeridos (sin publicar)</h2><p class="aviso">Armados con lo que ya tienes para dejar entre $50.000 y $60.000. Marca «Publicar» y la rutina arma la ficha y lo sube en su próxima pasada; el descuento se puede cambiar.</p><div class="lista">${sugeridos.map(sgFila).join('\n')}</div>` : ''}</section>
-<section id="sec-encargo" class="sec" data-sec="encargo"><h2>Por encargo (llegan en máximo 15 días)</h2>${items.some(f => f.estado === 'encargo' || f.estado === 'pendiente') ? `<div class="lista">${items.filter(f => f.estado === 'encargo' || f.estado === 'pendiente').map(fila).join('\n')}</div>` : '<p class="vacio">Nada por encargo todavía.</p>'}</section>
+<section id="sec-encargo" class="sec" data-sec="encargo"><h2>Por encargo (llegan en máximo 15 días)</h2>${items.some(f => f.estado === 'encargo' || f.estado === 'pendiente') ? `<div class="lista">${items.filter(f => f.estado === 'encargo' || f.estado === 'pendiente').map(fila).join('\n')}</div>` : '<p class="vacio">Nada por encargo todavía.</p>'}
+<h2 style="margin-top:1.2rem">Combos para pedir varias cosas a la vez</h2><p class="aviso">Combos publicados, sugeridos e ideas que llevan al menos un producto por encargo: al pedirlos se encargan todas las piezas juntas. Los que son todo stock están en la pestaña Combos.</p>
+${combosEnc.length || sugeridosEnc.length || ideasEnc.length ? `<div class="lista">${combosEnc.map(fila).concat(sugeridosEnc.map(sgFila), ideasEnc.map(ideaFila)).join('\n')}</div>` : '<p class="vacio">Ningún combo lleva productos por encargo.</p>'}</section>
 <section id="sec-ranking" class="sec" data-sec="ranking"><h2>Ranking de ofertas (de mayor a menor puntaje)</h2><p class="aviso">Las tarjetas con «💰 Comprar ya» son ofertas vigentes (de los últimos 4 días), con buena ganancia y costo moderado: conviene comprarlas de una con inversión propia y venderlas desde stock (marca «Ya lo tengo» al publicar). Las demás se ofrecen por encargo. Usa el filtro de arriba para ver solo unas u otras. Los botones «Abrir la oferta» y «Buscar en Amazon» sirven para confirmar precio y cupón antes de comprar.</p>
-<div class="actualizar"><button type="button" id="btn-actualizar">Actualizar ofertas de los canales</button><span class="estado-db" id="act-estado">Cargando…</span>
-<details><summary>Canales que se revisan</summary><label>Canales públicos de Telegram (uno por línea, el nombre que va después de t.me/)<textarea id="canales" rows="4" placeholder="promocajita&#10;DescuentosTech"></textarea></label><button type="button" id="btn-canales">Guardar canales</button><span class="estado-db" id="can-estado"></span></details></div>
-<p class="aviso">Marca «Publicar», escribe el precio y di si ya lo tienes o es por encargo. La rutina (cada hora, de 7 am a 9 pm) lo pasa a la hoja, trae las fotos y arma la ficha; sin precio no se publica.</p>${ranking.filas.length ? `<div class="lista">${ranking.filas.slice().sort((a, b) => (b.puntaje || 0) - (a.puntaje || 0)).map(rkFila).join('\n')}</div>` : '<p class="vacio">Sin datos del ranking.</p>'}</section>
+<p class="aviso">Marca «Publicar», escribe el precio y di si ya lo tienes o es por encargo. La rutina (7 am y 7 pm, o al instante con el botón «Actualizar» de arriba) lo pasa a la hoja, trae las fotos y arma la ficha; sin precio no se publica.</p>${ranking.filas.length ? `<div class="lista">${ranking.filas.slice().sort((a, b) => (b.puntaje || 0) - (a.puntaje || 0)).map(rkFila).join('\n')}</div>` : '<p class="vacio">Sin datos del ranking.</p>'}</section>
 ${secPiel}
 ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'vendido' || f.estado === 'agotado'), 'Todavía no hay ventas registradas en la tienda.')}
 <section id="sec-pedidos" class="sec" data-sec="pedidos"><h2>Pedidos</h2>
@@ -297,7 +304,7 @@ ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'ven
 <p class="estado-db" id="pedidos-total"></p>
 </section>
 <section id="sec-clientes" class="sec" data-sec="clientes"><h2>Clientes</h2><p class="estado-db">Se arma solo con los pedidos registrados.</p><div class="tabla"><table><thead><tr><th>Cliente</th><th>Pedidos</th><th>Total comprado</th><th>Último pedido</th><th>Qué ha comprado</th></tr></thead><tbody id="clientes-tbody"><tr><td colspan="5" class="estado-db">Sin pedidos todavía.</td></tr></tbody></table></div></section>
-<p class="pie">La rutina de la tienda actualiza esta página cada hora entre 7 am y 9 pm y aplica las decisiones que marquen aquí. Los enlaces de la tienda abren la ficha pública en tienda.nivytek.com. Costos, ganancias y pedidos solo los ven las personas con acceso a esta página.</p>
+<p class="pie">La rutina de la tienda actualiza esta página a las 7 am y a las 7 pm (y cuando pulsas «Actualizar») y aplica las decisiones que marquen aquí. Los enlaces de la tienda abren la ficha pública en tienda.nivytek.com. Costos, ganancias y pedidos solo los ven las personas con acceso a esta página.</p>
 </div>
 <script>
 (function(){
@@ -349,11 +356,20 @@ ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'ven
     document.getElementById('rec-cerrar').onclick=function(){elegidos=[];box.hidden=true;};
   }
   document.querySelectorAll('.decision').forEach(function(dec){dec.querySelectorAll('input').forEach(function(i){i.addEventListener('change',function(){var l=dec.querySelector('.d-uni-l');if(l){var m=dec.querySelector('.d-mod:checked');l.hidden=!(m&&m.value==='disponible');}guardarDecision(dec)});});});
-  /* actualizar ofertas de los canales (solicitud que la rutina atiende en su próxima pasada) */
+  /* actualizar ofertas de los canales: guarda la solicitud y despierta la sesión de la rutina con un comentario a Claude */
+  function avisarActualizar(){
+    var texto='ACTUALIZAR OFERTAS YA: Carlos pulsó el botón «Actualizar» del panel. Revisa los 6 canales de Telegram (PARTE -1), agrega las ofertas nuevas a las pestañas por categoría, reconstruye ranking.json y vuelve a publicar el panel (5b). Al terminar pon pendiente:false.';
+    if(!(window.claude&&window.claude.use))return;
+    window.claude.use('comments').then(function(cm){
+      if(!cm||!cm.canSendToClaude)return;
+      return cm.canSendToClaude().then(function(ok){if(ok!=='available'){ae.textContent+=' (sin aviso directo: la rutina lo atiende a las 7 am o 7 pm).';return;}
+        return cm.anchorFor(ba).then(function(a){return cm.sendToClaude({anchor:a,text:texto})}).then(function(){ae.textContent='Avisado. En unos 10 a 15 minutos esta página se vuelve a publicar con las ofertas nuevas: recárgala.';});});
+    }).catch(function(e){ae.textContent+=' (el aviso directo falló: '+(e&&e.code||e&&e.message||e)+'; la rutina lo atiende a las 7 am o 7 pm).';});
+  }
   var ba=document.getElementById('btn-actualizar'),ae=document.getElementById('act-estado'),ta=document.getElementById('canales'),bc=document.getElementById('btn-canales'),ce2=document.getElementById('can-estado');
   function fechaCorta(ms){return ms?new Date(ms).toLocaleString('es-CO',{timeZone:'America/Bogota',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):''}
-  function pintarSolicitud(v){if(!v){ae.textContent='Nunca se ha actualizado desde aquí.';return;}ae.textContent=v.pendiente?'Solicitado el '+fechaCorta(v.cuando)+'. La rutina lo atiende en su próxima pasada (cada hora, 7 am a 9 pm).':(v.ultima?'Última actualización: '+fechaCorta(v.ultima)+(v.nuevas!=null?' · '+v.nuevas+' ofertas nuevas':''):'')+(v.error?' · '+v.error:'');ba.disabled=!!v.pendiente||!puedeEscribir;}
-  ba.addEventListener('click',function(){if(!db||!puedeEscribir)return;ba.disabled=true;db.collection('solicitudes').doc('actualizar-ranking').set({pendiente:true,cuando:Date.now()},{merge:true}).then(function(){ae.textContent='Solicitado. La rutina revisa los canales y actualiza el ranking en su próxima pasada.';}).catch(function(e){ae.textContent='No se pudo solicitar: '+(e&&e.message||e);ba.disabled=false;});});
+  function pintarSolicitud(v){if(!v){ae.textContent='Nunca se ha actualizado desde aquí.';return;}ae.textContent=v.pendiente?'Solicitado el '+fechaCorta(v.cuando)+'. Revisando los canales: en unos 10 a 15 minutos esta página se vuelve a publicar con lo nuevo (recárgala).':(v.ultima?'Última actualización: '+fechaCorta(v.ultima)+(v.nuevas!=null?' · '+v.nuevas+' ofertas nuevas':''):'')+(v.error?' · '+v.error:'');ba.disabled=!!v.pendiente||!puedeEscribir;}
+  ba.addEventListener('click',function(){if(!db||!puedeEscribir)return;ba.disabled=true;db.collection('solicitudes').doc('actualizar-ranking').set({pendiente:true,cuando:Date.now()},{merge:true}).then(function(){ae.textContent='Solicitado. Revisando los canales de Telegram…';avisarActualizar();}).catch(function(e){ae.textContent='No se pudo solicitar: '+(e&&e.message||e);ba.disabled=false;});});
   bc.addEventListener('click',function(){if(!db||!puedeEscribir)return;var NL=String.fromCharCode(10);var lista=ta.value.split(NL).map(function(x){return x.trim().replace(/^https?:[/][/]t[.]me[/](s[/])?/,'').replace(/^@/,'')}).filter(Boolean);
     db.collection('solicitudes').doc('canales').set({telegram:lista,cuando:Date.now()}).then(function(){ce2.textContent='Guardado: '+lista.length+' canales.';}).catch(function(e){ce2.textContent='No se pudo guardar: '+(e&&e.message||e);});});
   function precioCombo(suma,desc){return Math.floor(suma*(1-desc/100)/1000)*1000-100}
@@ -368,7 +384,7 @@ ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'ven
   cf.addEventListener('submit',function(e){e.preventDefault();if(!db||!puedeEscribir){ce.textContent='Sin permiso para guardar.';return;}if(partes.length<2){ce.textContent='Agrega al menos 2 productos.';return;}
     var nombre=document.getElementById('c-nombre').value.trim(),suma=partes.reduce(function(s,x){return s+x.p},0),desc=Number(cd.value)||0;
     db.collection('decisiones').doc('cbn-'+nombre.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').slice(0,50)).set({tipo:'combo-nuevo',nombre:nombre,componentes:partes.map(function(x){return x.n}),suma:suma,descuento:desc,precio:precioCombo(suma,desc),publicar:true,aplicado:false,cuando:Date.now()})
-      .then(function(){ce.textContent='Guardado. La rutina arma la ficha y lo publica en su próxima pasada (cada hora, de 7 am a 9 pm).';partes=[];pintarPartes();cf.reset();cd.value=10;}).catch(function(err){ce.textContent='No se pudo guardar: '+(err&&err.message||err);});});
+      .then(function(){ce.textContent='Guardado. La rutina arma la ficha y lo publica en su próxima pasada (7 am y 7 pm, o pulsa «Actualizar» arriba).';partes=[];pintarPartes();cf.reset();cd.value=10;}).catch(function(err){ce.textContent='No se pudo guardar: '+(err&&err.message||err);});});
   pintarPartes();
   /* ideas de combos: guardar como sugerido (A FALSE en la hoja) o publicar ya */
   document.querySelectorAll('.it.idea').forEach(function(it){var d=it.querySelector('.d-desc');d.addEventListener('input',function(){var suma=Number(it.querySelector('.p-suma').dataset.suma);it.querySelector('.p-desc').textContent=d.value;it.querySelector('.p-combo').textContent=fmt(precioCombo(suma,Number(d.value)||0));});
