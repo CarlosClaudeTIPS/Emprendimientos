@@ -152,13 +152,14 @@ const ideaFila = (c, k) => `<article class="it idea" data-estado="idea" data-cat
 </article>`;
 
 /* Combos sugeridos: filas de la pestaña Combos con Publicar = FALSE, nombre y sin "Publicado" en J */
-const sgFila = (c) => `<article class="it" data-estado="sugerido" data-cat="Combos" data-txt="${esc((c.nombre + ' ' + c.lleva).toLowerCase())}">
-  <div class="foto"><span class="sinfoto">combo</span></div>
+const fotosDe = (ids) => ids.map(id => { const q = catalogo.productos.find(x => x.id === id); return q ? dataUri((q.imagenes || [])[0] || '') : ''; });
+const sgFila = (c) => { const ids = String(c.componentes || '').split(/\s*,\s*/).filter(Boolean), fotos = fotosDe(ids); return `<article class="it" data-estado="sugerido" data-cat="Combos" data-txt="${esc((c.nombre + ' ' + c.lleva).toLowerCase())}">
+  <div class="foto fotos2">${fotos.some(Boolean) ? fotos.map((f, i) => f ? `<img src="${f}" alt="${esc(ids[i])}" loading="lazy" width="60" height="60">` : '').join('') : '<span class="sinfoto">combo</span>'}</div>
   <div class="info"><span class="cat">Combo sugerido</span><h3>${esc(c.nombre)}</h3><p class="comp">Incluye: ${esc(c.lleva)}</p>
   <ul class="partes"><li class="suma"><span>Por separado</span><b class="p-suma" data-suma="${c.suma}">${precio(c.suma)}</b></li><li class="suma"><span>En combo (<span class="p-desc">${c.descuento}</span> % menos)</span><b class="p-combo">${precio(c.precio)}</b></li></ul>
   <div class="meta"><span class="pill pend">Sugerido · sin publicar</span>${pillModalidad(String(c.componentes || '').split(/\s*,\s*/))}<span class="costo">Costo ${precio(c.costo)} · Ganancia <b>${precio(c.ganancia)}</b>${c.unidades != null ? ` · ${c.unidades} ${c.unidades === 1 ? 'unidad' : 'unidades'} disponibles` : ''}</span></div>
   <div class="decision" data-tipo="combo" data-key="cb-${esc(c.id)}" data-nombre="${esc(c.nombre)}"><label><input type="checkbox" class="d-pub"> Publicar</label><label>Descuento %<input type="number" class="d-desc" min="0" max="20" value="${c.descuento}"></label><span class="d-estado"></span></div></div>
-</article>`;
+</article>`; };
 
 /* Ranking: ofertas candidatas */
 const catsRk = [...new Set(ranking.filas.map(r => r.categoria).filter(Boolean))].sort();
@@ -181,7 +182,8 @@ const opcionesPorCat = JSON.stringify(Object.fromEntries(cats.map(c => [c, items
 const esEncargo = (id) => { const q = catalogo.productos.find(x => x.id === id); return !!(q && q.modalidad === 'encargo'); };
 const combosEnc = items.filter(f => f.estado === 'combo' && f.partes && f.partes.some(x => esEncargo(x.id)));
 const sugeridosEnc = sugeridos.filter(c => String(c.componentes || '').split(/\s*,\s*/).some(esEncargo));
-const ideasEnc = ideas.slice(0, 24).filter(c => c.ids.some(id => /^rk-/.test(id) || esEncargo(id)));
+const esPiel = (c) => (c.partes || []).some(x => /cuidado|belleza|piel/.test(String(x.categoria || '')));
+const ideasEnc = ideas.slice(0, 24).filter(c => c.ids.some(id => /^rk-/.test(id) || esEncargo(id))).sort((a, b) => Number(esPiel(b)) - Number(esPiel(a)));
 
 const html = `<title>Administración Nivytek</title>
 <meta name="claude:viewport-fit-sides" content="cover">
