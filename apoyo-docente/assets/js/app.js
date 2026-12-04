@@ -145,7 +145,7 @@
   $("#portfolioFilters").innerHTML = cats.map((c, i) => `<button class="filter" type="button" aria-pressed="${i === 0}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
   const fill = (sel, vals) => { $(sel).insertAdjacentHTML("beforeend", vals.map((v) => `<option>${esc(v)}</option>`).join("")); };
   fill("#cfArea", L.opciones(port, "area")); fill("#cfTipo", L.opciones(port, "tipoRecurso"));
-  const ordenGrado = ["Preescolar", "1°", "2°", "3°", "4°", "5°", "6°", "7°", "8°", "9°", "10°", "11°"];
+  const ordenGrado = ["Preescolar", "1.°", "2.°", "3.°", "4.°", "5.°", "6.°", "7.°", "8.°", "9.°", "10.°", "11.°"];
   fill("#cfGrado", L.opciones(port, "grados").sort((a, b) => ordenGrado.indexOf(a) - ordenGrado.indexOf(b)));
   let catActiva = "Todos";
   function renderCatalogo() {
@@ -452,7 +452,7 @@
     });
     // Ejemplo inicial: una guía (se marca como ejemplo hasta que el docente toque algo)
     fila("guia", 1); pintar();
-    const marca = document.createElement("p"); marca.className = "calc-ejemplo"; marca.id = "calcEjemplo"; marca.textContent = "Ejemplo cargado: una guía para 5°. Cámbialo por lo que necesitas.";
+    const marca = document.createElement("p"); marca.className = "calc-ejemplo"; marca.id = "calcEjemplo"; marca.textContent = "Ejemplo cargado: una guía para 5.°. Cámbialo por lo que necesitas.";
     items.before(marca);
     $("#calcForm").addEventListener("input", () => { marca.hidden = true; }, { once: true });
     $("#calcForm").addEventListener("change", () => { marca.hidden = true; }, { once: true });

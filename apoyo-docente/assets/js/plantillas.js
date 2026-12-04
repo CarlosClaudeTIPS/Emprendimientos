@@ -14,7 +14,7 @@
 
   const CAMPOS_BASE = [
     { id: "area", etiqueta: "Asignatura o área", tipo: "text", placeholder: "Ej.: Matemáticas", requerido: true },
-    { id: "grado", etiqueta: "Grado", tipo: "text", placeholder: "Ej.: 5°", requerido: true },
+    { id: "grado", etiqueta: "Grado", tipo: "text", placeholder: "Ej.: 5.°", requerido: true },
     { id: "tema", etiqueta: "Tema", tipo: "text", placeholder: "Ej.: Fracciones equivalentes", requerido: true },
     { id: "objetivo", etiqueta: "Objetivo de aprendizaje", tipo: "textarea", placeholder: "Lo que el estudiante debe lograr al final" },
     { id: "duracion", etiqueta: "Duración", tipo: "text", placeholder: "Ej.: 2 horas de clase" }
