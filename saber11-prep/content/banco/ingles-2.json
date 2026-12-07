@@ -458,11 +458,10 @@
       "gramatica",
       "posesivos",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "preposiciones_articulos"
   },
   {
     "id": "ING-022",
@@ -525,8 +524,7 @@
       "gramatica",
       "pasado_simple",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"

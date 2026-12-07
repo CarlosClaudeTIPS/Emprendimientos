@@ -70,7 +70,6 @@
       "texto:LC-T45",
       "literario",
       "ciencia_ficcion",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -147,11 +146,10 @@
       "texto:LC-T45",
       "literario",
       "ciencia_ficcion",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-163",
@@ -224,11 +222,10 @@
       "texto:LC-T45",
       "literario",
       "ciencia_ficcion",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-164",
@@ -301,11 +298,10 @@
       "texto:LC-T45",
       "literario",
       "ciencia_ficcion",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-165",
@@ -530,11 +526,10 @@
       "texto:LC-T46",
       "argumentativo",
       "resena",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-168",
@@ -607,11 +602,10 @@
       "texto:LC-T46",
       "argumentativo",
       "resena",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-169",
@@ -760,11 +754,10 @@
       "texto:LC-T47",
       "expositivo",
       "economia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-171",
@@ -837,11 +830,10 @@
       "texto:LC-T47",
       "expositivo",
       "economia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-172",
@@ -914,11 +906,10 @@
       "texto:LC-T47",
       "expositivo",
       "economia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-173",
@@ -1028,7 +1019,6 @@
       "discontinuo",
       "preguntas_frecuentes",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1142,7 +1132,6 @@
       "discontinuo",
       "preguntas_frecuentes",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1256,11 +1245,10 @@
       "discontinuo",
       "preguntas_frecuentes",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-176",
@@ -1333,11 +1321,10 @@
       "texto:LC-T49",
       "literario",
       "poema",
-      "clasificacion_revisar",
       "tema:lirico"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-177",
@@ -1410,11 +1397,10 @@
       "texto:LC-T49",
       "literario",
       "poema",
-      "clasificacion_revisar",
       "tema:lirico"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-178",
@@ -1487,11 +1473,10 @@
       "texto:LC-T49",
       "literario",
       "poema",
-      "clasificacion_revisar",
       "tema:lirico"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-179",
@@ -1638,10 +1623,9 @@
     "etiquetas": [
       "texto:LC-T50",
       "multiple",
-      "argumentativo",
-      "clasificacion_revisar"
+      "argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   }
 ]

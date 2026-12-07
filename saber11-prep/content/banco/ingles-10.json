@@ -471,8 +471,7 @@
       "concordancia",
       "texto:ING-T38",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -541,11 +540,10 @@
       "causa",
       "texto:ING-T38",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "conectores_ing"
   },
   {
     "id": "ING-169",
@@ -611,8 +609,7 @@
       "be_going_to",
       "texto:ING-T38",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"

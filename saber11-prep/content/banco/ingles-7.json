@@ -469,8 +469,7 @@
       "there_is_are",
       "texto:ING-T20",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -538,11 +537,10 @@
       "preposiciones_tiempo",
       "texto:ING-T20",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "preposiciones_articulos"
   },
   {
     "id": "ING-109",
@@ -607,11 +605,10 @@
       "pronombres",
       "texto:ING-T20",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "preposiciones_articulos"
   },
   {
     "id": "ING-110",

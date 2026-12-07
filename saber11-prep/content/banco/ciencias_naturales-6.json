@@ -1991,8 +1991,7 @@
       "lluvia acida",
       "contaminacion",
       "tabla",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "ambiente_sostenibilidad"
@@ -2099,8 +2098,7 @@
       "plasticos",
       "evaluar afirmaciones",
       "tabla",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "ambiente_sostenibilidad"
@@ -2207,8 +2205,7 @@
       "fertilizantes",
       "porcentaje en masa",
       "tabla",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "ambiente_sostenibilidad"
@@ -2285,8 +2282,7 @@
       "fertilizantes",
       "eutrofizacion",
       "diseno experimental",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "ambiente_sostenibilidad"

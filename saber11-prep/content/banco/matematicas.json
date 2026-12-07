@@ -732,11 +732,10 @@
       "tablas",
       "recibo_energia",
       "tarifas",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "enteros_orden"
+    "subtema_id": "lenguaje_algebraico"
   },
   {
     "id": "MAT-008",

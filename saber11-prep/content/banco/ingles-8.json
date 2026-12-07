@@ -469,8 +469,7 @@
       "pasado_simple",
       "texto:ING-T24",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -538,11 +537,10 @@
       "cuantificadores",
       "texto:ING-T24",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "preposiciones_articulos"
   },
   {
     "id": "ING-129",
@@ -607,11 +605,10 @@
       "conectores",
       "texto:ING-T24",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "conectores_ing"
   },
   {
     "id": "ING-130",

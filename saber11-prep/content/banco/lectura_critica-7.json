@@ -70,7 +70,6 @@
       "texto:LC-T30",
       "expositivo",
       "historia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -147,7 +146,6 @@
       "texto:LC-T30",
       "expositivo",
       "historia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -300,11 +298,10 @@
       "texto:LC-T30",
       "expositivo",
       "historia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-105",
@@ -377,7 +374,6 @@
       "texto:LC-T31",
       "literario",
       "fabula",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -530,7 +526,6 @@
       "texto:LC-T31",
       "literario",
       "fabula",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -607,7 +602,6 @@
       "texto:LC-T31",
       "literario",
       "fabula",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -726,7 +720,6 @@
       "discontinuo",
       "factura",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -845,7 +838,6 @@
       "discontinuo",
       "factura",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -964,11 +956,10 @@
       "discontinuo",
       "factura",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-112",
@@ -1159,7 +1150,6 @@
       "texto:LC-T33",
       "argumentativo",
       "editorial",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -1312,11 +1302,10 @@
       "texto:LC-T33",
       "argumentativo",
       "editorial",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-116",
@@ -1523,7 +1512,6 @@
       "discontinuo",
       "infografia",
       "barras",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1658,7 +1646,6 @@
       "discontinuo",
       "infografia",
       "barras",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",

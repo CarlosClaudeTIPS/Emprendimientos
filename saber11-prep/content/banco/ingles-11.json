@@ -471,8 +471,7 @@
       "pasado",
       "texto:ING-T42",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -541,8 +540,7 @@
       "infinitivo",
       "texto:ING-T42",
       "B1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -611,11 +609,10 @@
       "proposito",
       "texto:ING-T42",
       "B1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "conectores_ing"
   },
   {
     "id": "ING-190",

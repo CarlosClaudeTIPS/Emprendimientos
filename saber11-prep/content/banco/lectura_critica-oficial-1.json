@@ -156,11 +156,10 @@
       "texto:LCO26-T01",
       "literario",
       "narrador",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LCO26-003",
@@ -238,11 +237,10 @@
       "texto:LCO26-T01",
       "literario",
       "personajes",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LCO26-004",
@@ -318,11 +316,10 @@
       "oficial",
       "texto:LCO26-T02",
       "expositivo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LCO26-005",
@@ -479,11 +476,10 @@
       "texto:LCO26-T03",
       "literario",
       "figuras_retoricas",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LCO26-010",
@@ -560,11 +556,10 @@
       "texto:LCO26-T03",
       "literario",
       "inferencia",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LCO26-011",
@@ -720,7 +715,6 @@
       "oficial",
       "texto:LCO26-T04",
       "argumentativo",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -801,7 +795,6 @@
       "texto:LCO26-T05",
       "literario",
       "inferencia",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -962,7 +955,6 @@
       "texto:LCO26-T06",
       "ensayo",
       "vocabulario",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -1123,7 +1115,6 @@
       "texto:LCO26-T07",
       "expositivo",
       "inferencia",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -1285,11 +1276,10 @@
       "texto:LCO26-T08",
       "argumentativo",
       "ejemplo",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LCO26-023",
@@ -1367,7 +1357,6 @@
       "texto:LCO26-T09",
       "aforismos",
       "vocabulario",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -1449,7 +1438,6 @@
       "texto:LCO26-T10",
       "ensayo",
       "supuestos",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -1531,11 +1519,10 @@
       "texto:LCO26-T11",
       "expositivo",
       "ejemplo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LCO26-027",
@@ -1613,11 +1600,10 @@
       "texto:LCO26-T11",
       "expositivo",
       "valoracion",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LCO26-028",
@@ -1776,11 +1762,10 @@
       "texto:LCO26-T12",
       "argumentativo",
       "filosofia",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LCO26-030",
@@ -1858,11 +1843,10 @@
       "texto:LCO26-T12",
       "argumentativo",
       "supuestos",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LCO26-031",
@@ -2183,7 +2167,6 @@
       "texto:LCO26-T13",
       "expositivo",
       "idea_principal",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -2346,11 +2329,10 @@
       "texto:LCO26-T13",
       "expositivo",
       "vocabulario",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LCO26-037",
@@ -2509,11 +2491,10 @@
       "texto:LCO26-T13",
       "expositivo",
       "argumentos",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LCO26-039",
@@ -2591,11 +2572,10 @@
       "texto:LCO26-T13",
       "expositivo",
       "ejemplo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LCO26-040",
@@ -2673,11 +2653,10 @@
       "texto:LCO26-T13",
       "expositivo",
       "implicaciones",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LCO26-041",
@@ -2755,7 +2734,6 @@
       "texto:LCO26-T13",
       "expositivo",
       "idea_principal",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",

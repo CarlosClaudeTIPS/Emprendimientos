@@ -142,11 +142,10 @@
     "etiquetas": [
       "texto:LC-T01",
       "literario",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-003",
@@ -217,11 +216,10 @@
     "etiquetas": [
       "texto:LC-T01",
       "literario",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-004",
@@ -292,7 +290,6 @@
     "etiquetas": [
       "texto:LC-T02",
       "expositivo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -516,11 +513,10 @@
     "etiquetas": [
       "texto:LC-T02",
       "expositivo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-008",
@@ -591,11 +587,10 @@
     "etiquetas": [
       "texto:LC-T03",
       "argumentativo",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-009",
@@ -740,11 +735,10 @@
     "etiquetas": [
       "texto:LC-T03",
       "argumentativo",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-011",
@@ -931,7 +925,6 @@
     "etiquetas": [
       "texto:LC-T04",
       "discontinuo",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1163,7 +1156,6 @@
       "texto:LC-T04",
       "discontinuo",
       "afirmacion_por_verificar",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",

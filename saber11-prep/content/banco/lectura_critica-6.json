@@ -70,7 +70,6 @@
       "texto:LC-T23",
       "texto_multiple",
       "argumentativo",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -426,7 +425,6 @@
       "texto:LC-T24",
       "discontinuo",
       "reglamento",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -552,7 +550,6 @@
       "texto:LC-T24",
       "discontinuo",
       "reglamento",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -678,7 +675,6 @@
       "texto:LC-T24",
       "discontinuo",
       "reglamento",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -803,11 +799,10 @@
       "texto:LC-T24",
       "discontinuo",
       "reglamento",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-093",
@@ -879,7 +874,6 @@
       "texto:LC-T25",
       "discontinuo",
       "comic",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -956,11 +950,10 @@
       "texto:LC-T25",
       "discontinuo",
       "comic",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-095",
@@ -1033,11 +1026,10 @@
       "texto:LC-T25",
       "discontinuo",
       "comic",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-096",
@@ -1110,7 +1102,6 @@
       "texto:LC-T25",
       "discontinuo",
       "comic",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1187,7 +1178,6 @@
       "texto:LC-T26",
       "argumentativo",
       "falacias",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -1417,10 +1407,9 @@
       "texto:LC-T26",
       "argumentativo",
       "falacias",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   }
 ]

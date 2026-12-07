@@ -59,7 +59,13 @@ export async function sincronizar() {
       if (!destino) { await db.cola.delete(item.id); continue }
       try {
         const fila = aFilaNube(item.tabla, item.datos)
-        const { error } = await supabase.from(destino.destino).upsert(fila, { onConflict: destino.clave })
+        let { error } = await supabase.from(destino.destino).upsert(fila, { onConflict: destino.clave })
+        if (error && /column .* does not exist|schema cache/i.test(error.message)) {
+          // La nube aún no tiene la migración 011 (subtema_id, tema_id, orden_opciones): se sube sin esas columnas
+          // para no perder el intento; el detalle por tema se recalcula desde la pregunta al descargar.
+          const { subtema_id, tema_id, orden_opciones, ...sinTemas } = fila
+          ;({ error } = await supabase.from(destino.destino).upsert(sinTemas, { onConflict: destino.clave }))
+        }
         if (error) {
           // Si la fila ya existe en la nube y la regla de seguridad no deja modificarla (por ejemplo, un
           // intento de otro estudiante reenviado desde la cuenta del docente), ya está subida: se descarta.

@@ -471,8 +471,7 @@
       "have_to",
       "texto:ING-T25",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -541,8 +540,7 @@
       "going_to",
       "texto:ING-T25",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -610,11 +608,10 @@
       "some_any",
       "texto:ING-T25",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "preposiciones_articulos"
   },
   {
     "id": "ING-150",

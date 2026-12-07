@@ -224,11 +224,10 @@
       "argumentativo",
       "filosofia",
       "verdad",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-048",
@@ -301,11 +300,10 @@
       "argumentativo",
       "filosofia",
       "verdad",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-049",
@@ -378,7 +376,6 @@
       "cronica",
       "periodistico",
       "comunidad",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -456,7 +453,6 @@
       "cronica",
       "periodistico",
       "comunidad",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
@@ -534,11 +530,10 @@
       "cronica",
       "periodistico",
       "comunidad",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-052",
@@ -752,7 +747,6 @@
       "salud",
       "consumo",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1033,11 +1027,10 @@
       "salud",
       "consumo",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-056",
@@ -1174,11 +1167,10 @@
       "salud",
       "consumo",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-057",
@@ -1252,7 +1244,6 @@
       "humor_grafico",
       "tecnologia",
       "familia",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1331,11 +1322,10 @@
       "humor_grafico",
       "tecnologia",
       "familia",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-059",
@@ -1410,7 +1400,6 @@
       "humor_grafico",
       "tecnologia",
       "familia",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1489,7 +1478,6 @@
       "humor_grafico",
       "tecnologia",
       "familia",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1645,11 +1633,10 @@
       "divulgacion",
       "neurociencia",
       "sueno",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "idea_principal"
   },
   {
     "id": "LC-063",
@@ -1724,11 +1711,10 @@
       "divulgacion",
       "neurociencia",
       "sueno",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-064",

@@ -996,8 +996,7 @@
       "texto:ING-T08",
       "dominio_publico",
       "A1",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
     "subtema_id": "tiempos_verbales"
@@ -1068,11 +1067,10 @@
       "texto:ING-T08",
       "dominio_publico",
       "A2",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "tiempos_verbales"
+    "subtema_id": "conectores_ing"
   },
   {
     "id": "ING-043",

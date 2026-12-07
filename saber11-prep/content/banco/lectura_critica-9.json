@@ -102,7 +102,6 @@
       "discontinuo",
       "manual",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -211,11 +210,10 @@
       "discontinuo",
       "manual",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-143",
@@ -320,11 +318,10 @@
       "discontinuo",
       "manual",
       "tabla",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-144",
@@ -657,7 +654,6 @@
       "texto:LC-T41",
       "literario",
       "carta",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -734,11 +730,10 @@
       "texto:LC-T41",
       "literario",
       "carta",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-149",
@@ -811,11 +806,10 @@
       "texto:LC-T42",
       "argumentativo",
       "filosofico",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-150",
@@ -888,11 +882,10 @@
       "texto:LC-T42",
       "argumentativo",
       "filosofico",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-151",
@@ -1041,11 +1034,10 @@
       "texto:LC-T42",
       "argumentativo",
       "filosofico",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-153",
@@ -1270,11 +1262,10 @@
       "texto:LC-T43",
       "expositivo",
       "lenguaje",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-156",
@@ -1347,11 +1338,10 @@
       "texto:LC-T43",
       "expositivo",
       "lenguaje",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-157",
@@ -1490,7 +1480,6 @@
       "discontinuo",
       "boletin",
       "lineas",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",
@@ -1633,7 +1622,6 @@
       "discontinuo",
       "boletin",
       "lineas",
-      "clasificacion_revisar",
       "tema:discontinuo"
     ],
     "estado": "aprobada",

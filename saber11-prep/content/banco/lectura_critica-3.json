@@ -154,7 +154,6 @@
       "dominio_publico",
       "literario",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -315,11 +314,10 @@
       "dominio_publico",
       "literario",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-033",
@@ -397,11 +395,10 @@
       "literario",
       "poesia",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:lirico"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-034",
@@ -560,7 +557,6 @@
       "literario",
       "poesia",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:lirico"
     ],
     "estado": "aprobada",
@@ -642,11 +638,10 @@
       "literario",
       "poesia",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:lirico"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-037",
@@ -967,11 +962,10 @@
       "argumentativo",
       "ensayo",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-041",
@@ -1292,10 +1286,9 @@
       "literario",
       "costumbrismo",
       "siglo_xix",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "proposito_tono"
   }
 ]

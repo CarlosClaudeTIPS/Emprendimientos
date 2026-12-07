@@ -68,11 +68,10 @@
     "etiquetas": [
       "texto:LC-T05",
       "literario",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-016",
@@ -143,7 +142,6 @@
     "etiquetas": [
       "texto:LC-T05",
       "literario",
-      "clasificacion_revisar",
       "tema:narrativo"
     ],
     "estado": "aprobada",
@@ -292,11 +290,10 @@
     "etiquetas": [
       "texto:LC-T06",
       "expositivo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "localizar_informacion"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-019",
@@ -515,11 +512,10 @@
     "etiquetas": [
       "texto:LC-T06",
       "expositivo",
-      "clasificacion_revisar",
       "tema:expositivo"
     ],
     "estado": "aprobada",
-    "subtema_id": "intencion_contexto"
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-022",
@@ -590,7 +586,6 @@
     "etiquetas": [
       "texto:LC-T07",
       "argumentativo",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -888,7 +883,6 @@
       "texto:LC-T08",
       "texto_multiple",
       "afirmacion_por_verificar",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
@@ -964,11 +958,10 @@
       "texto:LC-T08",
       "texto_multiple",
       "afirmacion_por_verificar",
-      "clasificacion_revisar",
       "tema:argumentativo"
     ],
     "estado": "aprobada",
-    "subtema_id": "inferencias"
+    "subtema_id": "intertextualidad"
   },
   {
     "id": "LC-028",

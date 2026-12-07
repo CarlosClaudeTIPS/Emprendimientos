@@ -71,11 +71,10 @@
       "fotografia",
       "ferrocarril",
       "siglo_xx_colombia",
-      "afirmacion_por_verificar",
-      "clasificacion_revisar"
+      "afirmacion_por_verificar"
     ],
     "estado": "aprobada",
-    "subtema_id": "siglo_xx"
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-122",
