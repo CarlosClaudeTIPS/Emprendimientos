@@ -260,6 +260,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "ya-botella-powcan"
+        }
+      ],
+      "destination": "/p/botella-termica-24oz-pitillo.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],

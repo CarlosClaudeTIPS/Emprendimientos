@@ -1,13 +1,4 @@
 {
   "nota": "Productos de la hoja 'Publicado en tienda' con Publicar = FALSE (por encargo, aún sin publicar). Los mantiene la rutina automática; se usan solo en la página de inventario.",
-  "productos": [
-    {
-      "id": "ya-botella-powcan",
-      "nombre": "Botella de agua térmica delgada 24 oz con pitillo, a prueba de fugas",
-      "categoria": "Hogar y cocina",
-      "precio": "59900",
-      "modalidad": "Disponible ya",
-      "foto": "https://m.media-amazon.com/images/I/6195eTgirnL._AC_SL500_.jpg"
-    }
-  ]
+  "productos": []
 }

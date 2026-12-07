@@ -412,7 +412,7 @@ ${seccion('vendidos', 'Vendidos y agotados', items.filter(f => f.estado === 'ven
     var id=data.tipo==='catalogo'?dec.dataset.key.replace(/^ct-/,''):'';
     if(!elegidos.some(function(x){return x.key===dec.dataset.key}))elegidos.push({key:dec.dataset.key,nombre:data.nombre,id:id,tipo:data.tipo});
     pintarRecordatorio();
-    var texto='PUBLICAR YA ('+data.tipo+'): '+data.nombre+(id?' · id '+id:'')+(data.precio?' · precio '+data.precio:'')+(data.modalidad?' · '+data.modalidad:'')+'. Carlos lo marcó en el panel: espera 3 minutos por si llegan fotos al Drive y publícalo en la tienda.';
+    var texto='PUBLICAR YA ('+data.tipo+'): '+data.nombre+(id?' · id '+id:'')+(data.precio?' · precio '+data.precio:'')+(data.modalidad?' · '+data.modalidad:'')+'. Carlos pulsó Publicar en el panel: publícalo en la tienda YA, sin esperar nada (si hay fotos en su carpeta del Drive úsalas; si no, la del link de compra).';
     if(!(window.claude&&window.claude.use)){marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada.',true);return;}
     window.claude.use('comments').then(function(cm){
       if(!cm||!cm.canSendToClaude){marcar(dec,'Guardado: la rutina lo aplica en su próxima pasada (sin aviso directo en esta vista).',true);return;}

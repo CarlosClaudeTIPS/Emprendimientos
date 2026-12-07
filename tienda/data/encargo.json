@@ -390,6 +390,24 @@
         "img/productos/control-ps5-dualsense-cosmic-red/4.jpg",
         "img/productos/control-ps5-dualsense-cosmic-red/5.jpg"
       ]
+    },
+    {
+      "id": "ya-botella-powcan",
+      "precio": 59900,
+      "estado": "Disponible",
+      "modalidad": "Disponible ya",
+      "unidades": "1",
+      "categoria": "Hogar y cocina",
+      "nombre": "Botella de agua térmica delgada 24 oz con pitillo, a prueba de fugas",
+      "descripcion": "Botella de acero inoxidable que mantiene fría o caliente la bebida",
+      "descripcionLarga": "Marca: POWCAN\nBotella de agua térmica delgada de 24 oz (unos 700 ml) con pitillo.\n- Tapa a prueba de fugas: no se riega en el bolso.\n- Liviana y fácil de agarrar, cabe en portavasos.\n- Base antideslizante y silenciosa.\n- Mantiene las bebidas frías por horas, sin que la botella sude.\n- Acero inoxidable.\nPrecauciones:\n- Lavar a mano; no usar lavaplatos.\n- No llenar con bebidas gaseosas ni muy calientes si se va a usar con el pitillo.",
+      "foto": "img/productos/botella-termica-24oz-pitillo/1.jpg",
+      "ofertaHasta": "",
+      "guia": "No aplica",
+      "fotoOrigen": "https://m.media-amazon.com/images/I/6195eTgirnL._AC_SL500_.jpg",
+      "fotos": [
+        "img/productos/botella-termica-24oz-pitillo/1.jpg"
+      ]
     }
   ]
 }
