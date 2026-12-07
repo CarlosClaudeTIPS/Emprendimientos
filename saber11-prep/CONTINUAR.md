@@ -162,6 +162,18 @@ Pendientes: convocatorias 2027-2, subtipos con imágenes licenciadas, dificultad
   así se habilita un simulacro para todo el colegio con fecha límite. «Ver como estudiante» tiene dos modos: **Real**
   (con los mismos candados) y **Completa** (todo abierto), en la franja amarilla.
 
+## Banco por temas, mezcla de opciones, glosario y API (hecho el 7-dic-2026, rama `lanzamiento-edu`)
+
+- **Taxonomía**: `content/temas.json` (24 temas, 118 subtemas, ids estables) y `src/lib/temas.js`. Las competencias ICFES siguen siendo el otro eje: toda pantalla por tema permite filtrar por competencia y el mapa tiene el cruce tema × competencia.
+- **Clasificación**: `node scripts/clasificar-banco.mjs --escribir` (reglas por texto y competencia; `--forzar` reclasifica). `npm run validar-banco` exige subtema válido en las aprobadas y avisa (`--avisos`) de explicaciones que nombran letras. Panel Banco → filtros «Sin clasificar» / «Por revisar» y selector tema → subtema en cada tarjeta.
+- **Mezcla de opciones**: `src/lib/presentar.js`. En práctica el orden cambia cada vez; en simulacros es estable por sesión + pregunta (`semillaDe`). El intento guarda `opcion` (clave original) y `orden_opciones`; Mis errores, Historial y resultados reconstruyen lo que vio el estudiante. No se mezclan: Inglés partes 1-4, `dos_afirmaciones`, «todas las anteriores», `opciones_fijas` ni preguntas cuyas explicaciones nombran letras (hay ~300; corregir los textos las habilita).
+- **Práctica por tema**: `#/temas` (`Temas.jsx`), sesión por `subtemas=` en `Practica.jsx` con `elegirPorSubtemas` (reparto equitativo, primero no vistas), resultado por subtema. Entrada en Practicar → «Por tema».
+- **Seguimiento**: `src/lib/avance-temas.js` (una sola función para todos: semáforo verde ≥ 75, amarillo 50-74, rojo < 50, mínimo 3 intentos) y `components/MapaTemas.jsx`: Mi avance → Temas; Mis errores filtra por tema; Docente → Grupo → Temas (curso) y detalle del estudiante.
+- **Glosario**: `content/fichas/matematicas.json` (45 fichas en borrador; faltan las demás áreas), `src/lib/fichas.js`, pantalla `#/ficha?id=`, editor en Banco → Fichas. El estudiante solo ve las publicadas.
+- **Base**: Dexie v4 y `supabase/migracion-011-temas.sql` (columnas `subtema_id`, `tema_id`, `orden_opciones`; tabla `fichas`). **Antes de publicar en producción hay que correr la migración 011**: si no, los intentos nuevos fallan al subir porque llevan columnas que la nube no tiene.
+- **API de solo lectura** (`api/temas.js`, `api/preguntas.js`, reexportadas en la raíz; `vercel.json` incluye `content/**`): `GET /api/temas` (árbol con conteos), `GET /api/preguntas?subtema=a,b&dificultad=2&n=10&semilla=7`, `?tema=algebra`, `?prueba=…&competencia=…`, `?ids=…`. Sin cabecera devuelve las preguntas sin respuesta ni explicaciones; con `Authorization: Bearer <API_PREGUNTAS_TOKEN>` (variable en Vercel, aún sin definir) las devuelve completas. CORS abierto para GET, caché 10 min. Lee los JSON del despliegue y encima las preguntas editadas en la nube.
+- **Pendiente**: fichas de las otras cuatro áreas; confirmar las 180 preguntas «por revisar»; escribir preguntas para los 21 subtemas vacíos (el panel los muestra como «pronto»); reescribir las ~300 explicaciones con letras para que se mezclen.
+
 ## Lanzamiento educativo (rama `lanzamiento-edu`)
 
 - **Portada pública estática**: vive en `index.html` (`#portada`). La app (React) solo se descarga con sesión, en `#/entrar` o al llegar por enlace de correo (`src/main.jsx`, arranque en dos tiempos). La pantalla de acceso es `src/components/Login.jsx`; la portada se muestra u oculta con `src/lib/portada.js`.

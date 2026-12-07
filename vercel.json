@@ -129,6 +129,14 @@
     },
     "api/pin.js": {
       "maxDuration": 30
+    },
+    "api/temas.js": {
+      "maxDuration": 10,
+      "includeFiles": "saber11-prep/content/**"
+    },
+    "api/preguntas.js": {
+      "maxDuration": 10,
+      "includeFiles": "saber11-prep/content/**"
     }
   },
   "headers": [

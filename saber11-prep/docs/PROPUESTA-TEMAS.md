@@ -247,6 +247,8 @@ Respuesta: JSON con las preguntas **sin** `correcta` ni explicaciones por defect
 
 ## 10. Orden de construcción propuesto (cada paso con commit y pruebas)
 
+> Estado (7-dic-2026): los 7 pasos están hechos en `lanzamiento-edu`. Lo que queda es contenido (fichas de las otras áreas, preguntas para subtemas vacíos, confirmar «por revisar») y correr la migración 011 antes de publicar. Detalle en `CONTINUAR.md`.
+
 1. `content/temas.json` + siembra en Dexie y SQL 011 + validador.
 2. Script de clasificación y vista "Sin clasificar" en el panel del docente.
 3. Barajado de opciones con trazabilidad.
