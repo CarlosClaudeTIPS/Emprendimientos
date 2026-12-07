@@ -37,6 +37,9 @@ function RepartoAdmision({ grupo, onCambio }) {
 import { NUBE_DISPONIBLE } from '../../lib/supabase'
 import { ir } from '../../lib/nav'
 import { Titulo, Badge, FilaMetrica, Metrica, Vacio, fechaCorta } from '../ui'
+import MapaTemas from '../MapaTemas'
+import { nombreSubtema } from '../../lib/temas'
+import { subtemaDeIntento } from '../../lib/avance-temas'
 import { taxonomia, nombrePrueba } from '../../lib/taxonomia'
 
 // ─── Panel de un grupo ───────────────────────────────────────────────────────
@@ -53,6 +56,7 @@ export default function Grupo({ usuario, params }) {
   const [creados, setCreados] = useState(null)
   const [asig, setAsig] = useState(null)
   const [asignaciones, setAsignaciones] = useState([])
+  const [subtemaDetalle, setSubtemaDetalle] = useState(null)
   const tax = taxonomia()
 
   const cargar = async () => {
@@ -105,7 +109,7 @@ export default function Grupo({ usuario, params }) {
       <Titulo volver sub={`${grupo.colegio ?? ''}${grupo.curso ? ' · ' + grupo.curso : ''} · código ${grupo.codigo} · ${d.miembros.length} estudiantes`}>{grupo.nombre}</Titulo>
 
       <div className="flex gap-1.5 overflow-x-auto -mx-4 px-4 pb-1">
-        {[['resumen', 'Resumen'], ['estudiantes', 'Estudiantes'], ['preguntas', 'Preguntas'], ['asignaciones', 'Asignaciones'], ['clases', 'Clases'], ['sesiones', 'Sesiones']].map(([k, n]) => (
+        {[['resumen', 'Resumen'], ['estudiantes', 'Estudiantes'], ['temas', 'Temas'], ['preguntas', 'Preguntas'], ['asignaciones', 'Asignaciones'], ['clases', 'Clases'], ['sesiones', 'Sesiones']].map(([k, n]) => (
           <button key={k} onClick={() => setPestana(k)} className={`badge shrink-0 border px-3 py-1 ${pestana === k ? 'border-brand-blue text-white' : 'border-dark-600 text-gray-400'}`}>{n}</button>
         ))}
       </div>
@@ -210,6 +214,24 @@ export default function Grupo({ usuario, params }) {
               </button>
             ))}
           </div>
+        </>
+      )}
+
+      {pestana === 'temas' && (
+        <>
+          <p className="text-xs text-gray-500">Acierto promedio del curso por tema y subtema (solo Saber 11). «est.» = cuántos estudiantes lo han practicado. Toca «Por estudiante» en un subtema para ver quién va flojo.</p>
+          <MapaTemas intentos={d.intentos} preguntas={Object.values(d.porId).filter(p => (p.estado ?? 'aprobada') === 'aprobada' && !p.examen)} porId={d.porId} conEstudiantes detalleEstudiantes={setSubtemaDetalle} />
+          {subtemaDetalle && (
+            <div className="card">
+              <div className="flex items-center justify-between gap-2 mb-2"><p className="font-medium">{nombreSubtema(subtemaDetalle.id)} · por estudiante</p><button className="btn-ghost !py-1 text-xs" onClick={() => setSubtemaDetalle(null)}>Cerrar</button></div>
+              {d.miembros.map(e => {
+                const its = d.intentos.filter(i => i.estudiante_id === e.id && subtemaDeIntento(i, d.porId) === subtemaDetalle.id)
+                if (!its.length) return null
+                const ok = its.filter(i => i.correcta).length
+                return <FilaMetrica key={e.id} nombre={e.nombre} valor={Math.round(ok / its.length * 100)} detalle={`${ok}/${its.length}`} />
+              })}
+            </div>
+          )}
         </>
       )}
 

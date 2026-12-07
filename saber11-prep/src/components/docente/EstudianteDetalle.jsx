@@ -10,6 +10,7 @@ import { cambiarPinEstudiante } from '../../lib/sesion'
 import { ir } from '../../lib/nav'
 import { Titulo, FilaMetrica, Metrica, Badge, fechaCorta, formatoTiempo } from '../ui'
 import { nombrePrueba, nombreTipoError, nombreDiagnostico } from '../../lib/taxonomia'
+import MapaTemas from '../MapaTemas'
 import { carreraPorId } from '../../lib/carreras'
 import { constancia } from '../../lib/aprendizaje'
 import { estadoCamino } from '../../lib/camino'
@@ -28,7 +29,7 @@ export default function EstudianteDetalle({ usuario, params }) {
     // Camino (cuestionario, carrera, ruta, admisión) y rutas de examen propio, para la vista general
     let camino = null, rutas = []
     try { camino = await estadoCamino(e); for (const id of rutasActivasIds(await rutasAdmision(e))) rutas.push(await resultadosRuta(e, id)) } catch {}
-    setD({ e, r: resumen(intentos, porId), evo: evolucionSemanal(intentos), recs: recomendar(intentos, { preguntasPorId: porId, reglas: await reglasVigentes() }), errores: ordenados.filter(i => !i.correcta).slice(0, 20), porId, sesiones: sesiones.filter(s => s.estado === 'terminada'), grupos: await db.grupos.toArray(), act: constancia(intentos), ultima: ordenados[0]?.fecha ?? null, camino, rutas })
+    setD({ e, intentos, preguntas, r: resumen(intentos, porId), evo: evolucionSemanal(intentos), recs: recomendar(intentos, { preguntasPorId: porId, reglas: await reglasVigentes() }), errores: ordenados.filter(i => !i.correcta).slice(0, 20), porId, sesiones: sesiones.filter(s => s.estado === 'terminada'), grupos: await db.grupos.toArray(), act: constancia(intentos), ultima: ordenados[0]?.fecha ?? null, camino, rutas })
   }
   useEffect(() => { cargar() }, [params.id])
   if (!d) return <p className="text-sm text-gray-400">Cargando…</p>
@@ -101,6 +102,7 @@ export default function EstudianteDetalle({ usuario, params }) {
       </div>
       {r.por_prueba.length > 0 && <div className="card"><p className="font-medium mb-1">Por materia</p>{r.por_prueba.map(x => <FilaMetrica key={x.id} nombre={x.nombre} valor={x.precision} detalle={`${x.aciertos}/${x.total}`} />)}</div>}
       {r.por_competencia.length > 0 && <div className="card"><p className="font-medium mb-1">Por competencia (de más floja a más fuerte)</p><p className="text-xs text-gray-500 mb-1">Esto es lo que usa su ruta para decidir qué practica cada semana.</p>{[...r.por_competencia].sort((a, b) => a.precision - b.precision).map(x => <FilaMetrica key={x.id} nombre={x.nombre} valor={x.precision} detalle={`${x.aciertos}/${x.total}`} />)}</div>}
+      {d.intentos.length > 0 && <details className="card"><summary className="cursor-pointer font-medium">Por tema y subtema</summary><div className="mt-2"><MapaTemas intentos={d.intentos} preguntas={d.preguntas.filter(p => (p.estado ?? 'aprobada') === 'aprobada' && !p.examen)} porId={d.porId} /></div></details>}
       {r.por_habilidad.length > 0 && <div className="card"><p className="font-medium mb-1">Habilidades</p>{r.por_habilidad.map(x => <FilaMetrica key={x.id} nombre={x.nombre} valor={x.precision} detalle={`${x.aciertos}/${x.total}`} />)}</div>}
       {r.por_tipo_error.length > 0 && <div className="card"><p className="font-medium mb-1">Errores por tipo</p>{r.por_tipo_error.map(x => <FilaMetrica key={x.id} nombre={x.nombre} valor={x.pct} detalle={`${x.n}`} color="#F87171" />)}</div>}
       <div className="card">
