@@ -32,6 +32,7 @@ const MiProgreso = cargar(() => import('./components/estudiante/MiProgreso'))
 const MiRuta = cargar(() => import('./components/estudiante/MiRuta'))
 const Biblioteca = cargar(() => import('./components/Biblioteca'))
 const Materias = cargar(() => import('./components/estudiante/Materias'))
+const Temas = cargar(() => import('./components/estudiante/Temas'))
 const Materia = cargar(() => import('./components/estudiante/Materia'))
 const Refuerzo = cargar(() => import('./components/estudiante/Refuerzo'))
 const Historial = cargar(() => import('./components/estudiante/Historial'))
@@ -131,6 +132,7 @@ function elegirVista(rol, ruta, params, usuario) {
   if (ruta === 'practica') return <Practica usuario={usuario} params={params} />
   if (ruta === 'sesion') return <SesionPrueba usuario={usuario} params={params} />
   if (ruta === 'materias') return <Materias usuario={usuario} params={params} />
+  if (ruta === 'temas') return <Temas usuario={usuario} params={params} />
   if (ruta === 'materia') return <Materia usuario={usuario} params={params} />
   if (ruta === 'historial') return <Historial usuario={usuario} params={params} />
   if (ruta === 'informe') return <Informe usuario={usuario} params={params} />

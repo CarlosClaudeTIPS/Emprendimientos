@@ -11,7 +11,7 @@ const MENU = {
   estudiante: [
     { ruta: 'inicio', nombre: 'Inicio', icono: Home },
     { ruta: 'camino', nombre: 'Mi camino', icono: Compass, agrupa: ['futuro', 'carreras', 'ruta'] },
-    { ruta: 'practicar', nombre: 'Practicar', icono: LayoutGrid, agrupa: ['materias', 'materia', 'simulacros', 'refuerzo', 'admision', 'practica', 'sesion', 'biblioteca'] },
+    { ruta: 'practicar', nombre: 'Practicar', icono: LayoutGrid, agrupa: ['materias', 'materia', 'temas', 'ficha', 'simulacros', 'refuerzo', 'admision', 'practica', 'sesion', 'biblioteca'] },
     { ruta: 'avance', nombre: 'Mi avance', icono: BarChart3, agrupa: ['progreso', 'informe', 'historial', 'errores'] },
     { ruta: 'guia', nombre: 'Guía', icono: BookOpenCheck },
   ],
