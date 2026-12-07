@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { intentosDe, preguntasVistas } from '../../lib/datos'
 import { listarPreguntas, preguntaVerificacion } from '../../lib/banco'
 import { evaluar } from '../../lib/feedback'
+import { presentar, letraDe } from '../../lib/presentar'
 import { ir } from '../../lib/nav'
 import { examenPorId } from '../../lib/examenes-config'
 import PreguntaVista from '../PreguntaVista'
@@ -67,12 +68,12 @@ export default function MisErrores({ usuario, params = {} }) {
                 <span className="text-gray-500 ml-auto">{fechaCorta(i.fecha)} · {i.modo}</span>
               </div>
               <p className="text-sm text-gray-200 line-clamp-2">{p.enunciado}</p>
-              <p className="text-xs text-gray-500 mt-1">Elegiste {i.opcion ?? '—'} · correcta {p.opciones.find(o => o.correcta).clave}{i.razon ? ` · “${i.razon.texto}”` : ''}</p>
+              <p className="text-xs text-gray-500 mt-1">Elegiste {letraDe(presentar(p, { orden: i.orden_opciones }), i.opcion) ?? '—'} · correcta {presentar(p, { orden: i.orden_opciones }).opciones.find(o => o.correcta).clave}{i.razon ? ` · “${i.razon.texto}”` : ''}</p>
             </button>
             {abierto === i.uid && (
               <div className="mt-3 border-t border-dark-700 pt-3 space-y-3">
-                <PreguntaVista pregunta={p} elegida={i.opcion} modo="revisar" mostrarMeta={false} />
-                <Retro pregunta={p} evaluacion={evaluar(p, i.opcion, { tiempoSeg: i.tiempo_seg, razon: i.razon })} intento={i} onRefuerzo={(id) => ir('practica', { ids: id, modo: 'refuerzo', de: i.uid })} onVerificar={async (q, it) => { const nueva = await preguntaVerificacion(q, { vistas: await preguntasVistas(usuario.id), usuario }); if (!nueva) return alert('Ya respondiste todas las preguntas disponibles de esta competencia.'); ir('practica', { ids: nueva.id, modo: 'verificacion', de: it?.uid }) }} />
+                <PreguntaVista pregunta={presentar(p, { orden: i.orden_opciones })} elegida={letraDe(presentar(p, { orden: i.orden_opciones }), i.opcion)} modo="revisar" mostrarMeta={false} />
+                <Retro pregunta={presentar(p, { orden: i.orden_opciones })} evaluacion={evaluar(presentar(p, { orden: i.orden_opciones }), letraDe(presentar(p, { orden: i.orden_opciones }), i.opcion), { tiempoSeg: i.tiempo_seg, razon: i.razon })} intento={i} onRefuerzo={(id) => ir('practica', { ids: id, modo: 'refuerzo', de: i.uid })} onVerificar={async (q, it) => { const nueva = await preguntaVerificacion(q, { vistas: await preguntasVistas(usuario.id), usuario }); if (!nueva) return alert('Ya respondiste todas las preguntas disponibles de esta competencia.'); ir('practica', { ids: nueva.id, modo: 'verificacion', de: it?.uid }) }} />
                 <button className="btn-secondary w-full" onClick={() => ir('practica', { ids: p.id, modo: 'refuerzo' })}>Volver a intentar esta pregunta</button>
               </div>
             )}

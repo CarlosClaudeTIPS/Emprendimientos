@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowRight, Check } from 'lucide-react'
 import { elegirPreguntas, obtenerPregunta, grupoTexto, preguntaVerificacion } from '../../lib/banco'
 import { registrarIntento, preguntasVistas } from '../../lib/datos'
 import { ir } from '../../lib/nav'
 import PreguntaVista from '../PreguntaVista'
+import { presentar } from '../../lib/presentar'
 import Retro from '../Retro'
 import { Titulo, formatoTiempo } from '../ui'
 import { modoCarreraActivo, prioridadesDeUsuario, mezclaPorPrueba } from '../../lib/carreras'
@@ -61,11 +62,14 @@ export default function Practica({ usuario, params }) {
   // Si la ronda era de preguntas fijas (un refuerzo o un reintento), la siguiente trae preguntas nuevas de esa materia.
   const otraRonda = () => ir('practica', params.ids ? { prueba: hechas[0]?.prueba, n: 5, _t: Date.now() } : { ...params, _t: Date.now() })
 
+  // Opciones mezcladas (orden distinto cada vez que aparece la pregunta); el intento guarda el orden visto.
+  const vista = useMemo(() => presentar(actual, { semilla: (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0 }), [actual?.id])
+
   const enviar = async () => {
     if (!elegida || !actual) return
     if (conVerificacion && !chequeo) { setChequeo(true); return }
     const tiempo = Math.round((Date.now() - inicio.current) / 1000)
-    const res = await registrarIntento({ estudiante_id: usuario.id, pregunta: actual, clave: elegida, tiempo_seg: tiempo, modo: modoActual.current, refuerzo_de: refuerzoDe.current })
+    const res = await registrarIntento({ estudiante_id: usuario.id, pregunta: vista, clave: elegida, tiempo_seg: tiempo, modo: modoActual.current, refuerzo_de: refuerzoDe.current })
     refuerzoDe.current = null; modoActual.current = modo === 'verificacion' || modo === 'refuerzo' ? 'practica' : modo
     setResultado(res)
     setHechas(h => [...h, res.intento])
@@ -121,7 +125,7 @@ export default function Practica({ usuario, params }) {
       <Titulo volver sub={`${resultado ? hechas.length : hechas.length + 1} de ${hechas.length + (resultado ? 0 : 1) + cola.length}${refuerzoDe.current ? (modoActual.current === 'verificacion' ? ' · pregunta de verificación' : ' · refuerzo') : ''}`}>Práctica</Titulo>
 
       <div className="card">
-        <PreguntaVista pregunta={actual} elegida={resultado ? (resultado.intento.opcion) : elegida} onElegir={setElegida} modo={resultado ? 'revisar' : 'responder'} contextoRepetido={!!anterior && !!grupoTexto(actual) && grupoTexto(anterior) === grupoTexto(actual)} />
+        <PreguntaVista pregunta={vista} elegida={resultado ? resultado.evaluacion.clave : elegida} onElegir={setElegida} modo={resultado ? 'revisar' : 'responder'} contextoRepetido={!!anterior && !!grupoTexto(actual) && grupoTexto(anterior) === grupoTexto(actual)} />
       </div>
 
       {!resultado && chequeo && (
@@ -142,7 +146,7 @@ export default function Practica({ usuario, params }) {
       {resultado && (
         <>
           <div className="card">
-            <Retro pregunta={actual} evaluacion={resultado.evaluacion} intento={resultado.intento} onRefuerzo={refuerzo} onVerificar={verificar} />
+            <Retro pregunta={vista} evaluacion={resultado.evaluacion} intento={resultado.intento} onRefuerzo={refuerzo} onVerificar={verificar} />
             {sinVerificacion && <p className="text-xs text-brand-amber mt-2">Ya respondiste todas las preguntas disponibles de esta competencia: no hay una nueva para verificar. Sigue con la siguiente.</p>}
           </div>
           <button className="btn-primary w-full" onClick={() => siguiente()}>{cola.length ? 'Siguiente pregunta' : 'Terminar'} <ArrowRight size={16} /></button>

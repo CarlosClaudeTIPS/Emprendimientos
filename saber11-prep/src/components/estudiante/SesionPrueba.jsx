@@ -12,6 +12,7 @@ import { estructuraExamen } from '../../lib/ciclo'
 import { evaluar } from '../../lib/feedback'
 import { ir } from '../../lib/nav'
 import PreguntaVista from '../PreguntaVista'
+import { presentar, semillaDe, letraDe } from '../../lib/presentar'
 import Retro from '../Retro'
 import { Titulo, formatoTiempo, FilaMetrica, Metrica, Badge } from '../ui'
 import { nombrePrueba } from '../../lib/taxonomia'
@@ -53,10 +54,12 @@ export default function SesionPrueba({ usuario, params }) {
   const pausar = async () => { const p = preguntas[indice]; if (p) await acumularTiempo(sesion.id, p.id, segundosEnActual()); setSesion(await pausarSesion(sesion.id)) }
   const reanudar = async () => { entradaPregunta.current = Date.now(); setSesion(await reanudarSesion(sesion.id)) }
 
+  const vistaDe = (q) => presentar(q, { semilla: semillaDe(`${sesion.id}:${q.id}`) })
   const segundosEnActual = () => { const s = (Date.now() - entradaPregunta.current) / 1000; entradaPregunta.current = Date.now(); return s }
 
-  const responder = async (clave) => {
+  const responder = async (letra) => {
     const p = preguntas[indice]
+    const clave = vistaDe(p).opciones.find(o => o.clave === letra)?.clave_original ?? letra // se guarda la clave original
     const nuevo = await responderEnSesion(sesion.id, p.id, sesion.respuestas[p.id] === clave ? null : clave, segundosEnActual())
     setSesion(nuevo)
   }
@@ -117,7 +120,7 @@ export default function SesionPrueba({ usuario, params }) {
       )}
 
       <div className="card">
-        <PreguntaVista pregunta={p} numero={indice + 1} elegida={sesion.respuestas[p.id] ?? null} onElegir={responder} mostrarMeta={false} contextoRepetido={indice > 0 && !!grupoTexto(p) && grupoTexto(preguntas[indice - 1]) === grupoTexto(p)} />
+        <PreguntaVista pregunta={vistaDe(p)} numero={indice + 1} elegida={letraDe(vistaDe(p), sesion.respuestas[p.id] ?? null)} onElegir={responder} mostrarMeta={false} contextoRepetido={indice > 0 && !!grupoTexto(p) && grupoTexto(preguntas[indice - 1]) === grupoTexto(p)} />
       </div>
 
       <div className="flex items-center gap-2">
@@ -251,12 +254,13 @@ function Resultados({ sesion, preguntas, usuario }) {
         {abierta && (() => {
           const q = preguntas.find(x => x.id === abierta)
           const it = porId[abierta]
-          const ev = evaluar(q, it?.opcion ?? null, { tiempoSeg: it?.tiempo_seg, razon: it?.razon })
+          const vq = presentar(q, { orden: it?.orden_opciones })
+          const ev = evaluar(vq, letraDe(vq, it?.opcion ?? null), { tiempoSeg: it?.tiempo_seg, razon: it?.razon })
           return (
             <div className="space-y-3 border-t border-dark-700 pt-3">
-              <PreguntaVista pregunta={q} elegida={it?.opcion ?? null} modo="revisar" />
+              <PreguntaVista pregunta={vq} elegida={letraDe(vq, it?.opcion ?? null)} modo="revisar" />
               <p className="text-xs text-gray-500">Tiempo en esta pregunta: {formatoTiempo(it?.tiempo_seg)} (sugerido {formatoTiempo(q.tiempo_sugerido_seg)})</p>
-              <Retro pregunta={q} evaluacion={ev} intento={it} onRefuerzo={(id) => ir('practica', { ids: id, modo: 'refuerzo', de: it?.uid })} onVerificar={async (q, it2) => { const p = await preguntaVerificacion(q, { vistas: await preguntasVistas(usuario.id), usuario }); if (!p) return alert('Ya respondiste todas las preguntas disponibles de esta competencia.'); ir('practica', { ids: p.id, modo: 'verificacion', de: it2?.uid }) }} />
+              <Retro pregunta={vq} evaluacion={ev} intento={it} onRefuerzo={(id) => ir('practica', { ids: id, modo: 'refuerzo', de: it?.uid })} onVerificar={async (q, it2) => { const p = await preguntaVerificacion(q, { vistas: await preguntasVistas(usuario.id), usuario }); if (!p) return alert('Ya respondiste todas las preguntas disponibles de esta competencia.'); ir('practica', { ids: p.id, modo: 'verificacion', de: it2?.uid }) }} />
             </div>
           )
         })()}

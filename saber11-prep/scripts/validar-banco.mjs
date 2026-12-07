@@ -31,6 +31,10 @@ const todosIds = new Map()
 const todas = []
 
 function err(archivo, id, msg) { errores.push(`${archivo} · ${id ?? '?'} · ${msg}`) }
+const avisos = []
+function aviso(archivo, id, msg) { avisos.push(`${archivo} · ${id ?? '?'} · ${msg}`) }
+// Mismo criterio que src/lib/presentar.js: una explicación que nombra letras impide mezclar las opciones.
+const REF_LETRA = /(opci[oó]n(es)?\s+[A-D]\b|\bla\s+[A-D]\b|respuesta\s+[A-D]\b|\b[A-D]\s+(es|no es|ser[ií]a)\b|\b[A-D]\s+[yo]\s+[A-D]\b|\(?\b[A-D]\)\s)/
 
 for (const archivo of readdirSync(dirBanco).filter(f => f.endsWith('.json'))) {
   let lista
@@ -63,6 +67,9 @@ for (const archivo of readdirSync(dirBanco).filter(f => f.endsWith('.json'))) {
       else if (!p.subtema_id && p.estado === 'aprobada') err(archivo, id, 'pregunta aprobada sin subtema_id (sin clasificar): asígnelo con scripts/clasificar-banco.mjs o desde el panel')
       for (const e of p.etiquetas ?? []) if (e.startsWith('tema:') && !SUBTEMA_PRUEBA.has(e.slice(5))) err(archivo, id, `etiqueta ${e} apunta a un subtema inexistente`)
     }
+    // Mezcla de opciones: las explicaciones no deben nombrar letras («la opción B»), porque el orden cambia al mostrar.
+    if ([p.explicacion ?? '', ...(p.opciones ?? []).map(o => o.explicacion ?? '')].some(t => REF_LETRA.test(t))) aviso(archivo, id, 'la explicación nombra letras de opciones; la pregunta se mostrará sin mezclar hasta corregir el texto')
+    if ((p.opciones ?? []).filter(o => o.tipo_error === 'distractor').length > 1) aviso(archivo, id, 'más de una opción con tipo_error "distractor": conviene un tipo de error específico por opción')
     if (p.origen === 'oficial' && !p.fuente?.url) err(archivo, id, 'una pregunta oficial exige fuente.url')
     if (!p.fuente?.nombre) err(archivo, id, 'falta fuente.nombre')
     if (!COMPETENCIAS.has(p.competencia)) err(archivo, id, `competencia desconocida: ${p.competencia}`)
@@ -141,6 +148,7 @@ const porPrueba = {}
 for (const p of todas) porPrueba[p.prueba] = (porPrueba[p.prueba] ?? 0) + 1
 console.log('Preguntas por prueba:', porPrueba, '· total:', todas.length)
 
+if (avisos.length) console.log(`${avisos.length} aviso(s) (no bloquean):` + (process.argv.includes('--avisos') ? '\n  ' + avisos.join('\n  ') : ' use --avisos para verlos'))
 if (errores.length) {
   console.error(`\n${errores.length} error(es):`)
   for (const e of errores) console.error(' -', e)
