@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url'
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const tax = JSON.parse(readFileSync(join(raiz, 'content/taxonomia.json'), 'utf8'))
+const TEMAS = JSON.parse(readFileSync(join(raiz, 'content/temas.json'), 'utf8')).temas
+const SUBTEMA_PRUEBA = new Map(TEMAS.flatMap(t => t.subtemas.map(s => [s.id, t.prueba])))
 const dirBanco = join(raiz, 'content/banco')
 
 // Componentes y subhabilidades de los exámenes de admisión propios (content/examenes/*.json)
@@ -54,6 +56,13 @@ for (const archivo of readdirSync(dirBanco).filter(f => f.endsWith('.json'))) {
     }
     const borradorExamen = examen && p.estado !== 'aprobada'
     if (!ORIGENES.has(p.origen)) err(archivo, id, `origen inválido: ${p.origen}`)
+    // Temas (content/temas.json): toda pregunta aprobada del Saber 11 debe tener subtema_id de su misma prueba.
+    if (!examen) {
+      if (p.subtema_id && !SUBTEMA_PRUEBA.has(p.subtema_id)) err(archivo, id, `subtema_id desconocido: ${p.subtema_id}`)
+      else if (p.subtema_id && SUBTEMA_PRUEBA.get(p.subtema_id) !== p.prueba) err(archivo, id, `el subtema ${p.subtema_id} no es de ${p.prueba}`)
+      else if (!p.subtema_id && p.estado === 'aprobada') err(archivo, id, 'pregunta aprobada sin subtema_id (sin clasificar): asígnelo con scripts/clasificar-banco.mjs o desde el panel')
+      for (const e of p.etiquetas ?? []) if (e.startsWith('tema:') && !SUBTEMA_PRUEBA.has(e.slice(5))) err(archivo, id, `etiqueta ${e} apunta a un subtema inexistente`)
+    }
     if (p.origen === 'oficial' && !p.fuente?.url) err(archivo, id, 'una pregunta oficial exige fuente.url')
     if (!p.fuente?.nombre) err(archivo, id, 'falta fuente.nombre')
     if (!COMPETENCIAS.has(p.competencia)) err(archivo, id, `competencia desconocida: ${p.competencia}`)

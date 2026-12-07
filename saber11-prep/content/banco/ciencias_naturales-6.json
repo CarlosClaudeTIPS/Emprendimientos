@@ -3,7 +3,11 @@
     "id": "CIE-079",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -16,8 +20,36 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Composición de los isótopos del carbono (átomos neutros)",
-      "columnas": ["Isótopo", "Protones", "Neutrones", "Electrones", "Número de masa"],
-      "filas": [["Carbono-12", 6, 6, 6, 12], ["Carbono-13", 6, 7, 6, 13], ["Carbono-14", 6, 8, 6, 14]],
+      "columnas": [
+        "Isótopo",
+        "Protones",
+        "Neutrones",
+        "Electrones",
+        "Número de masa"
+      ],
+      "filas": [
+        [
+          "Carbono-12",
+          6,
+          6,
+          6,
+          12
+        ],
+        [
+          "Carbono-13",
+          6,
+          7,
+          6,
+          13
+        ],
+        [
+          "Carbono-14",
+          6,
+          8,
+          6,
+          14
+        ]
+      ],
       "nota": "Número de masa = protones + neutrones."
     },
     "enunciado": "De acuerdo con la tabla, ¿qué tienen en común los tres isótopos y qué los diferencia?",
@@ -62,17 +94,30 @@
     "explicacion": "LEER: la tabla muestra protones, neutrones, electrones y número de masa de tres isótopos del carbono. COMPRENDER: se pregunta qué comparten y en qué difieren. INTERPRETAR: la columna de protones es constante (6) y la de neutrones cambia (6, 7, 8). REPRESENTAR: número de masa = protones + neutrones → 6+6=12, 6+7=13, 6+8=14. RAZONAR: el número de protones define el elemento; si es igual, son el mismo elemento con distinta masa, es decir, isótopos. B invierte las columnas, C confunde isótopos con iones y D usa el número de masa para identificar el elemento. RESOLVER: la respuesta es A. VERIFICAR: los electrones también son 6 en los tres, lo que confirma que son átomos neutros del mismo elemento.",
     "que_identificar": "Qué columna de la tabla se mantiene constante (protones y electrones) y cuál cambia (neutrones y número de masa).",
     "que_revisar": "Partículas subatómicas; número atómico y número de masa; diferencia entre isótopo e ion.",
-    "refuerzo_ids": ["CIE-080", "CIE-032"],
+    "refuerzo_ids": [
+      "CIE-080",
+      "CIE-032"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["estructura atomica", "isotopos", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "estructura atomica",
+      "isotopos",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "atomo_tabla"
   },
   {
     "id": "CIE-080",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -125,17 +170,30 @@
     "explicacion": "LEER: X tiene 17 electrones con configuración 1s² 2s² 2p⁶ 3s² 3p⁵; el contexto da las reglas de periodo y grupo. COMPRENDER: se pide ubicación (periodo y grupo) y comportamiento químico. INTERPRETAR: el nivel más externo es el 3; en él están 3s² y 3p⁵. REPRESENTAR: electrones de valencia = 2 + 5 = 7 → grupo 17; periodo 3. RAZONAR: con 7 electrones de valencia, completar 8 exige ganar 1 (más sencillo que perder 7). B elige el camino difícil, C cuenta subniveles y D olvida el 3s². RESOLVER: la respuesta es A. VERIFICAR: 2 + 8 + 7 = 17 electrones, y el elemento del periodo 3, grupo 17, es el cloro, que forma el ion cloruro Cl⁻ (como en la sal de cocina).",
     "que_identificar": "El nivel de energía más externo (3) y la suma de todos los electrones de ese nivel (3s² + 3p⁵).",
     "que_revisar": "Configuración electrónica; electrones de valencia; relación entre configuración, periodo y grupo; regla del octeto.",
-    "refuerzo_ids": ["CIE-079", "CIE-082"],
+    "refuerzo_ids": [
+      "CIE-079",
+      "CIE-082"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["tabla periodica", "configuracion electronica", "valencia", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "tabla periodica",
+      "configuracion electronica",
+      "valencia",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "atomo_tabla"
   },
   {
     "id": "CIE-081",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -151,7 +209,39 @@
       "eje_x": "Elemento (número atómico)",
       "eje_y": "Radio atómico (pm)",
       "series": [
-        { "nombre": "Radio atómico", "valores": [["Na (11)", 186], ["Mg (12)", 160], ["Al (13)", 143], ["Si (14)", 118], ["P (15)", 110], ["S (16)", 104], ["Cl (17)", 99]] }
+        {
+          "nombre": "Radio atómico",
+          "valores": [
+            [
+              "Na (11)",
+              186
+            ],
+            [
+              "Mg (12)",
+              160
+            ],
+            [
+              "Al (13)",
+              143
+            ],
+            [
+              "Si (14)",
+              118
+            ],
+            [
+              "P (15)",
+              110
+            ],
+            [
+              "S (16)",
+              104
+            ],
+            [
+              "Cl (17)",
+              99
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Qué se puede concluir sobre la predicción del estudiante?",
@@ -196,17 +286,31 @@
     "explicacion": "LEER: la predicción dice que el cloro es más grande que el sodio; la gráfica da el radio de Na a Cl. COMPRENDER: hay que decidir si los datos apoyan la predicción y por qué. INTERPRETAR: la línea baja de 186 pm (Na) a 99 pm (Cl): el radio disminuye al aumentar el número atómico. REPRESENTAR: Na: 11 protones, 3 niveles, 186 pm; Cl: 17 protones, 3 niveles, 99 pm. RAZONAR: al tener el mismo número de niveles, la mayor carga nuclear del cloro atrae más a los electrones y el átomo se contrae. B ignora los datos, C da una razón falsa y D pide datos innecesarios. RESOLVER: la respuesta es A. VERIFICAR: la tendencia es regular en todo el periodo (cada elemento es más pequeño que el anterior), lo que confirma que no es un dato aislado.",
     "que_identificar": "Los radios del Na (186 pm) y del Cl (99 pm) y la información de que todos tienen el último electrón en el mismo nivel.",
     "que_revisar": "Tendencias periódicas: radio atómico en un periodo y en un grupo; carga nuclear; evaluar predicciones con datos.",
-    "refuerzo_ids": ["CIE-080", "CIE-082"],
+    "refuerzo_ids": [
+      "CIE-080",
+      "CIE-082"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["tabla periodica", "radio atomico", "prediccion", "grafica de lineas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "tabla periodica",
+      "radio atomico",
+      "prediccion",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "atomo_tabla"
   },
   {
     "id": "CIE-082",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -219,8 +323,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Electronegatividad de algunos elementos (escala de Pauling)",
-      "columnas": ["Elemento", "Símbolo", "Electronegatividad"],
-      "filas": [["Hidrógeno", "H", "2,1"], ["Oxígeno", "O", "3,5"], ["Flúor", "F", "4,0"], ["Cloro", "Cl", "3,0"], ["Sodio", "Na", "0,9"], ["Potasio", "K", "0,8"]],
+      "columnas": [
+        "Elemento",
+        "Símbolo",
+        "Electronegatividad"
+      ],
+      "filas": [
+        [
+          "Hidrógeno",
+          "H",
+          "2,1"
+        ],
+        [
+          "Oxígeno",
+          "O",
+          "3,5"
+        ],
+        [
+          "Flúor",
+          "F",
+          "4,0"
+        ],
+        [
+          "Cloro",
+          "Cl",
+          "3,0"
+        ],
+        [
+          "Sodio",
+          "Na",
+          "0,9"
+        ],
+        [
+          "Potasio",
+          "K",
+          "0,8"
+        ]
+      ],
       "nota": "Valores redondeados a una cifra decimal."
     },
     "enunciado": "Según el criterio y la tabla, ¿cuál afirmación es correcta?",
@@ -265,17 +404,30 @@
     "explicacion": "LEER: la tabla da electronegatividades y el contexto el criterio por intervalos de diferencia. COMPRENDER: se busca la afirmación que aplica bien el criterio. INTERPRETAR: lo que importa es la resta entre los dos átomos del enlace. REPRESENTAR: KF → 4,0 − 0,8 = 3,2; O–H → 3,5 − 2,1 = 1,4; F–F → 0; H–Cl → 0,9. RAZONAR: 3,2 > 1,7 (iónico); 1,4 y 0,9 están entre 0,4 y 1,7 (polar); 0 < 0,4 (apolar). B usa un solo valor, C suma y D no calcula. RESOLVER: la respuesta es A. VERIFICAR: el KF es un sólido que se disuelve en agua formando iones, como la sal; el agua es una molécula polar: ambos hechos coinciden con la clasificación.",
     "que_identificar": "El criterio basado en la diferencia de electronegatividad y los valores de los dos átomos de cada enlace.",
     "que_revisar": "Electronegatividad; enlace iónico, covalente polar y apolar; aplicación de un criterio por intervalos.",
-    "refuerzo_ids": ["CIE-034", "CIE-080"],
+    "refuerzo_ids": [
+      "CIE-034",
+      "CIE-080"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["enlace quimico", "electronegatividad", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "enlace quimico",
+      "electronegatividad",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   },
   {
     "id": "CIE-083",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -328,17 +480,30 @@
     "explicacion": "LEER: cuatro fórmulas (NaOH, HCl, CaO, NaCl) y las reglas de clasificación. COMPRENDER: hay que asignar cada fórmula a una función química. INTERPRETAR: identificar en cada fórmula si hay metal, no metal, O u OH. REPRESENTAR: NaOH = metal + OH; HCl = H + no metal; CaO = metal + O; NaCl = metal + no metal. RAZONAR: aplicando las reglas se obtiene hidróxido, ácido, óxido básico y sal. B confunde el H del OH con acidez, C clasifica por el cloro y D olvida que el Ca es metal. RESOLVER: la respuesta es A. VERIFICAR: al mezclar NaOH con HCl se obtiene NaCl + H₂O, es decir, base + ácido → sal + agua, coherente con la clasificación.",
     "que_identificar": "Qué elementos o grupos (metal, no metal, O, OH, H) aparecen en cada fórmula.",
     "que_revisar": "Funciones químicas inorgánicas: óxidos básicos y ácidos, hidróxidos, ácidos, sales; metales y no metales.",
-    "refuerzo_ids": ["CIE-016", "CIE-032"],
+    "refuerzo_ids": [
+      "CIE-016",
+      "CIE-032"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["nomenclatura", "funciones quimicas", "productos del hogar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "nomenclatura",
+      "funciones quimicas",
+      "productos del hogar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "acidos_bases"
   },
   {
     "id": "CIE-084",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -391,17 +556,31 @@
     "explicacion": "LEER: C₃H₈ + __ O₂ → 3 CO₂ + 4 H₂O. COMPRENDER: se pide el coeficiente del O₂ que iguala los átomos. INTERPRETAR: C (3 = 3) e H (8 = 4 × 2) ya están balanceados; falta el O. REPRESENTAR: O en productos = 3 × 2 + 4 × 1 = 10. RAZONAR: cada O₂ aporta 2 átomos → 10 ÷ 2 = 5. B confunde átomos con moléculas, C cuenta mal el agua, D cambia la sustancia. RESOLVER: la respuesta es A (5 O₂). VERIFICAR: reactivos: 3 C, 8 H, 10 O; productos: 3 C, 8 H, 10 O. La masa se conserva: 44 g de propano + 160 g de O₂ = 132 g de CO₂ + 72 g de H₂O = 204 g.",
     "que_identificar": "Los coeficientes y subíndices de los productos y que el O₂ tiene 2 átomos por molécula.",
     "que_revisar": "Balanceo por tanteo; diferencia entre coeficiente y subíndice; ley de conservación de la masa.",
-    "refuerzo_ids": ["CIE-019", "CIE-085"],
+    "refuerzo_ids": [
+      "CIE-019",
+      "CIE-085"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["reacciones quimicas", "balanceo", "combustion", "conservacion de la masa", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "reacciones quimicas",
+      "balanceo",
+      "combustion",
+      "conservacion de la masa",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIE-085",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -414,8 +593,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Masas molares de las sustancias de la reacción",
-      "columnas": ["Sustancia", "Fórmula", "Masa molar (g/mol)"],
-      "filas": [["Carbonato de calcio (caliza)", "CaCO₃", 100], ["Óxido de calcio (cal viva)", "CaO", 56], ["Dióxido de carbono", "CO₂", 44]],
+      "columnas": [
+        "Sustancia",
+        "Fórmula",
+        "Masa molar (g/mol)"
+      ],
+      "filas": [
+        [
+          "Carbonato de calcio (caliza)",
+          "CaCO₃",
+          100
+        ],
+        [
+          "Óxido de calcio (cal viva)",
+          "CaO",
+          56
+        ],
+        [
+          "Dióxido de carbono",
+          "CO₂",
+          44
+        ]
+      ],
       "nota": "Se supone caliza pura y descomposición completa."
     },
     "enunciado": "Si en una hornada se descomponen por completo 500 kg de caliza pura, ¿cuánta cal viva se obtiene?",
@@ -460,17 +659,31 @@
     "explicacion": "LEER: CaCO₃ → CaO + CO₂, masas molares 100, 56 y 44 g/mol, y 500 kg de caliza. COMPRENDER: se pide la masa de CaO. INTERPRETAR: la ecuación dice 1 mol de CaCO₃ da 1 mol de CaO. REPRESENTAR: 100 g CaCO₃ → 56 g CaO; por regla de tres, 500 kg → x. RAZONAR: x = 500 × 56 ÷ 100. B olvida el CO₂, C usa el producto equivocado, D no escala. RESOLVER: x = 280 kg; la respuesta es A. VERIFICAR: CO₂ = 500 × 44 ÷ 100 = 220 kg, y 280 + 220 = 500 kg: la masa total se conserva.",
     "que_identificar": "La relación 1 : 1 entre moles de CaCO₃ y CaO y las masas molares de la tabla.",
     "que_revisar": "Proporciones estequiométricas masa-masa; regla de tres; conservación de la masa con productos gaseosos.",
-    "refuerzo_ids": ["CIE-084", "CIE-019"],
+    "refuerzo_ids": [
+      "CIE-084",
+      "CIE-019"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["estequiometria", "masa molar", "descomposicion", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "estequiometria",
+      "masa molar",
+      "descomposicion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-086",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -486,7 +699,31 @@
       "eje_x": "Masa de magnesio agregada (g)",
       "eje_y": "Volumen de H₂ (mL)",
       "series": [
-        { "nombre": "Volumen de H₂", "valores": [["0,2", 200], ["0,4", 400], ["0,6", 600], ["0,8", 600], ["1,0", 600]] }
+        {
+          "nombre": "Volumen de H₂",
+          "valores": [
+            [
+              "0,2",
+              200
+            ],
+            [
+              "0,4",
+              400
+            ],
+            [
+              "0,6",
+              600
+            ],
+            [
+              "0,8",
+              600
+            ],
+            [
+              "1,0",
+              600
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Qué conclusión está respaldada por los resultados del experimento?",
@@ -531,17 +768,31 @@
     "explicacion": "LEER: igual cantidad de ácido en todos los frascos, masas de Mg de 0,2 a 1,0 g, volúmenes de H₂ y el dato de Mg sobrante en los frascos de 0,8 y 1,0 g. COMPRENDER: se pide la conclusión apoyada por los datos. INTERPRETAR: la gráfica sube de forma proporcional hasta 0,6 g y luego se vuelve horizontal en 600 mL. REPRESENTAR: tramo 1 → el Mg se consume todo (limita el Mg); tramo 2 → sobra Mg (limita el HCl). RAZONAR: si sobra un reactivo y el producto ya no aumenta, el otro reactivo se agotó. B contradice la capacidad de los globos, C compara masas en vez de ver qué se agota y D extrapola sin ver la meseta. RESOLVER: la respuesta es A. VERIFICAR: con Mg = 24 g/mol, 0,6 g son 0,025 mol, que producen 0,025 mol de H₂ (≈ 600 mL a temperatura ambiente); más Mg no aumenta el gas porque el ácido ya reaccionó todo.",
     "que_identificar": "El cambio de la gráfica de creciente a horizontal y la observación de magnesio sin reaccionar en los dos últimos frascos.",
     "que_revisar": "Reactivo límite y reactivo en exceso; lectura de gráficas con meseta; conclusiones sin extrapolar.",
-    "refuerzo_ids": ["CIE-085", "CIE-009"],
+    "refuerzo_ids": [
+      "CIE-085",
+      "CIE-009"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["reactivo limite", "estequiometria", "experimento", "grafica de lineas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "reactivo limite",
+      "estequiometria",
+      "experimento",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "acidos_bases"
   },
   {
     "id": "CIE-087",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -554,8 +805,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Presión y volumen del aire encerrado (temperatura constante)",
-      "columnas": ["Presión (atm)", "Volumen (mL)"],
-      "filas": [["1,0", 60], ["1,5", 40], ["2,0", 30], ["3,0", 20]],
+      "columnas": [
+        "Presión (atm)",
+        "Volumen (mL)"
+      ],
+      "filas": [
+        [
+          "1,0",
+          60
+        ],
+        [
+          "1,5",
+          40
+        ],
+        [
+          "2,0",
+          30
+        ],
+        [
+          "3,0",
+          20
+        ]
+      ],
       "nota": "La cantidad de aire dentro de la jeringa no cambia durante el experimento."
     },
     "enunciado": "Si el patrón de los datos se mantiene, ¿qué volumen tendría el aire a una presión de 6,0 atm?",
@@ -600,17 +871,31 @@
     "explicacion": "LEER: la tabla da cuatro pares presión-volumen a temperatura constante. COMPRENDER: se pide predecir el volumen a 6,0 atm. INTERPRETAR: al aumentar la presión el volumen disminuye. REPRESENTAR: P × V = 60 en todas las filas → V = 60 ÷ P. RAZONAR: es una relación inversa; al duplicar P, V se reduce a la mitad. B niega el cambio, C supone una disminución lineal y D una relación directa. RESOLVER: V = 60 ÷ 6,0 = 10 mL; la respuesta es A. VERIFICAR: de 3,0 a 6,0 atm la presión se duplica y el volumen pasa de 20 a 10 mL (mitad), igual que ocurrió de 1,0 a 2,0 atm (60 → 30 mL).",
     "que_identificar": "Que el producto presión × volumen es el mismo en todas las filas.",
     "que_revisar": "Ley de Boyle; relaciones inversamente proporcionales; buscar el patrón con todos los datos.",
-    "refuerzo_ids": ["CIE-095", "CIE-096"],
+    "refuerzo_ids": [
+      "CIE-095",
+      "CIE-096"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["gases", "ley de boyle", "tabla", "prediccion", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gases",
+      "ley de boyle",
+      "tabla",
+      "prediccion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIE-088",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -663,17 +948,30 @@
     "explicacion": "LEER: 8,0 g de NaOH, masa molar 40 g/mol, 250 mL de solución. COMPRENDER: se pide la molaridad. INTERPRETAR: M = moles ÷ litros; hay que convertir gramos a moles y mL a L. REPRESENTAR: n = 8,0 ÷ 40; V = 250 ÷ 1 000. RAZONAR: B no divide entre el volumen, C no convierte a moles y D no convierte a litros. RESOLVER: n = 0,2 mol; V = 0,250 L; M = 0,8 mol/L; la respuesta es A. VERIFICAR: en 1 L habría 4 veces más solución y 4 × 0,2 = 0,8 mol de NaOH, coherente con 0,8 mol/L.",
     "que_identificar": "La masa de soluto, su masa molar y el volumen total de solución en litros.",
     "que_revisar": "Molaridad; conversión masa → moles; conversión mL → L; diferencia entre g/L y mol/L.",
-    "refuerzo_ids": ["CIE-033", "CIE-091"],
+    "refuerzo_ids": [
+      "CIE-033",
+      "CIE-091"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["soluciones", "molaridad", "calculo", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "soluciones",
+      "molaridad",
+      "calculo",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-089",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -689,8 +987,56 @@
       "eje_x": "Temperatura (°C)",
       "eje_y": "Solubilidad (g de sal / 100 g de agua)",
       "series": [
-        { "nombre": "Nitrato de potasio (KNO₃)", "valores": [["0", 13], ["20", 32], ["40", 64], ["60", 110], ["80", 169]] },
-        { "nombre": "Cloruro de sodio (NaCl)", "valores": [["0", 36], ["20", 36], ["40", 36], ["60", 37], ["80", 38]] }
+        {
+          "nombre": "Nitrato de potasio (KNO₃)",
+          "valores": [
+            [
+              "0",
+              13
+            ],
+            [
+              "20",
+              32
+            ],
+            [
+              "40",
+              64
+            ],
+            [
+              "60",
+              110
+            ],
+            [
+              "80",
+              169
+            ]
+          ]
+        },
+        {
+          "nombre": "Cloruro de sodio (NaCl)",
+          "valores": [
+            [
+              "0",
+              36
+            ],
+            [
+              "20",
+              36
+            ],
+            [
+              "40",
+              36
+            ],
+            [
+              "60",
+              37
+            ],
+            [
+              "80",
+              38
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Qué conclusión se puede derivar de la gráfica y del experimento?",
@@ -735,17 +1081,31 @@
     "explicacion": "LEER: dos soluciones saturadas a 60 °C en 100 g de agua que se enfrían a 20 °C; curvas de solubilidad de KNO₃ y NaCl. COMPRENDER: se pide la conclusión sobre la cristalización. INTERPRETAR: la curva del KNO₃ cae mucho entre 60 y 20 °C; la del NaCl es casi horizontal. REPRESENTAR: cristales = solubilidad a 60 °C − solubilidad a 20 °C → KNO₃: 110 − 32 = 78 g; NaCl: 37 − 36 = 1 g. RAZONAR: la cantidad que cristaliza depende del cambio de solubilidad. B supone igualdad, C lee sin restar y D invierte la relación. RESOLVER: la respuesta es A. VERIFICAR: 78 g + 32 g que siguen disueltos = 110 g iniciales; la cuenta cierra.",
     "que_identificar": "La solubilidad de cada sal a 60 °C y a 20 °C y el hecho de que ambas soluciones estaban saturadas a 60 °C.",
     "que_revisar": "Solubilidad y curvas de solubilidad; soluciones saturadas; cristalización por enfriamiento y por evaporación.",
-    "refuerzo_ids": ["CIE-023", "CIE-088"],
+    "refuerzo_ids": [
+      "CIE-023",
+      "CIE-088"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["soluciones", "solubilidad", "cristalizacion", "grafica de lineas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "soluciones",
+      "solubilidad",
+      "cristalizacion",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-090",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -758,8 +1118,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Color del indicador de repollo morado según el pH",
-      "columnas": ["pH", "Color", "Tipo de sustancia"],
-      "filas": [["0 a 3", "Rojo", "Ácida"], ["4 a 6", "Violeta", "Ligeramente ácida"], ["7 a 8", "Azul", "Neutra o ligeramente básica"], ["9 a 11", "Verde", "Básica"], ["12 a 14", "Amarillo", "Muy básica"]],
+      "columnas": [
+        "pH",
+        "Color",
+        "Tipo de sustancia"
+      ],
+      "filas": [
+        [
+          "0 a 3",
+          "Rojo",
+          "Ácida"
+        ],
+        [
+          "4 a 6",
+          "Violeta",
+          "Ligeramente ácida"
+        ],
+        [
+          "7 a 8",
+          "Azul",
+          "Neutra o ligeramente básica"
+        ],
+        [
+          "9 a 11",
+          "Verde",
+          "Básica"
+        ],
+        [
+          "12 a 14",
+          "Amarillo",
+          "Muy básica"
+        ]
+      ],
       "nota": "Tabla simplificada para uso escolar."
     },
     "enunciado": "¿Cuál muestra es la más adecuada para neutralizar el vinagre derramado y por qué?",
@@ -804,17 +1194,31 @@
     "explicacion": "LEER: colores de cuatro muestras y tabla color-pH del indicador. COMPRENDER: se busca la muestra que neutraliza el vinagre y la razón. INTERPRETAR: rojo → pH 0-3 (ácido); violeta → 4-6 (ligeramente ácido); verde → 9-11 (básico); azul → 7-8 (neutro). REPRESENTAR: vinagre = ácido; se necesita una base. RAZONAR: solo la muestra 3 es básica. B lee mal el violeta, C confunde diluir con neutralizar y D da una razón falsa. RESOLVER: la respuesta es A. VERIFICAR: si se agrega el limpiador poco a poco al vinagre con indicador, el color pasaría de rojo hacia violeta y azul, señal de que el pH sube hacia la neutralidad.",
     "que_identificar": "El color de cada muestra y el intervalo de pH que le corresponde en la tabla.",
     "que_revisar": "Escala de pH; indicadores ácido-base; neutralización ácido + base; diferencia entre diluir y neutralizar.",
-    "refuerzo_ids": ["CIE-016", "CIE-091"],
+    "refuerzo_ids": [
+      "CIE-016",
+      "CIE-091"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["acidos y bases", "ph", "indicadores", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "acidos y bases",
+      "ph",
+      "indicadores",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "acidos_bases"
   },
   {
     "id": "CIE-091",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -830,7 +1234,47 @@
       "eje_x": "Volumen de NaOH agregado (mL)",
       "eje_y": "pH",
       "series": [
-        { "nombre": "pH de la mezcla", "valores": [["0", 0.7], ["5", 1], ["10", 1.3], ["15", 1.7], ["18", 2.2], ["20", 7], ["22", 11.8], ["25", 12.2], ["30", 12.4]] }
+        {
+          "nombre": "pH de la mezcla",
+          "valores": [
+            [
+              "0",
+              0.7
+            ],
+            [
+              "5",
+              1
+            ],
+            [
+              "10",
+              1.3
+            ],
+            [
+              "15",
+              1.7
+            ],
+            [
+              "18",
+              2.2
+            ],
+            [
+              "20",
+              7
+            ],
+            [
+              "22",
+              11.8
+            ],
+            [
+              "25",
+              12.2
+            ],
+            [
+              "30",
+              12.4
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál es la concentración del ácido clorhídrico analizado?",
@@ -875,17 +1319,31 @@
     "explicacion": "LEER: 10 mL de HCl, NaOH 0,10 mol/L, relación 1 : 1 y curva de pH contra volumen de NaOH. COMPRENDER: se pide la concentración del HCl. INTERPRETAR: el salto a pH 7 ocurre en 20 mL: ese es el punto de equivalencia. REPRESENTAR: n(NaOH) = 0,10 mol/L × 0,020 L = 0,002 mol = n(HCl); C(HCl) = n ÷ 0,010 L. RAZONAR: B iguala concentraciones, C invierte volúmenes y D confunde pH con concentración. RESOLVER: C = 0,002 ÷ 0,010 = 0,20 mol/L; la respuesta es A. VERIFICAR: un HCl 0,20 mol/L tiene pH = −log 0,20 ≈ 0,7, justo el pH inicial de la gráfica.",
     "que_identificar": "El volumen de NaOH en el salto de pH (20 mL), la concentración de la base y el volumen de ácido (10 mL).",
     "que_revisar": "Titulación y punto de equivalencia; moles = C × V; relación estequiométrica 1 : 1; C₁V₁ = C₂V₂.",
-    "refuerzo_ids": ["CIE-090", "CIE-088"],
+    "refuerzo_ids": [
+      "CIE-090",
+      "CIE-088"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["acidos y bases", "neutralizacion", "titulacion", "grafica de lineas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "acidos y bases",
+      "neutralizacion",
+      "titulacion",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "acidos_bases"
   },
   {
     "id": "CIE-092",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -898,8 +1356,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Tiempo de reacción de una tableta efervescente en agua",
-      "columnas": ["Ensayo", "Forma de la tableta", "Temperatura del agua (°C)", "Volumen de agua (mL)", "Tiempo hasta dejar de burbujear (s)"],
-      "filas": [["1", "Entera", 20, 200, 60], ["2", "Triturada", 20, 200, 25], ["3", "Entera", 40, 200, 35], ["4", "Triturada", 40, 100, 10]],
+      "columnas": [
+        "Ensayo",
+        "Forma de la tableta",
+        "Temperatura del agua (°C)",
+        "Volumen de agua (mL)",
+        "Tiempo hasta dejar de burbujear (s)"
+      ],
+      "filas": [
+        [
+          "1",
+          "Entera",
+          20,
+          200,
+          60
+        ],
+        [
+          "2",
+          "Triturada",
+          20,
+          200,
+          25
+        ],
+        [
+          "3",
+          "Entera",
+          40,
+          200,
+          35
+        ],
+        [
+          "4",
+          "Triturada",
+          40,
+          100,
+          10
+        ]
+      ],
       "nota": "En todos los ensayos se usó el mismo tipo de tableta."
     },
     "enunciado": "¿Qué par de ensayos permite evaluar la predicción de la estudiante?",
@@ -944,17 +1437,31 @@
     "explicacion": "LEER: la predicción relaciona triturar la tableta con mayor rapidez; la tabla tiene cuatro ensayos con tres variables. COMPRENDER: se pide el par que pone a prueba solo el efecto de la forma. INTERPRETAR: variable independiente = forma; variables a controlar = temperatura y volumen. REPRESENTAR: 1-2 (cambia solo la forma); 1-3 (solo temperatura); 3-4 (forma y volumen); 1-4 (las tres). RAZONAR: una comparación válida cambia una sola variable. RESOLVER: la respuesta es A. VERIFICAR: en 1 y 2 el tiempo baja de 60 a 25 s; como la superficie de contacto es la única diferencia, los datos apoyan la predicción.",
     "que_identificar": "Qué columnas cambian y cuáles se mantienen iguales entre cada par de ensayos.",
     "que_revisar": "Control de variables; factores que afectan la velocidad de reacción (superficie de contacto, temperatura, concentración).",
-    "refuerzo_ids": ["CIE-011", "CIE-010"],
+    "refuerzo_ids": [
+      "CIE-011",
+      "CIE-010"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["velocidad de reaccion", "control de variables", "experimento", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "velocidad de reaccion",
+      "control de variables",
+      "experimento",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-093",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -970,8 +1477,72 @@
       "eje_x": "Tiempo (min)",
       "eje_y": "Volumen de O₂ (mL)",
       "series": [
-        { "nombre": "Con papa cruda", "valores": [["0", 0], ["5", 50], ["10", 70], ["15", 77], ["20", 80], ["25", 80], ["30", 80]] },
-        { "nombre": "Sin papa", "valores": [["0", 0], ["5", 9], ["10", 18], ["15", 26], ["20", 34], ["25", 41], ["30", 48]] }
+        {
+          "nombre": "Con papa cruda",
+          "valores": [
+            [
+              "0",
+              0
+            ],
+            [
+              "5",
+              50
+            ],
+            [
+              "10",
+              70
+            ],
+            [
+              "15",
+              77
+            ],
+            [
+              "20",
+              80
+            ],
+            [
+              "25",
+              80
+            ],
+            [
+              "30",
+              80
+            ]
+          ]
+        },
+        {
+          "nombre": "Sin papa",
+          "valores": [
+            [
+              "0",
+              0
+            ],
+            [
+              "5",
+              9
+            ],
+            [
+              "10",
+              18
+            ],
+            [
+              "15",
+              26
+            ],
+            [
+              "20",
+              34
+            ],
+            [
+              "25",
+              41
+            ],
+            [
+              "30",
+              48
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Qué explicación es coherente con todos los resultados?",
@@ -1016,17 +1587,31 @@
     "explicacion": "LEER: dos curvas de O₂ contra tiempo, con y sin papa, y tres observaciones adicionales. COMPRENDER: se pide la explicación compatible con TODOS los resultados. INTERPRETAR: la curva con papa sube rápido y se estabiliza en 80 mL; la otra sube lentamente y a las 24 h también llega a 80 mL. REPRESENTAR: misma cantidad final, distinta rapidez; temperatura igual; papa reutilizable. RAZONAR: esto corresponde a un catalizador. B contradice el volumen final igual, C contradice la temperatura constante y D contradice la reutilización. RESOLVER: la respuesta es A. VERIFICAR: cada observación del contexto es coherente con A y descarta una de las otras opciones.",
     "que_identificar": "Que ambos frascos llegan al mismo volumen final, que la temperatura se mantuvo constante y que la papa puede reutilizarse.",
     "que_revisar": "Catalizadores y enzimas; energía de activación; diferencia entre velocidad de reacción y cantidad de producto.",
-    "refuerzo_ids": ["CIE-005", "CIE-092"],
+    "refuerzo_ids": [
+      "CIE-005",
+      "CIE-092"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["velocidad de reaccion", "catalizador", "enzimas", "grafica de lineas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "velocidad de reaccion",
+      "catalizador",
+      "enzimas",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-094",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -1039,8 +1624,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Compuestos orgánicos y su comportamiento en agua",
-      "columnas": ["Compuesto", "Fórmula", "Grupo funcional", "¿Se mezcla con el agua?"],
-      "filas": [["Hexano (componente de la gasolina)", "CH₃–CH₂–CH₂–CH₂–CH₂–CH₃", "Ninguno (alcano)", "No; forma dos capas"], ["Etanol (alcohol antiséptico)", "CH₃–CH₂–OH", "Hidroxilo (–OH), alcohol", "Sí, en cualquier proporción"], ["Ácido acético (vinagre)", "CH₃–COOH", "Carboxilo (–COOH), ácido carboxílico", "Sí, en cualquier proporción"]],
+      "columnas": [
+        "Compuesto",
+        "Fórmula",
+        "Grupo funcional",
+        "¿Se mezcla con el agua?"
+      ],
+      "filas": [
+        [
+          "Hexano (componente de la gasolina)",
+          "CH₃–CH₂–CH₂–CH₂–CH₂–CH₃",
+          "Ninguno (alcano)",
+          "No; forma dos capas"
+        ],
+        [
+          "Etanol (alcohol antiséptico)",
+          "CH₃–CH₂–OH",
+          "Hidroxilo (–OH), alcohol",
+          "Sí, en cualquier proporción"
+        ],
+        [
+          "Ácido acético (vinagre)",
+          "CH₃–COOH",
+          "Carboxilo (–COOH), ácido carboxílico",
+          "Sí, en cualquier proporción"
+        ]
+      ],
       "nota": "Observaciones a temperatura ambiente."
     },
     "enunciado": "¿Por qué el etanol se mezcla con el agua y el hexano no, si ambos son compuestos del carbono?",
@@ -1085,17 +1694,31 @@
     "explicacion": "LEER: la tabla muestra tres compuestos orgánicos, su grupo funcional y si se mezclan con agua. COMPRENDER: se pide explicar la diferencia entre etanol y hexano. INTERPRETAR: los que se mezclan tienen un grupo funcional con oxígeno (–OH, –COOH); el que no se mezcla es un hidrocarburo sin grupo funcional. REPRESENTAR: grupo polar → interacción con el agua polar; cadena C–H → apolar. RAZONAR: \"semejante disuelve a semejante\". B da un factor secundario, C da un dato falso e irrelevante y D confunde covalente con iónico. RESOLVER: la respuesta es A. VERIFICAR: el ácido acético, también con grupo polar, se mezcla con agua, lo que apoya la explicación.",
     "que_identificar": "El grupo funcional de cada compuesto y su relación con la columna \"¿se mezcla con el agua?\".",
     "que_revisar": "Hidrocarburos; grupos funcionales (alcohol, ácido carboxílico); polaridad y solubilidad; puentes de hidrógeno.",
-    "refuerzo_ids": ["CIE-082", "CIE-034"],
+    "refuerzo_ids": [
+      "CIE-082",
+      "CIE-034"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["quimica organica", "grupos funcionales", "solubilidad", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "quimica organica",
+      "grupos funcionales",
+      "solubilidad",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-095",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -1111,7 +1734,27 @@
       "eje_x": "Temperatura (°C)",
       "eje_y": "Volumen (mL)",
       "series": [
-        { "nombre": "Volumen del aire", "valores": [["0", 91], ["30", 101], ["60", 111], ["90", 121]] }
+        {
+          "nombre": "Volumen del aire",
+          "valores": [
+            [
+              "0",
+              91
+            ],
+            [
+              "30",
+              101
+            ],
+            [
+              "60",
+              111
+            ],
+            [
+              "90",
+              121
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Qué se puede afirmar sobre la predicción del estudiante?",
@@ -1156,17 +1799,32 @@
     "explicacion": "LEER: datos de volumen a 0, 30, 60 y 90 °C y la predicción de duplicación. COMPRENDER: hay que contrastar la predicción con los datos. INTERPRETAR: el volumen sube 10 mL por cada 30 °C, pero a 0 °C no es cero, así que no es proporcional a la temperatura en °C. REPRESENTAR: 30 °C = 303 K → 101 mL; 60 °C = 333 K → 111 mL; 101/303 = 111/333 ≈ 0,333. RAZONAR: el volumen es proporcional a la temperatura absoluta; duplicar los °C no duplica los kelvin. B usa °C, C lee mal la gráfica y D confunde aumentar con duplicar. RESOLVER: la respuesta es A. VERIFICAR: para duplicar el volumen (202 mL) haría falta duplicar la temperatura absoluta: 606 K = 333 °C.",
     "que_identificar": "Los volúmenes a 30 °C y a 60 °C y la conversión de las temperaturas a kelvin.",
     "que_revisar": "Ley de Charles; escala de temperatura absoluta; diferencia entre relación lineal y proporcional.",
-    "refuerzo_ids": ["CIE-087", "CIE-096"],
+    "refuerzo_ids": [
+      "CIE-087",
+      "CIE-096"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["gases", "ley de charles", "temperatura absoluta", "grafica de lineas", "prediccion", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gases",
+      "ley de charles",
+      "temperatura absoluta",
+      "grafica de lineas",
+      "prediccion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-096",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -1219,17 +1877,31 @@
     "explicacion": "LEER: balón inflado en la mañana, más duro al mediodía tras estar al sol, sin agregar aire ni fugas. COMPRENDER: se pide una explicación con el modelo de partículas. INTERPRETAR: \"más duro\" = mayor presión interna; la variable que cambió fue la temperatura. REPRESENTAR: ↑T → ↑ rapidez de las partículas → ↑ choques contra la pared → ↑P. RAZONAR: B atribuye dilatación a las partículas, C contradice el contexto y D invierte la relación. RESOLVER: la respuesta es A. VERIFICAR: por la misma razón las llantas de los carros marcan más presión después de un viaje largo, cuando están calientes.",
     "que_identificar": "Que la cantidad de aire y el volumen se mantienen y solo cambia la temperatura.",
     "que_revisar": "Modelo cinético-molecular; relación temperatura-energía cinética; presión como resultado de los choques de partículas.",
-    "refuerzo_ids": ["CIE-087", "CIE-095"],
+    "refuerzo_ids": [
+      "CIE-087",
+      "CIE-095"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["gases", "modelo cinetico", "presion", "temperatura", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gases",
+      "modelo cinetico",
+      "presion",
+      "temperatura",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fluidos_presion"
   },
   {
     "id": "CIE-097",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades",
@@ -1242,8 +1914,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "pH promedio de la lluvia en tres zonas (datos hipotéticos)",
-      "columnas": ["Zona", "Distancia a la termoeléctrica (km)", "pH promedio de la lluvia"],
-      "filas": [["Zona industrial", 2, "4,3"], ["Municipio cercano", 15, "5,0"], ["Zona rural alejada", 60, "5,6"]],
+      "columnas": [
+        "Zona",
+        "Distancia a la termoeléctrica (km)",
+        "pH promedio de la lluvia"
+      ],
+      "filas": [
+        [
+          "Zona industrial",
+          2,
+          "4,3"
+        ],
+        [
+          "Municipio cercano",
+          15,
+          "5,0"
+        ],
+        [
+          "Zona rural alejada",
+          60,
+          "5,6"
+        ]
+      ],
       "nota": "Recuerde: cada unidad menos de pH significa 10 veces más acidez."
     },
     "enunciado": "¿Cuál medida atacaría la causa principal de la lluvia ácida en la zona industrial?",
@@ -1288,17 +1980,32 @@
     "explicacion": "LEER: el carbón con azufre produce SO₂ → H₂SO₄; pH de 4,3 (2 km), 5,0 (15 km) y 5,6 (60 km). COMPRENDER: se pide una medida contra la causa principal en la zona industrial. INTERPRETAR: la acidez aumenta cerca de la planta; 5,6 es el valor natural. REPRESENTAR: causa = SO₂ emitido; efecto = lluvia con pH bajo. RAZONAR: solo reducir el SO₂ ataca la causa. B dispersa el problema, C culpa al CO₂ y D actúa sobre un efecto en la zona que no está afectada. RESOLVER: la respuesta es A. VERIFICAR: la lluvia de pH 4,3 es unas 20 veces más ácida que la de pH 5,6 (10^1,3 ≈ 20), una diferencia que el CO₂ del aire no explica.",
     "que_identificar": "Que el pH más bajo está cerca de la termoeléctrica y que la lluvia natural tiene pH ≈ 5,6.",
     "que_revisar": "Lluvia ácida: óxidos de azufre y nitrógeno; escala de pH logarítmica; diferencia entre atacar causas y efectos.",
-    "refuerzo_ids": ["CIE-090", "CIE-020"],
+    "refuerzo_ids": [
+      "CIE-090",
+      "CIE-020"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts", "lluvia acida", "contaminacion", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "lluvia acida",
+      "contaminacion",
+      "tabla",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-098",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -1311,8 +2018,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Masa degradada de tres tipos de bolsas después de 6 meses (datos hipotéticos)",
-      "columnas": ["Tipo de bolsa", "Compostaje industrial (58 °C)", "Suelo de jardín", "Agua de mar"],
-      "filas": [["Convencional (polietileno)", "0 %", "0 %", "0 %"], ["Oxodegradable", "8 % (fragmentada en trozos pequeños)", "2 %", "1 %"], ["Compostable (a base de almidón)", "95 %", "30 %", "10 %"]],
+      "columnas": [
+        "Tipo de bolsa",
+        "Compostaje industrial (58 °C)",
+        "Suelo de jardín",
+        "Agua de mar"
+      ],
+      "filas": [
+        [
+          "Convencional (polietileno)",
+          "0 %",
+          "0 %",
+          "0 %"
+        ],
+        [
+          "Oxodegradable",
+          "8 % (fragmentada en trozos pequeños)",
+          "2 %",
+          "1 %"
+        ],
+        [
+          "Compostable (a base de almidón)",
+          "95 %",
+          "30 %",
+          "10 %"
+        ]
+      ],
       "nota": "Degradada = convertida en agua, CO₂ y biomasa; los fragmentos que siguen siendo plástico no cuentan como degradados."
     },
     "enunciado": "¿Qué conclusión sobre la afirmación de la empresa está respaldada por los datos?",
@@ -1357,17 +2088,32 @@
     "explicacion": "LEER: la afirmación (\"desaparece en cualquier ambiente\") y la tabla de degradación en tres condiciones. COMPRENDER: se pide si los datos respaldan la afirmación. INTERPRETAR: la bolsa compostable se degrada 95 % en compostaje industrial, 30 % en suelo y 10 % en mar; la nota distingue degradar de fragmentar. REPRESENTAR: afirmación general ↔ datos que dependen del ambiente. RAZONAR: basta un ambiente en el que no desaparezca para refutar \"en cualquier ambiente\". B generaliza, C confunde fragmentar con degradar y D va más allá de lo medido. RESOLVER: la respuesta es A. VERIFICAR: la conclusión se limita a lo que se midió (masa degradada en 6 meses) y usa las tres columnas de la tabla.",
     "que_identificar": "La expresión \"en cualquier ambiente\" de la afirmación y los porcentajes de la bolsa compostable en cada condición.",
     "que_revisar": "Evaluación de afirmaciones con evidencia; biodegradación y compostaje; microplásticos; no generalizar más allá de los datos.",
-    "refuerzo_ids": ["CIE-012", "CIE-036"],
+    "refuerzo_ids": [
+      "CIE-012",
+      "CIE-036"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["cts", "plasticos", "evaluar afirmaciones", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "plasticos",
+      "evaluar afirmaciones",
+      "tabla",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-099",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -1380,8 +2126,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Contenido de nitrógeno de algunos fertilizantes",
-      "columnas": ["Fertilizante", "Fórmula", "Nitrógeno (% en masa)", "Presentación"],
-      "filas": [["Urea", "CO(NH₂)₂", "46 %", "Bulto de 50 kg"], ["Nitrato de amonio", "NH₄NO₃", "34 %", "Bulto de 50 kg"], ["Sulfato de amonio", "(NH₄)₂SO₄", "21 %", "Bulto de 50 kg"]],
+      "columnas": [
+        "Fertilizante",
+        "Fórmula",
+        "Nitrógeno (% en masa)",
+        "Presentación"
+      ],
+      "filas": [
+        [
+          "Urea",
+          "CO(NH₂)₂",
+          "46 %",
+          "Bulto de 50 kg"
+        ],
+        [
+          "Nitrato de amonio",
+          "NH₄NO₃",
+          "34 %",
+          "Bulto de 50 kg"
+        ],
+        [
+          "Sulfato de amonio",
+          "(NH₄)₂SO₄",
+          "21 %",
+          "Bulto de 50 kg"
+        ]
+      ],
       "nota": "Valores redondeados."
     },
     "enunciado": "¿Cuántos kilogramos de nitrógeno aporta un bulto de urea?",
@@ -1426,17 +2196,32 @@
     "explicacion": "LEER: la urea tiene 46 % de N y viene en bultos de 50 kg. COMPRENDER: se pide la masa de nitrógeno en un bulto. INTERPRETAR: 46 % en masa = 46 kg de N por cada 100 kg de urea. REPRESENTAR: masa de N = 50 kg × 46/100. RAZONAR: B lee el porcentaje como kilogramos, C confunde compuesto con elemento y D divide. RESOLVER: 0,46 × 50 = 23 kg; la respuesta es A. VERIFICAR: 23 kg es menos que los 50 kg del bulto (debe serlo) y es justo la mitad de 46, porque 50 kg es la mitad de 100 kg.",
     "que_identificar": "El porcentaje de nitrógeno de la urea y la masa del bulto.",
     "que_revisar": "Porcentaje en masa (% m/m); diferencia entre compuesto y elemento; cálculo de porcentajes.",
-    "refuerzo_ids": ["CIE-100", "CIE-088"],
+    "refuerzo_ids": [
+      "CIE-100",
+      "CIE-088"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["cts", "fertilizantes", "porcentaje en masa", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "fertilizantes",
+      "porcentaje en masa",
+      "tabla",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-100",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -1489,10 +2274,21 @@
     "explicacion": "LEER: hipótesis \"el fertilizante aumenta el crecimiento de algas\" y materiales disponibles. COMPRENDER: se busca el diseño que la ponga a prueba. INTERPRETAR: variable independiente = cantidad de fertilizante; variable dependiente = cantidad de algas; variables a controlar = luz, temperatura, volumen y tipo de agua. REPRESENTAR: frascos iguales que solo difieren en el fertilizante, incluido uno con 0 g. RAZONAR: B cambia otra variable, C no tiene control y D mezcla dos variables. RESOLVER: la respuesta es A. VERIFICAR: en el diseño A cualquier diferencia entre frascos solo puede atribuirse al fertilizante; este es el mecanismo de la eutrofización, en el que los nutrientes (nitrógeno y fósforo) favorecen el crecimiento de algas.",
     "que_identificar": "Cuál es la variable que menciona la hipótesis y cuáles deben mantenerse iguales.",
     "que_revisar": "Diseño experimental: variable independiente, dependiente y controladas; grupo control; eutrofización.",
-    "refuerzo_ids": ["CIE-099", "CIE-011"],
+    "refuerzo_ids": [
+      "CIE-099",
+      "CIE-011"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts", "fertilizantes", "eutrofizacion", "diseno experimental", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "fertilizantes",
+      "eutrofizacion",
+      "diseno experimental",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   }
 ]

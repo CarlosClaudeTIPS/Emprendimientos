@@ -30,6 +30,13 @@ db.version(2).stores({
 db.version(3).stores({
   clases: 'id, grupo_id, fecha, estado',
 })
+// v4: temas. Las preguntas y los intentos llevan subtema_id (área → tema → subtema, ver lib/temas.js);
+// fichas = glosario editable por el docente (semilla en content/fichas/*.json).
+db.version(4).stores({
+  preguntas:    'id, prueba, competencia, habilidad, componente, dificultad, estado, origen, subtema_id, *etiquetas',
+  intentos:     'uid, estudiante_id, pregunta_id, fecha, sesion_id, sincronizado, subtema_id, [estudiante_id+pregunta_id], [estudiante_id+fecha], [estudiante_id+subtema_id]',
+  fichas:       'id, nivel, estado',
+})
 
 export const ahora = () => new Date().toISOString()
 

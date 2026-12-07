@@ -69,9 +69,12 @@
     "etiquetas": [
       "texto:LC-T45",
       "literario",
-      "ciencia_ficcion"
+      "ciencia_ficcion",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-162",
@@ -143,9 +146,12 @@
     "etiquetas": [
       "texto:LC-T45",
       "literario",
-      "ciencia_ficcion"
+      "ciencia_ficcion",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-163",
@@ -217,9 +223,12 @@
     "etiquetas": [
       "texto:LC-T45",
       "literario",
-      "ciencia_ficcion"
+      "ciencia_ficcion",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-164",
@@ -291,9 +300,12 @@
     "etiquetas": [
       "texto:LC-T45",
       "literario",
-      "ciencia_ficcion"
+      "ciencia_ficcion",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-165",
@@ -365,9 +377,11 @@
     "etiquetas": [
       "texto:LC-T46",
       "argumentativo",
-      "resena"
+      "resena",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-166",
@@ -439,9 +453,11 @@
     "etiquetas": [
       "texto:LC-T46",
       "argumentativo",
-      "resena"
+      "resena",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-167",
@@ -513,9 +529,12 @@
     "etiquetas": [
       "texto:LC-T46",
       "argumentativo",
-      "resena"
+      "resena",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-168",
@@ -587,9 +606,12 @@
     "etiquetas": [
       "texto:LC-T46",
       "argumentativo",
-      "resena"
+      "resena",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-169",
@@ -661,9 +683,11 @@
     "etiquetas": [
       "texto:LC-T47",
       "expositivo",
-      "economia"
+      "economia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-170",
@@ -735,9 +759,12 @@
     "etiquetas": [
       "texto:LC-T47",
       "expositivo",
-      "economia"
+      "economia",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-171",
@@ -809,9 +836,12 @@
     "etiquetas": [
       "texto:LC-T47",
       "expositivo",
-      "economia"
+      "economia",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-172",
@@ -883,9 +913,12 @@
     "etiquetas": [
       "texto:LC-T47",
       "expositivo",
-      "economia"
+      "economia",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-173",
@@ -994,9 +1027,12 @@
       "texto:LC-T48",
       "discontinuo",
       "preguntas_frecuentes",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-174",
@@ -1105,9 +1141,12 @@
       "texto:LC-T48",
       "discontinuo",
       "preguntas_frecuentes",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-175",
@@ -1216,9 +1255,12 @@
       "texto:LC-T48",
       "discontinuo",
       "preguntas_frecuentes",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-176",
@@ -1290,9 +1332,12 @@
     "etiquetas": [
       "texto:LC-T49",
       "literario",
-      "poema"
+      "poema",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-177",
@@ -1364,9 +1409,12 @@
     "etiquetas": [
       "texto:LC-T49",
       "literario",
-      "poema"
+      "poema",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-178",
@@ -1438,9 +1486,12 @@
     "etiquetas": [
       "texto:LC-T49",
       "literario",
-      "poema"
+      "poema",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-179",
@@ -1514,7 +1565,8 @@
       "multiple",
       "argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intertextualidad"
   },
   {
     "id": "LC-180",
@@ -1586,8 +1638,10 @@
     "etiquetas": [
       "texto:LC-T50",
       "multiple",
-      "argumentativo"
+      "argumentativo",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   }
 ]

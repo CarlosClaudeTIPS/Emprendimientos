@@ -3,7 +3,14 @@
     "id": "LC-029",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I", "anio": 2026, "texto_autor": "Jorge Isaacs", "texto_titulo": "María (capítulo I)", "texto_anio": 1867 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I",
+      "anio": 2026,
+      "texto_autor": "Jorge Isaacs",
+      "texto_titulo": "María (capítulo I)",
+      "texto_anio": 1867
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -56,17 +63,34 @@
     "explicacion": "LEER: ubico la frase en el segundo párrafo y leo la oración completa. COMPRENDER: se pregunta por el significado de «los sollozos le embargaban la voz» en este relato, no en abstracto. INTERPRETAR: la frase va precedida de «sin decirme una sola palabra cariñosa» y del conector «porque»; por tanto explica la causa del silencio, y esa causa son los sollozos, es decir, el llanto. REPRESENTAR: reformulo: «no me habló porque estaba llorando y no podía». RAZONAR: A inventa una razón (no despertar a la familia) que el texto no da; C confunde el llanto con una enfermedad; D convierte en decisión lo que el texto presenta como un impedimento y olvida que el motivo del viaje ya se conoce. RESOLVER: la opción C es la única coherente con «sollozos» y «lágrimas». VERIFICAR: sustituyo la expresión por «el llanto no la dejaba hablar» y el párrafo conserva el sentido.",
     "que_identificar": "El conector «porque», que presenta la frase como causa de «sin decirme una sola palabra», y las señales de llanto: «sollozos», «lágrimas suyas».",
     "que_revisar": "Significado de palabras de época a partir del contexto inmediato (aquí «embargar» = impedir, paralizar); uso de los conectores causales para entender relaciones.",
-    "refuerzo_ids": ["LC-001", "LC-033"],
+    "refuerzo_ids": [
+      "LC-001",
+      "LC-033"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T09", "dominio_publico", "literario", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T09",
+      "dominio_publico",
+      "literario",
+      "siglo_xix",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-030",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I", "anio": 2026, "texto_autor": "Jorge Isaacs", "texto_titulo": "María (capítulo I)", "texto_anio": 1867 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I",
+      "anio": 2026,
+      "texto_autor": "Jorge Isaacs",
+      "texto_titulo": "María (capítulo I)",
+      "texto_anio": 1867
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -119,17 +143,35 @@
     "explicacion": "LEER: la pregunta dice «la mañana de la partida», así que busco el párrafo que empieza «A la mañana siguiente». COMPRENDER: debo identificar qué hace María y en qué orden respecto de los demás. INTERPRETAR: el párrafo va nombrando en secuencia: madre (abrazo que el padre desata), hermanas (adioses y besos), María («esperó humildemente su turno [...] juntó su mejilla sonrosada a la mía»). REPRESENTAR: ordeno los eventos: 1) madre, 2) hermanas, 3) María; la noche anterior, aparte, una hermana cortó cabellos; ya en el camino, María aparece bajo las enredaderas. RAZONAR: A invierte el orden; C traslada a la despedida la imagen final vista desde la colina; D atribuye a María el gesto de la hermana de la noche anterior. RESOLVER: la opción D reproduce el evento tal como se narra. VERIFICAR: releo «esperó humildemente su turno»: la palabra «turno» confirma que fue la última.",
     "que_identificar": "La secuencia del cuarto párrafo (madre → hermanas → María) y la distinción entre tres momentos: la noche anterior, la mañana de la partida y la mirada desde el camino.",
     "que_revisar": "Identificación de eventos explícitos y de los personajes que los realizan; atención al orden temporal y a los marcadores («la noche víspera», «A la mañana siguiente», «Pocos momentos después»).",
-    "refuerzo_ids": ["LC-004", "LC-029"],
+    "refuerzo_ids": [
+      "LC-004",
+      "LC-029"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["texto:LC-T09", "dominio_publico", "literario", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T09",
+      "dominio_publico",
+      "literario",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-031",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I", "anio": 2026, "texto_autor": "Jorge Isaacs", "texto_titulo": "María (capítulo I)", "texto_anio": 1867 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I",
+      "anio": 2026,
+      "texto_autor": "Jorge Isaacs",
+      "texto_titulo": "María (capítulo I)",
+      "texto_anio": 1867
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -182,17 +224,34 @@
     "explicacion": "LEER: localizo la frase en el tercer párrafo y la leo junto con la nota de contexto. COMPRENDER: la pregunta no pide qué significa la frase sino qué función cumple en el relato. INTERPRETAR: «que debía sufrir después» solo puede decirlo quien ya vivió lo que vendrá: el narrador adulto. Es una anticipación (el narrador adelanta el tono del futuro). REPRESENTAR: esquema: niño llora → presentimiento vago → (narrador adulto) confirma que sí habrá pesares → sueño con lugares felices. RAZONAR: A inventa un rechazo al colegio; C confunde el presentimiento con el sueño, que es feliz; D convierte un presentimiento «vago» en conocimiento. RESOLVER: la función es anticipar el dolor futuro (B). VERIFICAR: la frase siguiente («precaución del amor contra la muerte») insiste en la misma idea de pérdida por venir, lo que confirma la lectura.",
     "que_identificar": "La perspectiva del narrador adulto (nota de contexto) y las marcas temporales «debía sufrir después», que apuntan al futuro del relato.",
     "que_revisar": "Función de las anticipaciones (prolepsis) en la narración; diferencia entre narrador que recuerda y personaje que vive los hechos.",
-    "refuerzo_ids": ["LC-017", "LC-016"],
+    "refuerzo_ids": [
+      "LC-017",
+      "LC-016"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T09", "dominio_publico", "literario", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T09",
+      "dominio_publico",
+      "literario",
+      "siglo_xix",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-032",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I", "anio": 2026, "texto_autor": "Jorge Isaacs", "texto_titulo": "María (capítulo I)", "texto_anio": 1867 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Mar%C3%ADa_(Isaacs)/I",
+      "anio": 2026,
+      "texto_autor": "Jorge Isaacs",
+      "texto_titulo": "María (capítulo I)",
+      "texto_anio": 1867
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -245,17 +304,35 @@
     "explicacion": "LEER: leo el tercer párrafo y la nota de contexto sobre la costumbre de guardar mechones de cabello. COMPRENDER: la pregunta pide relacionar la expresión con ese contexto histórico para entender qué sugiere el narrador. INTERPRETAR: «precaución del amor contra la muerte» = tomar un recuerdo por si el ser querido no vuelve; «delante de tanta vida» = el contraste con un niño que apenas empieza a vivir. REPRESENTAR: fórmula: gesto (cortar cabellos) + costumbre (recuerdo de quien parte o muere) → el narrador adulto lo ve como un presagio amoroso. RAZONAR: A convierte el amor en castigo; C confunde recuerdo con amuleto protector; D cambia el sujeto de la muerte. RESOLVER: la opción A integra el gesto, la nota y el contraste vida/muerte. VERIFICAR: la lectura es coherente con el «vago presentimiento de muchos pesares» de la frase anterior.",
     "que_identificar": "La información de la nota (mechones como recuerdo de quien muere o parte) y el contraste «muerte» / «tanta vida» aplicado a «una cabeza infantil».",
     "que_revisar": "Contextualización histórica de gestos y costumbres en textos del siglo XIX; distinción entre lo que el texto afirma y lo que el lector supone.",
-    "refuerzo_ids": ["LC-003", "LC-031"],
+    "refuerzo_ids": [
+      "LC-003",
+      "LC-031"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T09", "dominio_publico", "literario", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T09",
+      "dominio_publico",
+      "literario",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-033",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)", "anio": 2026, "texto_autor": "José Asunción Silva", "texto_titulo": "Nocturno («Una noche...»)", "texto_anio": 1894 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)",
+      "anio": 2026,
+      "texto_autor": "José Asunción Silva",
+      "texto_titulo": "Nocturno («Una noche...»)",
+      "texto_anio": 1894
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -308,17 +385,36 @@
     "explicacion": "LEER: ubico los versos «entre las blancuras níveas / de las mortuorias sábanas». COMPRENDER: se pregunta qué significa «níveas» aquí. INTERPRETAR: la palabra está pegada a «blancuras»; aunque no conozca «níveo», la raíz «nieve» y el sustantivo al que acompaña indican color blanco intenso. REPRESENTAR: reescribo: «entre la blancura, blanca como la nieve, de las sábanas del lecho de muerte». RAZONAR: A traslada el frío de las manos y mejillas a las sábanas y confunde temperatura con color; C contradice «blancuras»; D añade una cualidad que el poema no menciona. RESOLVER: la opción C. VERIFICAR: sustituyo «níveas» por «blancas como la nieve» y el verso mantiene sentido y coherencia con «blancuras».",
     "que_identificar": "El sustantivo al que acompaña «níveas» («blancuras») y la raíz de la palabra («nieve»).",
     "que_revisar": "Deducción del significado de palabras cultas por su raíz y por la palabra a la que modifican; no dejar que el ambiente general del texto (frío, muerte) reemplace la lectura del verso concreto.",
-    "refuerzo_ids": ["LC-015", "LC-029"],
+    "refuerzo_ids": [
+      "LC-015",
+      "LC-029"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T10", "dominio_publico", "literario", "poesia", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T10",
+      "dominio_publico",
+      "literario",
+      "poesia",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:lirico"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-034",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)", "anio": 2026, "texto_autor": "José Asunción Silva", "texto_titulo": "Nocturno («Una noche...»)", "texto_anio": 1894 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)",
+      "anio": 2026,
+      "texto_autor": "José Asunción Silva",
+      "texto_titulo": "Nocturno («Una noche...»)",
+      "texto_anio": 1894
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -371,17 +467,35 @@
     "explicacion": "LEER: recorro el poema y marco dónde empieza cada parte: «Una noche» (inicio) y «Esta noche» (mitad). COMPRENDER: la pregunta pide la relación entre las dos partes, es decir, cómo se articula la estructura. INTERPRETAR: parte 1: la amada camina «a mi lado», las sombras se juntan; parte 2: «solo», «agonías de tu muerte», «iba sola». REPRESENTAR: tabla mental: antes = juntos / una sola sombra; ahora = solo / sombra sola. RAZONAR: A ve la repetición del escenario pero no el cambio; C inventa una causa de la muerte; D ignora los tiempos verbales. RESOLVER: la relación es de contraste (B). VERIFICAR: el final («se acercó y marchó con ella») solo tiene fuerza si antes se estableció la oposición juntos/solo; la lectura es coherente.",
     "que_identificar": "Los dos marcadores temporales («Una noche», «Esta noche»), los verbos en pasado y presente, y las palabras clave de cada parte: «a mi lado» frente a «solo», «una sola sombra» frente a «iba sola».",
     "que_revisar": "Estructura de un poema: identificación de partes y de la relación (contraste, continuidad, causa) que las une.",
-    "refuerzo_ids": ["LC-019", "LC-035"],
+    "refuerzo_ids": [
+      "LC-019",
+      "LC-035"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T10", "dominio_publico", "literario", "poesia", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T10",
+      "dominio_publico",
+      "literario",
+      "poesia",
+      "siglo_xix",
+      "tema:lirico"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-035",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)", "anio": 2026, "texto_autor": "José Asunción Silva", "texto_titulo": "Nocturno («Una noche...»)", "texto_anio": 1894 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)",
+      "anio": 2026,
+      "texto_autor": "José Asunción Silva",
+      "texto_titulo": "Nocturno («Una noche...»)",
+      "texto_anio": 1894
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -434,17 +548,36 @@
     "explicacion": "LEER: leo los versos finales y la parte a la que remiten («como en esa noche tibia»). COMPRENDER: la pregunta pide una inferencia: qué ocurre con las sombras al final. INTERPRETAR: «tu sombra» (la de la amada muerta) «se acercó y marchó con ella» (con «mi sombra», que «iba sola»); el poema lo explica: «sombras de los cuerpos que se juntan con las sombras de las almas». REPRESENTAR: esquema de las sombras: noche 1: dos sombras → una sola; noche 2: mi sombra sola → tu sombra se acerca → sombras enlazadas. RAZONAR: A niega la muerte que el poema afirma; C introduce una tercera persona que no existe en el texto; D invierte el movimiento de acercamiento. RESOLVER: la opción D. VERIFICAR: la palabra «como» en «como en esa noche» confirma que se repite, en el recuerdo, la unión de la primera parte.",
     "que_identificar": "El posesivo «tu sombra», el comparativo «como en esa noche» que enlaza con la primera parte, y los verbos de unión «se acercó», «se juntan».",
     "que_revisar": "Inferencias en poesía: relacionar el final con las partes anteriores y distinguir el plano real (la muerte) del plano de la imagen o el recuerdo (las sombras).",
-    "refuerzo_ids": ["LC-016", "LC-034"],
+    "refuerzo_ids": [
+      "LC-016",
+      "LC-034"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T10", "dominio_publico", "literario", "poesia", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T10",
+      "dominio_publico",
+      "literario",
+      "poesia",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:lirico"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-036",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)", "anio": 2026, "texto_autor": "José Asunción Silva", "texto_titulo": "Nocturno («Una noche...»)", "texto_anio": 1894 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nocturno_(Silva)",
+      "anio": 2026,
+      "texto_autor": "José Asunción Silva",
+      "texto_titulo": "Nocturno («Una noche...»)",
+      "texto_anio": 1894
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -497,17 +630,36 @@
     "explicacion": "LEER: identifico las repeticiones triples y dónde están: al final de la primera parte y cerca del final de la segunda. COMPRENDER: la pregunta pide la función de una estrategia discursiva (la repetición), no el significado de los versos. INTERPRETAR: en ambos casos la repetición cae en el momento de mayor carga emocional (unión y reencuentro de las sombras); no aporta datos nuevos sino insistencia. REPRESENTAR: lo formulo como «repetir = subrayar y dar ritmo», en contraste con «repetir = aclarar». RAZONAR: A niega el carácter intencional del recurso; C aplica la lógica del texto expositivo; D confunde repeticiones con marcadores de tiempo. RESOLVER: la opción A. VERIFICAR: la nota de contexto habla de «ritmo» y «musicalidad», y otras repeticiones del poema («una noche», «iba sola», «¡Oh las sombras...!») funcionan del mismo modo, lo que confirma la lectura.",
     "que_identificar": "Los versos repetidos tres veces y su posición en el poema (momentos de mayor emoción), más la mención de «ritmo» y «musicalidad» en la nota.",
     "que_revisar": "Estrategias discursivas en poesía: repetición (anáfora, estribillo) y su efecto rítmico y emocional; diferencia entre función expresiva y función explicativa.",
-    "refuerzo_ids": ["LC-010", "LC-034"],
+    "refuerzo_ids": [
+      "LC-010",
+      "LC-034"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T10", "dominio_publico", "literario", "poesia", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T10",
+      "dominio_publico",
+      "literario",
+      "poesia",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:lirico"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-037",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica", "anio": 2026, "texto_autor": "José Martí", "texto_titulo": "Nuestra América", "texto_anio": 1891 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica",
+      "anio": 2026,
+      "texto_autor": "José Martí",
+      "texto_titulo": "Nuestra América",
+      "texto_anio": 1891
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -560,17 +712,35 @@
     "explicacion": "LEER: localizo la frase «Estos tiempos no son para acostarse con el pañuelo a la cabeza, sino con las armas de almohada». COMPRENDER: se pregunta a qué alude la primera parte de la oposición. INTERPRETAR: el «sino» contrapone dos maneras de acostarse: con pañuelo (dormir tranquilo, sin vigilancia) o con armas (dispuesto a defenderse); el párrafo insiste en que la aldea «ha de despertar» y en que el aldeano vive «sin saber de los gigantes». REPRESENTAR: pañuelo = descuido, sueño tranquilo; armas = vigilancia, preparación. RAZONAR: A y D toman el pañuelo literalmente (frío, enfermedad); C introduce el luto, ausente del texto. RESOLVER: la opción B. VERIFICAR: sustituyo la expresión por «vivir despreocupados» y la oración conserva su lógica: «Estos tiempos no son para vivir despreocupados, sino para estar preparados».",
     "que_identificar": "La oposición marcada por «no... sino» y las frases que la rodean: «ha de despertar», «sin saber de los gigantes», «las armas del juicio».",
     "que_revisar": "Significado de expresiones figuradas de época a partir de las oposiciones que el propio texto construye.",
-    "refuerzo_ids": ["LC-008", "LC-029"],
+    "refuerzo_ids": [
+      "LC-008",
+      "LC-029"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T11", "dominio_publico", "argumentativo", "ensayo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T11",
+      "dominio_publico",
+      "argumentativo",
+      "ensayo",
+      "siglo_xix",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "referencias"
   },
   {
     "id": "LC-038",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica", "anio": 2026, "texto_autor": "José Martí", "texto_titulo": "Nuestra América", "texto_anio": 1891 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica",
+      "anio": 2026,
+      "texto_autor": "José Martí",
+      "texto_titulo": "Nuestra América",
+      "texto_anio": 1891
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -623,17 +793,35 @@
     "explicacion": "LEER: leo el final del primer párrafo completo: «las armas de almohada [...]: las armas del juicio, que vencen a las otras. Trincheras de ideas valen más que trincheras de piedra». COMPRENDER: la pregunta pide la relación entre la sentencia y lo anterior. INTERPRETAR: «armas del juicio» = razón, ideas; «trincheras de ideas» = lo mismo, con otra imagen; «trincheras de piedra» = defensa material, equivalente a «las otras» armas. REPRESENTAR: armas del juicio ↔ trincheras de ideas; otras armas ↔ trincheras de piedra; en ambos pares, gana el primero. RAZONAR: B no ve la equivalencia; C lee literalmente e invierte la comparación; D toma una comparación de paso como tema. RESOLVER: la sentencia resume y refuerza la idea anterior (A). VERIFICAR: el segundo párrafo abre con «No hay proa que taje una nube de ideas», que prolonga la misma tesis sobre el poder de las ideas.",
     "que_identificar": "La aclaración «las armas del juicio, que vencen a las otras» y la comparación «valen más que», que fijan la equivalencia entre juicio/ideas y armas/trincheras.",
     "que_revisar": "Relaciones entre enunciados en un texto argumentativo: reformulación, síntesis y refuerzo de una idea mediante imágenes distintas.",
-    "refuerzo_ids": ["LC-023", "LC-039"],
+    "refuerzo_ids": [
+      "LC-023",
+      "LC-039"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T11", "dominio_publico", "argumentativo", "ensayo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T11",
+      "dominio_publico",
+      "argumentativo",
+      "ensayo",
+      "siglo_xix",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-039",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica", "anio": 2026, "texto_autor": "José Martí", "texto_titulo": "Nuestra América", "texto_anio": 1891 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica",
+      "anio": 2026,
+      "texto_autor": "José Martí",
+      "texto_titulo": "Nuestra América",
+      "texto_anio": 1891
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -686,17 +874,35 @@
     "explicacion": "LEER: leo la primera oración completa y la que sigue: «Lo que quede de aldea en América ha de despertar». COMPRENDER: se pide qué representa la figura, es decir, el sentido no literal de «aldeano vanidoso». INTERPRETAR: el aldeano cree que el mundo es su aldea, se conforma con logros pequeños y no sabe de los gigantes que lo amenazan; Martí traslada esa actitud a América. REPRESENTAR: aldeano = mirada corta + ignorancia del peligro; gigante = amenaza externa; despertar = tomar conciencia. RAZONAR: A lo lee literalmente; C lo confunde con el gigante; D generaliza un ejemplo y añade corrupción. RESOLVER: la opción C. VERIFICAR: la frase «Lo que quede de aldea en América ha de despertar» solo tiene sentido si «aldea» nombra una actitud que puede cambiarse, no un lugar.",
     "que_identificar": "La lista de intereses pequeños del aldeano, la frase «sin saber de los gigantes» y la aplicación de la figura a América («Lo que quede de aldea en América ha de despertar»).",
     "que_revisar": "Interpretación de figuras y alegorías en textos argumentativos; distinción entre sentido literal y sentido figurado de un personaje-tipo.",
-    "refuerzo_ids": ["LC-009", "LC-038"],
+    "refuerzo_ids": [
+      "LC-009",
+      "LC-038"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T11", "dominio_publico", "argumentativo", "ensayo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T11",
+      "dominio_publico",
+      "argumentativo",
+      "ensayo",
+      "siglo_xix",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-040",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica", "anio": 2026, "texto_autor": "José Martí", "texto_titulo": "Nuestra América", "texto_anio": 1891 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica",
+      "anio": 2026,
+      "texto_autor": "José Martí",
+      "texto_titulo": "Nuestra América",
+      "texto_anio": 1891
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -749,17 +955,36 @@
     "explicacion": "LEER: leo las dos apariciones del gigante (primer y segundo párrafo) y la nota de contexto completa. COMPRENDER: la pregunta pide contextualizar la imagen: a qué realidad histórica alude, según los datos de la nota. INTERPRETAR: en el texto, el gigante es enorme, avanza a pasos de siete leguas y puede aplastar a quien no lo ve venir; la defensa es la unión de los pueblos de América. En la nota, la amenaza de la que Martí advertía en 1891 es la expansión de Estados Unidos. REPRESENTAR: gigante = potencia que avanza; aldeano = pueblo distraído; árboles en fila / marcha unida = unión latinoamericana. RAZONAR: B usa un conocimiento previo (España) que la nota no respalda y no encaja con «para que no pase»; C confunde el conflicto interno con la amenaza externa; D invierte los papeles. RESOLVER: la opción D. VERIFICAR: releo «hemos de andar en cuadro apretado»: el llamado a la unión frente a un enemigo común es coherente con la advertencia sobre Estados Unidos que menciona la nota.",
     "que_identificar": "En la nota: fecha (1891), lugar (Nueva York), la Conferencia de Washington y la advertencia sobre las «intenciones expansivas» de Estados Unidos. En el texto: el gigante que avanza y el llamado a la unión para que «no pase».",
     "que_revisar": "Contextualización de un texto con la información histórica dada; distinción entre amenazas internas y externas en un texto argumentativo; cuidado con aplicar conocimientos previos que el texto o la nota no respaldan.",
-    "refuerzo_ids": ["LC-028", "LC-032"],
+    "refuerzo_ids": [
+      "LC-028",
+      "LC-032"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T11", "dominio_publico", "argumentativo", "ensayo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T11",
+      "dominio_publico",
+      "argumentativo",
+      "ensayo",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-041",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito", "anio": 2026, "texto_autor": "Tomás Carrasquilla", "texto_titulo": "San Antoñito", "texto_anio": 1899 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito",
+      "anio": 2026,
+      "texto_autor": "Tomás Carrasquilla",
+      "texto_titulo": "San Antoñito",
+      "texto_anio": 1899
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -812,17 +1037,35 @@
     "explicacion": "LEER: ubico la expresión al final del primer párrafo y leo la oración completa. COMPRENDER: se pregunta a quién aconsejaba Aguedita según esa expresión de época. INTERPRETAR: «haber menester» = necesitar; «lo hubiese o no menester» = lo necesitara o no; la fórmula abarca a todos. REPRESENTAR: reformulo: «aconsejaba mucho, a quien lo necesitara y a quien no». RAZONAR: A y C atribuyen a «menester» significados (pedir, pagar) sin apoyo; D ignora el «no tanto» que muestra que los pobres y enfermos eran justamente los menos atendidos. RESOLVER: la opción B. VERIFICAR: la reformulación encaja con «mucho aconsejar» y con el retrato de una mujer que «toda, toda ella se dio» a los asuntos de iglesia.",
     "que_identificar": "La expresión antigua «haber menester» (necesitar) y la alternativa «o no», que la extiende a todos; el «no tanto» que separa el aconsejar de las obras de caridad.",
     "que_revisar": "Expresiones de época («haber menester», «harto», «hogaño») y cómo deducir su sentido por el contexto; lectura atenta de fórmulas del tipo «lo hubiese o no».",
-    "refuerzo_ids": ["LC-018", "LC-037"],
+    "refuerzo_ids": [
+      "LC-018",
+      "LC-037"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T12", "dominio_publico", "literario", "costumbrismo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T12",
+      "dominio_publico",
+      "literario",
+      "costumbrismo",
+      "siglo_xix",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-042",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito", "anio": 2026, "texto_autor": "Tomás Carrasquilla", "texto_titulo": "San Antoñito", "texto_anio": 1899 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito",
+      "anio": 2026,
+      "texto_autor": "Tomás Carrasquilla",
+      "texto_titulo": "San Antoñito",
+      "texto_anio": 1899
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -875,17 +1118,35 @@
     "explicacion": "LEER: leo el tercer párrafo completo, con la larga enumeración de tareas. COMPRENDER: se pide una síntesis del papel de Damiancito, es decir, reunir en una frase lo que la enumeración desarrolla. INTERPRETAR: la clave está en «su brazo derecho y su paño de lágrimas»; lo que sigue son ejemplos de ayuda («él la ayudaba», «a su cargo estaba», «primer ayudante y asesor»). REPRESENTAR: resumo: ayudante en todo (brazo derecho) + apoyo afectivo (paño de lágrimas). RAZONAR: A convierte el compañerismo en caridad; C eleva al monaguillo a director; D invierte quién ayuda a quién. RESOLVER: la opción B. VERIFICAR: cada tarea enumerada en el párrafo cabe en «ayudante», y «cariño tierno» y «paño de lágrimas» cubren la parte afectiva.",
     "que_identificar": "La fórmula «su brazo derecho y su paño de lágrimas» y los verbos de la enumeración: «la ayudaba», «a su cargo estaba», «era primer ayudante y asesor».",
     "que_revisar": "Síntesis de una enumeración larga en una idea central; significado de expresiones fijas («brazo derecho», «paño de lágrimas»).",
-    "refuerzo_ids": ["LC-020", "LC-043"],
+    "refuerzo_ids": [
+      "LC-020",
+      "LC-043"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T12", "dominio_publico", "literario", "costumbrismo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T12",
+      "dominio_publico",
+      "literario",
+      "costumbrismo",
+      "siglo_xix",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-043",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito", "anio": 2026, "texto_autor": "Tomás Carrasquilla", "texto_titulo": "San Antoñito", "texto_anio": 1899 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito",
+      "anio": 2026,
+      "texto_autor": "Tomás Carrasquilla",
+      "texto_titulo": "San Antoñito",
+      "texto_anio": 1899
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -938,17 +1199,35 @@
     "explicacion": "LEER: leo la última oración del primer párrafo completa, desde «toda, toda ella se dio». COMPRENDER: la pregunta pide una inferencia a partir de la aclaración «ya que no tanto». INTERPRETAR: la estructura es «se dio a X, Y, Z, ya que no tanto a W»: X, Y, Z (culto, conquista de almas, aconsejar) son mucho; W (socorrer pobres, visitar enfermos) es poco. REPRESENTAR: balanza: culto y consejos (pesa mucho) frente a caridad (pesa poco). RAZONAR: A inventa una causa económica; C iguala lo que el texto diferencia; D confunde a los enfermos visitados con la propia Aguedita. RESOLVER: la opción A. VERIFICAR: el segundo párrafo, dedicado por entero a tareas del culto, confirma dónde ponía su tiempo.",
     "que_identificar": "La estructura comparativa «se dio a... ya que no tanto a...», y el segundo párrafo como confirmación de en qué ocupaba sus días.",
     "que_revisar": "Inferencias a partir de aclaraciones y comparaciones de grado («no tanto»); relación entre un enunciado y el párrafo que lo confirma.",
-    "refuerzo_ids": ["LC-006", "LC-042"],
+    "refuerzo_ids": [
+      "LC-006",
+      "LC-042"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T12", "dominio_publico", "literario", "costumbrismo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T12",
+      "dominio_publico",
+      "literario",
+      "costumbrismo",
+      "siglo_xix",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-044",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público", "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito", "anio": 2026, "texto_autor": "Tomás Carrasquilla", "texto_titulo": "San Antoñito", "texto_anio": 1899 },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público",
+      "url": "https://es.wikisource.org/wiki/San_Anto%C3%B1ito",
+      "anio": 2026,
+      "texto_autor": "Tomás Carrasquilla",
+      "texto_titulo": "San Antoñito",
+      "texto_anio": 1899
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -1001,10 +1280,22 @@
     "explicacion": "LEER: releo los tres primeros párrafos fijándome en los adjetivos y diminutivos con que el narrador describe a Aguedita. COMPRENDER: la pregunta pide reconocer el contenido valorativo, es decir, la actitud del narrador, a partir de las expresiones citadas. INTERPRETAR: el narrador afirma algo elogioso y lo rebaja de inmediato: «convento» → «simulacro [...] en el sentido decorativo»; «apostolado» → «algo como»; «intrigas» → «santas intriguillas»; y remata con que hacía «no tanto» caridad. REPRESENTAR: patrón: afirmación devota + matiz que la desinfla = ironía. RAZONAR: A ignora los matices; C exagera el tono hasta la indignación, que las palabras suaves no sostienen; D niega la valoración evidente. RESOLVER: la opción C. VERIFICAR: compruebo que la lectura sirve para otras expresiones del texto («trapos eucarísticos», «toilette de santos», «cariño [...] extravagante»): todas muestran la misma distancia burlona.",
     "que_identificar": "Las palabras que rebajan lo devoto («fracasada», «simulacro», «decorativo», «intriguillas», «devaneos», «trapos»), los diminutivos y el «no tanto» sobre la caridad.",
     "que_revisar": "Reconocimiento de la ironía y de los contenidos valorativos: atención a adjetivos, diminutivos y aclaraciones que contradicen lo que se acaba de afirmar; diferencia entre ironía, elogio, condena y neutralidad.",
-    "refuerzo_ids": ["LC-003", "LC-043"],
+    "refuerzo_ids": [
+      "LC-003",
+      "LC-043"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T12", "dominio_publico", "literario", "costumbrismo", "siglo_xix"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T12",
+      "dominio_publico",
+      "literario",
+      "costumbrismo",
+      "siglo_xix",
+      "clasificacion_revisar",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   }
 ]

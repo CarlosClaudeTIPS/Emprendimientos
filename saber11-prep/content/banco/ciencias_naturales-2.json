@@ -3,7 +3,11 @@
     "id": "CIE-013",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -16,8 +20,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Relaciones alimentarias observadas en el humedal",
-      "columnas": ["Organismo", "De qué se alimenta"],
-      "filas": [["Algas y plantas acuáticas", "Producen su propio alimento mediante la fotosíntesis"], ["Larvas de insectos acuáticos", "Algas"], ["Renacuajos", "Algas y plantas acuáticas"], ["Guapuchas (peces pequeños)", "Larvas de insectos acuáticos y renacuajos"], ["Garzas", "Guapuchas"]],
+      "columnas": [
+        "Organismo",
+        "De qué se alimenta"
+      ],
+      "filas": [
+        [
+          "Algas y plantas acuáticas",
+          "Producen su propio alimento mediante la fotosíntesis"
+        ],
+        [
+          "Larvas de insectos acuáticos",
+          "Algas"
+        ],
+        [
+          "Renacuajos",
+          "Algas y plantas acuáticas"
+        ],
+        [
+          "Guapuchas (peces pequeños)",
+          "Larvas de insectos acuáticos y renacuajos"
+        ],
+        [
+          "Garzas",
+          "Guapuchas"
+        ]
+      ],
       "nota": "Las garzas no consumen larvas ni renacuajos, porque son presas demasiado pequeñas para ellas."
     },
     "enunciado": "¿Qué cambio es más probable que ocurra en el humedal durante las semanas siguientes a la desaparición de las guapuchas?",
@@ -62,17 +90,30 @@
     "explicacion": "LEER: la tabla indica qué come cada organismo; el contexto dice que desaparecieron las guapuchas y solo ellas. COMPRENDER: se pregunta qué pasará con las demás poblaciones. INTERPRETAR: las guapuchas comen larvas y renacuajos, y son el único alimento de las garzas. REPRESENTAR: cadena algas → larvas y renacuajos → guapuchas → garzas; se retira el eslabón 'guapuchas'. RAZONAR: sin depredador, larvas y renacuajos aumentan; sin presa, las garzas disminuyen; B atribuye a las guapuchas una dieta que no tienen, C confunde depredación con competencia y D niega las relaciones que muestra la tabla. RESOLVER: la respuesta es A. VERIFICAR: la predicción es coherente con cada fila de la tabla y con la nota sobre las garzas; además anticipa un efecto secundario (menos algas) que no contradice ninguna opción correcta.",
     "que_identificar": "Qué organismos comen guapuchas y qué comen las guapuchas, según las filas de la tabla.",
     "que_revisar": "Cadenas y redes tróficas; productores, consumidores y depredadores; efectos en cascada al eliminar una población.",
-    "refuerzo_ids": ["CIE-021"],
+    "refuerzo_ids": [
+      "CIE-021"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["ecosistemas", "redes troficas", "humedal", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ecosistemas",
+      "redes troficas",
+      "humedal",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-014",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -85,8 +126,23 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Cuadro de Punnett del cruce Mm × Mm",
-      "columnas": ["Gametos de la planta madre ↓ / Gametos de la planta padre →", "M", "m"],
-      "filas": [["M", "MM", "Mm"], ["m", "Mm", "mm"]],
+      "columnas": [
+        "Gametos de la planta madre ↓ / Gametos de la planta padre →",
+        "M",
+        "m"
+      ],
+      "filas": [
+        [
+          "M",
+          "MM",
+          "Mm"
+        ],
+        [
+          "m",
+          "Mm",
+          "mm"
+        ]
+      ],
       "nota": "M = alelo dominante (flor morada); m = alelo recesivo (flor blanca). Cada una de las cuatro casillas representa una combinación igualmente probable."
     },
     "enunciado": "Si se toma al azar una de las plantas de flor morada de la nueva generación, ¿qué genotipo puede tener y con qué probabilidad?",
@@ -131,17 +187,30 @@
     "explicacion": "LEER: el cruce es Mm × Mm; el cuadro tiene cuatro casillas: MM, Mm, Mm y mm; los resultados fueron 92 moradas y 28 blancas. COMPRENDER: se pregunta por el genotipo de una planta que ya sabemos que es morada, no de una planta cualquiera. INTERPRETAR: M domina sobre m, así que MM y Mm son moradas y mm es blanca; tres casillas moradas y una blanca (3:1). REPRESENTAR: entre las moradas: MM (1 casilla), Mm (2 casillas) → 1/3 y 2/3. RAZONAR: A ignora que Mm también es morada; C incluye mm, que es blanca; D niega la segregación de alelos y contradice las 28 blancas; B condiciona correctamente sobre las casillas moradas. RESOLVER: la respuesta es B. VERIFICAR: 120 × 3/4 = 90 moradas esperadas frente a 92 observadas, lo que confirma el modelo del cuadro; y entre esas 90, unas 30 serían MM y 60 Mm, en proporción 1:2.",
     "que_identificar": "Cuáles casillas del cuadro corresponden a flor morada y cuál a flor blanca, y que la pregunta se restringe a las plantas moradas.",
     "que_revisar": "Alelos dominantes y recesivos; genotipo y fenotipo; cuadro de Punnett y proporciones 1:2:1 y 3:1; probabilidad condicionada a un fenotipo.",
-    "refuerzo_ids": ["CIE-013"],
+    "refuerzo_ids": [
+      "CIE-013"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["genetica", "cuadro de punnett", "cultivos", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "genetica",
+      "cuadro de punnett",
+      "cultivos",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIE-015",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -154,8 +223,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Corriente y brillo en cuatro circuitos con la misma pila",
-      "columnas": ["Circuito", "Conexión de los bombillos", "Corriente que entrega la pila (A)", "Brillo de cada bombillo"],
-      "filas": [["1", "Un solo bombillo", 0.3, "Normal"], ["2", "Dos bombillos en serie", 0.15, "Más tenue que en el circuito 1"], ["3", "Dos bombillos en paralelo", 0.6, "Igual que en el circuito 1"], ["4", "Tres bombillos en paralelo", 0.9, "Igual que en el circuito 1"]],
+      "columnas": [
+        "Circuito",
+        "Conexión de los bombillos",
+        "Corriente que entrega la pila (A)",
+        "Brillo de cada bombillo"
+      ],
+      "filas": [
+        [
+          "1",
+          "Un solo bombillo",
+          0.3,
+          "Normal"
+        ],
+        [
+          "2",
+          "Dos bombillos en serie",
+          0.15,
+          "Más tenue que en el circuito 1"
+        ],
+        [
+          "3",
+          "Dos bombillos en paralelo",
+          0.6,
+          "Igual que en el circuito 1"
+        ],
+        [
+          "4",
+          "Tres bombillos en paralelo",
+          0.9,
+          "Igual que en el circuito 1"
+        ]
+      ],
       "nota": "Se supone que la pila mantiene 9 V entre sus bornes en todos los casos."
     },
     "enunciado": "¿Cuál explicación es coherente con las corrientes y los brillos registrados en la tabla?",
@@ -200,17 +299,30 @@
     "explicacion": "LEER: misma pila de 9 V y bombillos idénticos; cuatro circuitos con corriente total y brillo registrados. COMPRENDER: se pide la explicación que sea coherente con TODAS las filas. INTERPRETAR: en serie la corriente se reduce a la mitad y el brillo baja; en paralelo la corriente total es 0,30 A por cada bombillo y el brillo se mantiene. REPRESENTAR: R de cada bombillo = 9 V / 0,30 A = 30 Ω; serie: R total = 60 Ω → I = 0,15 A; paralelo: cada rama a 9 V toma 0,30 A → I total = 0,30 × número de ramas. RAZONAR: A supone que la corriente se divide en serie, cuando es la misma en todo el circuito; C convierte los bombillos en fuentes; D contradice la fila 2; B explica las cuatro filas con la ley de Ohm y las reglas de serie y paralelo. RESOLVER: la respuesta es B. VERIFICAR: los cálculos reproducen exactamente 0,15, 0,60 y 0,90 A, y explican por qué el brillo solo cambia en la conexión en serie.",
     "que_identificar": "Que en paralelo la corriente total es múltiplo de 0,30 A y el brillo no cambia, mientras que en serie la corriente se reduce a la mitad y el brillo baja.",
     "que_revisar": "Ley de Ohm; resistencia equivalente en serie y en paralelo; la corriente es la misma en todos los puntos de un circuito en serie.",
-    "refuerzo_ids": ["CIE-004"],
+    "refuerzo_ids": [
+      "CIE-004"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["electricidad", "circuitos", "experimento escolar", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "electricidad",
+      "circuitos",
+      "experimento escolar",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIE-016",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -226,7 +338,43 @@
       "eje_x": "Sustancia",
       "eje_y": "pH",
       "series": [
-        { "nombre": "pH", "valores": [["Jugo de limón", 2], ["Vinagre", 3], ["Café negro", 5], ["Leche", 6.5], ["Agua destilada", 7], ["Bicarbonato de sodio en agua", 8.5], ["Jabón de barra en agua", 10], ["Blanqueador (hipoclorito)", 12]] }
+        {
+          "nombre": "pH",
+          "valores": [
+            [
+              "Jugo de limón",
+              2
+            ],
+            [
+              "Vinagre",
+              3
+            ],
+            [
+              "Café negro",
+              5
+            ],
+            [
+              "Leche",
+              6.5
+            ],
+            [
+              "Agua destilada",
+              7
+            ],
+            [
+              "Bicarbonato de sodio en agua",
+              8.5
+            ],
+            [
+              "Jabón de barra en agua",
+              10
+            ],
+            [
+              "Blanqueador (hipoclorito)",
+              12
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "A un familiar con acidez estomacal (exceso de ácido en el estómago) le sugieren tomar una pequeña cantidad de alguna de estas sustancias para aliviar la molestia. Según los datos, ¿cuál sería adecuada y segura, y por qué?",
@@ -271,17 +419,30 @@
     "explicacion": "LEER: la gráfica da el pH de ocho sustancias; el contexto recuerda que menor que 7 es ácido, 7 neutro y mayor que 7 básico, y que ácido + base se neutralizan. COMPRENDER: se busca una sustancia que neutralice el exceso de ácido del estómago y que además sea segura de tomar. INTERPRETAR: las candidatas para neutralizar son las básicas: bicarbonato (8,5), jabón (10) y blanqueador (12). REPRESENTAR: ácido del estómago + base débil comestible → neutralización parcial y segura. RAZONAR: A y B no son bases (una es un ácido, la otra es neutra); D es una base, pero corrosiva y tóxica; C es una base débil y de uso alimentario. RESOLVER: la respuesta es C. VERIFICAR: el bicarbonato cumple las dos condiciones del enunciado (neutraliza y es seguro), y coincide con su uso real como antiácido casero.",
     "que_identificar": "Qué sustancias de la gráfica tienen pH mayor que 7 y cuál de ellas es segura de ingerir en pequeña cantidad.",
     "que_revisar": "Escala de pH; ácidos, bases y sustancias neutras; reacción de neutralización; diferencia entre 'neutro' y 'neutralizante'.",
-    "refuerzo_ids": ["CIE-019"],
+    "refuerzo_ids": [
+      "CIE-019"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["acidos y bases", "ph", "hogar", "grafico de barras", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "acidos y bases",
+      "ph",
+      "hogar",
+      "grafico de barras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "acidos_bases"
   },
   {
     "id": "CIE-017",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -294,8 +455,48 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Flujo sanguíneo por órgano en reposo y en ejercicio intenso",
-      "columnas": ["Órgano o tejido", "Flujo en reposo (mL/min)", "Flujo en ejercicio intenso (mL/min)"],
-      "filas": [["Músculos esqueléticos", 1000, 12500], ["Aparato digestivo", 1400, 600], ["Riñones", 1100, 600], ["Cerebro", 750, 750], ["Piel", 500, 1900], ["Corazón (músculo cardíaco)", 250, 750], ["Total (gasto cardíaco)", 5000, 17100]],
+      "columnas": [
+        "Órgano o tejido",
+        "Flujo en reposo (mL/min)",
+        "Flujo en ejercicio intenso (mL/min)"
+      ],
+      "filas": [
+        [
+          "Músculos esqueléticos",
+          1000,
+          12500
+        ],
+        [
+          "Aparato digestivo",
+          1400,
+          600
+        ],
+        [
+          "Riñones",
+          1100,
+          600
+        ],
+        [
+          "Cerebro",
+          750,
+          750
+        ],
+        [
+          "Piel",
+          500,
+          1900
+        ],
+        [
+          "Corazón (músculo cardíaco)",
+          250,
+          750
+        ],
+        [
+          "Total (gasto cardíaco)",
+          5000,
+          17100
+        ]
+      ],
       "nota": "Valores aproximados para una persona adulta sana."
     },
     "enunciado": "¿Cómo se explica que los músculos esqueléticos reciban más de doce veces más sangre por minuto durante el ejercicio intenso que en reposo?",
@@ -340,17 +541,31 @@
     "explicacion": "LEER: la tabla da el flujo por órgano en reposo y en ejercicio, y el total bombeado por minuto (5000 → 17 100 mL). COMPRENDER: se pregunta por el mecanismo que permite a los músculos pasar de 1000 a 12 500 mL/min. INTERPRETAR: el total se multiplica por 3,4; digestivo y riñones bajan; cerebro se mantiene; piel y corazón suben. REPRESENTAR: aumento en músculos = 11 500 mL/min; ahorro en digestivo + riñones = 1300 mL/min; aumento del gasto cardíaco = 12 100 mL/min. RAZONAR: B atribuye todo a la redistribución, que es solo una parte pequeña; C contradice la fila del cerebro; D confunde volumen de sangre con flujo por minuto; A combina mayor gasto cardíaco con vasodilatación en músculos y vasoconstricción en órganos que pueden esperar. RESOLVER: la respuesta es A. VERIFICAR: sumando el aumento del gasto cardíaco y la sangre desviada de digestivo y riñones se cubre el incremento de músculos, piel y corazón, en coherencia con todas las filas.",
     "que_identificar": "El cambio en el total (gasto cardíaco), qué órganos reducen su flujo y en cuánto, y que el cerebro no cambia.",
     "que_revisar": "Gasto cardíaco (frecuencia × volumen por latido); vasodilatación y vasoconstricción; prioridad del riego cerebral; papel de la piel en la regulación de la temperatura.",
-    "refuerzo_ids": ["CIE-001"],
+    "refuerzo_ids": [
+      "CIE-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["salud", "sistemas del cuerpo", "circulatorio", "ejercicio", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "salud",
+      "sistemas del cuerpo",
+      "circulatorio",
+      "ejercicio",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-018",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -366,8 +581,56 @@
       "eje_x": "Tiempo (s)",
       "eje_y": "Distancia a la entrada (m)",
       "series": [
-        { "nombre": "Ciclista 1", "valores": [["0", 0], ["10", 50], ["20", 100], ["30", 150], ["40", 200]] },
-        { "nombre": "Ciclista 2", "valores": [["0", 60], ["10", 90], ["20", 120], ["30", 150], ["40", 180]] }
+        {
+          "nombre": "Ciclista 1",
+          "valores": [
+            [
+              "0",
+              0
+            ],
+            [
+              "10",
+              50
+            ],
+            [
+              "20",
+              100
+            ],
+            [
+              "30",
+              150
+            ],
+            [
+              "40",
+              200
+            ]
+          ]
+        },
+        {
+          "nombre": "Ciclista 2",
+          "valores": [
+            [
+              "0",
+              60
+            ],
+            [
+              "10",
+              90
+            ],
+            [
+              "20",
+              120
+            ],
+            [
+              "30",
+              150
+            ],
+            [
+              "40",
+              180
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál afirmación describe correctamente el movimiento de los dos ciclistas en el intervalo registrado?",
@@ -412,17 +675,30 @@
     "explicacion": "LEER: gráfica de distancia contra tiempo con dos líneas rectas; ciclista 1 parte de 0 m y ciclista 2 de 60 m; se registran cinco instantes. COMPRENDER: se pide describir el movimiento: rapidez de cada uno, quién es más rápido y qué significa el cruce. INTERPRETAR: en una gráfica distancia-tiempo la pendiente es la rapidez; línea recta = rapidez constante. REPRESENTAR: ciclista 1: 50 m / 10 s = 5 m/s; ciclista 2: 30 m / 10 s = 3 m/s; cruce en (30 s, 150 m). RAZONAR: B confunde altura con pendiente; C confunde alejarse con acelerar; D confunde cruce con detención; A usa correctamente la pendiente y el cruce. RESOLVER: la respuesta es A. VERIFICAR: con las ecuaciones d₁ = 5t y d₂ = 60 + 3t, la igualdad 5t = 60 + 3t da t = 30 s y d = 150 m, exactamente el punto de cruce de la gráfica.",
     "que_identificar": "Que ambas líneas son rectas (rapidez constante), cuánto avanza cada ciclista en cada intervalo de 10 s y las coordenadas del punto de cruce.",
     "que_revisar": "Gráficas distancia-tiempo: pendiente como rapidez, línea horizontal como reposo, cruce como encuentro; movimiento rectilíneo uniforme.",
-    "refuerzo_ids": ["CIE-022"],
+    "refuerzo_ids": [
+      "CIE-022"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["cinematica", "movimiento uniforme", "grafico de lineas", "transporte", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cinematica",
+      "movimiento uniforme",
+      "grafico de lineas",
+      "transporte",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cinematica"
   },
   {
     "id": "CIE-019",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -435,8 +711,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Masa medida antes y después de la reacción en cada montaje",
-      "columnas": ["Montaje", "Descripción", "Masa antes de mezclar (g)", "Masa al terminar la reacción (g)"],
-      "filas": [["A", "Vaso abierto: el bicarbonato se agrega al vinagre y se deja el vaso destapado", 150, 148.9], ["B", "Botella cerrada: el bicarbonato está dentro de un globo ajustado a la boca de la botella y se deja caer al vinagre sin abrir el sistema", 180, 180], ["C", "Igual que B, pero al terminar la reacción se retira el globo y se pesa de nuevo", 180, 178.9]],
+      "columnas": [
+        "Montaje",
+        "Descripción",
+        "Masa antes de mezclar (g)",
+        "Masa al terminar la reacción (g)"
+      ],
+      "filas": [
+        [
+          "A",
+          "Vaso abierto: el bicarbonato se agrega al vinagre y se deja el vaso destapado",
+          150,
+          148.9
+        ],
+        [
+          "B",
+          "Botella cerrada: el bicarbonato está dentro de un globo ajustado a la boca de la botella y se deja caer al vinagre sin abrir el sistema",
+          180,
+          180
+        ],
+        [
+          "C",
+          "Igual que B, pero al terminar la reacción se retira el globo y se pesa de nuevo",
+          180,
+          178.9
+        ]
+      ],
       "nota": "En B y en C el globo se infló durante la reacción."
     },
     "enunciado": "¿Cuál explicación es coherente con los tres resultados y con la ley de conservación de la masa?",
@@ -481,17 +781,30 @@
     "explicacion": "LEER: tres montajes con las mismas cantidades; A abierto pierde 1,1 g; B cerrado no cambia y el globo se infla; C cerrado no cambia hasta que se retira el globo y entonces pierde 1,1 g; la mezcla se enfría. COMPRENDER: se pide la explicación coherente con los TRES resultados y con la conservación de la masa. INTERPRETAR: la única diferencia entre perder o no perder masa es si el gas puede salir del sistema pesado. REPRESENTAR: NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂↑; 2,1 g / 84 g/mol = 0,025 mol → 0,025 mol × 44 g/mol = 1,1 g de CO₂. RAZONAR: A niega la ley; C ignora el globo inflado; D contradice el enfriamiento y no explica C; B explica los tres montajes con el mismo mecanismo (gas que escapa o queda atrapado). RESOLVER: la respuesta es B. VERIFICAR: el cálculo estequiométrico reproduce exactamente los 1,1 g perdidos, y la masa idéntica en B confirma que la materia no se destruyó.",
     "que_identificar": "Que la pérdida de masa ocurre solo cuando el sistema está abierto (A y C al final), que en B el globo se infló y que la mezcla se enfrió.",
     "que_revisar": "Ley de conservación de la masa; sistemas abiertos y cerrados; reacciones que producen gases; cálculo de masa de producto a partir de moles.",
-    "refuerzo_ids": ["CIE-016"],
+    "refuerzo_ids": [
+      "CIE-016"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["reacciones quimicas", "conservacion de la masa", "experimento escolar", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "reacciones quimicas",
+      "conservacion de la masa",
+      "experimento escolar",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-020",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -544,17 +857,30 @@
     "explicacion": "LEER: el agua está almacenada 120 m arriba, baja por una tubería, mueve una turbina unida a un generador y de cada 100 J llegan 80 J como electricidad. COMPRENDER: se pide la cadena de transformaciones y el destino de los 20 J. INTERPRETAR: altura → energía potencial gravitatoria; caída → cinética; giro → rotación de la turbina; generador → eléctrica. REPRESENTAR: E. potencial (100 J) → E. cinética → E. de rotación → E. eléctrica (80 J) + E. térmica y sonido (20 J). RAZONAR: B introduce energía química inexistente; C niega la conservación de la energía; D invierte la cadena; A describe la cadena correcta y explica las 'pérdidas' como transformaciones a calor y sonido. RESOLVER: la respuesta es A. VERIFICAR: 80 J + 20 J = 100 J, la energía total se conserva; el enunciado mismo pone 'se pierden' entre comillas porque la energía no desaparece, solo deja de ser útil.",
     "que_identificar": "El punto de partida (agua en altura), los pasos intermedios (tubería, turbina, generador) y que los 80 J más los 20 J suman los 100 J iniciales.",
     "que_revisar": "Formas de energía (potencial gravitatoria, cinética, eléctrica, térmica); principio de conservación de la energía; eficiencia de una máquina; generación hidroeléctrica en Colombia.",
-    "refuerzo_ids": ["CIE-004"],
+    "refuerzo_ids": [
+      "CIE-004"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 130,
-    "etiquetas": ["energia", "transformaciones de energia", "hidroelectrica", "cts", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "energia",
+      "transformaciones de energia",
+      "hidroelectrica",
+      "cts",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ciencia_y_decisiones"
   },
   {
     "id": "CIE-021",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -567,8 +893,50 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Temperatura del mar y blanqueamiento de corales en el arrecife monitoreado",
-      "columnas": ["Año", "Temperatura superficial media del mar en el periodo más cálido (°C)", "Semanas consecutivas con temperatura mayor que 30 °C", "Colonias de coral blanqueadas (%)"],
-      "filas": [["2005", 30.2, 6, 45], ["2010", 30.4, 8, 60], ["2013", 29.1, 0, 5], ["2017", 29.5, 2, 12], ["2020", 29.3, 1, 8], ["2023", 30.8, 10, 75]],
+      "columnas": [
+        "Año",
+        "Temperatura superficial media del mar en el periodo más cálido (°C)",
+        "Semanas consecutivas con temperatura mayor que 30 °C",
+        "Colonias de coral blanqueadas (%)"
+      ],
+      "filas": [
+        [
+          "2005",
+          30.2,
+          6,
+          45
+        ],
+        [
+          "2010",
+          30.4,
+          8,
+          60
+        ],
+        [
+          "2013",
+          29.1,
+          0,
+          5
+        ],
+        [
+          "2017",
+          29.5,
+          2,
+          12
+        ],
+        [
+          "2020",
+          29.3,
+          1,
+          8
+        ],
+        [
+          "2023",
+          30.8,
+          10,
+          75
+        ]
+      ],
       "nota": "Datos construidos con fines didácticos a partir del patrón observado en arrecifes del Caribe."
     },
     "enunciado": "¿Cuál conclusión está mejor sustentada por los datos de la tabla y por la información del contexto?",
@@ -613,17 +981,31 @@
     "explicacion": "LEER: el contexto explica la simbiosis coral-alga y el mecanismo del blanqueamiento; la tabla da temperatura, semanas de calor y porcentaje blanqueado en seis años. COMPRENDER: se pide la conclusión MEJOR sustentada, es decir, la que use los datos sin exagerarlos. INTERPRETAR: a más semanas de agua por encima de 30 °C, mayor porcentaje blanqueado; los años frescos (2013, 2017, 2020) tienen valores bajos y los calientes (2005, 2010, 2023) valores altos. REPRESENTAR: semanas → % blanqueado: 0 → 5, 1 → 8, 2 → 12, 6 → 45, 8 → 60, 10 → 75; relación creciente. RAZONAR: A confunde blanqueamiento con muerte e ignora la duración; C descarta el patrón por una diferencia mínima; D invierte el mecanismo; B describe la relación, la conecta con el mecanismo y reconoce el límite de seis años de datos. RESOLVER: la respuesta es B. VERIFICAR: cada afirmación de B puede señalarse en la tabla o en el contexto, y ninguna va más allá de lo que se midió.",
     "que_identificar": "La columna de semanas consecutivas de calor y su relación con el porcentaje blanqueado, y la frase del contexto que dice que el coral expulsa las algas.",
     "que_revisar": "Simbiosis y blanqueamiento de corales; relación entre variables en una tabla; diferencia entre un episodio y una tendencia de largo plazo; evidencia del cambio climático.",
-    "refuerzo_ids": ["CIE-012"],
+    "refuerzo_ids": [
+      "CIE-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["cambio climatico", "ecosistemas", "corales", "caribe colombiano", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cambio climatico",
+      "ecosistemas",
+      "corales",
+      "caribe colombiano",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-022",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -636,8 +1018,44 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Masa, volumen y comportamiento de cinco objetos en agua dulce",
-      "columnas": ["Objeto", "Masa (g)", "Volumen (cm³)", "Resultado al soltarlo en el agua"],
-      "filas": [["Bloque de madera", 40, 80, "Flota"], ["Bola de vidrio", 25, 10, "Se hunde"], ["Vela de parafina", 45, 50, "Flota"], ["Barra de plastilina", 90, 60, "Se hunde"], ["Naranja con cáscara", 190, 200, "Flota"]],
+      "columnas": [
+        "Objeto",
+        "Masa (g)",
+        "Volumen (cm³)",
+        "Resultado al soltarlo en el agua"
+      ],
+      "filas": [
+        [
+          "Bloque de madera",
+          40,
+          80,
+          "Flota"
+        ],
+        [
+          "Bola de vidrio",
+          25,
+          10,
+          "Se hunde"
+        ],
+        [
+          "Vela de parafina",
+          45,
+          50,
+          "Flota"
+        ],
+        [
+          "Barra de plastilina",
+          90,
+          60,
+          "Se hunde"
+        ],
+        [
+          "Naranja con cáscara",
+          190,
+          200,
+          "Flota"
+        ]
+      ],
       "nota": "Densidad del agua dulce: 1,0 g/cm³. Densidad = masa / volumen."
     },
     "enunciado": "¿Qué muestran los datos respecto a la predicción del grupo?",
@@ -682,17 +1100,31 @@
     "explicacion": "LEER: predicción: flota si densidad < 1,0 g/cm³, sin importar masa ni tamaño; tabla con masa, volumen y resultado de cinco objetos. COMPRENDER: se pide decir si los datos confirman o refutan la predicción. INTERPRETAR: para evaluarla hay que calcular la densidad de cada objeto y compararla con 1,0. REPRESENTAR: madera 0,5 (flota), vidrio 2,5 (se hunde), vela 0,9 (flota), plastilina 1,5 (se hunde), naranja 0,95 (flota). RAZONAR: los cinco resultados coinciden con la regla; B usa la masa, que la predicción descarta; C usa el volumen, que falla con plastilina y vela; D ignora que la densidad se calcula; A evalúa la predicción con la variable correcta. RESOLVER: la respuesta es A. VERIFICAR: no hay ningún objeto con densidad menor que 1,0 que se haya hundido ni ninguno con densidad mayor que haya flotado, así que la predicción se cumple en todos los casos observados.",
     "que_identificar": "Que la predicción habla de densidad y que esta se calcula como masa / volumen con los datos de cada fila.",
     "que_revisar": "Densidad como propiedad característica; principio de flotación (comparar densidades); evaluar una predicción usando la variable que ella menciona.",
-    "refuerzo_ids": ["CIE-018"],
+    "refuerzo_ids": [
+      "CIE-018"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["densidad", "flotacion", "indagacion", "experimento escolar", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "densidad",
+      "flotacion",
+      "indagacion",
+      "experimento escolar",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fluidos_presion"
   },
   {
     "id": "CIE-023",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -745,17 +1177,29 @@
     "explicacion": "LEER: mezcla seca de arena, sal y hierro; materiales: imán, agua, filtro, vaso, cápsula, mechero; propiedades: la sal se disuelve, la arena y el hierro no, solo el hierro es magnético. COMPRENDER: se pide un orden de pasos que deje los tres componentes separados y secos. INTERPRETAR: cada propiedad distinta sugiere un método: magnetismo → imán; solubilidad → agua y luego filtración; recuperar la sal disuelta → evaporación. REPRESENTAR: imán (sale el hierro) → agua (la sal se disuelve) → filtro (queda la arena) → evaporación (queda la sal). RAZONAR: B deja arena y hierro juntos; C usa un cambio de estado imposible con el mechero; D filtra sólidos secos; A usa una propiedad diferente en cada paso y separa los tres. RESOLVER: la respuesta es A. VERIFICAR: al final del procedimiento A hay tres recipientes con hierro, arena y sal secos, que es exactamente lo que pide la tarea.",
     "que_identificar": "Qué propiedad distingue a cada componente (magnetismo, solubilidad, insolubilidad) y qué método aprovecha cada una.",
     "que_revisar": "Métodos de separación de mezclas (imantación, disolución, filtración, evaporación, decantación) y la propiedad en que se basa cada uno.",
-    "refuerzo_ids": ["CIE-003"],
+    "refuerzo_ids": [
+      "CIE-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["mezclas", "separacion de mezclas", "laboratorio", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "mezclas",
+      "separacion de mezclas",
+      "laboratorio",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-024",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -768,8 +1212,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Calidad del agua en cuatro puntos del acueducto veredal",
-      "columnas": ["Punto de muestreo", "Turbidez (UNT)", "Coliformes (UFC por 100 mL)", "Cloro residual (mg/L)"],
-      "filas": [["Quebrada (agua cruda)", 45, 1200, 0], ["Salida de la sedimentación", 12, 900, 0], ["Salida de la filtración", 2, 150, 0], ["Salida de la cloración (agua que va a las casas)", 2, 0, 0.8]],
+      "columnas": [
+        "Punto de muestreo",
+        "Turbidez (UNT)",
+        "Coliformes (UFC por 100 mL)",
+        "Cloro residual (mg/L)"
+      ],
+      "filas": [
+        [
+          "Quebrada (agua cruda)",
+          45,
+          1200,
+          0
+        ],
+        [
+          "Salida de la sedimentación",
+          12,
+          900,
+          0
+        ],
+        [
+          "Salida de la filtración",
+          2,
+          150,
+          0
+        ],
+        [
+          "Salida de la cloración (agua que va a las casas)",
+          2,
+          0,
+          0.8
+        ]
+      ],
       "nota": "UNT: unidades nefelométricas de turbidez. UFC: unidades formadoras de colonias."
     },
     "enunciado": "Para reducir costos, un habitante propone suprimir la cloración porque 'después del filtro el agua ya sale transparente'. ¿Cuál evaluación de la propuesta es correcta según los datos?",
@@ -814,10 +1288,20 @@
     "explicacion": "LEER: tres etapas de tratamiento; tabla con turbidez, coliformes y cloro residual en cuatro puntos; norma: ≤ 2 UNT, 0 coliformes, cloro residual 0,3-2,0 mg/L. COMPRENDER: hay que evaluar si se puede eliminar la cloración usando los datos, no la apariencia del agua. INTERPRETAR: la turbidez se resuelve en la filtración (2 UNT), pero los coliformes solo llegan a cero en la cloración; el cloro residual aparece únicamente después de clorar. REPRESENTAR: reducción de coliformes por etapa: sedimentación −300, filtración −750, cloración −150 hasta 0; turbidez: −33, −10, 0. RAZONAR: A confunde transparencia con potabilidad; C da una razón que contradice la columna de turbidez; D calcula mal el aporte de la sedimentación y olvida que sin desinfección no se llega a cero; B usa las tres columnas y la norma para mostrar que la cloración es indispensable. RESOLVER: la respuesta es B. VERIFICAR: sin cloración, el agua a las casas tendría 150 UFC/100 mL y 0 mg/L de cloro residual, dos incumplimientos de la norma; con cloración cumple los tres parámetros.",
     "que_identificar": "La columna de coliformes en la salida de la filtración (150) y en la salida de la cloración (0), y el valor de cloro residual frente al rango de la norma.",
     "que_revisar": "Etapas del tratamiento del agua potable y qué elimina cada una; indicadores microbiológicos (coliformes); diferencia entre parámetros físicos y biológicos de calidad del agua.",
-    "refuerzo_ids": ["CIE-023"],
+    "refuerzo_ids": [
+      "CIE-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["agua", "salud", "agua potable", "cts", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "agua",
+      "salud",
+      "agua potable",
+      "cts",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   }
 ]

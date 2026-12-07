@@ -75,7 +75,8 @@
       "ecuacion quimica",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIEO26-003",
@@ -185,7 +186,8 @@
       "tabla",
       "prediccion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIEO26-004",
@@ -263,7 +265,8 @@
       "densidad",
       "sublimacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIEO26-005",
@@ -342,7 +345,8 @@
       "traduccion",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIEO26-007",
@@ -421,7 +425,8 @@
       "contaminantes",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-008",
@@ -519,7 +524,8 @@
       "tabla",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIEO26-009",
@@ -597,7 +603,8 @@
       "sonido",
       "medio de propagacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIEO26-011",
@@ -676,7 +683,8 @@
       "hipotesis",
       "resistencia a insecticidas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIEO26-012",
@@ -755,7 +763,8 @@
       "vector",
       "prevencion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIEO26-013",
@@ -834,7 +843,8 @@
       "fuerza neta",
       "pregunta investigable"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cinematica"
   },
   {
     "id": "CIEO26-015",
@@ -913,7 +923,8 @@
       "mineria",
       "acidos"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIEO26-016",
@@ -991,7 +1002,8 @@
       "codones",
       "traduccion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIEO26-017",
@@ -1069,7 +1081,8 @@
       "transformaciones de energia",
       "bungee"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIEO26-018",
@@ -1170,7 +1183,8 @@
       "moles",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIEO26-019",
@@ -1249,7 +1263,8 @@
       "electrones",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIEO26-020",
@@ -1358,7 +1373,8 @@
       "tabla",
       "hipotesis"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIEO26-021",
@@ -1475,7 +1491,8 @@
       "depredacion",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIEO26-022",
@@ -1553,7 +1570,8 @@
       "temperatura",
       "calorimetria"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "energia_trabajo"
   },
   {
     "id": "CIEO26-023",
@@ -1648,7 +1666,8 @@
       "estado de oxidacion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "atomo_tabla"
   },
   {
     "id": "CIEO26-025",
@@ -1728,7 +1747,8 @@
       "velocidad terminal",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIEO26-026",
@@ -1806,7 +1826,8 @@
       "fuerza neta",
       "segunda ley de newton"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cinematica"
   },
   {
     "id": "CIEO26-027",
@@ -1885,7 +1906,8 @@
       "altura",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIEO26-028",
@@ -1964,7 +1986,8 @@
       "sustancias puras",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIEO26-029",
@@ -2094,7 +2117,8 @@
       "prediccion",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-030",
@@ -2173,7 +2197,8 @@
       "conductividad",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-031",
@@ -2361,7 +2386,8 @@
       "extrapolacion",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIEO26-032",
@@ -2439,7 +2465,8 @@
       "refraccion",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIEO26-033",
@@ -2574,7 +2601,8 @@
       "densidad",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIEO26-034",
@@ -2695,7 +2723,8 @@
       "lugol",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-035",
@@ -2807,7 +2836,8 @@
       "tabla",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIEO26-036",
@@ -2886,7 +2916,8 @@
       "lisosomas",
       "enzimas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "celula"
   },
   {
     "id": "CIEO26-037",
@@ -2965,7 +2996,8 @@
       "grafica",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIEO26-038",
@@ -3044,7 +3076,8 @@
       "cruce monohibrido",
       "heterocigotos"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIEO26-039",
@@ -3155,7 +3188,8 @@
       "peso molecular",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-040",
@@ -3233,7 +3267,8 @@
       "pregunta investigable",
       "apicultura"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-041",
@@ -3346,7 +3381,8 @@
       "estimulo_reconstruido",
       "revisar_docente"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "acidos_bases"
   },
   {
     "id": "CIEO26-045",
@@ -3425,7 +3461,8 @@
       "onda transversal",
       "representacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIEO26-046",
@@ -3503,9 +3540,11 @@
       "metales pesados",
       "residuos",
       "pilas",
-      "contaminacion del agua"
+      "contaminacion del agua",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIEO26-047",
@@ -3585,7 +3624,8 @@
       "ejercicio",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIEO26-049",
@@ -3666,7 +3706,8 @@
       "catabolismo",
       "estimulo_descrito"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "celula"
   },
   {
     "id": "CIEO26-050",
@@ -3772,6 +3813,7 @@
       "tabla",
       "estimulo_reconstruido"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   }
 ]

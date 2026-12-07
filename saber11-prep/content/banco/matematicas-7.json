@@ -95,7 +95,8 @@
       "division",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-102",
@@ -170,7 +171,8 @@
       "finanzas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "finanzas_basicas"
   },
   {
     "id": "MAT-103",
@@ -275,7 +277,8 @@
       "argumentacion",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-104",
@@ -351,7 +354,8 @@
       "tres_dimensiones",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "pitagoras"
   },
   {
     "id": "MAT-105",
@@ -500,7 +504,8 @@
       "diferencia",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tablas_graficas"
   },
   {
     "id": "MAT-106",
@@ -576,7 +581,8 @@
       "tiempo",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "divisibilidad"
   },
   {
     "id": "MAT-107",
@@ -653,7 +659,8 @@
       "maqueta",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "unidades_escalas"
   },
   {
     "id": "MAT-108",
@@ -746,7 +753,8 @@
       "expresiones_algebraicas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "variacion_y_cambio"
   },
   {
     "id": "MAT-109",
@@ -822,7 +830,8 @@
       "fracciones",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "probabilidad"
   },
   {
     "id": "MAT-110",
@@ -923,7 +932,8 @@
       "transformaciones",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "transformaciones"
   },
   {
     "id": "MAT-111",
@@ -999,7 +1009,8 @@
       "comercio",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-112",
@@ -1075,7 +1086,8 @@
       "fracciones",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "circunferencia"
   },
   {
     "id": "MAT-113",
@@ -1184,7 +1196,8 @@
       "hogares",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-114",
@@ -1260,7 +1273,8 @@
       "ingresos",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "funcion_cuadratica"
   },
   {
     "id": "MAT-115",
@@ -1388,7 +1402,8 @@
       "salarios",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tendencia_central"
   },
   {
     "id": "MAT-116",
@@ -1464,7 +1479,8 @@
       "emergencias",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "geometria_analitica"
   },
   {
     "id": "MAT-117",
@@ -1540,7 +1556,8 @@
       "division",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   },
   {
     "id": "MAT-118",
@@ -1642,7 +1659,8 @@
       "notas_escolares",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tendencia_central"
   },
   {
     "id": "MAT-119",
@@ -1718,7 +1736,8 @@
       "transporte",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-120",
@@ -1851,6 +1870,7 @@
       "ventas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tablas_graficas"
   }
 ]

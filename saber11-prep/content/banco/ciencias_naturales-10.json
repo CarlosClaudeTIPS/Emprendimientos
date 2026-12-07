@@ -99,7 +99,8 @@
       "ectotermos",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-162",
@@ -200,7 +201,8 @@
       "espejo plano",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-163",
@@ -311,7 +313,8 @@
       "indagacion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-164",
@@ -418,7 +421,8 @@
       "ciclo de vida",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-165",
@@ -493,7 +497,8 @@
       "plantas",
       "experimento"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "reproduccion_desarrollo"
   },
   {
     "id": "CIE-166",
@@ -594,7 +599,8 @@
       "masa",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-167",
@@ -693,7 +699,8 @@
       "amoniaco",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-168",
@@ -799,7 +806,8 @@
       "conclusiones",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-169",
@@ -899,9 +907,11 @@
       "agua",
       "agricultura",
       "indagacion",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-170",
@@ -1007,7 +1017,8 @@
       "mezclas",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-171",
@@ -1109,7 +1120,8 @@
       "frecuencia",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-172",
@@ -1210,7 +1222,8 @@
       "dihibrido",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIE-173",
@@ -1311,7 +1324,8 @@
       "indagacion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIE-174",
@@ -1418,7 +1432,8 @@
       "metales pesados",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-175",
@@ -1519,7 +1534,8 @@
       "oxido-reduccion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-176",
@@ -1691,7 +1707,8 @@
       "hormonas",
       "lineas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "reproduccion_desarrollo"
   },
   {
     "id": "CIE-177",
@@ -1798,7 +1815,8 @@
       "indagacion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   },
   {
     "id": "CIE-178",
@@ -1894,7 +1912,8 @@
       "area",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-179",
@@ -2001,7 +2020,8 @@
       "indagacion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ciencia_y_decisiones"
   },
   {
     "id": "CIE-180",
@@ -2107,6 +2127,7 @@
       "estabilidad",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   }
 ]

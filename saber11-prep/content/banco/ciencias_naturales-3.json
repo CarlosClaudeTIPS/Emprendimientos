@@ -3,7 +3,11 @@
     "id": "CIE-025",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -16,8 +20,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Burbujas de oxígeno producidas por la rama según la distancia de la lámpara",
-      "columnas": ["Tubo", "Distancia de la lámpara (cm)", "Burbujas por minuto"],
-      "filas": [["1", "10", 40], ["2", "20", 22], ["3", "40", 10], ["4", "80", 3], ["5", "Oscuridad total", 0]],
+      "columnas": [
+        "Tubo",
+        "Distancia de la lámpara (cm)",
+        "Burbujas por minuto"
+      ],
+      "filas": [
+        [
+          "1",
+          "10",
+          40
+        ],
+        [
+          "2",
+          "20",
+          22
+        ],
+        [
+          "3",
+          "40",
+          10
+        ],
+        [
+          "4",
+          "80",
+          3
+        ],
+        [
+          "5",
+          "Oscuridad total",
+          0
+        ]
+      ],
       "nota": "Temperatura del agua en todos los tubos: 22 °C. A menor distancia de la lámpara, mayor intensidad de luz sobre la planta."
     },
     "enunciado": "¿Cuál conclusión está respaldada por los resultados del experimento?",
@@ -62,17 +96,32 @@
     "explicacion": "LEER: cinco tubos con Elodea, lámpara a 10, 20, 40 y 80 cm y uno en oscuridad; burbujas por minuto 40, 22, 10, 3 y 0; agua a 22 °C en todos; el gas es oxígeno. COMPRENDER: se pide la conclusión que los datos RESPALDAN, sin exagerar. INTERPRETAR: la única variable que cambió fue la intensidad de luz; la variable medida es la producción de oxígeno, indicador de fotosíntesis. REPRESENTAR: distancia ↓ (más luz) → burbujas ↑: 80 cm → 3, 40 cm → 10, 20 cm → 22, 10 cm → 40; oscuridad → 0. RAZONAR: B contradice la identificación del gas y confunde fotosíntesis con respiración; C ignora que la temperatura se controló; D concluye sobre la respiración, que no se midió; A relaciona luz y fotosíntesis exactamente como lo muestran los datos. RESOLVER: la respuesta es A. VERIFICAR: la conclusión coincide con cada fila de la tabla y con el hecho de que la fotosíntesis requiere luz y libera oxígeno.",
     "que_identificar": "Que la temperatura se mantuvo constante, que el gas es oxígeno y que el número de burbujas crece a medida que la lámpara está más cerca.",
     "que_revisar": "Fotosíntesis (luz + CO₂ + agua → glucosa + O₂) y respiración celular; variables independiente, dependiente y controladas en un experimento; conclusiones limitadas a lo medido.",
-    "refuerzo_ids": ["CIE-009", "CIE-005"],
+    "refuerzo_ids": [
+      "CIE-009",
+      "CIE-005"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["fotosintesis", "respiracion", "indagacion", "experimento escolar", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fotosintesis",
+      "respiracion",
+      "indagacion",
+      "experimento escolar",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "celula"
   },
   {
     "id": "CIE-026",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -125,17 +174,31 @@
     "explicacion": "LEER: Camila retira la mano antes de sentir dolor; la señal va de los receptores a la médula por una neurona sensitiva, pasa a una neurona motora y llega al músculo; otra señal sube al cerebro, donde se siente el dolor. COMPRENDER: se pregunta la razón del orden de los dos eventos (retirar y luego sentir). INTERPRETAR: hay dos recorridos: uno corto (arco reflejo en la médula) y uno largo (hasta el cerebro). REPRESENTAR: piel → sensitiva → médula → motora → músculo (rápido) | médula → cerebro → sensación de dolor (más tarde). RAZONAR: A ubica la orden motora en el cerebro, B elimina el sistema nervioso, C elimina las neuronas; D describe exactamente los dos recorridos. RESOLVER: la respuesta es D. VERIFICAR: la opción B es coherente con cada elemento nombrado en el contexto y explica el orden temporal observado.",
     "que_identificar": "Los dos recorridos de la señal descritos en el contexto: el corto, que termina en el músculo, y el largo, que termina en el cerebro.",
     "que_revisar": "Organización del sistema nervioso (encéfalo, médula espinal, nervios); arco reflejo y sus componentes; diferencia entre respuesta refleja y respuesta voluntaria o consciente.",
-    "refuerzo_ids": ["CIE-001", "CIE-017"],
+    "refuerzo_ids": [
+      "CIE-001",
+      "CIE-017"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["sistema nervioso", "reflejos", "salud", "hogar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "sistema nervioso",
+      "reflejos",
+      "salud",
+      "hogar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-027",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -148,8 +211,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Proporción de polillas claras y oscuras y aspecto de los troncos",
-      "columnas": ["Época", "Polillas claras (%)", "Polillas oscuras (%)", "Aspecto de los troncos"],
-      "filas": [["1850, antes de las fábricas", 98, 2, "Claros, cubiertos de líquenes"], ["1900, auge industrial", 45, 55, "Oscurecidos por el hollín"], ["1950, máxima contaminación", 10, 90, "Muy oscuros, sin líquenes"], ["2000, tras leyes de aire limpio", 70, 30, "Claros, líquenes recuperados"]],
+      "columnas": [
+        "Época",
+        "Polillas claras (%)",
+        "Polillas oscuras (%)",
+        "Aspecto de los troncos"
+      ],
+      "filas": [
+        [
+          "1850, antes de las fábricas",
+          98,
+          2,
+          "Claros, cubiertos de líquenes"
+        ],
+        [
+          "1900, auge industrial",
+          45,
+          55,
+          "Oscurecidos por el hollín"
+        ],
+        [
+          "1950, máxima contaminación",
+          10,
+          90,
+          "Muy oscuros, sin líquenes"
+        ],
+        [
+          "2000, tras leyes de aire limpio",
+          70,
+          30,
+          "Claros, líquenes recuperados"
+        ]
+      ],
       "nota": "Datos construidos con fines didácticos a partir del caso documentado de la polilla del abedul."
     },
     "enunciado": "¿Cuál explicación de los cambios registrados en la tabla es coherente con la teoría de la selección natural?",
@@ -194,17 +287,31 @@
     "explicacion": "LEER: dos variedades hereditarias (clara y oscura) cazadas por aves que las ven; la tabla da la proporción de cada una y el color de los troncos en cuatro épocas. COMPRENDER: se pide la explicación coherente con la selección natural. INTERPRETAR: cuando los troncos son claros predominan las claras (98 %, 70 %); cuando son oscuros predominan las oscuras (55 %, 90 %); en 1850 ya había un 2 % de oscuras. REPRESENTAR: ambiente (color del tronco) → camuflaje → menor depredación → más descendencia → mayor proporción en la siguiente generación. RAZONAR: A supone que cada individuo cambia de color; C supone un tinte no heredable; D contradice la fila de 1850; B usa la variación previa, la supervivencia diferencial y la herencia, y explica tanto el aumento como la disminución de las oscuras. RESOLVER: la respuesta es B. VERIFICAR: la explicación B es coherente con las cuatro filas y con la reversión observada en 2000.",
     "que_identificar": "Que en 1850 ya existía un 2 % de polillas oscuras, que el color es hereditario y que las aves cazan por la vista.",
     "que_revisar": "Selección natural: variación heredable, presión del ambiente, supervivencia y reproducción diferencial; diferencia entre evolución de una población y cambio en un individuo.",
-    "refuerzo_ids": ["CIE-013", "CIE-014"],
+    "refuerzo_ids": [
+      "CIE-013",
+      "CIE-014"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["evolucion", "seleccion natural", "polillas", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "evolucion",
+      "seleccion natural",
+      "polillas",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "evolucion"
   },
   {
     "id": "CIE-028",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -220,8 +327,72 @@
       "eje_x": "Día",
       "eje_y": "Bacterias (millones/mL)",
       "series": [
-        { "nombre": "Muestra 1: antibiótico los 6 días", "valores": [["0", 100], ["1", 50], ["2", 20], ["3", 5], ["4", 1], ["5", 0.2], ["6", 0]] },
-        { "nombre": "Muestra 2: antibiótico solo hasta el día 3", "valores": [["0", 100], ["1", 50], ["2", 20], ["3", 5], ["4", 8], ["5", 20], ["6", 60]] }
+        {
+          "nombre": "Muestra 1: antibiótico los 6 días",
+          "valores": [
+            [
+              "0",
+              100
+            ],
+            [
+              "1",
+              50
+            ],
+            [
+              "2",
+              20
+            ],
+            [
+              "3",
+              5
+            ],
+            [
+              "4",
+              1
+            ],
+            [
+              "5",
+              0.2
+            ],
+            [
+              "6",
+              0
+            ]
+          ]
+        },
+        {
+          "nombre": "Muestra 2: antibiótico solo hasta el día 3",
+          "valores": [
+            [
+              "0",
+              100
+            ],
+            [
+              "1",
+              50
+            ],
+            [
+              "2",
+              20
+            ],
+            [
+              "3",
+              5
+            ],
+            [
+              "4",
+              8
+            ],
+            [
+              "5",
+              20
+            ],
+            [
+              "6",
+              60
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "Un estudiante afirma: *\"En la muestra 2 el antibiótico dejó de funcionar porque las bacterias se acostumbraron a él\"*. ¿Cuál es la evaluación adecuada de esta afirmación?",
@@ -266,17 +437,32 @@
     "explicacion": "LEER: dos muestras con 3 % de bacterias resistentes; muestra 1 con antibiótico 6 días, muestra 2 solo 3 días; curvas: ambas bajan de 100 a 5 hasta el día 3; luego la 1 llega a 0 y la 2 sube a 60; al día 6 la muestra 2 tiene 95 % de resistentes. COMPRENDER: se pide evaluar la afirmación de que 'las bacterias se acostumbraron'. INTERPRETAR: la resistencia era hereditaria y ya existía en el 3 %; el antibiótico mata a las sensibles; sin antibiótico, las sobrevivientes se reproducen. REPRESENTAR: antibiótico → mueren sensibles (100 → 5) | se retira → resistentes se multiplican (5 → 60, 95 % resistentes) | se mantiene → población eliminada (5 → 0). RAZONAR: A y D aceptan que cada bacteria 'aprende', idea contradicha por la muestra 1; B ignora la caída inicial; C describe la selección de las resistentes preexistentes y el efecto de interrumpir el tratamiento. RESOLVER: la respuesta es C. VERIFICAR: el paso de 3 % a 95 % de resistentes solo se explica si el antibiótico eliminó selectivamente a las sensibles y luego las resistentes se reprodujeron, exactamente lo que dice C.",
     "que_identificar": "Que la resistencia existía desde el inicio (3 %), que en la muestra 2 el antibiótico se retiró el día 3 y que la muestra 1 llegó a cero bacterias.",
     "que_revisar": "Bacterias y antibióticos; resistencia bacteriana como resultado de selección natural; por qué se debe completar un tratamiento con antibióticos; lectura de gráficos de líneas con dos series.",
-    "refuerzo_ids": ["CIE-027", "CIE-008"],
+    "refuerzo_ids": [
+      "CIE-027",
+      "CIE-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["microbiologia", "antibioticos", "resistencia bacteriana", "salud", "grafico de lineas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "microbiologia",
+      "antibioticos",
+      "resistencia bacteriana",
+      "salud",
+      "grafico de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-029",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -289,8 +475,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Fuerza aplicada y aceleración medida en cada ensayo",
-      "columnas": ["Ensayo", "Masa del carrito (kg)", "Fuerza aplicada (N)", "Aceleración medida (m/s²)"],
-      "filas": [["1", 2, 4, 2], ["2", 2, 8, 4], ["3", 4, 8, 2], ["4", 4, 12, 3]],
+      "columnas": [
+        "Ensayo",
+        "Masa del carrito (kg)",
+        "Fuerza aplicada (N)",
+        "Aceleración medida (m/s²)"
+      ],
+      "filas": [
+        [
+          "1",
+          2,
+          4,
+          2
+        ],
+        [
+          "2",
+          2,
+          8,
+          4
+        ],
+        [
+          "3",
+          4,
+          8,
+          2
+        ],
+        [
+          "4",
+          4,
+          12,
+          3
+        ]
+      ],
       "nota": "La fricción de la pista es despreciable."
     },
     "enunciado": "En un quinto ensayo se usará un carrito de 6 kg y se aplicará una fuerza de 12 N. ¿Qué aceleración se espera medir y por qué?",
@@ -335,17 +551,33 @@
     "explicacion": "LEER: cuatro ensayos con masa, fuerza y aceleración; fricción despreciable; se pide predecir la aceleración para 6 kg y 12 N. COMPRENDER: hay que encontrar el patrón que relaciona las tres variables y aplicarlo al nuevo caso. INTERPRETAR: ensayos 1 y 2: misma masa, fuerza ×2 → aceleración ×2; ensayos 2 y 3: misma fuerza, masa ×2 → aceleración ÷2. REPRESENTAR: a = F ÷ m (segunda ley de Newton, F = m·a). RAZONAR: la fórmula se cumple en los cuatro ensayos (2, 4, 2 y 3 m/s²); B copia un ensayo con distinta masa, C y D usan operaciones que fallan al probarlas con la tabla. RESOLVER: a = 12 N ÷ 6 kg = 2 m/s². VERIFICAR: el resultado es coherente con la tendencia: con 12 N, 4 kg dieron 3 m/s², así que 6 kg (más masa) deben dar menos, y 2 m/s² lo cumple.",
     "que_identificar": "Los pares de ensayos en los que solo cambia una variable (1 y 2; 2 y 3) y el hecho de que en el nuevo ensayo cambia la masa respecto al ensayo 4.",
     "que_revisar": "Segunda ley de Newton (F = m·a); proporcionalidad directa e inversa; comprobación de una fórmula con datos experimentales.",
-    "refuerzo_ids": ["CIE-018", "CIE-010"],
+    "refuerzo_ids": [
+      "CIE-018",
+      "CIE-010"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["dinamica", "segunda ley de newton", "fuerza", "aceleracion", "experimento escolar", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "dinamica",
+      "segunda ley de newton",
+      "fuerza",
+      "aceleracion",
+      "experimento escolar",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-030",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -398,17 +630,31 @@
     "explicacion": "LEER: el eco llega 3 s después del grito; el sonido va a 340 m/s; el eco es el sonido que va a la pared y regresa. COMPRENDER: se pide la distancia entre Andrés y la pared, no la distancia total recorrida por el sonido. INTERPRETAR: los 3 s corresponden a un recorrido doble (ida + vuelta). REPRESENTAR: recorrido total = v × t = 340 × 3; distancia a la pared = recorrido total ÷ 2. RAZONAR: A da el recorrido completo, B y C aplican mal la relación entre rapidez, tiempo y distancia. RESOLVER: 340 × 3 = 1 020 m; 1 020 ÷ 2 = 510 m. VERIFICAR: si la pared está a 510 m, el sonido tarda 510 ÷ 340 = 1,5 s en llegar y 1,5 s en volver, en total 3 s, como se observó.",
     "que_identificar": "Que los 3 segundos incluyen la ida y la vuelta del sonido, y que la rapidez es 340 m/s.",
     "que_revisar": "Ondas sonoras y reflexión (eco); relación distancia = rapidez × tiempo; recorridos de ida y vuelta.",
-    "refuerzo_ids": ["CIE-018", "CIE-029"],
+    "refuerzo_ids": [
+      "CIE-018",
+      "CIE-029"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["ondas", "sonido", "eco", "cinematica", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ondas",
+      "sonido",
+      "eco",
+      "cinematica",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-031",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -421,8 +667,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Mezclas de agua fría y caliente",
-      "columnas": ["Ensayo", "Agua fría", "Agua caliente", "Temperatura final (°C)"],
-      "filas": [["1", "100 g a 20 °C", "100 g a 60 °C", 40], ["2", "100 g a 20 °C", "300 g a 60 °C", 50], ["3", "300 g a 20 °C", "100 g a 60 °C", 30]],
+      "columnas": [
+        "Ensayo",
+        "Agua fría",
+        "Agua caliente",
+        "Temperatura final (°C)"
+      ],
+      "filas": [
+        [
+          "1",
+          "100 g a 20 °C",
+          "100 g a 60 °C",
+          40
+        ],
+        [
+          "2",
+          "100 g a 20 °C",
+          "300 g a 60 °C",
+          50
+        ],
+        [
+          "3",
+          "300 g a 20 °C",
+          "100 g a 60 °C",
+          30
+        ]
+      ],
       "nota": "El recipiente está aislado, de modo que el intercambio de calor con el exterior es despreciable."
     },
     "enunciado": "¿Cuál es la evaluación correcta de la predicción del estudiante?",
@@ -467,17 +737,33 @@
     "explicacion": "LEER: tres ensayos con masas y temperaturas iniciales y la temperatura final; el ensayo 4 mezcla 200 g a 20 °C con 200 g a 80 °C; la predicción es 100 °C por suma. COMPRENDER: se pide evaluar la predicción usando el patrón de los datos. INTERPRETAR: la temperatura final siempre está entre las iniciales; con masas iguales es el promedio (ensayo 1: 40 °C); con más masa caliente sube (50 °C) y con más masa fría baja (30 °C). REPRESENTAR: masas iguales → T final = (T fría + T caliente) ÷ 2; en general, calor cedido por el agua caliente = calor ganado por la fría. RAZONAR: la suma de temperaturas viola el patrón (superaría los 80 °C de la porción más caliente); A la acepta, C usa una regla que el ensayo 3 refuta, D ignora el cambio de 60 a 80 °C. RESOLVER: T final esperada = (20 + 80) ÷ 2 = 50 °C; la respuesta es B. VERIFICAR: 50 °C está entre 20 y 80 °C, a la misma distancia de ambas (30 °C), como corresponde a masas iguales; y el criterio reproduce el ensayo 1: (20 + 60) ÷ 2 = 40 °C.",
     "que_identificar": "Que en todos los ensayos la temperatura final queda entre las iniciales, que con masas iguales es el promedio y que en el ensayo 4 las masas son iguales pero el agua caliente está a 80 °C.",
     "que_revisar": "Calor y temperatura como conceptos distintos; equilibrio térmico; temperatura de mezcla de porciones de agua (promedio ponderado por la masa); evaluación de predicciones con datos.",
-    "refuerzo_ids": ["CIE-002", "CIE-022"],
+    "refuerzo_ids": [
+      "CIE-002",
+      "CIE-022"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["calor", "temperatura", "equilibrio termico", "indagacion", "experimento escolar", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "calor",
+      "temperatura",
+      "equilibrio termico",
+      "indagacion",
+      "experimento escolar",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-032",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -490,8 +776,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Propiedades observadas de las muestras",
-      "columnas": ["Muestra", "Estado a 25 °C", "Conduce la electricidad", "Aspecto", "Al golpearla"],
-      "filas": [["W", "Sólido", "Sí, muy bien", "Brillo metálico rojizo", "Se aplana sin romperse"], ["X", "Gas", "No", "Incoloro", "No aplica"], ["Y", "Sólido", "No", "Amarillo opaco", "Se rompe en pedazos"], ["Z", "Sólido", "Muy poco", "Brillo gris", "Se rompe en pedazos"]],
+      "columnas": [
+        "Muestra",
+        "Estado a 25 °C",
+        "Conduce la electricidad",
+        "Aspecto",
+        "Al golpearla"
+      ],
+      "filas": [
+        [
+          "W",
+          "Sólido",
+          "Sí, muy bien",
+          "Brillo metálico rojizo",
+          "Se aplana sin romperse"
+        ],
+        [
+          "X",
+          "Gas",
+          "No",
+          "Incoloro",
+          "No aplica"
+        ],
+        [
+          "Y",
+          "Sólido",
+          "No",
+          "Amarillo opaco",
+          "Se rompe en pedazos"
+        ],
+        [
+          "Z",
+          "Sólido",
+          "Muy poco",
+          "Brillo gris",
+          "Se rompe en pedazos"
+        ]
+      ],
       "nota": "Todas las muestras se observaron a la misma temperatura y presión."
     },
     "enunciado": "¿Cuál muestra corresponde a un metal adecuado para fabricar el alambre del cable?",
@@ -536,17 +857,33 @@
     "explicacion": "LEER: cuatro muestras con estado, conductividad, aspecto y comportamiento al golpe; el cable necesita buena conducción y capacidad de estirarse en hilos. COMPRENDER: se pide la muestra que sea un metal adecuado para ese uso. INTERPRETAR: los metales conducen bien, tienen brillo y son maleables y dúctiles; los no metales no conducen, son opacos y frágiles; los metaloides tienen propiedades intermedias. REPRESENTAR: W: sí conduce, brillo, maleable → metal; X: gas, no conduce → no metal; Y: no conduce, opaco, frágil → no metal; Z: conduce poco, frágil → metaloide. RAZONAR: solo W cumple las dos exigencias del cable (conducir muy bien y deformarse sin romperse). RESOLVER: la respuesta es C. VERIFICAR: las tres columnas de propiedades de W coinciden con lo que se espera del cobre de los cables reales.",
     "que_identificar": "Las columnas de conductividad y de comportamiento al golpe, y las dos exigencias del uso (conducir bien y estirarse sin romperse).",
     "que_revisar": "Propiedades de metales, no metales y metaloides; ubicación en la tabla periódica; relación entre propiedades y usos de los materiales.",
-    "refuerzo_ids": ["CIE-034", "CIE-003"],
+    "refuerzo_ids": [
+      "CIE-034",
+      "CIE-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["tabla periodica", "metales", "no metales", "propiedades", "laboratorio", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "tabla periodica",
+      "metales",
+      "no metales",
+      "propiedades",
+      "laboratorio",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   },
   {
     "id": "CIE-033",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -599,17 +936,31 @@
     "explicacion": "LEER: solución original a 50 g/L; se toman 40 mL y se completa con agua hasta 200 mL; se buscaba 10 g/L. COMPRENDER: se pide la concentración final y la razón. INTERPRETAR: al diluir, la masa de soluto se conserva y el volumen aumenta, así que la concentración disminuye. REPRESENTAR: masa de sal = 50 g/L × 0,040 L = 2 g; concentración final = 2 g ÷ 0,200 L. RAZONAR: B ignora el cambio de volumen, C olvida dividir entre el volumen, D invierte la relación. RESOLVER: 2 ÷ 0,2 = 10 g/L; la respuesta es A. VERIFICAR: el volumen se multiplicó por 5 (40 → 200 mL) y la concentración se dividió por 5 (50 → 10 g/L), como corresponde a una dilución; y coincide con los 10 g/L que pedía la práctica.",
     "que_identificar": "Que la masa de sal proviene únicamente de los 40 mL tomados y que la concentración final se calcula con el volumen final de 200 mL expresado en litros.",
     "que_revisar": "Concentración en g/L; conservación del soluto en una dilución; relación inversa entre volumen y concentración (C₁V₁ = C₂V₂); conversión mL ↔ L.",
-    "refuerzo_ids": ["CIE-016", "CIE-023"],
+    "refuerzo_ids": [
+      "CIE-016",
+      "CIE-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["soluciones", "concentracion", "dilucion", "laboratorio", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "soluciones",
+      "concentracion",
+      "dilucion",
+      "laboratorio",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-034",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -622,8 +973,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Propiedades de las cuatro sustancias",
-      "columnas": ["Sustancia", "Punto de fusión (°C)", "Conduce en estado sólido", "Se disuelve en agua", "Conduce disuelta en agua"],
-      "filas": [["1", 801, "No", "Sí", "Sí"], ["2", -23, "No", "No", "No aplica"], ["3", 1085, "Sí", "No", "No aplica"], ["4", 186, "No", "Sí", "No"]],
+      "columnas": [
+        "Sustancia",
+        "Punto de fusión (°C)",
+        "Conduce en estado sólido",
+        "Se disuelve en agua",
+        "Conduce disuelta en agua"
+      ],
+      "filas": [
+        [
+          "1",
+          801,
+          "No",
+          "Sí",
+          "Sí"
+        ],
+        [
+          "2",
+          -23,
+          "No",
+          "No",
+          "No aplica"
+        ],
+        [
+          "3",
+          1085,
+          "Sí",
+          "No",
+          "No aplica"
+        ],
+        [
+          "4",
+          186,
+          "No",
+          "Sí",
+          "No"
+        ]
+      ],
       "nota": "Todas las medidas se hicieron a presión normal."
     },
     "enunciado": "¿Cuál sustancia tiene enlace iónico y qué evidencia de la tabla lo sustenta?",
@@ -668,17 +1054,34 @@
     "explicacion": "LEER: cuatro sustancias con punto de fusión, conductividad en sólido, solubilidad y conductividad en solución; el contexto explica que los iones solo se mueven fundidos o disueltos, y que en los metales los electrones se mueven en el sólido. COMPRENDER: se pide la sustancia iónica y la evidencia. INTERPRETAR: la 'huella' iónica es: no conduce en sólido, sí conduce disuelta, punto de fusión alto. REPRESENTAR: 1 → iónica; 2 → covalente no polar (líquida, insoluble, no conduce); 3 → metal (conduce en sólido); 4 → covalente polar (soluble pero no conduce). RAZONAR: A confunde conducción en sólido (metal) con iónico; B usa la solubilidad como única prueba; C interpreta mal el punto de fusión; D usa las tres columnas de forma coherente con el contexto. RESOLVER: la respuesta es D. VERIFICAR: cada propiedad de la sustancia 1 coincide con la descripción de las sustancias iónicas dada por la profesora.",
     "que_identificar": "La diferencia entre conducir en estado sólido y conducir disuelta, y la fila que combina alto punto de fusión, no conducción en sólido y conducción en solución.",
     "que_revisar": "Tipos de enlace (iónico, covalente, metálico) y las propiedades que los distinguen: punto de fusión, solubilidad, conductividad en sólido, fundido y en solución.",
-    "refuerzo_ids": ["CIE-032", "CIE-019"],
+    "refuerzo_ids": [
+      "CIE-032",
+      "CIE-019"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["enlace quimico", "ionico", "covalente", "metalico", "propiedades", "laboratorio", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "enlace quimico",
+      "ionico",
+      "covalente",
+      "metalico",
+      "propiedades",
+      "laboratorio",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   },
   {
     "id": "CIE-035",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades",
@@ -694,8 +1097,48 @@
       "eje_x": "Mes",
       "eje_y": "Energía producida (kWh)",
       "series": [
-        { "nombre": "Sistema solar", "valores": [["Enero", 900], ["Abril", 700], ["Julio", 800], ["Octubre", 650]] },
-        { "nombre": "Turbina eólica", "valores": [["Enero", 400], ["Abril", 300], ["Julio", 1200], ["Octubre", 500]] }
+        {
+          "nombre": "Sistema solar",
+          "valores": [
+            [
+              "Enero",
+              900
+            ],
+            [
+              "Abril",
+              700
+            ],
+            [
+              "Julio",
+              800
+            ],
+            [
+              "Octubre",
+              650
+            ]
+          ]
+        },
+        {
+          "nombre": "Turbina eólica",
+          "valores": [
+            [
+              "Enero",
+              400
+            ],
+            [
+              "Abril",
+              300
+            ],
+            [
+              "Julio",
+              1200
+            ],
+            [
+              "Octubre",
+              500
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "Con base en los datos, ¿cuál decisión está mejor sustentada para reemplazar la planta de diésel?",
@@ -740,17 +1183,34 @@
     "explicacion": "LEER: la vereda consume 750 kWh al mes; el gráfico da la producción solar (900, 700, 800, 650) y eólica (400, 300, 1 200, 500) en enero, abril, julio y octubre; el diésel es costoso y contamina. COMPRENDER: se pide la decisión mejor sustentada por los datos para reemplazar el diésel. INTERPRETAR: hay que comparar cada opción con el consumo MES A MES, no en un solo mes ni en promedio. REPRESENTAR: solar cubre 2 de 4 meses; eólica cubre 1 de 4; solar + eólica: 1 300, 1 000, 2 000 y 1 150 kWh, cubre 4 de 4. RAZONAR: A se apoya en un solo mes; D en un promedio que oculta meses deficitarios; C ignora los datos; B verifica la cobertura en todos los meses y aprovecha que las fuentes se complementan. RESOLVER: la respuesta es B. VERIFICAR: el mes más ajustado de la combinación es abril, con 1 000 kWh, todavía un 33 % por encima del consumo.",
     "que_identificar": "El consumo mensual de 750 kWh como referencia, y en qué meses cada sistema queda por debajo de ese valor.",
     "que_revisar": "Fuentes de energía renovable y no renovable; intermitencia y complementariedad de la energía solar y eólica; uso de promedios frente a datos mes a mes para tomar decisiones.",
-    "refuerzo_ids": ["CIE-004", "CIE-020"],
+    "refuerzo_ids": [
+      "CIE-004",
+      "CIE-020"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["energia", "energia renovable", "solar", "eolica", "cts", "la guajira", "grafico de barras", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "energia",
+      "energia renovable",
+      "solar",
+      "eolica",
+      "cts",
+      "la guajira",
+      "grafico de barras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ciencia_y_decisiones"
   },
   {
     "id": "CIE-036",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -763,8 +1223,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Cobertura de vacunación contra el sarampión y casos registrados en la región",
-      "columnas": ["Año", "Cobertura de vacunación (%)", "Casos por 100 000 habitantes"],
-      "filas": [["2014", 95, "0,2"], ["2016", 92, "0,5"], ["2018", 85, "3,1"], ["2020", 78, "12,4"], ["2022", 90, "2,0"]],
+      "columnas": [
+        "Año",
+        "Cobertura de vacunación (%)",
+        "Casos por 100 000 habitantes"
+      ],
+      "filas": [
+        [
+          "2014",
+          95,
+          "0,2"
+        ],
+        [
+          "2016",
+          92,
+          "0,5"
+        ],
+        [
+          "2018",
+          85,
+          "3,1"
+        ],
+        [
+          "2020",
+          78,
+          "12,4"
+        ],
+        [
+          "2022",
+          90,
+          "2,0"
+        ]
+      ],
       "nota": "Datos construidos con fines didácticos a partir de patrones reportados por organismos de salud."
     },
     "enunciado": "¿Cuál es la evaluación correcta del mensaje que circula en redes sociales?",
@@ -809,10 +1299,21 @@
     "explicacion": "LEER: la tabla da cobertura y casos por 100 000 en cinco años; el umbral de inmunidad de rebaño es 95 %; el mensaje afirma que las vacunas no sirven porque con 90 % hubo casos. COMPRENDER: se pide evaluar el mensaje con los datos y el conocimiento científico. INTERPRETAR: a menor cobertura, más casos (95 % → 0,2; 78 % → 12,4); al subir la cobertura, bajan (90 % → 2,0); 90 % sigue por debajo del 95 %. REPRESENTAR: cobertura ↓ → casos ↑; cobertura ↑ → casos ↓; casos = 0 solo se espera con cobertura ≥ 95 %. RAZONAR: A exige cero casos sin considerar el umbral; B inventa una causa que los datos no muestran; D niega una relación que cuatro de cinco filas evidencian; C describe la relación y explica los casos de 2022 con el umbral del 95 %. RESOLVER: la respuesta es C. VERIFICAR: la explicación C es coherente con cada fila y con la definición de inmunidad de rebaño dada en el contexto.",
     "que_identificar": "La relación inversa entre cobertura y casos a lo largo de la tabla y el umbral del 95 % mencionado en el contexto.",
     "que_revisar": "Vacunas y sistema inmune; inmunidad de rebaño y umbral de cobertura; evaluación de afirmaciones con datos; diferencia entre 'menos casos' y 'ningún caso'.",
-    "refuerzo_ids": ["CIE-008", "CIE-012"],
+    "refuerzo_ids": [
+      "CIE-008",
+      "CIE-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["vacunas", "salud publica", "inmunidad de rebano", "cts", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vacunas",
+      "salud publica",
+      "inmunidad de rebano",
+      "cts",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   }
 ]

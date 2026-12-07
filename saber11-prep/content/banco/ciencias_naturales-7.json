@@ -3,7 +3,11 @@
     "id": "CIE-101",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -16,12 +20,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Energía almacenada por nivel trófico (sabana, datos hipotéticos)",
-      "columnas": ["Nivel trófico","Ejemplo","Energía (kJ/m² por año)"],
+      "columnas": [
+        "Nivel trófico",
+        "Ejemplo",
+        "Energía (kJ/m² por año)"
+      ],
       "filas": [
-        ["Productores","Pastos",10000],
-        ["Consumidores primarios","Chigüiros, saltamontes",1000],
-        ["Consumidores secundarios","Zorros, aves insectívoras",100],
-        ["Consumidores terciarios","Jaguar, águila",10]
+        [
+          "Productores",
+          "Pastos",
+          10000
+        ],
+        [
+          "Consumidores primarios",
+          "Chigüiros, saltamontes",
+          1000
+        ],
+        [
+          "Consumidores secundarios",
+          "Zorros, aves insectívoras",
+          100
+        ],
+        [
+          "Consumidores terciarios",
+          "Jaguar, águila",
+          10
+        ]
       ],
       "nota": "La energía se midió en los organismos vivos de cada nivel."
     },
@@ -67,17 +91,31 @@
     "explicacion": "LEER: la tabla da la energía almacenada en cuatro niveles tróficos: 10 000, 1 000, 100 y 10 kJ/m² por año. COMPRENDER: se pide describir el cambio entre niveles y su causa. INTERPRETAR: cada valor es la décima parte del anterior, es decir, se transfiere alrededor del 10 %. REPRESENTAR: 10 000 × 0,1 = 1 000; 1 000 × 0,1 = 100; 100 × 0,1 = 10. RAZONAR: la energía que no pasa no desaparece: los organismos la gastan en respirar y moverse, se libera como calor y una parte queda en restos que nadie come; esto da la forma de pirámide. RESOLVER: la respuesta es la opción que indica que pasa cerca del 10 % y explica a dónde va el resto. VERIFICAR: la opción del 90 % contradice las cifras, la de energía constante ignora el calor liberado y la de energía creciente confunde tamaño individual con energía del nivel.",
     "que_identificar": "La razón constante entre filas consecutivas de la tabla (cada nivel tiene la décima parte del anterior).",
     "que_revisar": "Niveles tróficos; flujo de energía en los ecosistemas; regla del 10 %; pirámides de energía.",
-    "refuerzo_ids": ["CIE-102","CIE-040"],
+    "refuerzo_ids": [
+      "CIE-102",
+      "CIE-040"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["ecosistemas","piramide de energia","niveles troficos","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ecosistemas",
+      "piramide de energia",
+      "niveles troficos",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-102",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -130,17 +168,30 @@
     "explicacion": "LEER: el registro muestra líquenes, luego pastos con formación de suelo, luego arbustos con humedad y sombra, y al final árboles; las semillas de árbol del año 1 no germinaron. COMPRENDER: se pide explicar por qué los árboles llegan al final. INTERPRETAR: el dato clave es que las mismas semillas fallan en el año 1 y prosperan en el año 7, así que lo que cambió fue el ambiente. REPRESENTAR: roca desnuda → suelo delgado → suelo húmedo con sombra → condiciones aptas para árboles. RAZONAR: las especies pioneras toleran la roca desnuda y, al vivir y morir allí, forman suelo y retienen agua; eso permite que lleguen especies más exigentes. RESOLVER: la respuesta es la opción que señala que las pioneras modifican el ambiente y crean las condiciones para los árboles. VERIFICAR: las otras opciones contradicen el dato de las semillas del año 1 o proponen mecanismos que el registro no respalda.",
     "que_identificar": "La observación de que las semillas de árbol estaban presentes desde el año 1 pero solo germinaron cuando había suelo, humedad y sombra.",
     "que_revisar": "Sucesión ecológica primaria y secundaria; especies pioneras; formación del suelo; requisitos de germinación.",
-    "refuerzo_ids": ["CIE-101","CIE-040"],
+    "refuerzo_ids": [
+      "CIE-101",
+      "CIE-040"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["ecosistemas","sucesion ecologica","especies pioneras","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ecosistemas",
+      "sucesion ecologica",
+      "especies pioneras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-103",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -153,12 +204,42 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Germinación de fríjol en cuatro condiciones (10 días)",
-      "columnas": ["Bandeja","Temperatura","Luz","Riego diario","Semillas germinadas"],
+      "columnas": [
+        "Bandeja",
+        "Temperatura",
+        "Luz",
+        "Riego diario",
+        "Semillas germinadas"
+      ],
       "filas": [
-        ["Bandeja 1","25 °C","Con luz","10 mL","45 de 50 (90 %)"],
-        ["Bandeja 2","25 °C","Sin luz","10 mL","44 de 50 (88 %)"],
-        ["Bandeja 3","25 °C","Con luz","0 mL","0 de 50 (0 %)"],
-        ["Bandeja 4","10 °C","Con luz","10 mL","15 de 50 (30 %)"]
+        [
+          "Bandeja 1",
+          "25 °C",
+          "Con luz",
+          "10 mL",
+          "45 de 50 (90 %)"
+        ],
+        [
+          "Bandeja 2",
+          "25 °C",
+          "Sin luz",
+          "10 mL",
+          "44 de 50 (88 %)"
+        ],
+        [
+          "Bandeja 3",
+          "25 °C",
+          "Con luz",
+          "0 mL",
+          "0 de 50 (0 %)"
+        ],
+        [
+          "Bandeja 4",
+          "10 °C",
+          "Con luz",
+          "10 mL",
+          "15 de 50 (30 %)"
+        ]
       ],
       "nota": "Todas las bandejas tenían la misma tierra y la misma profundidad de siembra."
     },
@@ -204,17 +285,31 @@
     "explicacion": "LEER: cuatro bandejas con 50 semillas; se varían temperatura, luz y riego, y se registra el porcentaje germinado. COMPRENDER: se pide qué factores afectan la germinación según los datos. INTERPRETAR: para aislar un factor hay que comparar bandejas que difieren en una sola variable. REPRESENTAR: luz (1 frente a 2): 90 % y 88 %; riego (1 frente a 3): 90 % y 0 %; temperatura (1 frente a 4): 90 % y 30 %. RAZONAR: una diferencia de 2 puntos es despreciable, mientras que 90 y 60 puntos indican un efecto claro; por tanto, agua y temperatura sí afectan, la luz no. RESOLVER: la respuesta es la opción que señala agua y temperatura como factores y descarta la luz. VERIFICAR: la conclusión usa las cuatro filas y no afirma nada que no se haya medido, como la muerte de las semillas.",
     "que_identificar": "Los pares de bandejas que difieren en una sola variable y el tamaño de la diferencia en cada par.",
     "que_revisar": "Variables independiente, dependiente y controladas; comparación de ensayos cambiando una sola variable; requisitos de la germinación.",
-    "refuerzo_ids": ["CIE-106","CIE-092"],
+    "refuerzo_ids": [
+      "CIE-106",
+      "CIE-092"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["indagacion","control de variables","germinacion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "indagacion",
+      "control de variables",
+      "germinacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIE-104",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -267,17 +362,31 @@
     "explicacion": "LEER: madre A, padre B, primer hijo O; tres alelos, Iᴬ e Iᴮ dominan sobre i y son codominantes entre sí. COMPRENDER: se pide la probabilidad de un hijo AB. INTERPRETAR: el grupo O exige genotipo ii, así que cada padre tiene un alelo i; con sus fenotipos, la madre es Iᴬi y el padre Iᴮi. REPRESENTAR: cuadro de Punnett de Iᴬi × Iᴮi: IᴬIᴮ, Iᴬi, Iᴮi, ii. RAZONAR: las cuatro combinaciones son igualmente probables y solo IᴬIᴮ produce grupo AB. RESOLVER: la respuesta es la opción que da 25 % y justifica los genotipos heterocigotos de los padres. VERIFICAR: el mismo cuadro predice 25 % de hijos O, lo que es coherente con el primer hijo de la familia.",
     "que_identificar": "Que el hijo del grupo O obliga a que cada progenitor sea heterocigoto y porte el alelo i.",
     "que_revisar": "Alelos múltiples; codominancia; genotipo y fenotipo; cuadro de Punnett.",
-    "refuerzo_ids": ["CIE-064","CIE-105"],
+    "refuerzo_ids": [
+      "CIE-064",
+      "CIE-105"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["genetica","grupos sanguineos","codominancia","punnett","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "genetica",
+      "grupos sanguineos",
+      "codominancia",
+      "punnett",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIE-105",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -295,7 +404,36 @@
       "series": [
         {
           "nombre": "Actividad",
-          "valores": [["10",0.4],["20",0.9],["30",1.6],["40",2.4],["50",1.8],["60",0.6],["70",0.1]]
+          "valores": [
+            [
+              "10",
+              0.4
+            ],
+            [
+              "20",
+              0.9
+            ],
+            [
+              "30",
+              1.6
+            ],
+            [
+              "40",
+              2.4
+            ],
+            [
+              "50",
+              1.8
+            ],
+            [
+              "60",
+              0.6
+            ],
+            [
+              "70",
+              0.1
+            ]
+          ]
         }
       ]
     },
@@ -341,17 +479,31 @@
     "explicacion": "LEER: la gráfica muestra la actividad de la amilasa de 10 °C a 70 °C, con máximo de 2,4 mg/min a 40 °C y caída hasta 0,1 mg/min; al enfriar, las muestras calentadas no recuperan actividad. COMPRENDER: se pide un modelo que explique la curva y la irreversibilidad. INTERPRETAR: hay dos tramos: ascenso (10 a 40 °C) y descenso (40 a 70 °C). REPRESENTAR: ascenso = más movimiento molecular, más choques enzima-sustrato; descenso = pérdida de la forma tridimensional de la proteína. RAZONAR: la amilasa es una proteína; el calor rompe las interacciones que mantienen su forma y el sitio activo deja de encajar con el almidón; si fuera reversible, la actividad regresaría al enfriar. RESOLVER: la respuesta es la opción que combina aumento de choques y desnaturalización irreversible. VERIFICAR: el máximo cerca de 37-40 °C coincide con la temperatura corporal, donde la amilasa salival actúa normalmente.",
     "que_identificar": "El máximo de la curva a 40 °C, la caída posterior y el dato de que al enfriar no se recupera la actividad.",
     "que_revisar": "Enzimas como proteínas; sitio activo; efecto de la temperatura y el pH; desnaturalización.",
-    "refuerzo_ids": ["CIE-093","CIE-035"],
+    "refuerzo_ids": [
+      "CIE-093",
+      "CIE-035"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["enzimas","desnaturalizacion","temperatura","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "enzimas",
+      "desnaturalizacion",
+      "temperatura",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "celula"
   },
   {
     "id": "CIE-106",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -404,17 +556,30 @@
     "explicacion": "LEER: 20 lechugas, todas con fertilizante, crecen 18 cm en un mes y el estudiante concluye que el fertilizante funciona. COMPRENDER: se pide la debilidad del diseño que invalida la conclusión. INTERPRETAR: la conclusión compara implícitamente con \"lo que habrían crecido sin fertilizante\", pero ese dato no se midió. REPRESENTAR: grupo experimental (con fertilizante) = 18 cm; grupo de control (sin fertilizante) = no existe. RAZONAR: para afirmar que una variable causa un efecto hay que comparar con un grupo igual en todo salvo en esa variable; sin control, el sol, el riego y la tierra del patio son explicaciones alternativas. RESOLVER: la respuesta es la opción que señala la falta de un grupo sin fertilizante en las mismas condiciones. VERIFICAR: las demás opciones proponen mejoras (más plantas, otra variable, más tiempo) que no eliminan las explicaciones alternativas.",
     "que_identificar": "Que todas las plantas recibieron fertilizante y que la conclusión supone una comparación que nunca se hizo.",
     "que_revisar": "Grupo de control y grupo experimental; variables controladas; conclusiones causales en un experimento.",
-    "refuerzo_ids": ["CIE-103","CIE-100"],
+    "refuerzo_ids": [
+      "CIE-103",
+      "CIE-100"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["indagacion","diseno experimental","grupo de control","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "indagacion",
+      "diseno experimental",
+      "grupo de control",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIE-107",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -432,11 +597,53 @@
       "series": [
         {
           "nombre": "Camila",
-          "valores": [["0",0],["15",4],["30",8],["45",12],["60",16]]
+          "valores": [
+            [
+              "0",
+              0
+            ],
+            [
+              "15",
+              4
+            ],
+            [
+              "30",
+              8
+            ],
+            [
+              "45",
+              12
+            ],
+            [
+              "60",
+              16
+            ]
+          ]
         },
         {
           "nombre": "Andrés",
-          "valores": [["0",6],["15",8],["30",10],["45",12],["60",14]]
+          "valores": [
+            [
+              "0",
+              6
+            ],
+            [
+              "15",
+              8
+            ],
+            [
+              "30",
+              10
+            ],
+            [
+              "45",
+              12
+            ],
+            [
+              "60",
+              14
+            ]
+          ]
         }
       ]
     },
@@ -482,17 +689,31 @@
     "explicacion": "LEER: la gráfica da la posición de Camila (de 0 a 16 km) y de Andrés (de 6 a 14 km) cada 15 minutos durante una hora. COMPRENDER: se pide comparar rapideces y determinar si se encuentran. INTERPRETAR: en una gráfica posición-tiempo la rapidez es la pendiente, y un cruce de líneas indica misma posición al mismo tiempo. REPRESENTAR: Camila: 16 km / 1 h = 16 km/h; Andrés: (14 − 6) km / 1 h = 8 km/h; a los 45 min ambos marcan 12 km. RAZONAR: la línea más inclinada corresponde a la mayor rapidez, y el punto común (45 min, 12 km) es el encuentro. RESOLVER: la respuesta es la opción que da 16 km/h y 8 km/h y ubica el encuentro a los 45 min en el km 12. VERIFICAR: Camila necesita cerrar 6 km de ventaja a 8 km/h de diferencia: 6/8 h = 0,75 h = 45 min, coherente con la gráfica.",
     "que_identificar": "La pendiente de cada línea y el punto donde las dos series tienen el mismo valor de posición.",
     "que_revisar": "Movimiento rectilíneo uniforme; gráficas posición-tiempo; rapidez como pendiente; conversión de unidades.",
-    "refuerzo_ids": ["CIE-001","CIE-109"],
+    "refuerzo_ids": [
+      "CIE-001",
+      "CIE-109"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cinematica","grafica posicion-tiempo","rapidez","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cinematica",
+      "grafica posicion-tiempo",
+      "rapidez",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cinematica"
   },
   {
     "id": "CIE-108",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -545,17 +766,31 @@
     "explicacion": "LEER: un bloque de acero se hunde y un casco de acero lleno de aire flota; densidades: acero 7 850, agua de mar 1 025, aire 1,2 kg/m³. COMPRENDER: se pide explicar la diferencia. INTERPRETAR: un objeto flota si su densidad promedio es menor que la del fluido. REPRESENTAR: densidad promedio = masa total / volumen total; en el casco el volumen total incluye el aire interior, que casi no aporta masa. RAZONAR: el bloque macizo tiene densidad 7 850 kg/m³ > 1 025 kg/m³ y se hunde; el casco, al ser en su mayoría aire, tiene densidad promedio menor que 1 025 kg/m³ y flota. RESOLVER: la respuesta es la opción que explica la flotación por la densidad promedio del conjunto acero más aire. VERIFICAR: si el casco se llena de agua (naufragio), su densidad promedio supera la del agua y se hunde, lo que confirma el papel del aire.",
     "que_identificar": "Que el casco está hecho de acero pero lleno de aire, y las densidades del acero, el agua y el aire.",
     "que_revisar": "Densidad promedio; principio de Arquímedes; condición de flotación; empuje y volumen desplazado.",
-    "refuerzo_ids": ["CIE-004","CIE-116"],
+    "refuerzo_ids": [
+      "CIE-004",
+      "CIE-116"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["fluidos","flotacion","densidad","arquimedes","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fluidos",
+      "flotacion",
+      "densidad",
+      "arquimedes",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fluidos_presion"
   },
   {
     "id": "CIE-109",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -568,8 +803,50 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Periodo de péndulos de distinta longitud y masa",
-      "columnas": ["Ensayo","Longitud (m)","Masa (g)","Tiempo de 10 oscilaciones (s)","Periodo (s)"],
-      "filas": [["1","0,25",50,"10,0","1,0"],["2","1,00",50,"20,1","2,0"],["3","1,00",100,"20,0","2,0"],["4","1,00",200,"20,1","2,0"],["5","2,25",50,"30,1","3,0"]],
+      "columnas": [
+        "Ensayo",
+        "Longitud (m)",
+        "Masa (g)",
+        "Tiempo de 10 oscilaciones (s)",
+        "Periodo (s)"
+      ],
+      "filas": [
+        [
+          "1",
+          "0,25",
+          50,
+          "10,0",
+          "1,0"
+        ],
+        [
+          "2",
+          "1,00",
+          50,
+          "20,1",
+          "2,0"
+        ],
+        [
+          "3",
+          "1,00",
+          100,
+          "20,0",
+          "2,0"
+        ],
+        [
+          "4",
+          "1,00",
+          200,
+          "20,1",
+          "2,0"
+        ],
+        [
+          "5",
+          "2,25",
+          50,
+          "30,1",
+          "3,0"
+        ]
+      ],
       "nota": "Periodo = tiempo de 10 oscilaciones ÷ 10."
     },
     "enunciado": "¿Qué puede concluirse sobre la predicción y sobre el patrón de los datos?",
@@ -614,17 +891,32 @@
     "explicacion": "LEER: la predicción dice que más masa implica mayor periodo; la tabla da cinco ensayos con longitudes y masas distintas. COMPRENDER: se pide evaluar la predicción y describir el patrón. INTERPRETAR: para probar el efecto de la masa se comparan ensayos de igual longitud (2, 3 y 4); para el de la longitud, ensayos de igual masa (1, 2 y 5). REPRESENTAR: masa 50, 100, 200 g → periodo 2,0 s en los tres; longitud 0,25, 1,00, 2,25 m → periodo 1,0, 2,0, 3,0 s. RAZONAR: la masa no cambia el periodo, así que la predicción se refuta; el periodo crece con la longitud, pero cuadruplicar la longitud solo lo duplica, lo que corresponde a una relación con la raíz cuadrada. RESOLVER: la respuesta es la opción que refuta la predicción y describe el patrón con la longitud. VERIFICAR: las raíces cuadradas de 0,25, 1,00 y 2,25 son 0,5, 1,0 y 1,5, exactamente proporcionales a 1,0, 2,0 y 3,0 s.",
     "que_identificar": "Los ensayos que comparten longitud y difieren solo en masa, y los que comparten masa y difieren en longitud.",
     "que_revisar": "Péndulo simple; variables que determinan el periodo; comparación controlada de ensayos; error de medición.",
-    "refuerzo_ids": ["CIE-107","CIE-092"],
+    "refuerzo_ids": [
+      "CIE-107",
+      "CIE-092"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["pendulo","periodo","indagacion","prediccion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "pendulo",
+      "periodo",
+      "indagacion",
+      "prediccion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-110",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -637,8 +929,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Voltaje y corriente en una resistencia",
-      "columnas": ["Voltaje (V)","Corriente (A)"],
-      "filas": [[2,"0,10"],[4,"0,20"],[6,"0,30"],[8,"0,40"]],
+      "columnas": [
+        "Voltaje (V)",
+        "Corriente (A)"
+      ],
+      "filas": [
+        [
+          2,
+          "0,10"
+        ],
+        [
+          4,
+          "0,20"
+        ],
+        [
+          6,
+          "0,30"
+        ],
+        [
+          8,
+          "0,40"
+        ]
+      ],
       "nota": "La temperatura de la resistencia se mantuvo constante."
     },
     "enunciado": "Si la fuente se ajusta a 12 V, ¿qué corriente se espera y cuál es el valor de la resistencia?",
@@ -683,17 +995,31 @@
     "explicacion": "LEER: la tabla da pares voltaje-corriente: 2 V → 0,10 A, 4 V → 0,20 A, 6 V → 0,30 A, 8 V → 0,40 A. COMPRENDER: se pide la corriente a 12 V y la resistencia. INTERPRETAR: la corriente es proporcional al voltaje, señal de un conductor óhmico. REPRESENTAR: R = V/I = 2 V / 0,10 A = 20 Ω, igual en todas las filas. RAZONAR: como R es constante, I = V/R = 12 V / 20 Ω = 0,60 A. RESOLVER: la respuesta es la opción que da 0,60 A con una resistencia de 20 Ω. VERIFICAR: la tabla sube 0,10 A por cada 2 V; de 8 V a 12 V hay dos pasos más, así que 0,40 + 0,20 = 0,60 A, lo que coincide.",
     "que_identificar": "El cociente constante entre voltaje y corriente en todas las filas de la tabla.",
     "que_revisar": "Ley de Ohm; resistencia eléctrica; proporcionalidad directa; extrapolación de una relación lineal.",
-    "refuerzo_ids": ["CIE-023","CIE-111"],
+    "refuerzo_ids": [
+      "CIE-023",
+      "CIE-111"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["electricidad","ley de ohm","resistencia","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "electricidad",
+      "ley de ohm",
+      "resistencia",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIE-111",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -746,17 +1072,31 @@
     "explicacion": "LEER: 200 g de hielo a 0 °C terminan como agua a 20 °C; L = 334 J/g, c = 4,18 J/(g·°C). COMPRENDER: se pide la energía total absorbida. INTERPRETAR: hay dos etapas: cambio de estado a temperatura constante y luego aumento de temperatura del líquido. REPRESENTAR: Q₁ = m·L = 200 × 334 = 66 800 J; Q₂ = m·c·ΔT = 200 × 4,18 × 20 = 16 720 J. RAZONAR: ambas etapas requieren energía del ambiente, aunque en la primera el termómetro no se mueva; el total es la suma. RESOLVER: 66 800 + 16 720 = 83 520 J ≈ 83,5 kJ; la respuesta es la opción que suma ambas etapas. VERIFICAR: la fusión consume unas cuatro veces más energía que el calentamiento, lo que explica por qué el hielo tarda tanto en derretirse comparado con lo rápido que se entibia el agua.",
     "que_identificar": "Las dos etapas del proceso (fusión a 0 °C y calentamiento hasta 20 °C) y qué constante corresponde a cada una.",
     "que_revisar": "Calor latente de fusión; calor específico; curvas de calentamiento; conservación de la energía.",
-    "refuerzo_ids": ["CIE-021","CIE-110"],
+    "refuerzo_ids": [
+      "CIE-021",
+      "CIE-110"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["calor","calor latente","cambios de estado","calculo","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "calor",
+      "calor latente",
+      "cambios de estado",
+      "calculo",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "calor_termodinamica"
   },
   {
     "id": "CIE-112",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -769,13 +1109,31 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Observaciones en la cocina",
-      "columnas": ["Proceso","Observación"],
+      "columnas": [
+        "Proceso",
+        "Observación"
+      ],
       "filas": [
-        ["Hervir agua","Burbujas de vapor que, al enfriarse, vuelven a ser agua"],
-        ["Freír un huevo","La clara pasa de transparente a blanca y no vuelve atrás al enfriarse"],
-        ["Disolver azúcar en café","El azúcar desaparece; al evaporar el café se recupera el azúcar"],
-        ["Prender el fogón de gas","Llama azul, calor y formación de dióxido de carbono y vapor de agua"],
-        ["Picar cebolla","Trozos más pequeños con el mismo olor y sabor"]
+        [
+          "Hervir agua",
+          "Burbujas de vapor que, al enfriarse, vuelven a ser agua"
+        ],
+        [
+          "Freír un huevo",
+          "La clara pasa de transparente a blanca y no vuelve atrás al enfriarse"
+        ],
+        [
+          "Disolver azúcar en café",
+          "El azúcar desaparece; al evaporar el café se recupera el azúcar"
+        ],
+        [
+          "Prender el fogón de gas",
+          "Llama azul, calor y formación de dióxido de carbono y vapor de agua"
+        ],
+        [
+          "Picar cebolla",
+          "Trozos más pequeños con el mismo olor y sabor"
+        ]
       ],
       "nota": null
     },
@@ -821,17 +1179,31 @@
     "explicacion": "LEER: la tabla describe cinco procesos de cocina y el contexto da los criterios de cambio químico (sustancia nueva, color permanente, gas, calor y luz) y físico (misma sustancia). COMPRENDER: se pide identificar los cambios químicos. INTERPRETAR: hay que buscar en cada observación si aparece una sustancia nueva o si el cambio es reversible. REPRESENTAR: hervir → mismo agua (físico); freír → clara cambia de forma irreversible (químico); disolver → se recupera el azúcar (físico); fogón → CO₂ y agua nuevos (químico); picar → misma cebolla (físico). RAZONAR: solo en dos procesos la observación indica sustancias nuevas. RESOLVER: la respuesta es la opción que señala freír el huevo y prender el fogón. VERIFICAR: en los tres procesos físicos la tabla menciona explícitamente que la sustancia se recupera o conserva su olor y sabor.",
     "que_identificar": "En cada fila, si la observación indica una sustancia nueva o la misma sustancia con otra forma o estado.",
     "que_revisar": "Cambios físicos y químicos; evidencias de reacción; cambios de estado; disoluciones.",
-    "refuerzo_ids": ["CIE-016","CIE-113"],
+    "refuerzo_ids": [
+      "CIE-016",
+      "CIE-113"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["cambios fisicos y quimicos","reacciones","cocina","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cambios fisicos y quimicos",
+      "reacciones",
+      "cocina",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-113",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -884,17 +1256,31 @@
     "explicacion": "LEER: una bolsa con nitrato de amonio y agua, ambos a 24 °C, baja a 6 °C al mezclarse y vuelve a 24 °C en 30 minutos; no hay hielo ni partes eléctricas. COMPRENDER: se pide explicar el enfriamiento. INTERPRETAR: la temperatura cae justo cuando la sal se disuelve, así que la causa es el proceso de disolución. REPRESENTAR: disolución = romper la red del cristal (absorbe energía) + hidratar los iones (libera energía); si lo absorbido supera lo liberado, el proceso es endotérmico. RAZONAR: un proceso endotérmico toma energía del agua que lo rodea, y el agua se enfría; luego, el ambiente devuelve calor a la bolsa y la temperatura regresa a 24 °C. RESOLVER: la respuesta es la opción que describe la disolución endotérmica del nitrato de amonio. VERIFICAR: que la bolsa recupere la temperatura ambiente confirma que no había hielo almacenado, sino un intercambio de energía durante la disolución.",
     "que_identificar": "Que la caída de temperatura coincide con la disolución de la sal y que no hay hielo ni gas en la bolsa.",
     "que_revisar": "Procesos endotérmicos y exotérmicos; energía en la disolución de sales; transferencia de calor.",
-    "refuerzo_ids": ["CIE-112","CIE-021"],
+    "refuerzo_ids": [
+      "CIE-112",
+      "CIE-021"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["reacciones","endotermico","disolucion","energia","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "reacciones",
+      "endotermico",
+      "disolucion",
+      "energia",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-114",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -912,7 +1298,28 @@
       "series": [
         {
           "nombre": "Remanente",
-          "valores": [["0",100],["8",50],["16",25],["24",12.5],["32",6.25]]
+          "valores": [
+            [
+              "0",
+              100
+            ],
+            [
+              "8",
+              50
+            ],
+            [
+              "16",
+              25
+            ],
+            [
+              "24",
+              12.5
+            ],
+            [
+              "32",
+              6.25
+            ]
+          ]
         }
       ]
     },
@@ -958,17 +1365,31 @@
     "explicacion": "LEER: vida media del yodo-131 de 8 días; la gráfica da 100, 50, 25, 12,5 y 6,25 % a los 0, 8, 16, 24 y 32 días; la predicción afirma que a los 24 días no queda nada. COMPRENDER: se pide evaluar la predicción con el patrón. INTERPRETAR: cada punto es la mitad del anterior, un decaimiento exponencial. REPRESENTAR: remanente = 100 % × (1/2)ⁿ, con n vidas medias; n = 3 → 12,5 %; n = 4 → 6,25 %. RAZONAR: dividir repetidamente por dos nunca da cero exactamente; la predicción confunde \"tres mitades sucesivas\" con \"tres veces el 50 % inicial\". RESOLVER: la respuesta es la opción que refuta la predicción con el 12,5 % a los 24 días y señala que nunca llega a cero. VERIFICAR: 100 × 0,5 × 0,5 × 0,5 = 12,5, que coincide con el punto de la gráfica a los 24 días.",
     "que_identificar": "Que cada punto de la gráfica es la mitad del anterior y que a los 24 días el valor leído es 12,5 %, no cero.",
     "que_revisar": "Vida media; decaimiento exponencial; isótopos radiactivos; evaluación de predicciones con datos.",
-    "refuerzo_ids": ["CIE-079","CIE-081"],
+    "refuerzo_ids": [
+      "CIE-079",
+      "CIE-081"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["radiactividad","vida media","prediccion","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "radiactividad",
+      "vida media",
+      "prediccion",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-115",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -1021,17 +1442,31 @@
     "explicacion": "LEER: producto al 5,0 % (5,0 g por 100 mL); se quiere 1 L al 0,5 %; la masa de hipoclorito se conserva al diluir. COMPRENDER: se pide el volumen del producto y el volumen final. INTERPRETAR: 0,5 % significa 0,5 g por cada 100 mL de solución final. REPRESENTAR: masa necesaria = 0,5 g/100 mL × 1 000 mL = 5,0 g; volumen de producto = 5,0 g ÷ (5,0 g/100 mL) = 100 mL. Equivalente: C₁V₁ = C₂V₂ → 5,0 × V₁ = 0,5 × 1 000 → V₁ = 100 mL. RAZONAR: el factor de dilución es 10, así que una parte de producto y nueve de agua. RESOLVER: la respuesta es la opción que indica 100 mL de producto completados hasta 1 000 mL. VERIFICAR: 5,0 g en 1 000 mL = 0,5 g en 100 mL = 0,5 %, lo pedido.",
     "que_identificar": "El significado de cada porcentaje (gramos por 100 mL) y que la masa de hipoclorito es la misma antes y después de diluir.",
     "que_revisar": "Concentración porcentual masa/volumen; dilución y factor de dilución; relación C₁V₁ = C₂V₂.",
-    "refuerzo_ids": ["CIE-088","CIE-119"],
+    "refuerzo_ids": [
+      "CIE-088",
+      "CIE-119"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["soluciones","dilucion","concentracion","desinfeccion","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "soluciones",
+      "dilucion",
+      "concentracion",
+      "desinfeccion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-116",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -1044,8 +1479,24 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Masa de distintos volúmenes del líquido desconocido",
-      "columnas": ["Volumen (mL)","Masa (g)"],
-      "filas": [[20,"15,8"],[40,"31,6"],[60,"47,4"]],
+      "columnas": [
+        "Volumen (mL)",
+        "Masa (g)"
+      ],
+      "filas": [
+        [
+          20,
+          "15,8"
+        ],
+        [
+          40,
+          "31,6"
+        ],
+        [
+          60,
+          "47,4"
+        ]
+      ],
       "nota": "La masa del recipiente ya fue descontada."
     },
     "enunciado": "¿Qué sustancia es, con mayor probabilidad, el líquido del frasco?",
@@ -1090,17 +1541,31 @@
     "explicacion": "LEER: tres pares masa-volumen del líquido y una tabla de densidades de cuatro líquidos. COMPRENDER: se pide identificar la sustancia. INTERPRETAR: la densidad es masa/volumen y es característica de cada sustancia a una temperatura dada. REPRESENTAR: 15,8/20 = 0,79; 31,6/40 = 0,79; 47,4/60 = 0,79 g/mL. RAZONAR: el cociente constante indica un líquido puro, y 0,79 g/mL coincide solo con el etanol. RESOLVER: la respuesta es la opción que identifica el etanol con el cálculo de 0,79 g/mL. VERIFICAR: ninguno de los otros líquidos daría 15,8 g en 20 mL (agua 20,0 g, aceite 18,4 g, glicerina 25,2 g).",
     "que_identificar": "El cociente masa/volumen de cada fila y su coincidencia con un valor de la tabla de densidades.",
     "que_revisar": "Densidad como propiedad característica; medición de masa y volumen; identificación de sustancias.",
-    "refuerzo_ids": ["CIE-108","CIE-004"],
+    "refuerzo_ids": [
+      "CIE-108",
+      "CIE-004"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["densidad","propiedades de la materia","identificacion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "densidad",
+      "propiedades de la materia",
+      "identificacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-117",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -1118,7 +1583,40 @@
       "series": [
         {
           "nombre": "PM2,5",
-          "valores": [["0-3",10],["3-6",9],["6-9",34],["9-12",20],["12-15",13],["15-18",17],["18-21",29],["21-24",14]]
+          "valores": [
+            [
+              "0-3",
+              10
+            ],
+            [
+              "3-6",
+              9
+            ],
+            [
+              "6-9",
+              34
+            ],
+            [
+              "9-12",
+              20
+            ],
+            [
+              "12-15",
+              13
+            ],
+            [
+              "15-18",
+              17
+            ],
+            [
+              "18-21",
+              29
+            ],
+            [
+              "21-24",
+              14
+            ]
+          ]
         }
       ]
     },
@@ -1164,17 +1662,31 @@
     "explicacion": "LEER: la gráfica de PM2,5 por franja horaria muestra 9-10 µg/m³ de madrugada, un pico de 34 entre 6 y 9, descenso a 13 al mediodía, un segundo pico de 29 entre 18 y 21 y 14 al final del día; el contexto descarta quemas y ubica la estación entre vías. COMPRENDER: se pide explicar el patrón. INTERPRETAR: dos máximos separados por un mínimo diurno es la huella típica de las horas pico de transporte. REPRESENTAR: pico de la mañana (ida al trabajo y al estudio) ↔ 34 µg/m³; pico de la tarde (regreso) ↔ 29 µg/m³; madrugada sin tráfico ↔ 9-10 µg/m³. RAZONAR: los motores de combustión emiten partículas finas; cuando circulan más vehículos la concentración sube y cuando casi no hay tráfico baja. RESOLVER: la respuesta es la opción que relaciona los picos con el tráfico vehicular. VERIFICAR: las explicaciones por sol, incendios o humedad no coinciden con los datos o contradicen el contexto.",
     "que_identificar": "Las franjas con los dos máximos, el mínimo de madrugada y las pistas del contexto (sin quemas, rodeada de vías).",
     "que_revisar": "Contaminación del aire: PM2,5 y PM10; fuentes de emisión; combustión en motores; efectos en la salud respiratoria.",
-    "refuerzo_ids": ["CIE-097","CIE-118"],
+    "refuerzo_ids": [
+      "CIE-097",
+      "CIE-118"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts","calidad del aire","pm2.5","grafica de barras","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "calidad del aire",
+      "pm2.5",
+      "grafica de barras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-118",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -1187,13 +1699,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Mercurio en organismos del río (datos hipotéticos)",
-      "columnas": ["Organismo","Nivel trófico","Se alimenta de","Mercurio (mg/kg)"],
+      "columnas": [
+        "Organismo",
+        "Nivel trófico",
+        "Se alimenta de",
+        "Mercurio (mg/kg)"
+      ],
       "filas": [
-        ["Agua del río","—","—","0,0001"],
-        ["Plancton","Productor","Luz y nutrientes","0,01"],
-        ["Sardinata","Consumidor primario","Plancton","0,08"],
-        ["Mojarra","Consumidor secundario","Sardinata","0,35"],
-        ["Bagre","Consumidor terciario","Mojarra y otros peces","1,20"]
+        [
+          "Agua del río",
+          "—",
+          "—",
+          "0,0001"
+        ],
+        [
+          "Plancton",
+          "Productor",
+          "Luz y nutrientes",
+          "0,01"
+        ],
+        [
+          "Sardinata",
+          "Consumidor primario",
+          "Plancton",
+          "0,08"
+        ],
+        [
+          "Mojarra",
+          "Consumidor secundario",
+          "Sardinata",
+          "0,35"
+        ],
+        [
+          "Bagre",
+          "Consumidor terciario",
+          "Mojarra y otros peces",
+          "1,20"
+        ]
       ],
       "nota": "Valores promedio de 20 ejemplares por especie."
     },
@@ -1239,17 +1781,32 @@
     "explicacion": "LEER: la tabla da la concentración de mercurio en agua, plancton y tres peces de niveles tróficos crecientes; la norma es 0,5 mg/kg en pescado y el mercurio no se elimina del cuerpo. COMPRENDER: se pide la conclusión mejor respaldada. INTERPRETAR: la concentración se multiplica varias veces en cada paso de la cadena: 0,01 → 0,08 → 0,35 → 1,20 mg/kg. REPRESENTAR: cada depredador come muchas presas durante su vida y retiene el mercurio de todas → concentración creciente con el nivel trófico (biomagnificación). RAZONAR: el agua tiene muy poco mercurio, pero la acumulación hace que el consumidor terciario supere la norma; la dieta explica el patrón. RESOLVER: la respuesta es la opción que describe el aumento por nivel trófico y señala que el bagre supera la norma. VERIFICAR: la mojarra (0,35) está por debajo del límite y el bagre (1,20) por encima, lo que concuerda con la conclusión.",
     "que_identificar": "El aumento sistemático de la concentración al subir de nivel trófico, la columna de alimentación y el límite de 0,5 mg/kg.",
     "que_revisar": "Bioacumulación y biomagnificación; cadenas tróficas; contaminación por mercurio; interpretación de normas de seguridad alimentaria.",
-    "refuerzo_ids": ["CIE-101","CIE-117"],
+    "refuerzo_ids": [
+      "CIE-101",
+      "CIE-117"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["cts","mercurio","biomagnificacion","mineria","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "mercurio",
+      "biomagnificacion",
+      "mineria",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-119",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -1302,17 +1859,31 @@
     "explicacion": "LEER: dosis de 2 mg de cloro por litro, solución que aporta 50 mg por mililitro y un tanque de 2 000 L. COMPRENDER: se pide el volumen de solución a agregar. INTERPRETAR: primero se halla la masa total de cloro y luego se convierte a volumen de solución. REPRESENTAR: masa = 2 mg/L × 2 000 L = 4 000 mg; volumen = 4 000 mg ÷ 50 mg/mL = 80 mL. RAZONAR: las unidades deben ser coherentes: la dosis está por litro y la solución por mililitro, pero ambas en miligramos de cloro, así que no hace falta convertir litros. RESOLVER: la respuesta es la opción que da 80 mL con 4 000 mg de cloro. VERIFICAR: 80 mL × 50 mg/mL = 4 000 mg, y 4 000 mg ÷ 2 000 L = 2 mg/L, la dosis indicada.",
     "que_identificar": "La dosis por litro, el volumen del tanque y el aporte de cloro por mililitro de solución.",
     "que_revisar": "Proporcionalidad y unidades de concentración (mg/L); desinfección del agua; conversión de unidades.",
-    "refuerzo_ids": ["CIE-115","CIE-012"],
+    "refuerzo_ids": [
+      "CIE-115",
+      "CIE-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["cts","agua potable","cloracion","calculo","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "agua potable",
+      "cloracion",
+      "calculo",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-120",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -1325,13 +1896,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Comparación de dos bombillos",
-      "columnas": ["Característica","Incandescente","LED"],
+      "columnas": [
+        "Característica",
+        "Incandescente",
+        "LED"
+      ],
       "filas": [
-        ["Potencia eléctrica","60 W","9 W"],
-        ["Flujo luminoso (luz emitida)","800 lúmenes","800 lúmenes"],
-        ["Vida útil","1 000 h","15 000 h"],
-        ["Energía en 1 000 h","60 kWh","9 kWh"],
-        ["Costo de la energía en 1 000 h","$48 000","$7 200"]
+        [
+          "Potencia eléctrica",
+          "60 W",
+          "9 W"
+        ],
+        [
+          "Flujo luminoso (luz emitida)",
+          "800 lúmenes",
+          "800 lúmenes"
+        ],
+        [
+          "Vida útil",
+          "1 000 h",
+          "15 000 h"
+        ],
+        [
+          "Energía en 1 000 h",
+          "60 kWh",
+          "9 kWh"
+        ],
+        [
+          "Costo de la energía en 1 000 h",
+          "$48 000",
+          "$7 200"
+        ]
       ],
       "nota": "Energía (kWh) = potencia (kW) × tiempo (h)."
     },
@@ -1377,10 +1972,22 @@
     "explicacion": "LEER: la afirmación dice que el LED ilumina más y por eso gasta menos; la tabla da potencia (60 W y 9 W), flujo luminoso (800 lúmenes ambos), vida útil, energía y costo en 1 000 h. COMPRENDER: hay que contrastar cada parte de la afirmación con los datos. INTERPRETAR: la luz emitida se mide en lúmenes y es igual; el consumo se mide en vatios y es muy distinto. REPRESENTAR: incandescente: 60 W → 60 kWh → $48 000; LED: 9 W → 9 kWh → $7 200; misma luz. RAZONAR: la primera parte de la afirmación (\"ilumina más\") es falsa; la segunda (\"gasta menos\") es cierta, pero no por iluminar más, sino porque transforma más energía en luz y menos en calor. RESOLVER: la respuesta es la opción que califica la afirmación como parcialmente falsa y explica la eficiencia. VERIFICAR: 0,060 kW × 1 000 h = 60 kWh y 0,009 kW × 1 000 h = 9 kWh, como indica la tabla; 60 × 800 = 48 000 pesos.",
     "que_identificar": "Que el flujo luminoso es igual en ambos bombillos y que la diferencia está en la potencia consumida.",
     "que_revisar": "Potencia y energía eléctrica; eficiencia de transformación de energía; lúmenes frente a vatios; evaluación de afirmaciones publicitarias.",
-    "refuerzo_ids": ["CIE-010","CIE-098"],
+    "refuerzo_ids": [
+      "CIE-010",
+      "CIE-098"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["cts","energia en el hogar","eficiencia","led","evaluar afirmaciones","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "energia en el hogar",
+      "eficiencia",
+      "led",
+      "evaluar afirmaciones",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ciencia_y_decisiones"
   }
 ]

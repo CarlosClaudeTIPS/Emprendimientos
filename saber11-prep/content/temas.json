@@ -1,0 +1,929 @@
+{
+  "_nota": "Taxonomía de temas y subtemas por área (prueba). Tres niveles: área (prueba de content/taxonomia.json) → tema → subtema. Cada pregunta aprobada debe tener subtema_id. Los ids son estables: cambiar un nombre no toca las preguntas; cambiar un id exige migrar. Las competencias ICFES (M1, M2, M3…) son un eje aparte y siguen en cada pregunta. `componente` enlaza el tema con el componente ICFES de content/taxonomia.json cuando aplica.",
+  "temas": [
+    {
+      "id": "aritmetica",
+      "prueba": "matematicas",
+      "nombre": "Aritmética y números",
+      "componente": "algebra_calculo",
+      "subtemas": [
+        {
+          "id": "racionales",
+          "nombre": "Operaciones con racionales",
+          "descripcion_corta": "Fracciones y decimales: sumar, restar, multiplicar, dividir y comparar.",
+          "orden": 1
+        },
+        {
+          "id": "enteros_orden",
+          "nombre": "Números enteros y orden",
+          "descripcion_corta": "Signos, recta numérica, temperaturas, deudas y altitudes.",
+          "orden": 2
+        },
+        {
+          "id": "divisibilidad",
+          "nombre": "Divisibilidad, múltiplos y divisores",
+          "descripcion_corta": "Múltiplos, divisores, mínimo común múltiplo y máximo común divisor.",
+          "orden": 3
+        },
+        {
+          "id": "potenciacion_radicacion",
+          "nombre": "Potenciación y radicación",
+          "descripcion_corta": "Potencias, raíces y sus propiedades.",
+          "orden": 4
+        },
+        {
+          "id": "razones_proporciones",
+          "nombre": "Razones y proporciones",
+          "descripcion_corta": "Comparar cantidades, mezclas, precio por unidad, velocidad.",
+          "orden": 5
+        },
+        {
+          "id": "porcentajes",
+          "nombre": "Porcentajes, aumentos y descuentos",
+          "descripcion_corta": "Calcular y comparar porcentajes, variaciones y descuentos sucesivos.",
+          "orden": 6
+        },
+        {
+          "id": "regla_de_tres",
+          "nombre": "Regla de tres simple y compuesta",
+          "descripcion_corta": "Proporcionalidad directa e inversa en problemas.",
+          "orden": 7
+        },
+        {
+          "id": "notacion_cientifica",
+          "nombre": "Notación científica y unidades",
+          "descripcion_corta": "Números muy grandes o muy pequeños y conversión de unidades.",
+          "orden": 8
+        },
+        {
+          "id": "finanzas_basicas",
+          "nombre": "Matemática financiera básica",
+          "descripcion_corta": "Interés simple y compuesto, cuotas, costos e ingresos, punto de equilibrio.",
+          "orden": 9
+        },
+        {
+          "id": "sucesiones",
+          "nombre": "Sucesiones y patrones",
+          "descripcion_corta": "Progresiones aritméticas y geométricas, regla de formación.",
+          "orden": 10
+        }
+      ],
+      "orden": 1
+    },
+    {
+      "id": "algebra",
+      "prueba": "matematicas",
+      "nombre": "Álgebra y funciones",
+      "componente": "algebra_calculo",
+      "subtemas": [
+        {
+          "id": "lenguaje_algebraico",
+          "nombre": "Expresiones algebraicas y lenguaje algebraico",
+          "descripcion_corta": "Traducir enunciados a expresiones y evaluar fórmulas.",
+          "orden": 1
+        },
+        {
+          "id": "productos_notables",
+          "nombre": "Productos notables",
+          "descripcion_corta": "Cuadrado de un binomio, suma por diferencia y otros.",
+          "orden": 2
+        },
+        {
+          "id": "factorizacion",
+          "nombre": "Factorización",
+          "descripcion_corta": "Factor común, trinomios y diferencia de cuadrados.",
+          "orden": 3
+        },
+        {
+          "id": "ecuaciones_lineales",
+          "nombre": "Ecuaciones lineales y despeje de fórmulas",
+          "descripcion_corta": "Resolver ecuaciones de primer grado y despejar una variable.",
+          "orden": 4
+        },
+        {
+          "id": "sistemas_ecuaciones",
+          "nombre": "Sistemas de ecuaciones",
+          "descripcion_corta": "Dos ecuaciones con dos incógnitas en contexto.",
+          "orden": 5
+        },
+        {
+          "id": "ecuaciones_cuadraticas",
+          "nombre": "Ecuaciones cuadráticas",
+          "descripcion_corta": "Resolver por factorización o fórmula general.",
+          "orden": 6
+        },
+        {
+          "id": "inecuaciones",
+          "nombre": "Inecuaciones",
+          "descripcion_corta": "Desigualdades lineales y su solución en la recta.",
+          "orden": 7
+        },
+        {
+          "id": "funcion_lineal",
+          "nombre": "Función lineal",
+          "descripcion_corta": "Pendiente, intercepto, gráfica y modelación de situaciones.",
+          "orden": 8
+        },
+        {
+          "id": "funcion_cuadratica",
+          "nombre": "Función cuadrática",
+          "descripcion_corta": "Vértice, máximo o mínimo, raíces y gráfica.",
+          "orden": 9
+        },
+        {
+          "id": "funcion_exponencial",
+          "nombre": "Función exponencial",
+          "descripcion_corta": "Crecimiento y decrecimiento: población, intereses, desintegración.",
+          "orden": 10
+        },
+        {
+          "id": "variacion_y_cambio",
+          "nombre": "Variación y cambio",
+          "descripcion_corta": "Razón de cambio, funciones por tramos, dominio y rango en contexto.",
+          "orden": 11
+        }
+      ],
+      "orden": 2
+    },
+    {
+      "id": "geometria",
+      "prueba": "matematicas",
+      "nombre": "Geometría y medición",
+      "componente": "geometria",
+      "subtemas": [
+        {
+          "id": "perimetro_area_volumen",
+          "nombre": "Perímetro, área y volumen",
+          "descripcion_corta": "Figuras planas, sólidos y regiones compuestas.",
+          "orden": 1
+        },
+        {
+          "id": "pitagoras",
+          "nombre": "Teorema de Pitágoras",
+          "descripcion_corta": "Lados de un triángulo rectángulo, también en tres dimensiones.",
+          "orden": 2
+        },
+        {
+          "id": "semejanza_congruencia",
+          "nombre": "Semejanza y congruencia",
+          "descripcion_corta": "Figuras semejantes, teorema de Tales y razones entre áreas.",
+          "orden": 3
+        },
+        {
+          "id": "angulos_paralelas",
+          "nombre": "Ángulos, polígonos y rectas paralelas",
+          "descripcion_corta": "Ángulos entre paralelas, suma de ángulos, polígonos y poliedros.",
+          "orden": 4
+        },
+        {
+          "id": "circunferencia",
+          "nombre": "Circunferencia y círculo",
+          "descripcion_corta": "Longitud, área, arcos y sectores circulares.",
+          "orden": 5
+        },
+        {
+          "id": "geometria_analitica",
+          "nombre": "Geometría analítica",
+          "descripcion_corta": "Plano cartesiano, distancia, punto medio, pendiente y ecuación de la recta o la circunferencia.",
+          "orden": 6
+        },
+        {
+          "id": "transformaciones",
+          "nombre": "Transformaciones en el plano",
+          "descripcion_corta": "Traslación, rotación, reflexión y homotecia.",
+          "orden": 7
+        },
+        {
+          "id": "unidades_escalas",
+          "nombre": "Unidades, conversiones y escalas",
+          "descripcion_corta": "Escalas de planos y mapas, conversión de unidades de longitud, área y volumen.",
+          "orden": 8
+        },
+        {
+          "id": "solidos_vistas",
+          "nombre": "Sólidos, desarrollos y vistas",
+          "descripcion_corta": "Caras, aristas, vértices, desarrollos planos y vistas de un sólido.",
+          "orden": 9
+        }
+      ],
+      "orden": 3
+    },
+    {
+      "id": "trigonometria",
+      "prueba": "matematicas",
+      "nombre": "Trigonometría",
+      "componente": "geometria",
+      "subtemas": [
+        {
+          "id": "razones_trigonometricas",
+          "nombre": "Razones trigonométricas",
+          "descripcion_corta": "Seno, coseno y tangente en el triángulo rectángulo.",
+          "orden": 1
+        },
+        {
+          "id": "resolucion_triangulos",
+          "nombre": "Resolución de triángulos",
+          "descripcion_corta": "Ángulos de elevación, ley del seno y del coseno.",
+          "orden": 2
+        },
+        {
+          "id": "identidades",
+          "nombre": "Identidades y funciones trigonométricas",
+          "descripcion_corta": "Identidades básicas y gráficas de seno y coseno.",
+          "orden": 3
+        }
+      ],
+      "orden": 4
+    },
+    {
+      "id": "estadistica",
+      "prueba": "matematicas",
+      "nombre": "Estadística y probabilidad",
+      "componente": "estadistica",
+      "subtemas": [
+        {
+          "id": "tablas_graficas",
+          "nombre": "Lectura de tablas y gráficas",
+          "descripcion_corta": "Barras, líneas, circulares, tablas de frecuencia y de doble entrada.",
+          "orden": 1
+        },
+        {
+          "id": "representar_datos",
+          "nombre": "Representación de datos",
+          "descripcion_corta": "Elegir la tabla o el gráfico adecuados y detectar representaciones engañosas.",
+          "orden": 2
+        },
+        {
+          "id": "tendencia_central",
+          "nombre": "Medidas de tendencia central",
+          "descripcion_corta": "Media, mediana, moda y promedio ponderado.",
+          "orden": 3
+        },
+        {
+          "id": "dispersion",
+          "nombre": "Medidas de dispersión",
+          "descripcion_corta": "Rango, cuartiles, percentiles y desviación.",
+          "orden": 4
+        },
+        {
+          "id": "conteo",
+          "nombre": "Conteo y combinatoria",
+          "descripcion_corta": "Principio multiplicativo, permutaciones, combinaciones y conjuntos.",
+          "orden": 5
+        },
+        {
+          "id": "probabilidad",
+          "nombre": "Probabilidad simple y compuesta",
+          "descripcion_corta": "Probabilidad clásica, eventos dependientes, condicional y valor esperado.",
+          "orden": 6
+        },
+        {
+          "id": "muestreo_inferencia",
+          "nombre": "Muestreo e inferencia",
+          "descripcion_corta": "Muestras, estimación, correlación frente a causalidad y lectura de estudios.",
+          "orden": 7
+        }
+      ],
+      "orden": 5
+    },
+    {
+      "id": "comprension_literal",
+      "prueba": "lectura_critica",
+      "nombre": "Comprensión literal",
+      "componente": "texto_continuo",
+      "subtemas": [
+        {
+          "id": "localizar_informacion",
+          "nombre": "Localizar información explícita",
+          "descripcion_corta": "Encontrar datos que están dichos en el texto.",
+          "orden": 1
+        },
+        {
+          "id": "vocabulario_contexto",
+          "nombre": "Vocabulario en contexto",
+          "descripcion_corta": "Significado de palabras y expresiones según el texto.",
+          "orden": 2
+        },
+        {
+          "id": "referencias",
+          "nombre": "Referencias dentro del texto",
+          "descripcion_corta": "A qué se refieren pronombres, conectores y expresiones.",
+          "orden": 3
+        }
+      ],
+      "orden": 6
+    },
+    {
+      "id": "comprension_inferencial",
+      "prueba": "lectura_critica",
+      "nombre": "Comprensión inferencial",
+      "componente": "texto_continuo",
+      "subtemas": [
+        {
+          "id": "idea_principal",
+          "nombre": "Idea principal y resumen",
+          "descripcion_corta": "Identificar de qué trata el texto o un párrafo.",
+          "orden": 1
+        },
+        {
+          "id": "inferencias",
+          "nombre": "Inferencias",
+          "descripcion_corta": "Información implícita que se deduce del texto.",
+          "orden": 2
+        },
+        {
+          "id": "proposito_tono",
+          "nombre": "Propósito, tono y punto de vista",
+          "descripcion_corta": "Para qué escribe el autor y desde dónde.",
+          "orden": 3
+        },
+        {
+          "id": "secuencia_causa",
+          "nombre": "Secuencias, causas y consecuencias",
+          "descripcion_corta": "Orden de los hechos y relaciones causales.",
+          "orden": 4
+        }
+      ],
+      "orden": 7
+    },
+    {
+      "id": "lectura_evaluativa",
+      "prueba": "lectura_critica",
+      "nombre": "Lectura crítica y argumentación",
+      "componente": "texto_continuo",
+      "subtemas": [
+        {
+          "id": "estructura_argumentativa",
+          "nombre": "Tesis, argumentos y conclusión",
+          "descripcion_corta": "Reconocer la estructura de un argumento.",
+          "orden": 1
+        },
+        {
+          "id": "validez_argumentos",
+          "nombre": "Validez de argumentos y falacias",
+          "descripcion_corta": "Evaluar si un argumento sostiene la conclusión.",
+          "orden": 2
+        },
+        {
+          "id": "intencion_contexto",
+          "nombre": "Texto y contexto",
+          "descripcion_corta": "Relación del texto con su situación, intención e ideología.",
+          "orden": 3
+        },
+        {
+          "id": "intertextualidad",
+          "nombre": "Relación entre textos",
+          "descripcion_corta": "Comparar dos textos o voces sobre un mismo asunto.",
+          "orden": 4
+        }
+      ],
+      "orden": 8
+    },
+    {
+      "id": "tipos_de_texto",
+      "prueba": "lectura_critica",
+      "nombre": "Tipos de texto",
+      "componente": null,
+      "subtemas": [
+        {
+          "id": "narrativo",
+          "nombre": "Texto narrativo",
+          "descripcion_corta": "Cuento, novela, crónica: narrador, personajes, tiempo.",
+          "orden": 1
+        },
+        {
+          "id": "lirico",
+          "nombre": "Poesía y texto lírico",
+          "descripcion_corta": "Verso, imagen, yo lírico.",
+          "orden": 2
+        },
+        {
+          "id": "expositivo",
+          "nombre": "Texto expositivo",
+          "descripcion_corta": "Informar y explicar: definición, clasificación, ejemplo.",
+          "orden": 3
+        },
+        {
+          "id": "argumentativo",
+          "nombre": "Texto argumentativo",
+          "descripcion_corta": "Columna de opinión, ensayo, editorial.",
+          "orden": 4
+        },
+        {
+          "id": "discontinuo",
+          "nombre": "Textos discontinuos",
+          "descripcion_corta": "Caricatura, infografía, afiche, tabla, aviso.",
+          "orden": 5
+        }
+      ],
+      "orden": 9
+    },
+    {
+      "id": "lengua",
+      "prueba": "lectura_critica",
+      "nombre": "Lengua y cohesión",
+      "componente": "texto_continuo",
+      "subtemas": [
+        {
+          "id": "conectores_puntuacion",
+          "nombre": "Conectores y puntuación",
+          "descripcion_corta": "Función de conectores y signos en el sentido del texto.",
+          "orden": 1
+        },
+        {
+          "id": "cohesion_coherencia",
+          "nombre": "Cohesión y coherencia",
+          "descripcion_corta": "Orden de ideas, repeticiones y progresión temática.",
+          "orden": 2
+        },
+        {
+          "id": "figuras_retoricas",
+          "nombre": "Lenguaje figurado",
+          "descripcion_corta": "Metáfora, ironía, hipérbole y otras figuras.",
+          "orden": 3
+        }
+      ],
+      "orden": 10
+    },
+    {
+      "id": "historia_colombia",
+      "prueba": "sociales_ciudadanas",
+      "nombre": "Historia de Colombia",
+      "componente": "historia_cultura",
+      "subtemas": [
+        {
+          "id": "conquista_colonia",
+          "nombre": "Conquista y colonia",
+          "descripcion_corta": "Pueblos originarios, conquista, sociedad colonial.",
+          "orden": 1
+        },
+        {
+          "id": "independencia_siglo_xix",
+          "nombre": "Independencia y siglo XIX",
+          "descripcion_corta": "Independencia, formación del Estado, guerras civiles.",
+          "orden": 2
+        },
+        {
+          "id": "siglo_xx",
+          "nombre": "Siglo XX",
+          "descripcion_corta": "La Violencia, Frente Nacional, apertura económica.",
+          "orden": 3
+        },
+        {
+          "id": "conflicto_y_paz",
+          "nombre": "Conflicto armado y paz",
+          "descripcion_corta": "Actores del conflicto, acuerdos de paz, memoria y víctimas.",
+          "orden": 4
+        }
+      ],
+      "orden": 11
+    },
+    {
+      "id": "historia_universal",
+      "prueba": "sociales_ciudadanas",
+      "nombre": "Historia universal",
+      "componente": "historia_cultura",
+      "subtemas": [
+        {
+          "id": "revoluciones",
+          "nombre": "Revoluciones",
+          "descripcion_corta": "Revolución industrial, francesa y de independencia americana.",
+          "orden": 1
+        },
+        {
+          "id": "guerras_mundiales",
+          "nombre": "Guerras mundiales",
+          "descripcion_corta": "Causas, desarrollo y consecuencias; entreguerras.",
+          "orden": 2
+        },
+        {
+          "id": "guerra_fria",
+          "nombre": "Guerra fría y descolonización",
+          "descripcion_corta": "Bloques, descolonización, América Latina.",
+          "orden": 3
+        },
+        {
+          "id": "globalizacion",
+          "nombre": "Globalización y mundo actual",
+          "descripcion_corta": "Economía global, tecnología, migraciones.",
+          "orden": 4
+        }
+      ],
+      "orden": 12
+    },
+    {
+      "id": "geografia",
+      "prueba": "sociales_ciudadanas",
+      "nombre": "Espacio, territorio y ambiente",
+      "componente": "espacio_territorio_ambiente",
+      "subtemas": [
+        {
+          "id": "territorio_region",
+          "nombre": "Territorio, región y fronteras",
+          "descripcion_corta": "Regiones de Colombia, fronteras, uso del suelo.",
+          "orden": 1
+        },
+        {
+          "id": "poblacion_migracion",
+          "nombre": "Población, ciudad y migración",
+          "descripcion_corta": "Crecimiento, urbanización, desplazamiento y migración.",
+          "orden": 2
+        },
+        {
+          "id": "ambiente_recursos",
+          "nombre": "Ambiente, recursos y riesgo",
+          "descripcion_corta": "Recursos naturales, conflictos ambientales, gestión del riesgo.",
+          "orden": 3
+        },
+        {
+          "id": "mapas_escalas",
+          "nombre": "Lectura de mapas y planos",
+          "descripcion_corta": "Interpretar mapas temáticos, escalas y coordenadas.",
+          "orden": 4
+        }
+      ],
+      "orden": 13
+    },
+    {
+      "id": "estado_constitucion",
+      "prueba": "sociales_ciudadanas",
+      "nombre": "Estado y Constitución",
+      "componente": "etico_politico",
+      "subtemas": [
+        {
+          "id": "constitucion_1991",
+          "nombre": "Constitución de 1991",
+          "descripcion_corta": "Principios, Estado social de derecho, derechos fundamentales.",
+          "orden": 1
+        },
+        {
+          "id": "derechos_mecanismos",
+          "nombre": "Derechos y mecanismos de participación",
+          "descripcion_corta": "Tutela, acción popular, voto, referendo, consulta.",
+          "orden": 2
+        },
+        {
+          "id": "ramas_poder",
+          "nombre": "Ramas del poder y organismos de control",
+          "descripcion_corta": "Ejecutivo, legislativo, judicial, Procuraduría, Contraloría.",
+          "orden": 3
+        },
+        {
+          "id": "organizacion_territorial",
+          "nombre": "Organización territorial",
+          "descripcion_corta": "Nación, departamentos, municipios y sus competencias.",
+          "orden": 4
+        }
+      ],
+      "orden": 14
+    },
+    {
+      "id": "economia_sociedad",
+      "prueba": "sociales_ciudadanas",
+      "nombre": "Economía y sociedad",
+      "componente": "etico_politico",
+      "subtemas": [
+        {
+          "id": "sistemas_economicos",
+          "nombre": "Sistemas y modelos económicos",
+          "descripcion_corta": "Capitalismo, socialismo, economía mixta.",
+          "orden": 1
+        },
+        {
+          "id": "mercado_estado",
+          "nombre": "Mercado, Estado e impuestos",
+          "descripcion_corta": "Oferta y demanda, impuestos, presupuesto público.",
+          "orden": 2
+        },
+        {
+          "id": "desigualdad_trabajo",
+          "nombre": "Desigualdad, pobreza y trabajo",
+          "descripcion_corta": "Distribución del ingreso, empleo e informalidad.",
+          "orden": 3
+        }
+      ],
+      "orden": 15
+    },
+    {
+      "id": "ciudadania",
+      "prueba": "sociales_ciudadanas",
+      "nombre": "Competencias ciudadanas",
+      "componente": "etico_politico",
+      "subtemas": [
+        {
+          "id": "multiperspectividad",
+          "nombre": "Multiperspectividad",
+          "descripcion_corta": "Distinguir y valorar posturas distintas sobre un hecho.",
+          "orden": 1
+        },
+        {
+          "id": "pensamiento_sistemico",
+          "nombre": "Pensamiento sistémico",
+          "descripcion_corta": "Causas, actores y consecuencias de un problema social.",
+          "orden": 2
+        },
+        {
+          "id": "convivencia_conflicto",
+          "nombre": "Convivencia y conflicto",
+          "descripcion_corta": "Resolución pacífica, derechos y deberes en la vida escolar y social.",
+          "orden": 3
+        }
+      ],
+      "orden": 16
+    },
+    {
+      "id": "biologia",
+      "prueba": "ciencias_naturales",
+      "nombre": "Biología",
+      "componente": "biologia",
+      "subtemas": [
+        {
+          "id": "celula",
+          "nombre": "Célula y procesos celulares",
+          "descripcion_corta": "Estructura, membrana, respiración y fotosíntesis.",
+          "orden": 1
+        },
+        {
+          "id": "genetica",
+          "nombre": "Genética y herencia",
+          "descripcion_corta": "ADN, cruces, probabilidad de rasgos.",
+          "orden": 2
+        },
+        {
+          "id": "evolucion",
+          "nombre": "Evolución y biodiversidad",
+          "descripcion_corta": "Selección natural, adaptación, clasificación.",
+          "orden": 3
+        },
+        {
+          "id": "ecologia",
+          "nombre": "Ecología y ecosistemas",
+          "descripcion_corta": "Cadenas tróficas, ciclos, relaciones entre especies.",
+          "orden": 4
+        },
+        {
+          "id": "homeostasis_sistemas",
+          "nombre": "Homeostasis y sistemas del cuerpo",
+          "descripcion_corta": "Regulación interna y funcionamiento de los sistemas.",
+          "orden": 5
+        },
+        {
+          "id": "reproduccion_desarrollo",
+          "nombre": "Reproducción y desarrollo",
+          "descripcion_corta": "Reproducción sexual y asexual, ciclos de vida.",
+          "orden": 6
+        }
+      ],
+      "orden": 17
+    },
+    {
+      "id": "quimica",
+      "prueba": "ciencias_naturales",
+      "nombre": "Química",
+      "componente": "quimica",
+      "subtemas": [
+        {
+          "id": "materia_mezclas",
+          "nombre": "Materia, mezclas y separación",
+          "descripcion_corta": "Estados, propiedades, métodos de separación.",
+          "orden": 1
+        },
+        {
+          "id": "atomo_tabla",
+          "nombre": "Átomo y tabla periódica",
+          "descripcion_corta": "Estructura atómica, grupos y periodos, propiedades.",
+          "orden": 2
+        },
+        {
+          "id": "enlace",
+          "nombre": "Enlace químico",
+          "descripcion_corta": "Iónico, covalente y propiedades de los compuestos.",
+          "orden": 3
+        },
+        {
+          "id": "reacciones_estequiometria",
+          "nombre": "Reacciones y estequiometría",
+          "descripcion_corta": "Balanceo, moles, reactivo límite.",
+          "orden": 4
+        },
+        {
+          "id": "soluciones",
+          "nombre": "Soluciones y concentración",
+          "descripcion_corta": "Soluto, solvente, porcentaje y molaridad.",
+          "orden": 5
+        },
+        {
+          "id": "gases",
+          "nombre": "Gases",
+          "descripcion_corta": "Presión, volumen y temperatura.",
+          "orden": 6
+        },
+        {
+          "id": "acidos_bases",
+          "nombre": "Ácidos, bases y pH",
+          "descripcion_corta": "Escala de pH, neutralización, indicadores.",
+          "orden": 7
+        }
+      ],
+      "orden": 18
+    },
+    {
+      "id": "fisica",
+      "prueba": "ciencias_naturales",
+      "nombre": "Física",
+      "componente": "fisica",
+      "subtemas": [
+        {
+          "id": "cinematica",
+          "nombre": "Movimiento",
+          "descripcion_corta": "Posición, velocidad, aceleración y gráficas de movimiento.",
+          "orden": 1
+        },
+        {
+          "id": "fuerzas_newton",
+          "nombre": "Fuerzas y leyes de Newton",
+          "descripcion_corta": "Diagramas de fuerzas, fricción, equilibrio.",
+          "orden": 2
+        },
+        {
+          "id": "energia_trabajo",
+          "nombre": "Energía, trabajo y potencia",
+          "descripcion_corta": "Conservación de la energía, energía cinética y potencial.",
+          "orden": 3
+        },
+        {
+          "id": "ondas_sonido_luz",
+          "nombre": "Ondas, sonido y luz",
+          "descripcion_corta": "Frecuencia, longitud de onda, reflexión y refracción.",
+          "orden": 4
+        },
+        {
+          "id": "electricidad_circuitos",
+          "nombre": "Electricidad y circuitos",
+          "descripcion_corta": "Corriente, voltaje, resistencia, circuitos en serie y paralelo.",
+          "orden": 5
+        },
+        {
+          "id": "fluidos_presion",
+          "nombre": "Fluidos y presión",
+          "descripcion_corta": "Presión, flotación, principio de Pascal y Arquímedes.",
+          "orden": 6
+        },
+        {
+          "id": "calor_termodinamica",
+          "nombre": "Calor y termodinámica",
+          "descripcion_corta": "Temperatura, calor, cambios de fase, transferencia.",
+          "orden": 7
+        }
+      ],
+      "orden": 19
+    },
+    {
+      "id": "cts",
+      "prueba": "ciencias_naturales",
+      "nombre": "Ciencia, tecnología y sociedad",
+      "componente": "cts",
+      "subtemas": [
+        {
+          "id": "metodo_experimentos",
+          "nombre": "Experimentos y análisis de resultados",
+          "descripcion_corta": "Variables, controles, conclusiones válidas.",
+          "orden": 1
+        },
+        {
+          "id": "ambiente_sostenibilidad",
+          "nombre": "Ambiente y sostenibilidad",
+          "descripcion_corta": "Contaminación, cambio climático, energías.",
+          "orden": 2
+        },
+        {
+          "id": "salud_tecnologia",
+          "nombre": "Salud, alimentación y tecnología",
+          "descripcion_corta": "Vacunas, nutrición, uso de la tecnología.",
+          "orden": 3
+        },
+        {
+          "id": "ciencia_y_decisiones",
+          "nombre": "Ciencia y decisiones públicas",
+          "descripcion_corta": "Uso de evidencia científica en decisiones y debates.",
+          "orden": 4
+        }
+      ],
+      "orden": 20
+    },
+    {
+      "id": "vocabulario",
+      "prueba": "ingles",
+      "nombre": "Vocabulario",
+      "componente": null,
+      "subtemas": [
+        {
+          "id": "definiciones",
+          "nombre": "Palabras y descripciones",
+          "descripcion_corta": "Relacionar una definición con la palabra (parte 1).",
+          "orden": 1
+        },
+        {
+          "id": "avisos_letreros",
+          "nombre": "Avisos y letreros",
+          "descripcion_corta": "Entender el mensaje de un aviso corto (parte 2).",
+          "orden": 2
+        },
+        {
+          "id": "lexico_en_contexto",
+          "nombre": "Léxico en contexto",
+          "descripcion_corta": "Elegir la palabra que completa un texto (parte 7).",
+          "orden": 3
+        }
+      ],
+      "orden": 21
+    },
+    {
+      "id": "gramatica",
+      "prueba": "ingles",
+      "nombre": "Gramática",
+      "componente": null,
+      "subtemas": [
+        {
+          "id": "tiempos_verbales",
+          "nombre": "Tiempos verbales",
+          "descripcion_corta": "Presente, pasado, futuro y perfecto.",
+          "orden": 1
+        },
+        {
+          "id": "preposiciones_articulos",
+          "nombre": "Preposiciones y artículos",
+          "descripcion_corta": "In, on, at, a, an, the.",
+          "orden": 2
+        },
+        {
+          "id": "conectores_ing",
+          "nombre": "Conectores y pronombres",
+          "descripcion_corta": "Because, although, who, which.",
+          "orden": 3
+        },
+        {
+          "id": "comparativos_condicionales",
+          "nombre": "Comparativos, modales y condicionales",
+          "descripcion_corta": "Than, as…as, can, should, if.",
+          "orden": 4
+        }
+      ],
+      "orden": 22
+    },
+    {
+      "id": "lectura_ing",
+      "prueba": "ingles",
+      "nombre": "Lectura",
+      "componente": null,
+      "subtemas": [
+        {
+          "id": "lectura_literal_ing",
+          "nombre": "Lectura literal",
+          "descripcion_corta": "Información explícita en un texto (parte 5).",
+          "orden": 1
+        },
+        {
+          "id": "lectura_inferencial_ing",
+          "nombre": "Lectura inferencial",
+          "descripcion_corta": "Idea principal, propósito e inferencias (parte 6).",
+          "orden": 2
+        },
+        {
+          "id": "proposito_texto_ing",
+          "nombre": "Propósito y tipo de texto",
+          "descripcion_corta": "Para qué se escribió y a quién va dirigido.",
+          "orden": 3
+        }
+      ],
+      "orden": 23
+    },
+    {
+      "id": "comunicacion_ing",
+      "prueba": "ingles",
+      "nombre": "Comunicación",
+      "componente": null,
+      "subtemas": [
+        {
+          "id": "conversaciones",
+          "nombre": "Conversaciones cortas",
+          "descripcion_corta": "Responder de forma adecuada en un diálogo (parte 3).",
+          "orden": 1
+        },
+        {
+          "id": "funciones_comunicativas",
+          "nombre": "Funciones comunicativas",
+          "descripcion_corta": "Pedir, ofrecer, sugerir, invitar.",
+          "orden": 2
+        },
+        {
+          "id": "cortesia_registro",
+          "nombre": "Cortesía y registro",
+          "descripcion_corta": "Formal e informal según la situación.",
+          "orden": 3
+        }
+      ],
+      "orden": 24
+    }
+  ]
+}

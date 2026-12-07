@@ -3,7 +3,11 @@
     "id": "CIE-121",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -21,7 +25,44 @@
       "series": [
         {
           "nombre": "Levadura",
-          "valores": [["0",10],["2",20],["4",80],["6",320],["8",900],["10",1500],["12",1800],["14",1850],["16",1850]]
+          "valores": [
+            [
+              "0",
+              10
+            ],
+            [
+              "2",
+              20
+            ],
+            [
+              "4",
+              80
+            ],
+            [
+              "6",
+              320
+            ],
+            [
+              "8",
+              900
+            ],
+            [
+              "10",
+              1500
+            ],
+            [
+              "12",
+              1800
+            ],
+            [
+              "14",
+              1850
+            ],
+            [
+              "16",
+              1850
+            ]
+          ]
         }
       ]
     },
@@ -67,17 +108,31 @@
     "explicacion": "LEER: la gráfica muestra la población de levadura cada dos horas: crece lentamente, luego muy rápido (80 → 320 → 900 mil) y se estabiliza en 1 850 mil células/mL desde la hora 12. COMPRENDER: se pide el significado del tramo plano final. INTERPRETAR: una línea horizontal significa que la cantidad de células vivas ya no cambia. REPRESENTAR: fase lenta → fase exponencial → desaceleración → meseta (capacidad de carga). RAZONAR: el frasco es un sistema cerrado: el azúcar se consume y los desechos se acumulan, de modo que nacen tantas células como mueren. RESOLVER: la respuesta es la opción que relaciona la meseta con el agotamiento de recursos y la capacidad de carga. VERIFICAR: la desaceleración es gradual desde la hora 8, lo que descarta una muerte súbita o un límite del microscopio.",
     "que_identificar": "El cambio de pendiente de la curva y el valor constante de 1 850 mil células/mL al final.",
     "que_revisar": "Crecimiento exponencial y logístico; capacidad de carga; factores limitantes en poblaciones.",
-    "refuerzo_ids": ["CIE-101","CIE-126"],
+    "refuerzo_ids": [
+      "CIE-101",
+      "CIE-126"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["poblaciones","crecimiento logistico","capacidad de carga","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "poblaciones",
+      "crecimiento logistico",
+      "capacidad de carga",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-122",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -90,10 +145,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Registro de dos días",
-      "columnas": ["Día","Agua bebida (L)","Actividad","Orina producida (L)","Color de la orina"],
+      "columnas": [
+        "Día",
+        "Agua bebida (L)",
+        "Actividad",
+        "Orina producida (L)",
+        "Color de la orina"
+      ],
       "filas": [
-        ["Día 1 (35 °C, partido de fútbol)","1,0","Alta, mucho sudor","0,6","Amarillo oscuro"],
-        [" Día 2 (24 °C, en casa)","3,0","Baja, poco sudor","2,2","Casi transparente"]
+        [
+          "Día 1 (35 °C, partido de fútbol)",
+          "1,0",
+          "Alta, mucho sudor",
+          "0,6",
+          "Amarillo oscuro"
+        ],
+        [
+          " Día 2 (24 °C, en casa)",
+          "3,0",
+          "Baja, poco sudor",
+          "2,2",
+          "Casi transparente"
+        ]
       ],
       "nota": null
     },
@@ -139,17 +212,31 @@
     "explicacion": "LEER: la tabla compara dos días: 1,0 L bebido con mucho sudor → 0,6 L de orina oscura; 3,0 L bebidos con poco sudor → 2,2 L de orina clara; el contexto explica el papel de la ADH. COMPRENDER: se pide explicar las diferencias. INTERPRETAR: el día 1 el cuerpo tenía déficit de agua; el día 2, exceso. REPRESENTAR: déficit de agua → más ADH → más reabsorción → poca orina concentrada; exceso de agua → menos ADH → menos reabsorción → mucha orina diluida. RAZONAR: se trata de un mecanismo de homeostasis que mantiene estable la cantidad de agua en la sangre a pesar de los cambios en la ingestión y el sudor. RESOLVER: la respuesta es la opción que explica el día 1 con aumento de ADH y mayor reabsorción. VERIFICAR: el color oscuro coincide con la misma cantidad de desechos disuelta en menos agua, lo que confirma la concentración de la orina.",
     "que_identificar": "La relación entre agua bebida, sudor, volumen de orina y color, junto con la función de la ADH descrita en el contexto.",
     "que_revisar": "Función del riñón: filtración y reabsorción; hormona antidiurética; homeostasis del agua.",
-    "refuerzo_ids": ["CIE-046","CIE-121"],
+    "refuerzo_ids": [
+      "CIE-046",
+      "CIE-121"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["sistema excretor","homeostasis","adh","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "sistema excretor",
+      "homeostasis",
+      "adh",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-123",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -162,8 +249,33 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Burbujas producidas por la elodea en 5 minutos",
-      "columnas": ["Distancia de la lámpara (cm)","Temperatura del agua (°C)","Burbujas en 5 min"],
-      "filas": [[10,22,48],[20,22,30],[40,22,12],[80,22,3]],
+      "columnas": [
+        "Distancia de la lámpara (cm)",
+        "Temperatura del agua (°C)",
+        "Burbujas en 5 min"
+      ],
+      "filas": [
+        [
+          10,
+          22,
+          48
+        ],
+        [
+          20,
+          22,
+          30
+        ],
+        [
+          40,
+          22,
+          12
+        ],
+        [
+          80,
+          22,
+          3
+        ]
+      ],
       "nota": "Cada frasco contenía 10 g de planta."
     },
     "enunciado": "¿Cuáles son la variable independiente y la variable dependiente del experimento?",
@@ -208,17 +320,31 @@
     "explicacion": "LEER: se cambia la distancia de la lámpara (10 a 80 cm), se mantiene el agua a 22 °C y 10 g de planta, y se cuentan burbujas (48, 30, 12, 3). COMPRENDER: se pide identificar la variable independiente y la dependiente. INTERPRETAR: independiente es lo que el experimentador decide cambiar; dependiente es lo que se mide como respuesta; controladas son las que se mantienen iguales. REPRESENTAR: distancia → cambia a propósito (independiente); burbujas → se miden (dependiente); temperatura y masa de planta → constantes (controladas). RAZONAR: la columna de temperatura es idéntica en todas las filas, así que no puede ser la variable estudiada. RESOLVER: la respuesta es la opción que nombra la distancia como independiente y las burbujas como dependiente. VERIFICAR: las burbujas disminuyen al alejar la lámpara, lo que muestra que la dependiente responde a la independiente.",
     "que_identificar": "Qué columna cambia por decisión del grupo, cuál se mide como resultado y cuál permanece constante.",
     "que_revisar": "Variables independiente, dependiente y controladas; diseño experimental; fotosíntesis y luz.",
-    "refuerzo_ids": ["CIE-103","CIE-035"],
+    "refuerzo_ids": [
+      "CIE-103",
+      "CIE-035"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["indagacion","variables","fotosintesis","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "indagacion",
+      "variables",
+      "fotosintesis",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIE-124",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -271,17 +397,31 @@
     "explicacion": "LEER: células somáticas del perro con 78 cromosomas (39 pares); gametos formados por meiosis; el cigoto da origen a un cachorro con 78. COMPRENDER: se pide el número de cromosomas de cada gameto y la razón. INTERPRETAR: si el cigoto se forma uniendo dos gametos y tiene 78, cada gameto debe aportar la mitad. REPRESENTAR: 78 ÷ 2 = 39 por gameto; 39 + 39 = 78 en el cigoto. RAZONAR: la meiosis separa los pares, de modo que cada gameto lleva un cromosoma de cada par; así el número de la especie se conserva generación tras generación. RESOLVER: la respuesta es la opción que indica 39 cromosomas por gameto y explica la constancia del número. VERIFICAR: en los humanos ocurre lo mismo: 46 en las células somáticas y 23 en los gametos.",
     "que_identificar": "El número de cromosomas de las células somáticas y el hecho de que el cigoto resulta de la unión de dos gametos.",
     "que_revisar": "Mitosis y meiosis; células haploides y diploides; fecundación y conservación del número cromosómico.",
-    "refuerzo_ids": ["CIE-057","CIE-104"],
+    "refuerzo_ids": [
+      "CIE-057",
+      "CIE-104"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["meiosis","cromosomas","gametos","reproduccion","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "meiosis",
+      "cromosomas",
+      "gametos",
+      "reproduccion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "genetica"
   },
   {
     "id": "CIE-125",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -299,7 +439,28 @@
       "series": [
         {
           "nombre": "Sobrevivientes",
-          "valores": [["2021",5],["2022",12],["2023",25],["2024",48],["2025",70]]
+          "valores": [
+            [
+              "2021",
+              5
+            ],
+            [
+              "2022",
+              12
+            ],
+            [
+              "2023",
+              25
+            ],
+            [
+              "2024",
+              48
+            ],
+            [
+              "2025",
+              70
+            ]
+          ]
         }
       ]
     },
@@ -345,17 +506,32 @@
     "explicacion": "LEER: cada año se fumiga con el mismo insecticida; en el laboratorio, con dosis y lote fijos, el porcentaje de mosquitos sobrevivientes sube de 5 % (2021) a 70 % (2025). COMPRENDER: se pide explicar el aumento. INTERPRETAR: como el insecticida de la prueba no cambia, cambió la población de mosquitos: hay más individuos resistentes. REPRESENTAR: variación inicial (5 % resistentes) → fumigación elimina sensibles → resistentes se reproducen → mayor proporción de resistentes en la siguiente generación → se repite cada año. RAZONAR: este es el mecanismo de selección natural: la presión del ambiente cambia la frecuencia de rasgos heredables que ya existían. RESOLVER: la respuesta es la opción que describe variación previa, eliminación de sensibles y reproducción de resistentes. VERIFICAR: el aumento gradual año a año corresponde a varias generaciones de selección, no a un cambio súbito.",
     "que_identificar": "Que las condiciones de la prueba no cambiaron, que ya existía un 5 % de resistentes en 2021 y que el aumento es gradual.",
     "que_revisar": "Selección natural; variación genética y mutaciones al azar; herencia de rasgos; resistencia a insecticidas y antibióticos.",
-    "refuerzo_ids": ["CIE-055","CIE-045"],
+    "refuerzo_ids": [
+      "CIE-055",
+      "CIE-045"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["evolucion","seleccion natural","resistencia","dengue","grafica de barras","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "evolucion",
+      "seleccion natural",
+      "resistencia",
+      "dengue",
+      "grafica de barras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "evolucion"
   },
   {
     "id": "CIE-126",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -368,12 +544,42 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Montaje y resultados de las cuatro botellas (2 horas)",
-      "columnas": ["Botella","Levadura","Azúcar","Temperatura","Perímetro del globo (cm)"],
+      "columnas": [
+        "Botella",
+        "Levadura",
+        "Azúcar",
+        "Temperatura",
+        "Perímetro del globo (cm)"
+      ],
       "filas": [
-        ["Botella 1","Sí (5 g)","Sí (10 g)","30 °C",28],
-        ["Botella 2","Sí (5 g)","No","30 °C",0],
-        ["Botella 3","Sí (5 g)","Sí (10 g)","5 °C",6],
-        ["Botella 4","No","Sí (10 g)","30 °C",0]
+        [
+          "Botella 1",
+          "Sí (5 g)",
+          "Sí (10 g)",
+          "30 °C",
+          28
+        ],
+        [
+          "Botella 2",
+          "Sí (5 g)",
+          "No",
+          "30 °C",
+          0
+        ],
+        [
+          "Botella 3",
+          "Sí (5 g)",
+          "Sí (10 g)",
+          "5 °C",
+          6
+        ],
+        [
+          "Botella 4",
+          "No",
+          "Sí (10 g)",
+          "30 °C",
+          0
+        ]
       ],
       "nota": "Perímetro 0 = el globo no se infló."
     },
@@ -419,17 +625,32 @@
     "explicacion": "LEER: cuatro botellas que combinan presencia o ausencia de levadura y azúcar y dos temperaturas; se mide el perímetro del globo. COMPRENDER: se pide la conclusión que los datos respaldan. INTERPRETAR: comparar botellas que difieren en un solo factor. REPRESENTAR: 1 frente a 2 (sin azúcar): 28 y 0 cm → el azúcar es necesario; 1 frente a 4 (sin levadura): 28 y 0 cm → la levadura es necesaria; 1 frente a 3 (frío): 28 y 6 cm → el frío reduce la producción. RAZONAR: solo cuando están levadura y azúcar hay gas, y la temperatura modifica la cantidad; nada indica que las células mueran a 5 °C, ya que algo de gas se produjo. RESOLVER: la respuesta es la opción que exige ambos ingredientes y señala mayor producción a 30 °C. VERIFICAR: las conclusiones alternativas se contradicen con la botella 2 o con la botella 4, que no inflaron el globo.",
     "que_identificar": "Las botellas que no inflaron el globo y qué ingrediente les faltaba a cada una.",
     "que_revisar": "Fermentación alcohólica; respiración celular; control de variables; conclusiones a partir de ensayos comparativos.",
-    "refuerzo_ids": ["CIE-003","CIE-121"],
+    "refuerzo_ids": [
+      "CIE-003",
+      "CIE-121"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["fermentacion","levadura","indagacion","conclusiones","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fermentacion",
+      "levadura",
+      "indagacion",
+      "conclusiones",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "celula"
   },
   {
     "id": "CIE-127",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -482,17 +703,31 @@
     "explicacion": "LEER: niño de 30 kg a 2 m del apoyo; padre de 60 kg; condición de equilibrio: peso × distancia igual a ambos lados. COMPRENDER: se pide la distancia del padre. INTERPRETAR: el producto del niño ya está definido y debe igualarse. REPRESENTAR: 30 kg × 2 m = 60 kg × d. RAZONAR: d = 60 kg·m ÷ 60 kg = 1 m; a mayor peso, menor distancia (relación inversa). RESOLVER: la respuesta es la opción que indica 1 m con la igualdad de productos. VERIFICAR: 60 × 1 = 60 y 30 × 2 = 60, los dos lados coinciden.",
     "que_identificar": "El producto peso por distancia del lado del niño y la igualdad que debe cumplir el otro lado.",
     "que_revisar": "Palancas; momento de una fuerza (torque); condición de equilibrio de rotación; proporcionalidad inversa.",
-    "refuerzo_ids": ["CIE-005","CIE-129"],
+    "refuerzo_ids": [
+      "CIE-005",
+      "CIE-129"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["palancas","torque","equilibrio","calculo","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "palancas",
+      "torque",
+      "equilibrio",
+      "calculo",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-128",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -510,7 +745,40 @@
       "series": [
         {
           "nombre": "Velocidad",
-          "valores": [["0",0],["2",18],["4",32],["6",42],["8",48],["10",51],["12",52],["14",52]]
+          "valores": [
+            [
+              "0",
+              0
+            ],
+            [
+              "2",
+              18
+            ],
+            [
+              "4",
+              32
+            ],
+            [
+              "6",
+              42
+            ],
+            [
+              "8",
+              48
+            ],
+            [
+              "10",
+              51
+            ],
+            [
+              "12",
+              52
+            ],
+            [
+              "14",
+              52
+            ]
+          ]
         }
       ]
     },
@@ -556,17 +824,31 @@
     "explicacion": "LEER: la velocidad pasa de 0 a 52 m/s con incrementos cada vez menores (18, 14, 10, 6, 3, 1, 0 m/s por intervalo de 2 s); actúan el peso (constante) y la resistencia del aire (crece con la velocidad). COMPRENDER: se pide un modelo de fuerzas que explique la curva. INTERPRETAR: la pendiente de la gráfica es la aceleración, y disminuye hasta cero. REPRESENTAR: fuerza neta = peso − resistencia; al inicio resistencia ≈ 0 → aceleración ≈ 9,8 m/s²; luego resistencia ↑ → fuerza neta ↓ → aceleración ↓; cuando resistencia = peso → fuerza neta = 0 → velocidad constante. RAZONAR: la velocidad terminal es el estado en que las dos fuerzas se equilibran, y su valor (52 m/s) depende de la forma y la masa del paracaidista. RESOLVER: la respuesta es la opción que describe el equilibrio entre peso y resistencia del aire. VERIFICAR: en los primeros 2 s el aumento (18 m/s) es cercano al de caída libre (19,6 m/s), coherente con una resistencia inicial pequeña.",
     "que_identificar": "Los incrementos decrecientes de velocidad y la relación entre pendiente y aceleración.",
     "que_revisar": "Segunda ley de Newton; fuerza neta; resistencia del aire; velocidad terminal; gráficas velocidad-tiempo.",
-    "refuerzo_ids": ["CIE-008","CIE-107"],
+    "refuerzo_ids": [
+      "CIE-008",
+      "CIE-107"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["dinamica","velocidad terminal","resistencia del aire","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "dinamica",
+      "velocidad terminal",
+      "resistencia del aire",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cinematica"
   },
   {
     "id": "CIE-129",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -579,8 +861,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Fuerza necesaria para arrastrar los bloques",
-      "columnas": ["Ensayo","Masa del bloque (kg)","Cara de apoyo (cm²)","Fuerza (N)"],
-      "filas": [["1","1,0",200,"3,0"],["2","1,0",100,"3,0"],["3","2,0",200,"6,0"],["4","2,0",100,"6,1"]],
+      "columnas": [
+        "Ensayo",
+        "Masa del bloque (kg)",
+        "Cara de apoyo (cm²)",
+        "Fuerza (N)"
+      ],
+      "filas": [
+        [
+          "1",
+          "1,0",
+          200,
+          "3,0"
+        ],
+        [
+          "2",
+          "1,0",
+          100,
+          "3,0"
+        ],
+        [
+          "3",
+          "2,0",
+          200,
+          "6,0"
+        ],
+        [
+          "4",
+          "2,0",
+          100,
+          "6,1"
+        ]
+      ],
       "nota": "Misma mesa y misma madera en todos los ensayos."
     },
     "enunciado": "¿Qué puede concluirse sobre la hipótesis a partir de los datos?",
@@ -625,17 +937,31 @@
     "explicacion": "LEER: hipótesis: más área, más fricción; tabla con dos masas y dos áreas de apoyo, fuerzas de 3,0, 3,0, 6,0 y 6,1 N. COMPRENDER: se pide evaluar la hipótesis con los datos. INTERPRETAR: comparar ensayos de igual masa y distinta área (1 con 2, 3 con 4) y de igual área y distinta masa (1 con 3, 2 con 4). REPRESENTAR: área ×2 con masa fija → fuerza igual (3,0 = 3,0; 6,0 ≈ 6,1); masa ×2 con área fija → fuerza ×2 (3,0 → 6,0). RAZONAR: la fricción no depende del área de contacto sino de la fuerza con que las superficies se presionan (el peso); una diferencia de 0,1 N es error de medición. RESOLVER: la respuesta es la opción que refuta la hipótesis y atribuye la fricción al peso. VERIFICAR: el cociente fuerza/peso es constante: 3,0 N / 9,8 N ≈ 0,31 y 6,0 N / 19,6 N ≈ 0,31, el coeficiente de fricción madera-mesa.",
     "que_identificar": "Los pares de ensayos con igual masa y distinta área, y los de igual área y distinta masa, junto con el tamaño de las diferencias.",
     "que_revisar": "Fuerza de fricción y fuerza normal; coeficiente de fricción; control de variables; error de medición.",
-    "refuerzo_ids": ["CIE-127","CIE-109"],
+    "refuerzo_ids": [
+      "CIE-127",
+      "CIE-109"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["friccion","indagacion","hipotesis","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "friccion",
+      "indagacion",
+      "hipotesis",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-130",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -648,8 +974,24 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Presión total sobre el buzo",
-      "columnas": ["Profundidad (m)","Presión total (kPa)"],
-      "filas": [[0,100],[10,200],[20,300]],
+      "columnas": [
+        "Profundidad (m)",
+        "Presión total (kPa)"
+      ],
+      "filas": [
+        [
+          0,
+          100
+        ],
+        [
+          10,
+          200
+        ],
+        [
+          20,
+          300
+        ]
+      ],
       "nota": "100 kPa equivalen aproximadamente a 1 atmósfera."
     },
     "enunciado": "¿Qué presión total soportará el buzo a 30 m de profundidad y cómo se obtiene?",
@@ -694,17 +1036,31 @@
     "explicacion": "LEER: la tabla da la presión total a 0, 10 y 20 m: 100, 200 y 300 kPa; la presión total es atmósfera más agua. COMPRENDER: se pide la presión a 30 m. INTERPRETAR: la presión crece de forma lineal con la profundidad: 100 kPa cada 10 m. REPRESENTAR: P = 100 kPa + 10 kPa/m × profundidad; a 30 m: 100 + 300 = 400 kPa. RAZONAR: el aumento por cada 10 m es constante porque la presión del agua depende de la altura de la columna que está encima. RESOLVER: la respuesta es la opción que da 400 kPa sumando atmósfera y agua. VERIFICAR: con la fórmula P = ρgh, 1 000 kg/m³ × 9,8 m/s² × 30 m ≈ 294 kPa ≈ 300 kPa de agua, más 100 kPa de atmósfera, da unos 400 kPa.",
     "que_identificar": "El incremento constante de 100 kPa por cada 10 m y la presión de 100 kPa que ya existe en la superficie.",
     "que_revisar": "Presión hidrostática; presión atmosférica; relación lineal entre profundidad y presión.",
-    "refuerzo_ids": ["CIE-004","CIE-108"],
+    "refuerzo_ids": [
+      "CIE-004",
+      "CIE-108"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["fluidos","presion hidrostatica","buceo","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fluidos",
+      "presion hidrostatica",
+      "buceo",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fluidos_presion"
   },
   {
     "id": "CIE-131",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -757,17 +1113,30 @@
     "explicacion": "LEER: el pescador ve el pez más arriba de su posición real; la luz cambia de dirección al pasar del agua al aire y el ojo supone trayectorias rectas. COMPRENDER: se pide explicar la diferencia entre posición vista y real. INTERPRETAR: la luz que ilumina el pez debe salir del agua para llegar al ojo, y en esa frontera se refracta. REPRESENTAR: rayo real quebrado en la superficie → el ojo lo prolonga hacia atrás en línea recta → punto aparente más alto que el pez. RAZONAR: la imagen aparente está a menor profundidad, por eso al meter el brazo el pez está más abajo. RESOLVER: la respuesta es la opción que describe la refracción y la prolongación recta de los rayos. VERIFICAR: el mismo fenómeno hace que una piscina parezca menos profunda de lo que es y que un lápiz en un vaso de agua parezca quebrado.",
     "que_identificar": "Que la luz del pez atraviesa la superficie agua-aire y que el ojo interpreta los rayos como rectos.",
     "que_revisar": "Refracción de la luz; índice de refracción; diferencia entre reflexión y refracción; imágenes aparentes.",
-    "refuerzo_ids": ["CIE-027","CIE-130"],
+    "refuerzo_ids": [
+      "CIE-027",
+      "CIE-130"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["optica","refraccion","imagen aparente","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "optica",
+      "refraccion",
+      "imagen aparente",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-132",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -780,8 +1149,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Muestras del laboratorio",
-      "columnas": ["Sustancia","Fórmula","Masa de la muestra (g)","Masa molar (g/mol)"],
-      "filas": [["Agua","H₂O",36,18],["Dióxido de carbono","CO₂",44,44],["Oxígeno","O₂",32,32],["Hidrógeno","H₂",4,2]],
+      "columnas": [
+        "Sustancia",
+        "Fórmula",
+        "Masa de la muestra (g)",
+        "Masa molar (g/mol)"
+      ],
+      "filas": [
+        [
+          "Agua",
+          "H₂O",
+          36,
+          18
+        ],
+        [
+          "Dióxido de carbono",
+          "CO₂",
+          44,
+          44
+        ],
+        [
+          "Oxígeno",
+          "O₂",
+          32,
+          32
+        ],
+        [
+          "Hidrógeno",
+          "H₂",
+          4,
+          2
+        ]
+      ],
       "nota": null
     },
     "enunciado": "¿Cuáles muestras contienen el mismo número de moléculas?",
@@ -826,17 +1225,31 @@
     "explicacion": "LEER: la tabla da masa y masa molar de cuatro muestras; un mol tiene siempre el mismo número de moléculas. COMPRENDER: se pide qué muestras tienen igual número de moléculas, es decir, igual número de moles. INTERPRETAR: moles = masa ÷ masa molar. REPRESENTAR: H₂O: 36/18 = 2; CO₂: 44/44 = 1; O₂: 32/32 = 1; H₂: 4/2 = 2. RAZONAR: coinciden agua con hidrógeno (2 mol) y CO₂ con oxígeno (1 mol); la pregunta pide la pareja que indica la opción correcta, agua e hidrógeno con 2 mol cada una. RESOLVER: la respuesta es la opción que señala agua e hidrógeno con 2 moles. VERIFICAR: 2 mol × 6,02 × 10²³ = 1,2 × 10²⁴ moléculas en cada una de esas dos muestras.",
     "que_identificar": "El cociente entre la masa de la muestra y la masa molar en cada fila.",
     "que_revisar": "Concepto de mol; masa molar; número de Avogadro; relación entre masa y cantidad de sustancia.",
-    "refuerzo_ids": ["CIE-085","CIE-136"],
+    "refuerzo_ids": [
+      "CIE-085",
+      "CIE-136"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["mol","masa molar","cantidad de sustancia","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "mol",
+      "masa molar",
+      "cantidad de sustancia",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-133",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -889,17 +1302,31 @@
     "explicacion": "LEER: dos ecuaciones de combustión del propano, una completa (con CO₂) y una incompleta por falta de oxígeno (con CO); el CO se une a la hemoglobina mucho más que el O₂. COMPRENDER: se pide explicar el peligro del calentador en un baño cerrado. INTERPRETAR: en un recinto cerrado la llama consume el oxígeno y no entra aire nuevo, así que la segunda reacción empieza a predominar. REPRESENTAR: completa: 10 O₂ por cada 2 C₃H₈ → CO₂; incompleta: 7 O₂ por cada 2 C₃H₈ → CO. RAZONAR: el CO desplaza al oxígeno de la hemoglobina, los tejidos reciben menos oxígeno y, al ser un gas inodoro, la persona no lo nota. RESOLVER: la respuesta es la opción que une combustión incompleta, formación de CO y bloqueo de la hemoglobina. VERIFICAR: la ecuación incompleta está balanceada (6 C, 16 H y 14 O a cada lado), y la prevención recomendada es ventilar, lo que coincide con la falta de oxígeno como causa.",
     "que_identificar": "La relación entre poco oxígeno y formación de CO, y la información sobre la afinidad del CO por la hemoglobina.",
     "que_revisar": "Combustión completa e incompleta; balanceo de ecuaciones; transporte de oxígeno por la hemoglobina.",
-    "refuerzo_ids": ["CIE-084","CIE-046"],
+    "refuerzo_ids": [
+      "CIE-084",
+      "CIE-046"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["combustion","monoxido de carbono","hemoglobina","seguridad","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "combustion",
+      "monoxido de carbono",
+      "hemoglobina",
+      "seguridad",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIE-134",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -917,7 +1344,28 @@
       "series": [
         {
           "nombre": "Oxígeno",
-          "valores": [["0",14.6],["10",11.3],["20",9.1],["30",7.6],["40",6.4]]
+          "valores": [
+            [
+              "0",
+              14.6
+            ],
+            [
+              "10",
+              11.3
+            ],
+            [
+              "20",
+              9.1
+            ],
+            [
+              "30",
+              7.6
+            ],
+            [
+              "40",
+              6.4
+            ]
+          ]
         }
       ]
     },
@@ -963,17 +1411,32 @@
     "explicacion": "LEER: la predicción afirma que el oxígeno se disuelve más en agua tibia; la gráfica da la solubilidad del oxígeno de 0 a 40 °C a presión fija: 14,6, 11,3, 9,1, 7,6 y 6,4 mg/L. COMPRENDER: se pide evaluar la predicción. INTERPRETAR: la línea desciende de forma continua: a mayor temperatura, menos oxígeno disuelto. REPRESENTAR: río frío (≈10 °C) → hasta 11,3 mg/L; ciénaga tibia (≈30 °C) → hasta 7,6 mg/L. RAZONAR: la analogía con el azúcar falla porque los gases escapan del líquido con más facilidad cuando sus moléculas tienen más energía; la predicción queda refutada por los datos. RESOLVER: la respuesta es la opción que declara incorrecta la predicción y señala que el agua tibia contiene menos oxígeno. VERIFICAR: esto explica por qué en épocas de calor los peces de aguas quietas pueden morir por falta de oxígeno.",
     "que_identificar": "La dirección de la tendencia de la gráfica y el sentido de la predicción del estudiante.",
     "que_revisar": "Solubilidad de gases y de sólidos frente a la temperatura; oxígeno disuelto; evaluación de predicciones.",
-    "refuerzo_ids": ["CIE-089","CIE-081"],
+    "refuerzo_ids": [
+      "CIE-089",
+      "CIE-081"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["solubilidad","gases","oxigeno disuelto","prediccion","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "solubilidad",
+      "gases",
+      "oxigeno disuelto",
+      "prediccion",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIE-135",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -1026,17 +1489,31 @@
     "explicacion": "LEER: aerosol rígido a 27 °C con 200 kPa; la presión es proporcional a la temperatura en kelvin; se calienta hasta 87 °C. COMPRENDER: se pide la presión final. INTERPRETAR: hay que convertir a kelvin antes de aplicar la proporción. REPRESENTAR: T₁ = 300 K, T₂ = 360 K; P₂ = 200 × 360/300. RAZONAR: la razón de temperaturas es 1,2, así que la presión sube un 20 %. RESOLVER: P₂ = 240 kPa; la respuesta es la opción que da 240 kPa con el cambio de 300 K a 360 K. VERIFICAR: 240/360 = 0,667 kPa/K, igual que 200/300 = 0,667 kPa/K, la proporción se mantiene; además 240 kPa está por debajo del límite de 300 kPa, lo que es coherente con que la etiqueta advierta sobre temperaturas más altas.",
     "que_identificar": "La necesidad de usar kelvin y que el volumen del envase es fijo.",
     "que_revisar": "Leyes de los gases: relación presión-temperatura a volumen constante; escala Kelvin; proporcionalidad directa.",
-    "refuerzo_ids": ["CIE-095","CIE-087"],
+    "refuerzo_ids": [
+      "CIE-095",
+      "CIE-087"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["gases","gay-lussac","kelvin","calculo","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gases",
+      "gay-lussac",
+      "kelvin",
+      "calculo",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIE-136",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -1049,8 +1526,33 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Volumen de gas recogido en cada electrodo",
-      "columnas": ["Tiempo (min)","Gas en el electrodo negativo (mL)","Gas en el electrodo positivo (mL)"],
-      "filas": [[2,10,5],[4,20,10],[6,30,15],[8,40,20]],
+      "columnas": [
+        "Tiempo (min)",
+        "Gas en el electrodo negativo (mL)",
+        "Gas en el electrodo positivo (mL)"
+      ],
+      "filas": [
+        [
+          2,
+          10,
+          5
+        ],
+        [
+          4,
+          20,
+          10
+        ],
+        [
+          6,
+          30,
+          15
+        ],
+        [
+          8,
+          40,
+          20
+        ]
+      ],
       "nota": "Al acercar una llama, el gas del electrodo negativo arde con un estallido; el del positivo aviva la llama."
     },
     "enunciado": "¿Cómo se explica que en el electrodo negativo se recoja siempre el doble de volumen que en el positivo?",
@@ -1095,17 +1597,32 @@
     "explicacion": "LEER: la tabla muestra que el gas del electrodo negativo (10, 20, 30, 40 mL) siempre duplica al del positivo (5, 10, 15, 20 mL); la ecuación es 2 H₂O → 2 H₂ + O₂; volúmenes iguales de gas tienen igual número de moléculas; la nota identifica los gases con la llama. COMPRENDER: se pide explicar la razón 2:1. INTERPRETAR: el gas que arde con estallido es hidrógeno (electrodo negativo) y el que aviva la llama es oxígeno (positivo). REPRESENTAR: 2 H₂O → 2 H₂ + 1 O₂ → razón de moléculas 2:1 → razón de volúmenes 2:1. RAZONAR: la proporción de volúmenes refleja la proporción de átomos de hidrógeno y oxígeno en la molécula de agua, no la densidad de los gases ni la corriente. RESOLVER: la respuesta es la opción que relaciona el doble de volumen con la fórmula H₂O y la ecuación balanceada. VERIFICAR: la razón es exactamente 2:1 en los cuatro tiempos, lo que confirma una causa estructural y no un accidente.",
     "que_identificar": "La razón constante 2:1 entre los volúmenes, la identificación de los gases en la nota y los coeficientes de la ecuación.",
     "que_revisar": "Electrólisis; ecuaciones balanceadas; hipótesis de Avogadro (volúmenes y número de moléculas); fórmula molecular del agua.",
-    "refuerzo_ids": ["CIE-132","CIE-084"],
+    "refuerzo_ids": [
+      "CIE-132",
+      "CIE-084"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["electrolisis","estequiometria","gases","avogadro","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "electrolisis",
+      "estequiometria",
+      "gases",
+      "avogadro",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-137",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -1118,8 +1635,33 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Azúcar añadida en bebidas de la tienda escolar",
-      "columnas": ["Bebida","Tamaño del envase (mL)","Azúcar añadida por envase (g)"],
-      "filas": [["Gaseosa",400,42],["Jugo de caja",200,22],["Té frío",500,35],["Agua saborizada",600,18]],
+      "columnas": [
+        "Bebida",
+        "Tamaño del envase (mL)",
+        "Azúcar añadida por envase (g)"
+      ],
+      "filas": [
+        [
+          "Gaseosa",
+          400,
+          42
+        ],
+        [
+          "Jugo de caja",
+          200,
+          22
+        ],
+        [
+          "Té frío",
+          500,
+          35
+        ],
+        [
+          "Agua saborizada",
+          600,
+          18
+        ]
+      ],
       "nota": "Una cucharadita de azúcar equivale a unos 4 g."
     },
     "enunciado": "¿Cuáles bebidas superan por sí solas, con un único envase, la recomendación diaria de la OMS?",
@@ -1164,17 +1706,32 @@
     "explicacion": "LEER: recomendación de menos de 25 g de azúcar añadida al día; tabla con el azúcar por envase de cuatro bebidas. COMPRENDER: se pide qué bebidas superan 25 g con un solo envase. INTERPRETAR: la columna relevante es \"azúcar añadida por envase\", no el volumen. REPRESENTAR: gaseosa 42 g > 25; jugo 22 g < 25; té 35 g > 25; agua saborizada 18 g < 25. RAZONAR: solo dos bebidas exceden el límite diario por sí solas. RESOLVER: la respuesta es la opción que señala la gaseosa y el té frío. VERIFICAR: 42 g equivalen a unas 10 cucharaditas y 35 g a casi 9, mientras que 25 g son unas 6 cucharaditas.",
     "que_identificar": "El valor de la recomendación (25 g) y la columna de azúcar por envase, sin confundirla con el tamaño del envase.",
     "que_revisar": "Lectura de etiquetas nutricionales; azúcares añadidos y salud; comparación con valores de referencia.",
-    "refuerzo_ids": ["CIE-099","CIE-138"],
+    "refuerzo_ids": [
+      "CIE-099",
+      "CIE-138"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["cts","nutricion","azucares","etiquetado","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "nutricion",
+      "azucares",
+      "etiquetado",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-138",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -1187,8 +1744,26 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Picaduras promedio por persona en una semana",
-      "columnas": ["Grupo","Lugar","Usó repelente","Picaduras promedio"],
-      "filas": [["Grupo 1","Vereda junto a la ciénaga","Sí",8],["Grupo 2","Casco urbano","No",3]],
+      "columnas": [
+        "Grupo",
+        "Lugar",
+        "Usó repelente",
+        "Picaduras promedio"
+      ],
+      "filas": [
+        [
+          "Grupo 1",
+          "Vereda junto a la ciénaga",
+          "Sí",
+          8
+        ],
+        [
+          "Grupo 2",
+          "Casco urbano",
+          "No",
+          3
+        ]
+      ],
       "nota": "Ambos grupos tenían 30 personas de edades similares."
     },
     "enunciado": "La cooperativa concluye que el repelente no sirve, porque quienes lo usaron tuvieron más picaduras. ¿Qué puede decirse de esta conclusión?",
@@ -1233,17 +1808,32 @@
     "explicacion": "LEER: grupo con repelente en una vereda junto a una ciénaga: 8 picaduras; grupo sin repelente en el casco urbano: 3 picaduras; la cooperativa concluye que el repelente no sirve. COMPRENDER: se pide juzgar la validez de la conclusión. INTERPRETAR: los grupos difieren en dos cosas al tiempo: el uso del repelente y el lugar. REPRESENTAR: grupo 1 = repelente + muchos mosquitos; grupo 2 = sin repelente + pocos mosquitos. RAZONAR: la diferencia de picaduras puede deberse al lugar, al repelente o a ambos; sin igualar la exposición a mosquitos no se puede atribuir el resultado al producto. RESOLVER: la respuesta es la opción que señala la variable confundida (el lugar). VERIFICAR: un diseño correcto compararía personas de la misma vereda, unas con repelente y otras sin él, asignadas al azar.",
     "que_identificar": "Que el lugar cambia junto con el uso del repelente y que cerca de la ciénaga hay más mosquitos.",
     "que_revisar": "Variables confundidas; grupo de control; asignación al azar; validez de conclusiones causales.",
-    "refuerzo_ids": ["CIE-106","CIE-100"],
+    "refuerzo_ids": [
+      "CIE-106",
+      "CIE-100"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts","indagacion","variables confundidas","repelente","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "indagacion",
+      "variables confundidas",
+      "repelente",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIE-139",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades",
@@ -1256,8 +1846,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Tres cuencas con distinta cobertura de bosque (datos hipotéticos)",
-      "columnas": ["Cuenca","Bosque conservado (%)","Sedimentos (toneladas por hectárea al año)","Caudal máximo ÷ caudal mínimo"],
-      "filas": [["Cuenca 1",80,"0,2",3],["Cuenca 2",40,"1,5",8],["Cuenca 3",10,"6,0",20]],
+      "columnas": [
+        "Cuenca",
+        "Bosque conservado (%)",
+        "Sedimentos (toneladas por hectárea al año)",
+        "Caudal máximo ÷ caudal mínimo"
+      ],
+      "filas": [
+        [
+          "Cuenca 1",
+          80,
+          "0,2",
+          3
+        ],
+        [
+          "Cuenca 2",
+          40,
+          "1,5",
+          8
+        ],
+        [
+          "Cuenca 3",
+          10,
+          "6,0",
+          20
+        ]
+      ],
       "nota": "Las tres cuencas reciben cantidades similares de lluvia anual."
     },
     "enunciado": "¿Cuál explicación da cuenta del patrón observado en las tres cuencas?",
@@ -1302,17 +1916,33 @@
     "explicacion": "LEER: tres cuencas con lluvia similar y 80, 40 y 10 % de bosque; sedimentos de 0,2, 1,5 y 6,0 t/ha al año; relación de caudales de 3, 8 y 20. COMPRENDER: se pide explicar el patrón. INTERPRETAR: a menor cobertura de bosque, más sedimentos y caudales más extremos. REPRESENTAR: bosque → raíces y hojarasca → suelo sujeto + infiltración lenta → poca erosión y caudal regulado; sin bosque → suelo expuesto + escorrentía rápida → erosión y crecientes seguidas de sequías. RAZONAR: la lluvia es igual, así que la diferencia se explica por lo que hace el bosque con esa agua y con el suelo. RESOLVER: la respuesta es la opción que describe el papel de las raíces, la hojarasca y la infiltración. VERIFICAR: ambos indicadores (sedimentos y relación de caudales) cambian en la misma dirección al reducir el bosque, lo que respalda una causa común.",
     "que_identificar": "Que la lluvia es similar en las tres cuencas y que sedimentos y variabilidad del caudal aumentan al disminuir el bosque.",
     "que_revisar": "Servicios ecosistémicos del bosque; erosión y escorrentía; infiltración y regulación hídrica; cuencas hidrográficas.",
-    "refuerzo_ids": ["CIE-070","CIE-118"],
+    "refuerzo_ids": [
+      "CIE-070",
+      "CIE-118"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["cts","deforestacion","cuencas","erosion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "deforestacion",
+      "cuencas",
+      "erosion",
+      "tabla",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-140",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -1330,11 +1960,61 @@
       "series": [
         {
           "nombre": "Cobertura (%)",
-          "valores": [["2020",95],["2021",92],["2022",85],["2023",80],["2024",78],["2025",70]]
+          "valores": [
+            [
+              "2020",
+              95
+            ],
+            [
+              "2021",
+              92
+            ],
+            [
+              "2022",
+              85
+            ],
+            [
+              "2023",
+              80
+            ],
+            [
+              "2024",
+              78
+            ],
+            [
+              "2025",
+              70
+            ]
+          ]
         },
         {
           "nombre": "Casos confirmados",
-          "valores": [["2020",2],["2021",3],["2022",12],["2023",40],["2024",60],["2025",150]]
+          "valores": [
+            [
+              "2020",
+              2
+            ],
+            [
+              "2021",
+              3
+            ],
+            [
+              "2022",
+              12
+            ],
+            [
+              "2023",
+              40
+            ],
+            [
+              "2024",
+              60
+            ],
+            [
+              "2025",
+              150
+            ]
+          ]
         }
       ]
     },
@@ -1380,10 +2060,21 @@
     "explicacion": "LEER: la cobertura baja de 95 % a 70 % entre 2020 y 2025 y los casos suben de 2 a 150; el umbral de protección colectiva es cercano al 95 %. COMPRENDER: se pide la conclusión respaldada y prudente. INTERPRETAR: las dos curvas se mueven en sentidos opuestos, y el aumento de casos se acelera cuando la cobertura ya está lejos del umbral. REPRESENTAR: cobertura < 95 % → más personas susceptibles → el virus encuentra a quién contagiar → más casos. RAZONAR: la asociación es fuerte y coherente con la teoría, pero los datos son observacionales y no excluyen factores adicionales, así que la conclusión debe ser cuidadosa; además el orden temporal descarta que los casos hayan causado la caída de la cobertura. RESOLVER: la respuesta es la opción que describe la asociación, la relaciona con la protección colectiva y pide descartar otros factores. VERIFICAR: en 2020, con 95 % de cobertura, hubo solo 2 casos, coherente con el umbral.",
     "que_identificar": "La tendencia opuesta de las dos series, el umbral del 95 % y el orden temporal de los cambios.",
     "que_revisar": "Inmunidad colectiva; correlación y causalidad; conclusiones a partir de datos observacionales; vigilancia epidemiológica.",
-    "refuerzo_ids": ["CIE-044","CIE-098"],
+    "refuerzo_ids": [
+      "CIE-044",
+      "CIE-098"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["cts","vacunas","inmunidad colectiva","correlacion","grafica de lineas","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "vacunas",
+      "inmunidad colectiva",
+      "correlacion",
+      "grafica de lineas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   }
 ]

@@ -3,7 +3,11 @@
     "id": "SOC-001",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "etico_politico",
     "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación",
@@ -56,17 +60,30 @@
     "explicacion": "LEER: el contexto dice que los vecinos reunieron firmas para que los ciudadanos decidan en las urnas, con sí o no, si se traslada la plaza, y que la alcaldesa convoca la votación. COMPRENDER: se pregunta a qué mecanismo de participación de la Constitución de 1991 corresponde esa situación. INTERPRETAR: las claves son tres: (1) se decide una pregunta general, no una norma; (2) se decide con el voto, no en una reunión; (3) no se busca sacar a nadie del cargo. REPRESENTAR: cabildo abierto = reunión pública con el concejo; referendo = votar una norma; revocatoria = terminar el mandato; consulta popular = votar una pregunta sobre un asunto de interés local. RAZONAR: la única definición que cumple las tres claves es la consulta popular. RESOLVER: opción D. VERIFICAR: releer el contexto confirma que hay pregunta, votación en las urnas y convocatoria de la alcaldesa, y no hay norma, reunión ni cargo en juego.",
     "que_identificar": "Que lo que se somete a votación es una pregunta general (sí/no) sobre un asunto municipal, no una norma ni la continuidad de la alcaldesa, y que se decide en las urnas y no en una reunión.",
     "que_revisar": "Los mecanismos de participación del artículo 103 de la Constitución de 1991 (voto, plebiscito, referendo, consulta popular, cabildo abierto, iniciativa legislativa y revocatoria del mandato) y qué decide cada uno.",
-    "refuerzo_ids": ["SOC-004", "SOC-005"],
+    "refuerzo_ids": [
+      "SOC-004",
+      "SOC-005"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["constitucion_1991", "participacion_ciudadana", "consulta_popular", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "constitucion_1991",
+      "participacion_ciudadana",
+      "consulta_popular",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-002",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales",
@@ -79,8 +96,36 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Población por zona en tres municipios (miles de habitantes)",
-      "columnas": ["Municipio", "Cabecera 2005", "Cabecera 2018", "Rural 2005", "Rural 2018"],
-      "filas": [["Las Palmas", 18, 31, 22, 14], ["El Retiro Alto", 6, 7, 15, 16], ["Puerto Nuevo", 40, 52, 9, 10]],
+      "columnas": [
+        "Municipio",
+        "Cabecera 2005",
+        "Cabecera 2018",
+        "Rural 2005",
+        "Rural 2018"
+      ],
+      "filas": [
+        [
+          "Las Palmas",
+          18,
+          31,
+          22,
+          14
+        ],
+        [
+          "El Retiro Alto",
+          6,
+          7,
+          15,
+          16
+        ],
+        [
+          "Puerto Nuevo",
+          40,
+          52,
+          9,
+          10
+        ]
+      ],
       "nota": "Cabecera: zona urbana del municipio. Rural: centros poblados y población dispersa."
     },
     "enunciado": "¿En cuál municipio se observa con mayor claridad el proceso que menciona el docente y por qué?",
@@ -125,17 +170,30 @@
     "explicacion": "LEER: la tabla muestra, para tres municipios, la población de cabecera y rural en 2005 y en 2018; el docente habla de migración del campo a la ciudad. COMPRENDER: se pide identificar el municipio en el que ese proceso se ve con claridad y la razón. INTERPRETAR: migración campo-ciudad significa que la población rural disminuye y, al mismo tiempo, la urbana aumenta en el mismo lugar. REPRESENTAR: cambio rural: Las Palmas 22→14 (baja), El Retiro Alto 15→16 (sube), Puerto Nuevo 9→10 (sube). Cambio en cabecera: 18→31, 6→7, 40→52 (todas suben). RAZONAR: solo Las Palmas combina caída rural con aumento urbano; los demás crecen en ambas zonas. RESOLVER: opción B. VERIFICAR: la opción D nombra el mismo municipio, pero su justificación (mayor crecimiento total) no es cierta —Puerto Nuevo creció más— ni corresponde al concepto; A y C usan un solo dato aislado. La respuesta B es la única coherente con el concepto y con los números.",
     "que_identificar": "El cambio de cada zona (rural y cabecera) entre 2005 y 2018 dentro de cada municipio, no el tamaño absoluto de un año ni el total municipal.",
     "que_revisar": "Concepto de migración campo-ciudad y urbanización; cómo leer una tabla comparando filas y columnas a lo largo del tiempo.",
-    "refuerzo_ids": ["SOC-009", "SOC-012"],
+    "refuerzo_ids": [
+      "SOC-009",
+      "SOC-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["poblacion", "migracion", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "poblacion",
+      "migracion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-003",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "historia_cultura",
     "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales",
@@ -188,17 +246,30 @@
     "explicacion": "LEER: el texto narra, en orden, cuatro momentos: séptima papeleta (marzo de 1990), votación formal de la convocatoria (mayo de 1990), elección de los 70 delegatarios (diciembre de 1990) y sesiones de la Asamblea que redactó la Constitución (febrero a julio de 1991). COMPRENDER: se pregunta cuál fue el papel del movimiento de la séptima papeleta, es decir, qué hizo ese actor específico. INTERPRETAR: el texto dice que el movimiento 'promovió que los ciudadanos depositaran una papeleta adicional para expresar su apoyo a la convocatoria'. REPRESENTAR: actor → acción: estudiantes → impulsar la papeleta de apoyo; ciudadanos → votar la convocatoria y elegir delegatarios; Asamblea → redactar la Constitución. RAZONAR: A y D atribuyen al movimiento acciones de otros actores (la Asamblea y los ciudadanos); B describe un procedimiento (reforma en el Congreso) que el texto no menciona. RESOLVER: opción C. VERIFICAR: la opción C reproduce lo que el texto afirma literalmente sobre el movimiento y respeta el orden de las etapas.",
     "que_identificar": "La oración del texto que describe qué hizo el movimiento estudiantil, y la distinción entre ese actor y los que actuaron en las etapas siguientes (ciudadanos, Asamblea).",
     "que_revisar": "El proceso constituyente de 1990-1991: séptima papeleta, votación de la convocatoria, elección de la Asamblea Nacional Constituyente y promulgación de la Constitución de 1991 que reemplazó a la de 1886.",
-    "refuerzo_ids": ["SOC-006", "SOC-001"],
+    "refuerzo_ids": [
+      "SOC-006",
+      "SOC-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["constitucion_1991", "procesos_historicos", "septima_papeleta", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "constitucion_1991",
+      "procesos_historicos",
+      "septima_papeleta",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "constitucion_1991"
   },
   {
     "id": "SOC-004",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "etico_politico",
     "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación",
@@ -251,17 +322,30 @@
     "explicacion": "LEER: a Daniela le niegan la renovación de matrícula por su discapacidad visual; hay tres semanas de plazo; el consejo estudiantil busca una protección rápida de su derecho a la educación. COMPRENDER: se pregunta cuál herramienta constitucional es la más adecuada para ese propósito (proteger, rápido, un derecho de una persona). INTERPRETAR: los tres requisitos son: derecho fundamental (educación), afectación individual y urgencia. REPRESENTAR: derecho de petición → obtener respuesta; acción popular → derechos colectivos; revocatoria → terminar el mandato de alcaldes o gobernadores; tutela → protección inmediata de derechos fundamentales por un juez. RAZONAR: solo la tutela cumple los tres requisitos; la petición no protege, la acción popular no aplica a un derecho individual y la revocatoria no aplica a un colegio. RESOLVER: opción C. VERIFICAR: la tutela procede contra particulares que prestan servicios públicos, como un colegio, y su trámite es rápido (el juez debe decidir en diez días), lo que responde a la urgencia del contexto.",
     "que_identificar": "Los tres rasgos del caso que definen la herramienta: derecho fundamental amenazado, afectación de una persona concreta y necesidad de protección rápida.",
     "que_revisar": "Diferencias entre acción de tutela (art. 86), derecho de petición (art. 23), acción popular (art. 88) y los mecanismos de participación política (art. 103) de la Constitución de 1991.",
-    "refuerzo_ids": ["SOC-001", "SOC-007"],
+    "refuerzo_ids": [
+      "SOC-001",
+      "SOC-007"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["derechos_fundamentales", "tutela", "constitucion_1991", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "derechos_fundamentales",
+      "tutela",
+      "constitucion_1991",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-005",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende perspectivas de distintos actores y grupos sociales",
@@ -274,8 +358,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Resultados de la consulta popular de Piedras Altas por zona",
-      "columnas": ["Zona", "Votos Sí", "Votos No", "Total votantes", "Personas habilitadas"],
-      "filas": [["Cabecera municipal", 2140, 2610, 4750, 9800], ["Corregimiento El Salado", 310, 1920, 2230, 3400], ["Veredas del norte", 180, 1450, 1630, 2900], ["Total municipio", 2630, 5980, 8610, 16100]],
+      "columnas": [
+        "Zona",
+        "Votos Sí",
+        "Votos No",
+        "Total votantes",
+        "Personas habilitadas"
+      ],
+      "filas": [
+        [
+          "Cabecera municipal",
+          2140,
+          2610,
+          4750,
+          9800
+        ],
+        [
+          "Corregimiento El Salado",
+          310,
+          1920,
+          2230,
+          3400
+        ],
+        [
+          "Veredas del norte",
+          180,
+          1450,
+          1630,
+          2900
+        ],
+        [
+          "Total municipio",
+          2630,
+          5980,
+          8610,
+          16100
+        ]
+      ],
       "nota": "Personas habilitadas: ciudadanos inscritos que podían votar en cada zona."
     },
     "enunciado": "¿Cuál de las siguientes afirmaciones sobre las perspectivas de los habitantes de Piedras Altas se apoya en los resultados de la tabla?",
@@ -320,17 +439,31 @@
     "explicacion": "LEER: el contexto presenta la pregunta de la consulta y las posturas de dos actores (campesinos: riesgo para el agua; cámara de comercio: empleo e ingresos); la tabla da votos Sí, No, total de votantes y habilitados por zona. COMPRENDER: se pide la afirmación sobre las perspectivas de los habitantes que se apoye en los datos, no la que suene razonable. INTERPRETAR: hay que comparar el peso del No en cada zona y contrastarlo con las posturas de los actores. REPRESENTAR: porcentaje de No: cabecera 2610/4750 ≈ 55 %; El Salado 1920/2230 ≈ 86 %; veredas del norte 1450/1630 ≈ 89 %; participación total 8610/16 100 ≈ 53 %. RAZONAR: el No ganó en todas las zonas, pero con mucha más fuerza en las rurales; eso encaja con la preocupación de los campesinos por el agua. B contradice la fila de la cabecera; C generaliza a 'todos'; D usa un dato falso y no habla de perspectivas. RESOLVER: opción A. VERIFICAR: A no afirma que todos los campesinos votaron No ni que la cabecera votó Sí; solo compara la intensidad del rechazo entre zonas, lo cual se lee directamente de la tabla.",
     "que_identificar": "La proporción de votos No dentro de cada zona (no el número absoluto) y la relación entre esa proporción y el interés que expresó cada actor antes de la votación.",
     "que_revisar": "Cómo comparar proporciones entre filas de una tabla y cómo distinguir la postura de un actor organizado (asociación, cámara) de la opinión de todos los habitantes de una zona.",
-    "refuerzo_ids": ["SOC-008", "SOC-001"],
+    "refuerzo_ids": [
+      "SOC-008",
+      "SOC-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["consulta_popular", "actores_sociales", "tabla", "mineria", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "consulta_popular",
+      "actores_sociales",
+      "tabla",
+      "mineria",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-006",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "historia_cultura",
     "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
@@ -383,17 +516,30 @@
     "explicacion": "LEER: hay tres documentos con autor, fecha y relación con la fundación: carta de 1958 de un fundador; libro de 2015 de una historiadora que usa otras fuentes; entrevista de 2024 a alguien nacida en 1962 que repite lo que le contaron. COMPRENDER: se pregunta cuál es fuente primaria sobre la fundación y por qué. INTERPRETAR: el criterio es si el autor vivió o presenció el hecho (o lo registró en su momento), no cuán confiable, reciente o detallado es el documento. REPRESENTAR: bisabuelo → participó (primaria); historiadora → reconstruye a partir de fuentes (secundaria); abuela → nació después y relata lo que le contaron (testimonio indirecto). RAZONAR: solo la carta cumple el criterio. RESOLVER: opción A. VERIFICAR: la justificación de A ('participó directamente en los hechos') es exactamente el criterio que define una fuente primaria; B y C justifican con rasgos (autoridad, oralidad) que no lo definen, y D ignora el criterio.",
     "que_identificar": "La relación de cada autor con el hecho (¿lo vivió o lo supo por otros?) y la fecha de producción de cada documento.",
     "que_revisar": "Diferencia entre fuente primaria y secundaria; por qué la confiabilidad y el tipo (oral, escrita) no definen esa clasificación.",
-    "refuerzo_ids": ["SOC-003", "SOC-008"],
+    "refuerzo_ids": [
+      "SOC-003",
+      "SOC-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["fuentes_historicas", "memoria", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fuentes_historicas",
+      "memoria",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-007",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "etico_politico",
     "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
@@ -446,17 +592,30 @@
     "explicacion": "LEER: el afiche tiene dos mensajes: la promesa grande (adiós a tareas y uniforme) y la frase pequeña (el personero defiende los derechos). La nota dice que el personero no manda, que propone y vigila, y que 'esto no lo puede cumplir'. COMPRENDER: se pregunta qué cuestiona principalmente la nota. INTERPRETAR: 'esto no lo puede cumplir' se refiere a la promesa, y la razón dada es que el personero no tiene poder de mando sino de propuesta y vigilancia. REPRESENTAR: afiche promete decidir X → nota: el personero no decide, solo propone y vigila → por tanto la promesa excede sus funciones. RAZONAR: A introduce una crítica que la nota no hace (la imagen); C toma un detalle (deberes) por la idea central; D niega una función que la nota misma acepta. RESOLVER: opción B. VERIFICAR: B es la única opción que conecta las dos partes de la nota (qué hace el personero + la promesa no se puede cumplir) con la promesa del afiche.",
     "que_identificar": "La conclusión de la nota ('esto no lo puede cumplir') y la razón que da (el personero propone y vigila, no manda), y a cuál parte del afiche se refiere.",
     "que_revisar": "Funciones del personero estudiantil y de los demás órganos del gobierno escolar (consejo directivo, rectoría); cómo distinguir la crítica que hace un texto de la opinión propia.",
-    "refuerzo_ids": ["SOC-008", "SOC-004"],
+    "refuerzo_ids": [
+      "SOC-008",
+      "SOC-004"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["gobierno_escolar", "personero", "afiche", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gobierno_escolar",
+      "personero",
+      "afiche",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "convivencia_conflicto"
   },
   {
     "id": "SOC-008",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "historia_cultura",
     "afirmacion": "Comprende perspectivas de distintos actores y grupos sociales",
@@ -509,17 +668,30 @@
     "explicacion": "LEER: cuatro actores: consejo comunitario (retirar; contar la historia completa en un museo), comerciantes (conservar; símbolo y turismo), historiadora (conservar con placa; la estatua es documento, la placa cuenta lo ocultado), alcaldía (escuchar en cabildo abierto y luego decidir). COMPRENDER: se pide la afirmación que describa correctamente la relación entre posturas, así que cada opción debe contrastarse con lo que cada actor dijo. INTERPRETAR: en cada postura hay que separar la conclusión (retirar/conservar) del argumento (por qué). REPRESENTAR: tabla mental: actor / conclusión / argumento. Consejo: retirar / contar la historia completa. Comerciantes: conservar / símbolo y turismo. Historiadora: conservar + placa / la estatua es documento y hay que contar lo ocultado. Alcaldía: sin postura / escuchar. RAZONAR: A: consejo e historiadora comparten el argumento de contar lo que se ocultó, pero difieren en retirar o conservar: correcto. B: misma conclusión, distinto argumento: incorrecto. C: el consejo no niega la fundación. D: la alcaldía no apoya a nadie. RESOLVER: opción D. VERIFICAR: se comprueba frase por frase que A solo afirma lo que los dos actores dijeron y no les añade nada.",
     "que_identificar": "Para cada actor, su conclusión (retirar o conservar) y el argumento que la sustenta, distinguiendo lo que dijo de lo que uno supone que piensa.",
     "que_revisar": "Cómo comparar posturas de actores: separar conclusión de argumento e interés, y verificar cada afirmación contra el texto antes de aceptarla.",
-    "refuerzo_ids": ["SOC-005", "SOC-006"],
+    "refuerzo_ids": [
+      "SOC-005",
+      "SOC-006"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["memoria_historica", "patrimonio", "actores_sociales", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "memoria_historica",
+      "patrimonio",
+      "actores_sociales",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conflicto_y_paz"
   },
   {
     "id": "SOC-009",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -535,8 +707,48 @@
       "eje_x": "Tipo de uso",
       "eje_y": "Porcentaje del área",
       "series": [
-        { "nombre": "2000", "valores": [["Bosque", 48], ["Pastos para ganadería", 30], ["Cultivos", 17], ["Zona urbana", 5]] },
-        { "nombre": "2020", "valores": [["Bosque", 29], ["Pastos para ganadería", 47], ["Cultivos", 16], ["Zona urbana", 8]] }
+        {
+          "nombre": "2000",
+          "valores": [
+            [
+              "Bosque",
+              48
+            ],
+            [
+              "Pastos para ganadería",
+              30
+            ],
+            [
+              "Cultivos",
+              17
+            ],
+            [
+              "Zona urbana",
+              5
+            ]
+          ]
+        },
+        {
+          "nombre": "2020",
+          "valores": [
+            [
+              "Bosque",
+              29
+            ],
+            [
+              "Pastos para ganadería",
+              47
+            ],
+            [
+              "Cultivos",
+              16
+            ],
+            [
+              "Zona urbana",
+              8
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál de las siguientes afirmaciones relaciona de manera adecuada la información del gráfico con los problemas descritos por la alcaldía?",
@@ -581,17 +793,31 @@
     "explicacion": "LEER: el texto describe que la ganadería creció y que aparecieron dos problemas: menos caudal en verano y más deslizamientos. El gráfico compara cuatro usos del suelo en 2000 y 2020. COMPRENDER: se pide la afirmación que relacione correctamente el cambio del uso del suelo con esos problemas. INTERPRETAR: los cambios son bosque -19 puntos, pastos +17, cultivos -1, zona urbana +3; la expansión ganadera se dio sobre el bosque. REPRESENTAR: ganadería crece → se tala bosque para pastos → menos cobertura que retenga agua y sostenga el suelo → quebradas más secas en verano y laderas inestables. RAZONAR: A y C se apoyan en las categorías que casi no cambiaron; D no relaciona sino que opina. RESOLVER: opción B. VERIFICAR: la magnitud de los cambios (bosque y pastos son los dos grandes) y la función ecológica del bosque (regulación hídrica y estabilidad de laderas) confirman que B es coherente con el gráfico y con los problemas descritos.",
     "que_identificar": "Las dos categorías que cambiaron de manera importante (bosque y pastos) y su relación con los problemas de agua y deslizamientos mencionados por la alcaldía.",
     "que_revisar": "Funciones ambientales del bosque (regulación del agua, estabilidad del suelo) y cómo leer un gráfico de barras comparando magnitudes de cambio entre categorías y no valores aislados.",
-    "refuerzo_ids": ["SOC-012", "SOC-002"],
+    "refuerzo_ids": [
+      "SOC-012",
+      "SOC-002"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["ambiente", "uso_del_suelo", "barras", "ganaderia", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ambiente",
+      "uso_del_suelo",
+      "barras",
+      "ganaderia",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-010",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "historia_cultura",
     "afirmacion": "Analiza modelos conceptuales y sus usos en decisiones sociales",
@@ -644,17 +870,30 @@
     "explicacion": "LEER: la fiesta pasó de 115 a 40 familias entre 1990 y 2020; explicación 1 (desinterés juvenil por los medios) y explicación 2 (migración por crisis del café); censo: 120 familias en 1990 y 45 en 2020; encuesta: 70 % de los jóvenes que quedan participa. COMPRENDER: se pide concluir qué dicen esos datos sobre las dos explicaciones. INTERPRETAR: cada explicación hace una predicción distinta: la 1 predice que los jóvenes que viven allí no participan; la 2 predice que hay muchas menos familias en la vereda. REPRESENTAR: 1990: 115 de 120 familias asisten (≈96 %); 2020: 40 de 45 (≈89 %). La proporción de participación casi no cambió; lo que cambió fue el número de familias. RAZONAR: la predicción de la explicación 2 se cumple (menos familias) y la de la explicación 1 no (los jóvenes sí participan). A usa el fenómeno como prueba; C renuncia a evaluar; D exige que los datos hablen de causas. RESOLVER: opción B. VERIFICAR: B afirma 'más consistente', no 'demostrada', lo cual es prudente: podrían existir otras causas, pero con la evidencia disponible la económica explica mejor el cambio.",
     "que_identificar": "Qué predice cada explicación y cuál de esas predicciones se cumple en el censo y en la encuesta; comparar la proporción de familias que asisten en cada año.",
     "que_revisar": "Cómo poner a prueba una explicación con evidencia: identificar sus predicciones, contrastarlas con datos y distinguir entre 'consistente con' y 'demostrado'.",
-    "refuerzo_ids": ["SOC-011", "SOC-006"],
+    "refuerzo_ids": [
+      "SOC-011",
+      "SOC-006"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["modelos_explicativos", "cambio_cultural", "migracion", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "modelos_explicativos",
+      "cambio_cultural",
+      "migracion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "pensamiento_sistemico"
   },
   {
     "id": "SOC-011",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "etico_politico",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -707,17 +946,30 @@
     "explicacion": "LEER: el concejo prohíbe las mototaxis para reducir accidentes; un mes después: menos accidentes, 200 mototaxistas sin ingresos, barrios altos sin transporte y con el doble de tiempo de viaje, marcha para exigir una alternativa al concejo. COMPRENDER: se pide el esquema que mejor represente las relaciones entre dimensiones (política, económica, social) según el texto. INTERPRETAR: hay una causa inicial (decisión política) con un efecto esperado (menos accidentes) y tres efectos no esperados: económico (ingresos), social (movilidad de los barrios) y político (protesta). REPRESENTAR: decisión → efectos en varias dimensiones → reacción que regresa a la dimensión política. RAZONAR: B invierte el efecto sobre los accidentes y agrega causas ajenas al texto; C omite los efectos negativos y cambia la marcha por apoyo; D altera el orden temporal. RESOLVER: opción A. VERIFICAR: cada flecha de A corresponde a una relación mencionada en el texto y respeta la secuencia 'decisión → un mes después → marcha'.",
     "que_identificar": "El orden temporal de los hechos (decisión, efectos, reacción) y a qué dimensión pertenece cada efecto reportado por el periódico.",
     "que_revisar": "Cómo representar una situación social como cadena de causas y efectos, distinguiendo efectos esperados de no esperados y dimensiones económica, social y política.",
-    "refuerzo_ids": ["SOC-010", "SOC-012"],
+    "refuerzo_ids": [
+      "SOC-010",
+      "SOC-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["decisiones_publicas", "esquema_causal", "movilidad", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "decisiones_publicas",
+      "esquema_causal",
+      "movilidad",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "pensamiento_sistemico"
   },
   {
     "id": "SOC-012",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -730,8 +982,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Alternativas para el manejo de residuos en Loma Verde",
-      "columnas": ["Alternativa", "Costo de inversión (millones de pesos)", "¿Afecta fuentes de agua?", "Aceptación de la comunidad cercana", "Empleos que genera"],
-      "filas": [["A1. Ampliar el relleno actual", 600, "Sí (quebrada La Chorrera)", "Baja", 10], ["A2. Nuevo relleno en la vereda El Palmar", 850, "No", "Baja (la vereda se opone)", 25], ["A3. Planta de separación y compostaje más un relleno pequeño", 880, "No", "Alta (requiere que los hogares separen residuos)", 40], ["A4. Transportar la basura al relleno de la capital del departamento", 1100, "No", "Alta", 5]],
+      "columnas": [
+        "Alternativa",
+        "Costo de inversión (millones de pesos)",
+        "¿Afecta fuentes de agua?",
+        "Aceptación de la comunidad cercana",
+        "Empleos que genera"
+      ],
+      "filas": [
+        [
+          "A1. Ampliar el relleno actual",
+          600,
+          "Sí (quebrada La Chorrera)",
+          "Baja",
+          10
+        ],
+        [
+          "A2. Nuevo relleno en la vereda El Palmar",
+          850,
+          "No",
+          "Baja (la vereda se opone)",
+          25
+        ],
+        [
+          "A3. Planta de separación y compostaje más un relleno pequeño",
+          880,
+          "No",
+          "Alta (requiere que los hogares separen residuos)",
+          40
+        ],
+        [
+          "A4. Transportar la basura al relleno de la capital del departamento",
+          1100,
+          "No",
+          "Alta",
+          5
+        ]
+      ],
       "nota": "Costo de inversión: valor único que debe pagarse para poner en marcha la alternativa."
     },
     "enunciado": "Según los criterios fijados por el concejo, ¿cuál alternativa debería elegirse y por qué?",
@@ -776,10 +1063,20 @@
     "explicacion": "LEER: el concejo fijó tres criterios obligatorios y simultáneos: costo ≤ 900 millones, no afectar agua, aceptación de la comunidad. La tabla tiene cuatro alternativas con costo, efecto sobre el agua, aceptación y empleos. COMPRENDER: se pide la alternativa que debe elegirse según esos criterios, no la que parezca mejor por otras razones. INTERPRETAR: hay que verificar cada alternativa contra cada criterio; el empleo es información adicional, no criterio. REPRESENTAR: A1: costo sí / agua no / aceptación no. A2: sí / sí / no. A3: sí (880) / sí / sí. A4: no (1100) / sí / sí. RAZONAR: solo A3 tiene tres 'sí'; cada distractor elige una alternativa que falla al menos un criterio y lo justifica con un dato que no era criterio (menor costo, más aceptación, más empleo). RESOLVER: opción C. VERIFICAR: 880 < 900 se cumple; 'No' en agua; 'Alta' en aceptación. El requisito de separar residuos en los hogares es una condición de funcionamiento, no una objeción de la comunidad.",
     "que_identificar": "Los tres criterios obligatorios y el valor de cada alternativa en cada uno; el presupuesto (900 millones) como límite para la columna de costo.",
     "que_revisar": "Cómo evaluar alternativas con varios criterios simultáneos: construir una matriz alternativa × criterio y descartar toda alternativa que falle en uno, antes de considerar beneficios adicionales.",
-    "refuerzo_ids": ["SOC-009", "SOC-011"],
+    "refuerzo_ids": [
+      "SOC-009",
+      "SOC-011"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["residuos", "toma_de_decisiones", "tabla", "ambiente", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "residuos",
+      "toma_de_decisiones",
+      "tabla",
+      "ambiente",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "pensamiento_sistemico"
   }
 ]

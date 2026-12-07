@@ -3,7 +3,11 @@
     "id": "ING-015",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I1",
     "componente": "parte_1",
     "afirmacion": "Reconoce vocabulario de uso frecuente relacionado con temas cotidianos",
@@ -47,17 +51,29 @@
     "explicacion": "LEER: la descripción dice que el objeto se lleva puesto en los pies cuando llueve, para que las medias no se mojen. COMPRENDER: se busca la palabra que nombra ese objeto. INTERPRETAR: hay tres pistas: \"wear\" (llevar puesto), \"on your feet\" (en los pies) y \"rains\" (lluvia). REPRESENTAR: prenda + pies + lluvia. RAZONAR: los guantes son prenda pero van en las manos; el paraguas es para la lluvia pero no se lleva puesto; las botas cumplen las tres pistas. RESOLVER: la opción B. VERIFICAR: \"I wear boots on my feet when it rains\" es coherente con toda la descripción.",
     "que_identificar": "Las pistas \"wear\", \"on your feet\" y \"rains\"; la segunda descarta los guantes y la primera descarta el paraguas.",
     "que_revisar": "Vocabulario de ropa y accesorios (boots, gloves, scarf, raincoat, umbrella) y partes del cuerpo (feet, hands, head).",
-    "refuerzo_ids": ["ING-003"],
+    "refuerzo_ids": [
+      "ING-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 40,
-    "etiquetas": ["vocabulario", "ropa", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "ropa",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "definiciones"
   },
   {
     "id": "ING-016",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I1",
     "componente": "parte_1",
     "afirmacion": "Reconoce vocabulario de uso frecuente relacionado con temas cotidianos",
@@ -101,17 +117,29 @@
     "explicacion": "LEER: la descripción habla de una persona que cuida animales cuando están enfermos o heridos. COMPRENDER: se busca el nombre de esa ocupación. INTERPRETAR: dos pistas: cuidar enfermos (\"takes care of ... sick or hurt\") y que los pacientes son animales. REPRESENTAR: cuidado de salud + animales. RAZONAR: el agricultor trabaja con animales pero no los cura; la enfermera cura pero a personas; el veterinario cumple ambas. RESOLVER: la opción C. VERIFICAR: \"The vet takes care of my dog when it is sick\" es una oración natural y completa.",
     "que_identificar": "Las palabras \"animals\" y \"sick or hurt\": una descarta a la enfermera y la otra al agricultor.",
     "que_revisar": "Vocabulario de ocupaciones (vet, nurse, doctor, farmer, dentist) y adjetivos de salud (sick, ill, hurt, injured).",
-    "refuerzo_ids": ["ING-015"],
+    "refuerzo_ids": [
+      "ING-015"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 40,
-    "etiquetas": ["vocabulario", "ocupaciones", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "ocupaciones",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "definiciones"
   },
   {
     "id": "ING-017",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_2",
     "afirmacion": "Comprende el propósito y el significado de avisos y letreros de uso cotidiano",
@@ -155,17 +183,30 @@
     "explicacion": "LEER: el aviso pide conservar el recibo y advierte que sin él no hay devoluciones ni cambios; está junto a una caja registradora. COMPRENDER: se pregunta DÓNDE está el aviso. INTERPRETAR: \"receipt\" es el recibo de una compra; \"refund\" es devolver el dinero; \"exchange\" es cambiar el producto. REPRESENTAR: compra + posible devolución o cambio → tienda. RAZONAR: en un banco no se cambian productos; en un paradero no se compra nada; en una tienda de ropa es habitual cambiar una prenda con el recibo. RESOLVER: la opción B. VERIFICAR: cada palabra del aviso (receipt, refunds, exchanges, cash register) tiene sentido en una tienda.",
     "que_identificar": "Las palabras \"refunds\" y \"exchanges\", que solo tienen sentido cuando se compra un producto, y la pista \"cash register\" del contexto.",
     "que_revisar": "Vocabulario de compras: receipt, refund, exchange, cash register, customer; leer el contexto que acompaña al aviso.",
-    "refuerzo_ids": ["ING-001"],
+    "refuerzo_ids": [
+      "ING-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 45,
-    "etiquetas": ["avisos", "lugares", "compras", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "avisos",
+      "lugares",
+      "compras",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-018",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_2",
     "afirmacion": "Comprende el propósito y el significado de avisos y letreros de uso cotidiano",
@@ -209,17 +250,29 @@
     "explicacion": "LEER: el aviso tiene tres partes: \"Dogs welcome\", \"keep them on a lead\" y \"clean up after them\". COMPRENDER: se pregunta el significado completo del aviso. INTERPRETAR: \"welcome\" = bienvenidos; \"lead\" = correa; \"clean up after them\" = recoger lo que ensucian. REPRESENTAR: permiso + condición 1 (correa) + condición 2 (recoger desechos). RAZONAR: B contradice \"welcome\"; C confunde limpiar al perro con limpiar lo que deja; A recoge el permiso y las dos condiciones. RESOLVER: la opción A. VERIFICAR: A no añade ni quita nada de lo que dice el aviso.",
     "que_identificar": "La primera frase, \"Dogs welcome\", que da el permiso, y la expresión \"clean up after them\", que se refiere a los desechos del perro.",
     "que_revisar": "Avisos con permiso y condiciones (welcome, but, please); expresiones frecuentes: on a lead, clean up after, keep off, keep out.",
-    "refuerzo_ids": ["ING-002"],
+    "refuerzo_ids": [
+      "ING-002"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 60,
-    "etiquetas": ["avisos", "condiciones", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "avisos",
+      "condiciones",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-019",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_3",
     "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
@@ -263,17 +316,29 @@
     "explicacion": "LEER: la recepcionista pregunta \"How do you spell your surname?\". COMPRENDER: hay que elegir la respuesta natural del estudiante. INTERPRETAR: \"spell\" es deletrear; \"How\" pide información, no sí o no. REPRESENTAR: pregunta de deletreo → respuesta con letras. RAZONAR: B responde a \"What is your surname?\"; C responde a \"Can you...?\"; A deletrea el apellido. RESOLVER: la opción C. VERIFICAR: en una recepción, después de pedir el deletreo, lo lógico es escuchar las letras.",
     "que_identificar": "El verbo \"spell\" y la palabra interrogativa \"How\", que indican que se pide el deletreo, no el nombre ni una confirmación.",
     "que_revisar": "Preguntas de información personal: What's your name?, How do you spell it?, Where are you from?; diferencia entre preguntas con \"How\" y preguntas con \"Can\".",
-    "refuerzo_ids": ["ING-005"],
+    "refuerzo_ids": [
+      "ING-005"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 40,
-    "etiquetas": ["conversacion", "informacion_personal", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "conversacion",
+      "informacion_personal",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conversaciones"
   },
   {
     "id": "ING-020",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_3",
     "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
@@ -317,17 +382,30 @@
     "explicacion": "LEER: Juan pregunta \"Do you mind if I open the window?\" y explica que hace calor. COMPRENDER: hay que elegir cómo responde Carolina para dar (o negar) permiso. INTERPRETAR: \"Do you mind\" = ¿te molesta?; por eso \"No\" o \"Not at all\" es dar permiso. REPRESENTAR: petición de permiso → \"Not at all / Go ahead\" (sí puedes) o \"Sorry, I'd rather you didn't\" (no). RAZONAR: B niega el permiso y luego agradece, incoherente; C contradice \"hot\"; A da permiso con la fórmula correcta. RESOLVER: la opción B. VERIFICAR: \"Do you mind if I open the window? – Not at all, go ahead.\" es un intercambio natural y cortés.",
     "que_identificar": "La estructura \"Do you mind if...?\", cuya respuesta afirmativa de permiso es negativa (\"Not at all\"), y la pista \"It's really hot\".",
     "que_revisar": "Pedir permiso: Can I...?, May I...?, Do you mind if...?; respuestas para conceder o negar permiso; lógica de \"mind\".",
-    "refuerzo_ids": ["ING-006"],
+    "refuerzo_ids": [
+      "ING-006"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 50,
-    "etiquetas": ["conversacion", "permiso", "cortesia", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "conversacion",
+      "permiso",
+      "cortesia",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conversaciones"
   },
   {
     "id": "ING-021",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I1",
     "componente": "parte_4",
     "afirmacion": "Reconoce las estructuras gramaticales adecuadas para completar un texto",
@@ -371,17 +449,30 @@
     "explicacion": "LEER: el texto presenta a Daniela y usa \"she\" para referirse a ella; el espacio está antes de \"favourite subject\". COMPRENDER: hay que elegir la palabra que indique de quién es la materia favorita. INTERPRETAR: delante de un sustantivo va un adjetivo posesivo; la persona es mujer. REPRESENTAR: she → her. RAZONAR: \"his\" es para hombre; \"she\" es sujeto, no posesivo; \"her\" es el posesivo de una mujer. RESOLVER: la opción C. VERIFICAR: \"Her favourite subject is chemistry\" concuerda con \"she\" en las demás oraciones.",
     "que_identificar": "El pronombre \"she\" en las oraciones anteriores y el sustantivo \"favourite subject\" justo después del espacio.",
     "que_revisar": "Pronombres sujeto (he, she) y adjetivos posesivos (his, her, their); posición del posesivo antes del sustantivo.",
-    "refuerzo_ids": ["ING-013"],
+    "refuerzo_ids": [
+      "ING-013"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 40,
-    "etiquetas": ["gramatica", "posesivos", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gramatica",
+      "posesivos",
+      "A1",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-022",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I1",
     "componente": "parte_4",
     "afirmacion": "Reconoce las estructuras gramaticales adecuadas para completar un texto",
@@ -425,17 +516,30 @@
     "explicacion": "LEER: la oración con el espacio empieza con \"Last year\"; las siguientes están en presente (\"likes\", \"misses\", \"comes\"). COMPRENDER: hay que elegir la forma verbal correcta para el espacio. INTERPRETAR: \"Last year\" es un momento terminado del pasado → pasado simple; el presente de las otras oraciones describe la situación actual, no el viaje. REPRESENTAR: last year + went (pasado); now + likes / misses (presente). RAZONAR: \"has gone\" choca con \"last year\"; \"goes\" es presente; \"went\" es el pasado simple de \"go\". RESOLVER: la opción A. VERIFICAR: \"Last year my brother went to Medellín\" es correcta y coherente con el resto del texto, que habla de lo que pasa ahora.",
     "que_identificar": "El marcador \"Last year\" al inicio de la oración, que exige pasado simple aunque el resto del texto esté en presente.",
     "que_revisar": "Pasado simple de verbos irregulares (go → went); marcadores de tiempo terminado (last year, yesterday, ago) frente a presente perfecto.",
-    "refuerzo_ids": ["ING-014"],
+    "refuerzo_ids": [
+      "ING-014"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 50,
-    "etiquetas": ["gramatica", "pasado_simple", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gramatica",
+      "pasado_simple",
+      "A2",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-023",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_5",
     "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
@@ -488,17 +592,30 @@
     "explicacion": "LEER: el texto describe un programa de radio escolar en Ipiales: cuándo se emite, cómo empezó, quién hace qué y qué viene. COMPRENDER: la pregunta pide cuándo PREPARAN el programa, no cuándo se emite ni cuándo empezó. INTERPRETAR: hay cuatro expresiones de tiempo en el texto (Saturday at nine, two years ago, Thursday afternoons, next month); cada una acompaña un verbo distinto. REPRESENTAR: emitir → sábado; empezar → hace dos años; preparar → jueves; entrevistar al alcalde → el mes próximo. RAZONAR: solo \"Thursday afternoons\" va con el verbo \"prepare\". RESOLVER: la opción D. VERIFICAR: la oración \"The students prepare the programme on Thursday afternoons\" responde literalmente a la pregunta.",
     "que_identificar": "La oración del tercer párrafo que contiene el verbo de la pregunta, \"prepare\", y no las otras expresiones de tiempo del texto.",
     "que_revisar": "Preguntas con \"When\": buscar la oración que contenga el mismo verbo o idea de la pregunta; distinguir entre varias expresiones de tiempo en un texto.",
-    "refuerzo_ids": ["ING-024"],
+    "refuerzo_ids": [
+      "ING-024"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["lectura", "informacion_explicita", "texto:ING-T03", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "informacion_explicita",
+      "texto:ING-T03",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-024",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_5",
     "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
@@ -551,17 +668,31 @@
     "explicacion": "LEER: el texto describe el programa, quién lo hace y qué reciben los estudiantes. COMPRENDER: la pregunta pide qué OBTIENEN por su trabajo. INTERPRETAR: la oración clave es \"Nobody receives money for the work, but the station gives them free training in sound editing\": la primera parte niega el pago y la segunda dice qué reciben. REPRESENTAR: dinero → no; formación gratuita en edición de sonido → sí. RAZONAR: B contradice \"Nobody receives money\"; C inventa un dato a partir de \"library\"; D convierte una tarea en un premio; A parafrasea \"free training\". RESOLVER: la opción D. VERIFICAR: \"free lessons\" y \"free training in sound editing\" significan lo mismo.",
     "que_identificar": "La oración con \"Nobody receives money... but the station gives them free training\", y en especial la parte después de \"but\".",
     "que_revisar": "Procesar negaciones con \"nobody\" y contrastes con \"but\"; reconocer paráfrasis (training = lessons); no inferir datos a partir de asociaciones de palabras.",
-    "refuerzo_ids": ["ING-023"],
+    "refuerzo_ids": [
+      "ING-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["lectura", "informacion_explicita", "negacion", "texto:ING-T03", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "informacion_explicita",
+      "negacion",
+      "texto:ING-T03",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-025",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_6",
     "afirmacion": "Comprende textos de mayor complejidad, identificando ideas principales, detalles y la opinión del autor o de las voces citadas",
@@ -614,17 +745,30 @@
     "explicacion": "LEER: el primer párrafo describe décadas de contaminación, el regreso de las nutrias gracias al agua más limpia y el monitoreo desde 2022; el segundo explica que las nutrias necesitan agua limpia. COMPRENDER: se pide una inferencia sobre el río ANTES del regreso; no está dicho literalmente. INTERPRETAR: \"nobody expected to see an otter\" + \"poured waste\" + \"cleaner water has brought [them] back\" + \"they need clean water\". REPRESENTAR: antes: contaminado → sin nutrias; ahora: más limpio → nutrias. RAZONAR: B, C y D van más allá del texto (absolutos o comparaciones que no aparecen); A conecta los indicios sin añadir nada. RESOLVER: la opción A. VERIFICAR: cada parte de A se apoya en una frase concreta del texto.",
     "que_identificar": "Las frases \"poured waste into the Cauca River\", \"cleaner water has brought unexpected visitors back\" y \"They need clean water\".",
     "que_revisar": "Inferencias apoyadas en varias frases del texto; evitar absolutos (\"no... at all\", \"never\") que el texto no afirma.",
-    "refuerzo_ids": ["ING-026"],
+    "refuerzo_ids": [
+      "ING-026"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 110,
-    "etiquetas": ["lectura", "inferencia", "texto:ING-T04", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "inferencia",
+      "texto:ING-T04",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-026",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I2",
     "componente": "parte_6",
     "afirmacion": "Comprende textos de mayor complejidad, identificando ideas principales, detalles y la opinión del autor o de las voces citadas",
@@ -677,17 +821,31 @@
     "explicacion": "LEER: la cita final de la Dra. Ruiz es \"Our real problem is not the otters. It is what happens if the river gets dirty again\", precedida por \"If there are enough fish for the otters, there are enough for the fishermen too\". COMPRENDER: se pregunta qué QUIERE DECIR con esa frase, es decir, su opinión. INTERPRETAR: contrasta un falso problema (las nutrias) con el verdadero (que el río se contamine de nuevo). REPRESENTAR: nutrias = señal de río sano; contaminación = amenaza para nutrias y pescadores. RAZONAR: B contradice \"understands their concern\"; C le atribuye la propuesta de los pescadores, que ella rechaza; D convierte una condición en una predicción; A recoge el contraste y la razón. RESOLVER: la opción A. VERIFICAR: A es coherente con toda la intervención de la Dra. Ruiz, incluida su idea de que las nutrias indican que el río está más sano.",
     "que_identificar": "La segunda oración de la cita (\"It is what happens if the river gets dirty again\") y la frase \"she believes the solution is different\".",
     "que_revisar": "Interpretar citas: leer la oración completa y la siguiente; distinguir la opinión de una voz de la opinión de otras personas del texto; reconocer condiciones con \"if\".",
-    "refuerzo_ids": ["ING-012"],
+    "refuerzo_ids": [
+      "ING-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["lectura", "interpretacion", "opinion", "texto:ING-T04", "B1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "interpretacion",
+      "opinion",
+      "texto:ING-T04",
+      "B1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-027",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I1",
     "componente": "parte_7",
     "afirmacion": "Reconoce el vocabulario adecuado para completar un texto corto según el contexto",
@@ -731,17 +889,29 @@
     "explicacion": "LEER: el espacio va entre \"we\" y \"to arrive\"; el contexto habla de tráfico terrible y de llegar justo a tiempo. COMPRENDER: hay que elegir el verbo que exprese lograr algo difícil y que acepte \"to + verbo\". INTERPRETAR: la dificultad (\"traffic was terrible\", \"had to run\") y el éxito (\"just in time\") piden un verbo de logro. REPRESENTAR: [verbo de logro] + to arrive. RAZONAR: \"could\" no admite \"to\"; \"achieved\" solo va con sustantivo; \"managed\" admite \"to + verbo\" y significa lograr con esfuerzo. RESOLVER: la opción B. VERIFICAR: \"Luckily, we managed to arrive just in time\" es correcta en estructura y en sentido.",
     "que_identificar": "La palabra \"to\" inmediatamente después del espacio y el contraste entre la dificultad (tráfico) y el resultado (llegar a tiempo).",
     "que_revisar": "Verbos seguidos de infinitivo con \"to\" (manage, decide, want) frente a modales sin \"to\" (can, could, must); \"achieve\" + sustantivo.",
-    "refuerzo_ids": ["ING-028"],
+    "refuerzo_ids": [
+      "ING-028"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 60,
-    "etiquetas": ["vocabulario", "estructura_verbal", "B1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "estructura_verbal",
+      "B1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-028",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "I1",
     "componente": "parte_7",
     "afirmacion": "Reconoce el vocabulario adecuado para completar un texto corto según el contexto",
@@ -785,10 +955,19 @@
     "explicacion": "LEER: el espacio está en \"She has ______ almost ten kilos since then\", después de que la tía empezó a nadar. COMPRENDER: hay que elegir el participio que forme la expresión correcta con \"kilos\". INTERPRETAR: nadar con regularidad y mejorar la presión arterial apuntan a bajar de peso. REPRESENTAR: perder peso = lose weight → has lost. RAZONAR: \"missed\" es perder un bus o extrañar; \"left\" es dejar o irse; \"lost\" es la única que forma \"lose weight\". RESOLVER: la opción C. VERIFICAR: \"She has lost almost ten kilos since then\" es natural y coherente con el resto del texto.",
     "que_identificar": "La combinación con \"kilos\" (colocación \"lose weight\") y el auxiliar \"has\", que exige un participio.",
     "que_revisar": "Verbos que en español son uno solo: lose (perder algo, perder peso), miss (perder un bus, extrañar), leave (dejar, irse); colocaciones frecuentes con weight, time, money.",
-    "refuerzo_ids": ["ING-008"],
+    "refuerzo_ids": [
+      "ING-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 60,
-    "etiquetas": ["vocabulario", "colocaciones", "falsos_cognados", "B1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "colocaciones",
+      "falsos_cognados",
+      "B1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   }
 ]

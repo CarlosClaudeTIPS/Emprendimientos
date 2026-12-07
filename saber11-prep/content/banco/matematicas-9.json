@@ -103,7 +103,8 @@
       "porcentajes",
       "transporte"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-142",
@@ -179,7 +180,8 @@
       "poligonos_regulares",
       "jardineria"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   },
   {
     "id": "MAT-143",
@@ -255,7 +257,8 @@
       "argumentacion",
       "agua"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "razones_proporciones"
   },
   {
     "id": "MAT-144",
@@ -375,7 +378,8 @@
       "lineas",
       "clima"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "variacion_y_cambio"
   },
   {
     "id": "MAT-145",
@@ -450,7 +454,8 @@
       "comite",
       "elecciones_escolares"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conteo"
   },
   {
     "id": "MAT-146",
@@ -526,7 +531,8 @@
       "argumentacion",
       "diseño"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   },
   {
     "id": "MAT-147",
@@ -628,7 +634,8 @@
       "compras",
       "division"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "razones_proporciones"
   },
   {
     "id": "MAT-148",
@@ -704,7 +711,8 @@
       "coordenadas",
       "diseño"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "transformaciones"
   },
   {
     "id": "MAT-149",
@@ -816,7 +824,8 @@
       "argumentacion",
       "clima"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tendencia_central"
   },
   {
     "id": "MAT-150",
@@ -891,7 +900,8 @@
       "suma",
       "teatro"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "sucesiones"
   },
   {
     "id": "MAT-151",
@@ -997,7 +1007,8 @@
       "rango_intercuartilico",
       "servicios"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "dispersion"
   },
   {
     "id": "MAT-152",
@@ -1073,7 +1084,8 @@
       "suplementarios",
       "ciudad"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   },
   {
     "id": "MAT-153",
@@ -1149,7 +1161,8 @@
       "argumentacion",
       "transporte"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tendencia_central"
   },
   {
     "id": "MAT-154",
@@ -1243,7 +1256,8 @@
       "tablas",
       "clubes"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conteo"
   },
   {
     "id": "MAT-155",
@@ -1319,7 +1333,8 @@
       "region_sombreada",
       "plaza"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "perimetro_area_volumen"
   },
   {
     "id": "MAT-156",
@@ -1394,7 +1409,8 @@
       "representacion",
       "agricultura"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ecuaciones_lineales"
   },
   {
     "id": "MAT-157",
@@ -1496,7 +1512,8 @@
       "argumentacion",
       "ciudad"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "muestreo_inferencia"
   },
   {
     "id": "MAT-158",
@@ -1571,7 +1588,8 @@
       "rutina",
       "operaciones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "racionales"
   },
   {
     "id": "MAT-159",
@@ -1682,7 +1700,8 @@
       "patrones",
       "solidos"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "solidos_vistas"
   },
   {
     "id": "MAT-160",
@@ -1758,6 +1777,7 @@
       "contraejemplo",
       "argumentacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   }
 ]

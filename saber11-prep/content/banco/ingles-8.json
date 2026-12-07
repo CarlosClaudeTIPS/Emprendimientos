@@ -63,7 +63,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "definiciones"
   },
   {
     "id": "ING-122",
@@ -130,7 +131,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "definiciones"
   },
   {
     "id": "ING-123",
@@ -197,7 +199,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-124",
@@ -264,7 +267,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-125",
@@ -331,7 +335,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conversaciones"
   },
   {
     "id": "ING-126",
@@ -398,7 +403,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conversaciones"
   },
   {
     "id": "ING-127",
@@ -463,9 +469,11 @@
       "pasado_simple",
       "texto:ING-T24",
       "A1",
-      "afirmacion_por_verificar"
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-128",
@@ -530,9 +538,11 @@
       "cuantificadores",
       "texto:ING-T24",
       "A1",
-      "afirmacion_por_verificar"
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-129",
@@ -597,9 +607,11 @@
       "conectores",
       "texto:ING-T24",
       "A2",
-      "afirmacion_por_verificar"
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-130",
@@ -707,7 +719,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-131",
@@ -815,7 +828,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-132",
@@ -923,7 +937,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-133",
@@ -1031,7 +1046,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-134",
@@ -1108,7 +1124,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-135",
@@ -1185,7 +1202,8 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-136",
@@ -1262,7 +1280,8 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-137",
@@ -1339,7 +1358,8 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-138",
@@ -1407,7 +1427,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-139",
@@ -1475,7 +1496,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-140",
@@ -1542,6 +1564,7 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   }
 ]

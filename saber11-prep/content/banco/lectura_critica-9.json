@@ -101,9 +101,12 @@
       "texto:LC-T40",
       "discontinuo",
       "manual",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-142",
@@ -207,9 +210,12 @@
       "texto:LC-T40",
       "discontinuo",
       "manual",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-143",
@@ -313,9 +319,12 @@
       "texto:LC-T40",
       "discontinuo",
       "manual",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-144",
@@ -419,9 +428,11 @@
       "texto:LC-T40",
       "discontinuo",
       "manual",
-      "tabla"
+      "tabla",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-145",
@@ -493,9 +504,11 @@
     "etiquetas": [
       "texto:LC-T41",
       "literario",
-      "carta"
+      "carta",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-146",
@@ -567,9 +580,11 @@
     "etiquetas": [
       "texto:LC-T41",
       "literario",
-      "carta"
+      "carta",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-147",
@@ -641,9 +656,12 @@
     "etiquetas": [
       "texto:LC-T41",
       "literario",
-      "carta"
+      "carta",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-148",
@@ -715,9 +733,12 @@
     "etiquetas": [
       "texto:LC-T41",
       "literario",
-      "carta"
+      "carta",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-149",
@@ -789,9 +810,12 @@
     "etiquetas": [
       "texto:LC-T42",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-150",
@@ -863,9 +887,12 @@
     "etiquetas": [
       "texto:LC-T42",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-151",
@@ -937,9 +964,11 @@
     "etiquetas": [
       "texto:LC-T42",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-152",
@@ -1011,9 +1040,12 @@
     "etiquetas": [
       "texto:LC-T42",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-153",
@@ -1085,9 +1117,11 @@
     "etiquetas": [
       "texto:LC-T43",
       "expositivo",
-      "lenguaje"
+      "lenguaje",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-154",
@@ -1159,9 +1193,11 @@
     "etiquetas": [
       "texto:LC-T43",
       "expositivo",
-      "lenguaje"
+      "lenguaje",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "idea_principal"
   },
   {
     "id": "LC-155",
@@ -1233,9 +1269,12 @@
     "etiquetas": [
       "texto:LC-T43",
       "expositivo",
-      "lenguaje"
+      "lenguaje",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-156",
@@ -1307,9 +1346,12 @@
     "etiquetas": [
       "texto:LC-T43",
       "expositivo",
-      "lenguaje"
+      "lenguaje",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-157",
@@ -1447,9 +1489,12 @@
       "texto:LC-T44",
       "discontinuo",
       "boletin",
-      "lineas"
+      "lineas",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-158",
@@ -1587,9 +1632,12 @@
       "texto:LC-T44",
       "discontinuo",
       "boletin",
-      "lineas"
+      "lineas",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-159",
@@ -1727,9 +1775,11 @@
       "texto:LC-T44",
       "discontinuo",
       "boletin",
-      "lineas"
+      "lineas",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-160",
@@ -1867,8 +1917,10 @@
       "texto:LC-T44",
       "discontinuo",
       "boletin",
-      "lineas"
+      "lineas",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   }
 ]

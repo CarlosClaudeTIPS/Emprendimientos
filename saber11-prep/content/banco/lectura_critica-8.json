@@ -69,9 +69,12 @@
     "etiquetas": [
       "texto:LC-T35",
       "literario",
-      "teatro"
+      "teatro",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-122",
@@ -143,9 +146,12 @@
     "etiquetas": [
       "texto:LC-T35",
       "literario",
-      "teatro"
+      "teatro",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-123",
@@ -217,9 +223,12 @@
     "etiquetas": [
       "texto:LC-T35",
       "literario",
-      "teatro"
+      "teatro",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-124",
@@ -291,9 +300,12 @@
     "etiquetas": [
       "texto:LC-T35",
       "literario",
-      "teatro"
+      "teatro",
+      "clasificacion_revisar",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-125",
@@ -365,9 +377,12 @@
     "etiquetas": [
       "texto:LC-T36",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-126",
@@ -439,9 +454,11 @@
     "etiquetas": [
       "texto:LC-T36",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-127",
@@ -513,9 +530,11 @@
     "etiquetas": [
       "texto:LC-T36",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-128",
@@ -587,9 +606,12 @@
     "etiquetas": [
       "texto:LC-T36",
       "argumentativo",
-      "filosofico"
+      "filosofico",
+      "clasificacion_revisar",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-129",
@@ -708,9 +730,12 @@
       "texto:LC-T37",
       "discontinuo",
       "etiqueta",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-130",
@@ -829,9 +854,12 @@
       "texto:LC-T37",
       "discontinuo",
       "etiqueta",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-131",
@@ -950,9 +978,12 @@
       "texto:LC-T37",
       "discontinuo",
       "etiqueta",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-132",
@@ -1071,9 +1102,12 @@
       "texto:LC-T37",
       "discontinuo",
       "etiqueta",
-      "tabla"
+      "tabla",
+      "clasificacion_revisar",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-133",
@@ -1145,9 +1179,12 @@
     "etiquetas": [
       "texto:LC-T38",
       "expositivo",
-      "ciencia"
+      "ciencia",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-134",
@@ -1219,9 +1256,11 @@
     "etiquetas": [
       "texto:LC-T38",
       "expositivo",
-      "ciencia"
+      "ciencia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "idea_principal"
   },
   {
     "id": "LC-135",
@@ -1293,9 +1332,11 @@
     "etiquetas": [
       "texto:LC-T38",
       "expositivo",
-      "ciencia"
+      "ciencia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-136",
@@ -1367,9 +1408,12 @@
     "etiquetas": [
       "texto:LC-T38",
       "expositivo",
-      "ciencia"
+      "ciencia",
+      "clasificacion_revisar",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-137",
@@ -1441,9 +1485,12 @@
     "etiquetas": [
       "texto:LC-T39",
       "literario",
-      "cancion"
+      "cancion",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-138",
@@ -1515,9 +1562,12 @@
     "etiquetas": [
       "texto:LC-T39",
       "literario",
-      "cancion"
+      "cancion",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-139",
@@ -1589,9 +1639,12 @@
     "etiquetas": [
       "texto:LC-T39",
       "literario",
-      "cancion"
+      "cancion",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-140",
@@ -1663,8 +1716,11 @@
     "etiquetas": [
       "texto:LC-T39",
       "literario",
-      "cancion"
+      "cancion",
+      "clasificacion_revisar",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   }
 ]

@@ -3,7 +3,11 @@
     "id": "CIE-001",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -16,8 +20,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Frecuencias medidas en tres momentos",
-      "columnas": ["Momento", "Frecuencia cardíaca (latidos/min)", "Frecuencia respiratoria (respiraciones/min)"],
-      "filas": [["En reposo", 72, 16], ["Justo después de saltar 1 minuto", 130, 30], ["5 minutos después de terminar", 80, 18]],
+      "columnas": [
+        "Momento",
+        "Frecuencia cardíaca (latidos/min)",
+        "Frecuencia respiratoria (respiraciones/min)"
+      ],
+      "filas": [
+        [
+          "En reposo",
+          72,
+          16
+        ],
+        [
+          "Justo después de saltar 1 minuto",
+          130,
+          30
+        ],
+        [
+          "5 minutos después de terminar",
+          80,
+          18
+        ]
+      ],
       "nota": "Las mediciones se hicieron el mismo día, con la misma persona y en el mismo lugar."
     },
     "enunciado": "¿Cuál es la explicación más adecuada del aumento simultáneo de la frecuencia cardíaca y de la frecuencia respiratoria justo después del ejercicio?",
@@ -62,17 +86,30 @@
     "explicacion": "LEER: el contexto describe tres momentos de medición y la tabla da dos frecuencias en cada uno. COMPRENDER: se pregunta por la causa del aumento simultáneo de las dos frecuencias justo después del ejercicio. INTERPRETAR: ambas suben mucho después de saltar (72→130 y 16→30) y ambas casi regresan al reposo a los 5 minutos (80 y 18); el patrón es el mismo en los dos sistemas. REPRESENTAR: ejercicio → músculos gastan más O2 y producen más CO2 → corazón bombea más sangre por minuto y pulmones ventilan más aire por minuto. RAZONAR: la única opción que conecta las dos frecuencias con una misma causa fisiológica (mayor demanda de intercambio de gases) es A; B y C no explican la coordinación de los dos sistemas y D atribuye el cambio a algo que no se midió. RESOLVER: la respuesta es A. VERIFICAR: la recuperación a los 5 minutos es coherente con A, pues al bajar la demanda de oxígeno las frecuencias vuelven casi al valor de reposo.",
     "que_identificar": "Que las dos frecuencias cambian juntas en los tres momentos y que el máximo coincide con la actividad muscular.",
     "que_revisar": "Función del sistema circulatorio y respiratorio en el transporte de gases; respiración celular y demanda de oxígeno durante el ejercicio.",
-    "refuerzo_ids": ["CIE-017", "CIE-008"],
+    "refuerzo_ids": [
+      "CIE-017",
+      "CIE-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["salud", "sistemas del cuerpo", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "salud",
+      "sistemas del cuerpo",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-002",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -88,7 +125,55 @@
       "eje_x": "Tiempo (min)",
       "eje_y": "Temperatura (°C)",
       "series": [
-        { "nombre": "Temperatura", "valores": [["0", -10], ["1", 0], ["2", 0], ["3", 0], ["4", 30], ["5", 62], ["6", 92], ["7", 92], ["8", 92], ["9", 92], ["10", 92]] }
+        {
+          "nombre": "Temperatura",
+          "valores": [
+            [
+              "0",
+              -10
+            ],
+            [
+              "1",
+              0
+            ],
+            [
+              "2",
+              0
+            ],
+            [
+              "3",
+              0
+            ],
+            [
+              "4",
+              30
+            ],
+            [
+              "5",
+              62
+            ],
+            [
+              "6",
+              92
+            ],
+            [
+              "7",
+              92
+            ],
+            [
+              "8",
+              92
+            ],
+            [
+              "9",
+              92
+            ],
+            [
+              "10",
+              92
+            ]
+          ]
+        }
       ],
       "nota": "En Bogotá (unos 2600 m sobre el nivel del mar) la presión atmosférica es menor que a nivel del mar y el agua hierve cerca de 92 °C."
     },
@@ -134,17 +219,30 @@
     "explicacion": "LEER: la estufa entrega energía a ritmo constante todo el tiempo; la gráfica va de −10 °C a 92 °C con dos tramos horizontales (0 °C y 92 °C). COMPRENDER: se pregunta qué pasa con la energía en el tramo horizontal de 92 °C, es decir, por qué entra energía y la temperatura no cambia. INTERPRETAR: los tramos horizontales coinciden con cambios de estado: fusión a 0 °C y ebullición a 92 °C (temperatura de ebullición del agua en Bogotá según la nota). REPRESENTAR: energía entregada → en los tramos inclinados sube la temperatura (aumenta la energía cinética media); en los tramos planos rompe las interacciones entre moléculas para cambiar de estado (calor latente). RAZONAR: A contradice el contexto (la estufa nunca se apagó); B inventa una falla del instrumento; D confunde el efecto de la presión; solo C explica el tramo plano con un concepto científico correcto. RESOLVER: la respuesta es C. VERIFICAR: la explicación también da cuenta del tramo plano a 0 °C, lo que muestra que es coherente con toda la gráfica.",
     "que_identificar": "Los dos tramos horizontales de la gráfica y la nota sobre el punto de ebullición en Bogotá; el dato de que la estufa siguió encendida.",
     "que_revisar": "Diferencia entre calor y temperatura; calor sensible y calor latente; efecto de la presión atmosférica sobre el punto de ebullición.",
-    "refuerzo_ids": ["CIE-006"],
+    "refuerzo_ids": [
+      "CIE-006"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["energia", "cambios de estado", "grafico de lineas", "clima colombiano", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "energia",
+      "cambios de estado",
+      "grafico de lineas",
+      "clima colombiano",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "calor_termodinamica"
   },
   {
     "id": "CIE-003",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -197,17 +295,30 @@
     "explicacion": "LEER: el filtro tiene capas de grava, arena y carbón; el agua de prueba tiene tierra (no disuelta) y sal (disuelta); el resultado es agua transparente pero salada. COMPRENDER: se pregunta por qué un componente quedó retenido y el otro no. INTERPRETAR: 'transparente' significa que las partículas de tierra fueron retenidas; 'sabor salado' significa que la sal pasó. REPRESENTAR: tierra + agua = mezcla heterogénea (partículas grandes, visibles) → se separa por filtración; sal + agua = mezcla homogénea (iones dispersos entre las moléculas de agua) → no se separa por filtración, se requeriría evaporación o destilación. RAZONAR: A y C inventan cambios químicos o de estado que no ocurren a temperatura ambiente; D contradice el resultado observado; B explica ambos hechos con el concepto de tipo de mezcla y tamaño de partícula. RESOLVER: la respuesta es B. VERIFICAR: la explicación es coherente con los dos datos del resultado (transparente y salada) y con lo que hace un filtro en la vida real: quita turbidez, no salinidad.",
     "que_identificar": "Que la tierra no está disuelta y la sal sí, y que el resultado tiene dos partes: agua transparente y sabor salado.",
     "que_revisar": "Mezclas homogéneas y heterogéneas; métodos de separación (filtración, evaporación, destilación) y qué propiedad aprovecha cada uno.",
-    "refuerzo_ids": ["CIE-023", "CIE-007"],
+    "refuerzo_ids": [
+      "CIE-023",
+      "CIE-007"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["agua", "mezclas", "experimento escolar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "agua",
+      "mezclas",
+      "experimento escolar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-004",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -223,7 +334,31 @@
       "eje_x": "Aparato",
       "eje_y": "Energía (kWh por mes)",
       "series": [
-        { "nombre": "Consumo mensual", "valores": [["Ducha eléctrica", 60], ["Nevera", 45], ["Bombillos (6)", 20], ["Televisor", 15], ["Plancha", 8]] }
+        {
+          "nombre": "Consumo mensual",
+          "valores": [
+            [
+              "Ducha eléctrica",
+              60
+            ],
+            [
+              "Nevera",
+              45
+            ],
+            [
+              "Bombillos (6)",
+              20
+            ],
+            [
+              "Televisor",
+              15
+            ],
+            [
+              "Plancha",
+              8
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "Con base en la gráfica y en el contexto, ¿cuál acción produce la mayor reducción del consumo mensual y cuál es la razón física que la sustenta?",
@@ -268,17 +403,31 @@
     "explicacion": "LEER: la gráfica da el consumo mensual de cinco aparatos; el contexto da la potencia de la ducha (4500 W), su tiempo de uso (27 min diarios) y la condición de no dañar los alimentos. COMPRENDER: se pide la acción con mayor reducción y la razón física. INTERPRETAR: la barra más alta es la ducha (60 kWh), seguida de la nevera (45), bombillos (20), televisor (15) y plancha (8). REPRESENTAR: energía = potencia × tiempo; 4,5 kW × 0,45 h × 30 días ≈ 60 kWh, lo que coincide con la gráfica. RAZONAR: A parte de una lectura equivocada de la gráfica; B incumple la condición de los alimentos y no es el mayor consumo; C atribuye al modo de espera un valor que corresponde al uso normal; D actúa sobre el mayor consumo y explica por qué la potencia alta hace que cada minuto cuente. RESOLVER: la respuesta es D. VERIFICAR: la acción elegida corresponde a la barra más alta, respeta la condición del contexto y el cálculo de potencia × tiempo confirma el valor de la gráfica.",
     "que_identificar": "La barra más alta de la gráfica, la potencia de la ducha en el contexto y la restricción sobre los alimentos.",
     "que_revisar": "Relación entre potencia, tiempo y energía (kWh); transformación de energía eléctrica en térmica; lectura comparativa de gráficos de barras.",
-    "refuerzo_ids": ["CIE-020", "CIE-012"],
+    "refuerzo_ids": [
+      "CIE-020",
+      "CIE-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["energia", "hogar", "grafico de barras", "cts", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "energia",
+      "hogar",
+      "grafico de barras",
+      "cts",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ciencia_y_decisiones"
   },
   {
     "id": "CIE-005",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -291,8 +440,38 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Condiciones y resultado de cada botella a los 30 minutos",
-      "columnas": ["Botella", "Azúcar (g)", "Temperatura del agua (°C)", "Diámetro del globo (cm)"],
-      "filas": [["1", 0, 35, 0], ["2", 10, 35, 9], ["3", 10, 5, 1], ["4", 10, 70, 0]],
+      "columnas": [
+        "Botella",
+        "Azúcar (g)",
+        "Temperatura del agua (°C)",
+        "Diámetro del globo (cm)"
+      ],
+      "filas": [
+        [
+          "1",
+          0,
+          35,
+          0
+        ],
+        [
+          "2",
+          10,
+          35,
+          9
+        ],
+        [
+          "3",
+          10,
+          5,
+          1
+        ],
+        [
+          "4",
+          10,
+          70,
+          0
+        ]
+      ],
       "nota": "Todas las botellas tenían la misma cantidad de levadura y de agua, y se mantuvieron a la temperatura indicada durante los 30 minutos."
     },
     "enunciado": "¿Cuál explicación es consistente con los resultados de las cuatro botellas?",
@@ -337,17 +516,30 @@
     "explicacion": "LEER: cuatro botellas con la misma levadura y agua; varían el azúcar (0 o 10 g) y la temperatura (5, 35 o 70 °C); se mide el diámetro del globo. COMPRENDER: se busca la explicación que sea coherente con TODAS las filas, no solo con algunas. INTERPRETAR: botella 1 (sin azúcar) → 0 cm; botella 2 (35 °C) → 9 cm; botella 3 (5 °C) → 1 cm; botella 4 (70 °C) → 0 cm. El gas necesita azúcar y aparece sobre todo a temperatura moderada; el frío lo reduce mucho y el calor excesivo lo elimina. REPRESENTAR: azúcar + levadura → (enzimas) → CO2 + etanol; velocidad de la enzima: baja en frío, máxima cerca de 35 °C, nula tras desnaturalizarse a 70 °C. RAZONAR: A falla en la fila 4; C atribuye el gas a una evaporación que no ocurre y también falla en la fila 4; D usa el oxígeno, que la fermentación no necesita, y además invierte la relación temperatura-oxígeno disuelto; B explica las cuatro filas. RESOLVER: la respuesta es B. VERIFICAR: se comprueba fila por fila que B predice 0, alto, bajo y 0, exactamente el patrón de la tabla.",
     "que_identificar": "Que la botella 4, la más caliente, no produjo gas, y que la botella 1 sin azúcar tampoco; el patrón completo de las cuatro filas.",
     "que_revisar": "Fermentación alcohólica; enzimas y efecto de la temperatura (óptimo y desnaturalización); diseño con variables controladas.",
-    "refuerzo_ids": ["CIE-009"],
+    "refuerzo_ids": [
+      "CIE-009"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["experimento escolar", "fermentacion", "enzimas", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "experimento escolar",
+      "fermentacion",
+      "enzimas",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "celula"
   },
   {
     "id": "CIE-006",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Modela fenómenos de la naturaleza basándose en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -400,17 +592,29 @@
     "explicacion": "LEER: tanque en la terraza; piso 1 a unos 15 m por debajo del nivel del agua, piso 5 a unos 3 m; tuberías de igual diámetro; chorro fuerte abajo, débil arriba. COMPRENDER: se pide la explicación física de la diferencia de fuerza del chorro. INTERPRETAR: la única variable que cambia entre pisos es la altura de agua sobre cada uno (15 m frente a 3 m). REPRESENTAR: P = ρ·g·h; con ρ ≈ 1000 kg/m³ y g ≈ 10 m/s², P₁ ≈ 150 kPa y P₅ ≈ 30 kPa, una relación de 5 a 1. RAZONAR: A confunde masa con presión; B usa un dato que el contexto niega (diámetro distinto); D confunde volumen con altura y además contradice la observación; C conecta la observación con la ley de la presión hidrostática usando los datos del contexto. RESOLVER: la respuesta es C. VERIFICAR: la explicación predice que en los pisos intermedios el chorro tendrá una fuerza intermedia, lo cual es lo que ocurre en la realidad en edificios con tanque elevado.",
     "que_identificar": "Las alturas (15 m y 3 m) respecto al nivel del agua del tanque y el dato de que las tuberías son iguales.",
     "que_revisar": "Presión hidrostática y su dependencia de la profundidad; diferencia entre presión, fuerza, masa y volumen.",
-    "refuerzo_ids": ["CIE-002"],
+    "refuerzo_ids": [
+      "CIE-002"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["agua", "hogar", "presion", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "agua",
+      "hogar",
+      "presion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fluidos_presion"
   },
   {
     "id": "CIE-007",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -423,8 +627,33 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Estado de cada clavo a los siete días",
-      "columnas": ["Tubo", "Condición", "Observación a los 7 días"],
-      "filas": [["1", "Aire seco (con un desecante que absorbe la humedad)", "Sin cambios"], ["2", "Agua hervida y cubierta con una capa de aceite", "Sin cambios"], ["3", "Agua de la llave, en contacto con el aire", "Óxido leve (manchas cafés)"], ["4", "Agua de la llave con sal disuelta, en contacto con el aire", "Óxido abundante"]]
+      "columnas": [
+        "Tubo",
+        "Condición",
+        "Observación a los 7 días"
+      ],
+      "filas": [
+        [
+          "1",
+          "Aire seco (con un desecante que absorbe la humedad)",
+          "Sin cambios"
+        ],
+        [
+          "2",
+          "Agua hervida y cubierta con una capa de aceite",
+          "Sin cambios"
+        ],
+        [
+          "3",
+          "Agua de la llave, en contacto con el aire",
+          "Óxido leve (manchas cafés)"
+        ],
+        [
+          "4",
+          "Agua de la llave con sal disuelta, en contacto con el aire",
+          "Óxido abundante"
+        ]
+      ]
     },
     "enunciado": "¿Qué conclusión sobre las condiciones necesarias para la oxidación del hierro está mejor sustentada por el conjunto de los cuatro resultados?",
     "opciones": [
@@ -468,17 +697,30 @@
     "explicacion": "LEER: cuatro tubos con clavos idénticos; tubo 1 sin humedad, tubo 2 sin oxígeno disuelto (agua hervida y sellada), tubo 3 con agua y aire, tubo 4 con agua salada y aire; se registra el estado a los 7 días. COMPRENDER: se pide la conclusión mejor sustentada por el CONJUNTO de resultados, es decir, la que no contradiga ninguna fila. INTERPRETAR: sin agua → nada; sin oxígeno → nada; agua + oxígeno → óxido; agua + oxígeno + sal → más óxido. REPRESENTAR: condiciones necesarias = agua Y oxígeno; sal = factor que acelera. RAZONAR: A ignora el tubo 2; B convierte un acelerador en causa y contradice el tubo 3; C invierte lo que muestra el tubo 1; D es coherente con las cuatro filas y explica el papel de cada factor. RESOLVER: la respuesta es D. VERIFICAR: se revisa fila por fila: D predice 'sin cambios' para 1 y 2, 'óxido' para 3 y 'más óxido' para 4, exactamente lo observado; además explica por qué el ambiente húmedo y salino del Caribe favorece la corrosión.",
     "que_identificar": "Qué factor falta en cada uno de los tubos que no cambiaron (tubo 1: agua; tubo 2: oxígeno) y que el tubo 3 se oxidó sin sal.",
     "que_revisar": "Oxidación y corrosión del hierro como reacción química; papel del oxígeno, el agua y los electrolitos; lógica de las pruebas de control.",
-    "refuerzo_ids": ["CIE-003"],
+    "refuerzo_ids": [
+      "CIE-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 170,
-    "etiquetas": ["reacciones quimicas", "corrosion", "tabla", "clima colombiano", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "reacciones quimicas",
+      "corrosion",
+      "tabla",
+      "clima colombiano",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-008",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -491,8 +733,26 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Respuesta de anticuerpos ante el mismo antígeno",
-      "columnas": ["Exposición al antígeno", "Día en que se detectan anticuerpos", "Día del nivel máximo", "Nivel máximo de anticuerpos (unidades relativas)"],
-      "filas": [["Primera (primera dosis)", 7, 14, 10], ["Segunda (segunda dosis)", 2, 5, 100]],
+      "columnas": [
+        "Exposición al antígeno",
+        "Día en que se detectan anticuerpos",
+        "Día del nivel máximo",
+        "Nivel máximo de anticuerpos (unidades relativas)"
+      ],
+      "filas": [
+        [
+          "Primera (primera dosis)",
+          7,
+          14,
+          10
+        ],
+        [
+          "Segunda (segunda dosis)",
+          2,
+          5,
+          100
+        ]
+      ],
       "nota": "El antígeno y la cantidad aplicada fueron los mismos en ambas dosis."
     },
     "enunciado": "¿Cómo se explica que la respuesta a la segunda dosis sea más rápida y más intensa que la respuesta a la primera?",
@@ -537,17 +797,30 @@
     "explicacion": "LEER: la tabla compara la primera y la segunda exposición al mismo antígeno: día de detección (7 frente a 2), día del máximo (14 frente a 5) y nivel máximo (10 frente a 100); la nota dice que el antígeno y la cantidad fueron iguales. COMPRENDER: se pregunta por la explicación biológica de una respuesta más rápida y más intensa. INTERPRETAR: si el estímulo fue idéntico, la diferencia debe estar en el organismo, que cambió tras la primera exposición. REPRESENTAR: primera dosis → reconocimiento y multiplicación lenta de linfocitos → anticuerpos + células de memoria; segunda dosis → células de memoria ya listas → respuesta rápida e intensa. RAZONAR: B y D contradicen la nota (mismo antígeno, misma cantidad); C no cuadra con los números (10 + 10 ≠ 100) ni con la mayor rapidez; A explica los tres cambios de la tabla. RESOLVER: la respuesta es A. VERIFICAR: la explicación es coherente con la práctica de aplicar dosis de refuerzo en las vacunas, mencionada en el contexto.",
     "que_identificar": "La nota de que el antígeno y la dosis fueron iguales, y las tres diferencias entre las filas (más rápido, máximo más temprano, nivel diez veces mayor).",
     "que_revisar": "Respuesta inmune primaria y secundaria; linfocitos de memoria; fundamento de las vacunas y los refuerzos.",
-    "refuerzo_ids": ["CIE-001"],
+    "refuerzo_ids": [
+      "CIE-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 110,
-    "etiquetas": ["salud", "sistema inmune", "vacunas", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "salud",
+      "sistema inmune",
+      "vacunas",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-009",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -563,9 +836,81 @@
       "eje_x": "Semana",
       "eje_y": "Altura promedio (cm)",
       "series": [
-        { "nombre": "A: sin abono", "valores": [["0", 2], ["1", 5], ["2", 9], ["3", 13], ["4", 17]] },
-        { "nombre": "B: fertilizante comercial", "valores": [["0", 2], ["1", 6], ["2", 12], ["3", 19], ["4", 26]] },
-        { "nombre": "C: compost", "valores": [["0", 2], ["1", 6], ["2", 11], ["3", 17], ["4", 23]] }
+        {
+          "nombre": "A: sin abono",
+          "valores": [
+            [
+              "0",
+              2
+            ],
+            [
+              "1",
+              5
+            ],
+            [
+              "2",
+              9
+            ],
+            [
+              "3",
+              13
+            ],
+            [
+              "4",
+              17
+            ]
+          ]
+        },
+        {
+          "nombre": "B: fertilizante comercial",
+          "valores": [
+            [
+              "0",
+              2
+            ],
+            [
+              "1",
+              6
+            ],
+            [
+              "2",
+              12
+            ],
+            [
+              "3",
+              19
+            ],
+            [
+              "4",
+              26
+            ]
+          ]
+        },
+        {
+          "nombre": "C: compost",
+          "valores": [
+            [
+              "0",
+              2
+            ],
+            [
+              "1",
+              6
+            ],
+            [
+              "2",
+              11
+            ],
+            [
+              "3",
+              17
+            ],
+            [
+              "4",
+              23
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál conclusión está respaldada por los datos de la gráfica?",
@@ -610,17 +955,30 @@
     "explicacion": "LEER: tres materas con las mismas condiciones salvo el abono (ninguno, comercial, compost); se midió la altura promedio durante cuatro semanas. COMPRENDER: se pide la conclusión que los datos RESPALDAN, ni más ni menos. INTERPRETAR: las tres líneas parten de 2 cm; desde la semana 1 las materas con abono van por encima del control y a la semana 4 el orden es B (26) > C (23) > A (17). REPRESENTAR: tabla mental de la semana 4: sin abono 17, comercial 26, compost 23; diferencia respecto al control: +9 y +6. RAZONAR: A habla de producción, que no se midió; B compara contra el abono equivocado en lugar del control; D toma un solo intervalo y lo generaliza; C describe exactamente lo que muestra la gráfica en el tiempo y las condiciones del experimento. RESOLVER: la respuesta es C. VERIFICAR: cada afirmación de C se puede señalar en la gráfica (B y C sobre A; B la más alta en la semana 4) y no incluye nada que no esté en los datos.",
     "que_identificar": "El grupo de control (matera A), los valores de la semana 4 de las tres materas y qué variable se midió realmente (altura, no producción).",
     "que_revisar": "Grupo de control y variable dependiente; distinción entre lo que los datos muestran y lo que se supone; lectura de gráficos de líneas con varias series.",
-    "refuerzo_ids": ["CIE-005"],
+    "refuerzo_ids": [
+      "CIE-005"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["cultivos", "indagacion", "grafico de lineas", "grupo de control", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cultivos",
+      "indagacion",
+      "grafico de lineas",
+      "grupo de control",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIE-010",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -633,8 +991,43 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Periodo del péndulo en cuatro ensayos",
-      "columnas": ["Ensayo", "Longitud del hilo (cm)", "Masa (g)", "Ángulo inicial (°)", "Periodo (s)"],
-      "filas": [["1", 50, 20, 10, 1.42], ["2", 50, 40, 10, 1.42], ["3", 100, 20, 10, 2.01], ["4", 100, 40, 10, 2.01]],
+      "columnas": [
+        "Ensayo",
+        "Longitud del hilo (cm)",
+        "Masa (g)",
+        "Ángulo inicial (°)",
+        "Periodo (s)"
+      ],
+      "filas": [
+        [
+          "1",
+          50,
+          20,
+          10,
+          1.42
+        ],
+        [
+          "2",
+          50,
+          40,
+          10,
+          1.42
+        ],
+        [
+          "3",
+          100,
+          20,
+          10,
+          2.01
+        ],
+        [
+          "4",
+          100,
+          40,
+          10,
+          2.01
+        ]
+      ],
       "nota": "Cada periodo es el promedio de tres mediciones."
     },
     "enunciado": "A partir de la tabla, ¿cuál conclusión sobre la hipótesis y sobre las variables es válida?",
@@ -679,17 +1072,31 @@
     "explicacion": "LEER: hipótesis: 'a mayor masa, mayor periodo'; tabla con cuatro ensayos en los que varían longitud (50 o 100 cm) y masa (20 o 40 g), con el mismo ángulo. COMPRENDER: se pide una conclusión válida sobre la hipótesis y sobre qué variables afectan el periodo. INTERPRETAR: para aislar la masa se comparan pares donde solo cambia la masa: 1 vs 2 (1,42 = 1,42) y 3 vs 4 (2,01 = 2,01); para aislar la longitud: 1 vs 3 y 2 vs 4 (1,42 → 2,01). REPRESENTAR: masa ×2 → periodo ×1; longitud ×2 → periodo ×1,41 ≈ √2. RAZONAR: A compara ensayos que cambian dos variables; C supone proporcionalidad directa que los números no cumplen; D antepone una idea teórica equivocada a los datos; B se apoya en las comparaciones controladas y describe correctamente la relación con la longitud. RESOLVER: la respuesta es B. VERIFICAR: el modelo del péndulo simple, T = 2π√(L/g), predice 1,42 s para 50 cm y 2,01 s para 100 cm, exactamente los valores de la tabla, e independencia de la masa.",
     "que_identificar": "Los pares de ensayos en los que cambia una sola variable (1-2 y 3-4 para la masa; 1-3 y 2-4 para la longitud) y la razón entre los periodos.",
     "que_revisar": "Control de variables en un experimento; variables independiente, dependiente y controladas; periodo del péndulo simple y su dependencia de la longitud.",
-    "refuerzo_ids": ["CIE-011"],
+    "refuerzo_ids": [
+      "CIE-011"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["indagacion", "variables", "pendulo", "tabla", "experimento escolar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "indagacion",
+      "variables",
+      "pendulo",
+      "tabla",
+      "experimento escolar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-011",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -742,17 +1149,30 @@
     "explicacion": "LEER: la pregunta de investigación relaciona temperatura del agua (lo que se cambia) con tiempo de disolución (lo que se mide); hay pastillas iguales, vasos iguales, termómetro y cronómetro. COMPRENDER: se pide el diseño y la tabla que permiten responder ESA pregunta. INTERPRETAR: variable independiente = temperatura; variable dependiente = tiempo; variables que deben mantenerse constantes = volumen de agua, tipo y tamaño de la pastilla. REPRESENTAR: tabla de dos columnas: Temperatura (°C) | Tiempo (s), con varias temperaturas y repeticiones. RAZONAR: A no varía la temperatura; B varía también el volumen de agua; C mide la variable equivocada; D varía solo la temperatura, mide el tiempo y controla lo demás. RESOLVER: la respuesta es D. VERIFICAR: con la tabla de D se puede construir una gráfica tiempo contra temperatura y ver si hay tendencia, que es justamente lo que la pregunta necesita.",
     "que_identificar": "Cuál es la variable que se cambia y cuál la que se mide según la pregunta, y qué debe mantenerse igual entre ensayos.",
     "que_revisar": "Variables independiente, dependiente y controladas; diseño de experimentos con un solo factor; registro en tablas.",
-    "refuerzo_ids": ["CIE-010"],
+    "refuerzo_ids": [
+      "CIE-010"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["indagacion", "diseno experimental", "variables", "experimento escolar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "indagacion",
+      "diseno experimental",
+      "variables",
+      "experimento escolar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-012",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -765,8 +1185,53 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Lluvia mensual y casos de dengue en el municipio",
-      "columnas": ["Mes", "Lluvia (mm)", "Casos de dengue"],
-      "filas": [["Enero", 40, 12], ["Febrero", 60, 15], ["Marzo", 120, 20], ["Abril", 220, 35], ["Mayo", 250, 58], ["Junio", 150, 62], ["Julio", 80, 40], ["Agosto", 70, 22]]
+      "columnas": [
+        "Mes",
+        "Lluvia (mm)",
+        "Casos de dengue"
+      ],
+      "filas": [
+        [
+          "Enero",
+          40,
+          12
+        ],
+        [
+          "Febrero",
+          60,
+          15
+        ],
+        [
+          "Marzo",
+          120,
+          20
+        ],
+        [
+          "Abril",
+          220,
+          35
+        ],
+        [
+          "Mayo",
+          250,
+          58
+        ],
+        [
+          "Junio",
+          150,
+          62
+        ],
+        [
+          "Julio",
+          80,
+          40
+        ],
+        [
+          "Agosto",
+          70,
+          22
+        ]
+      ]
     },
     "enunciado": "¿Cuál de las siguientes conclusiones es válida a partir de los datos de la tabla y del contexto?",
     "opciones": [
@@ -810,10 +1275,20 @@
     "explicacion": "LEER: tabla de ocho meses con lluvia y casos de dengue; contexto: el mosquito se cría en agua acumulada y tarda una a dos semanas en desarrollarse. COMPRENDER: se pide la conclusión VÁLIDA, es decir, la que los datos y el contexto respaldan sin exagerar. INTERPRETAR: lluvia sube de enero a mayo (40 → 250) y baja de junio a agosto (150 → 70); casos suben de enero a junio (12 → 62) y bajan después (40, 22); el pico de casos (junio) va un mes después del pico de lluvia (mayo). REPRESENTAR: lluvia → agua acumulada → larvas (1-2 semanas) → mosquitos adultos → casos; por eso el desfase. RAZONAR: A convierte una asociación en causa directa; C invierte las variables; D niega la relación por un solo par de meses que el desfase explica; B describe la asociación, el desfase, el mecanismo plausible y los límites de los datos. RESOLVER: la respuesta es B. VERIFICAR: se comprueba que B no afirma nada que no esté en la tabla o en el contexto y que el desfase de un mes coincide con el tiempo de desarrollo del mosquito.",
     "que_identificar": "El mes de mayor lluvia (mayo) y el de más casos (junio), la tendencia general de ambas columnas y el dato del contexto sobre el tiempo de desarrollo del mosquito.",
     "que_revisar": "Diferencia entre correlación y causalidad; lectura de tendencias en tablas; ciclo de vida del Aedes aegypti y prevención del dengue.",
-    "refuerzo_ids": ["CIE-004"],
+    "refuerzo_ids": [
+      "CIE-004"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["salud", "clima colombiano", "cts", "correlacion", "tabla", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "salud",
+      "clima colombiano",
+      "cts",
+      "correlacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   }
 ]

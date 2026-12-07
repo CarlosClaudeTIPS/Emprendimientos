@@ -3,7 +3,11 @@
     "id": "CIE-181",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos propios del conocimiento científico",
@@ -16,11 +20,31 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Desarrollo de renacuajos a tres temperaturas del agua",
-      "columnas": ["Temperatura del agua (°C)","Días hasta completar la metamorfosis","Renacuajos que sobrevivieron (de 30)","Longitud de la rana joven (mm)"],
+      "columnas": [
+        "Temperatura del agua (°C)",
+        "Días hasta completar la metamorfosis",
+        "Renacuajos que sobrevivieron (de 30)",
+        "Longitud de la rana joven (mm)"
+      ],
       "filas": [
-        [18,70,26,22],
-        [22,50,25,19],
-        [26,36,18,16]
+        [
+          18,
+          70,
+          26,
+          22
+        ],
+        [
+          22,
+          50,
+          25,
+          19
+        ],
+        [
+          26,
+          36,
+          18,
+          16
+        ]
       ],
       "nota": "Los acuarios se mantuvieron a temperatura constante con calentadores regulados."
     },
@@ -66,17 +90,31 @@
     "explicacion": "LEER: a 18, 22 y 26 °C la metamorfosis tardó 70, 50 y 36 días; sobrevivieron 26, 25 y 18 de 30 renacuajos, y las ranas midieron 22, 19 y 16 mm. COMPRENDER: se pide explicar por qué el desarrollo es más rápido en agua más caliente. INTERPRETAR: los anfibios son ectotermos: la temperatura del agua fija la temperatura de sus células. REPRESENTAR: más temperatura → reacciones metabólicas y señales hormonales más rápidas → metamorfosis en menos días; el desarrollo acelerado produce ranas más pequeñas y menos sobrevivientes. RAZONAR: la rapidez tiene un costo visible en las otras dos columnas, lo que descarta explicaciones basadas en mejores condiciones. RESOLVER: la respuesta es la opción que relaciona la temperatura con la velocidad del metabolismo y reconoce el costo. VERIFICAR: el agua caliente tiene menos oxígeno y las ranas no fueron más grandes; la comida fue igual en todos; la cola se pierde por un programa hormonal, no por una lesión.",
     "que_identificar": "Que al subir la temperatura disminuyen los días hasta la metamorfosis, pero también disminuyen la supervivencia y el tamaño.",
     "que_revisar": "Metamorfosis en anfibios; animales ectotermos; efecto de la temperatura sobre el metabolismo; lectura de tablas con varias variables.",
-    "refuerzo_ids": ["CIE-161","CIE-105"],
+    "refuerzo_ids": [
+      "CIE-161",
+      "CIE-105"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["metamorfosis","anfibios","temperatura","metabolismo","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "metamorfosis",
+      "anfibios",
+      "temperatura",
+      "metabolismo",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reproduccion_desarrollo"
   },
   {
     "id": "CIE-182",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -89,12 +127,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Calcio disuelto y espuma formada con la misma cantidad de jabón",
-      "columnas": ["Fuente de agua","Calcio disuelto (mg/L)","Altura de la espuma (cm)","Costra al hervir"],
+      "columnas": [
+        "Fuente de agua",
+        "Calcio disuelto (mg/L)",
+        "Altura de la espuma (cm)",
+        "Costra al hervir"
+      ],
       "filas": [
-        ["Agua lluvia",5,8.0,"No"],
-        ["Acueducto del pueblo",60,5.0,"Poca"],
-        ["Pozo de la vereda",200,0.5,"Abundante"],
-        ["Quebrada de la montaña",25,7.0,"No"]
+        [
+          "Agua lluvia",
+          5,
+          8,
+          "No"
+        ],
+        [
+          "Acueducto del pueblo",
+          60,
+          5,
+          "Poca"
+        ],
+        [
+          "Pozo de la vereda",
+          200,
+          0.5,
+          "Abundante"
+        ],
+        [
+          "Quebrada de la montaña",
+          25,
+          7,
+          "No"
+        ]
       ],
       "nota": "Misma temperatura, mismo jabón y misma agitación en todas las pruebas."
     },
@@ -140,17 +203,30 @@
     "explicacion": "LEER: la tabla relaciona el calcio disuelto (5, 60, 200 y 25 mg/L) con la altura de la espuma (8,0; 5,0; 0,5 y 7,0 cm) y con la costra al hervir (no, poca, abundante, no). COMPRENDER: se pide la relación que explica la poca espuma y la costra del agua del pozo. INTERPRETAR: a más calcio, menos espuma y más costra; el pozo tiene el máximo de calcio. REPRESENTAR: calcio + jabón → nata insoluble (menos espuma); calcio disuelto + calor → carbonato de calcio precipitado (costra). RAZONAR: el contexto da el mecanismo químico y la tabla lo confirma con las cuatro fuentes, a igual temperatura, jabón y agitación. RESOLVER: la respuesta es la opción que relaciona más calcio con menos espuma y más costra mediante la reacción con el jabón y la precipitación. VERIFICAR: la opción de más espuma con más calcio invierte la tabla; la de suciedad no explica la costra blanca; la de densidad y sal común confunde los mecanismos.",
     "que_identificar": "El orden inverso entre la columna de calcio y la de espuma, y que la costra aparece solo en las aguas con más calcio.",
     "que_revisar": "Dureza del agua; iones disueltos; reacciones de precipitación; solubilidad y efecto de la temperatura.",
-    "refuerzo_ids": ["CIE-077","CIE-089"],
+    "refuerzo_ids": [
+      "CIE-077",
+      "CIE-089"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["dureza del agua","calcio","precipitacion","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "dureza del agua",
+      "calcio",
+      "precipitacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-183",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -163,12 +239,27 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Rapidez del pulso según la tensión de la cuerda",
-      "columnas": ["Tensión (N)","Rapidez del pulso (m/s)"],
+      "columnas": [
+        "Tensión (N)",
+        "Rapidez del pulso (m/s)"
+      ],
       "filas": [
-        [10,20.0],
-        [20,28.3],
-        [40,40.0],
-        [90,60.0]
+        [
+          10,
+          20
+        ],
+        [
+          20,
+          28.3
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          90,
+          60
+        ]
       ],
       "nota": "La misma cuerda en todas las medidas; incertidumbre de ±0,5 m/s."
     },
@@ -214,17 +305,31 @@
     "explicacion": "LEER: la tabla da la rapidez del pulso para tensiones de 10, 20, 40 y 90 N: 20,0; 28,3; 40,0 y 60,0 m/s; la predicción dice que duplicar la tensión duplica la rapidez. COMPRENDER: se pide evaluar la predicción con los datos. INTERPRETAR: hay que comparar factores, no solo la dirección del cambio. REPRESENTAR: tensión ×2 (10 → 20 N): rapidez ×1,41; tensión ×2 (20 → 40 N): rapidez ×1,41; tensión ×4 (10 → 40 N): rapidez ×2; tensión ×9 (10 → 90 N): rapidez ×3. RAZONAR: el factor de la rapidez es siempre la raíz cuadrada del factor de la tensión; para duplicar la rapidez hay que cuadruplicar la tensión. RESOLVER: la respuesta es la opción que rechaza la predicción y señala el factor 1,4 y la relación con la raíz cuadrada. VERIFICAR: la opción que la confirma ignora el factor; la que niega la dependencia contradice el patrón ordenado; la de tensiones altas compara mal 40 → 90 N (×2,25) con 40 → 60 m/s (×1,5).",
     "que_identificar": "Los factores por los que cambian la tensión y la rapidez entre filas, y la incertidumbre de ±0,5 m/s.",
     "que_revisar": "Rapidez de ondas en cuerdas; proporcionalidad y raíz cuadrada; evaluación de predicciones con factores de cambio.",
-    "refuerzo_ids": ["CIE-109","CIE-171"],
+    "refuerzo_ids": [
+      "CIE-109",
+      "CIE-171"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["ondas","cuerdas","tension","indagacion","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ondas",
+      "cuerdas",
+      "tension",
+      "indagacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ondas_sonido_luz"
   },
   {
     "id": "CIE-184",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades",
@@ -237,11 +342,27 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Composición del biogás y efecto invernadero de sus gases",
-      "columnas": ["Gas","Porcentaje en el biogás","Efecto invernadero por kilogramo (comparado con el CO₂ = 1)"],
+      "columnas": [
+        "Gas",
+        "Porcentaje en el biogás",
+        "Efecto invernadero por kilogramo (comparado con el CO₂ = 1)"
+      ],
       "filas": [
-        ["Metano (CH₄)","55 %",28],
-        ["Dióxido de carbono (CO₂)","40 %",1],
-        ["Otros gases","5 %","variable"]
+        [
+          "Metano (CH₄)",
+          "55 %",
+          28
+        ],
+        [
+          "Dióxido de carbono (CO₂)",
+          "40 %",
+          1
+        ],
+        [
+          "Otros gases",
+          "5 %",
+          "variable"
+        ]
       ],
       "nota": "Al quemarse, cada kilogramo de metano se convierte en unos 2,75 kg de CO₂."
     },
@@ -287,17 +408,32 @@
     "explicacion": "LEER: el biogás es 55 % metano y 40 % CO₂; el metano tiene un efecto invernadero 28 veces mayor que el CO₂ por kilogramo, y al quemarse cada kilogramo de metano da 2,75 kg de CO₂. COMPRENDER: se pide por qué quemar el biogás reduce el efecto invernadero aunque produzca CO₂. INTERPRETAR: la comparación relevante es entre dejar escapar el metano y emitir el CO₂ de su combustión. REPRESENTAR: 1 kg de CH₄ liberado ≈ 28 kg de CO₂ en efecto; 1 kg de CH₄ quemado → 2,75 kg de CO₂ ≈ 2,75 en efecto. RAZONAR: la quema reduce el efecto del metano unas diez veces y, además, la energía generada sustituye otras fuentes. RESOLVER: la respuesta es la opción que compara el factor 28 con los 2,75 kg de CO₂ producidos. VERIFICAR: la combustión no elimina los gases; las plantas no absorben de inmediato el CO₂ de los motores; el metano no queda retenido en los tubos, es lo que se quema.",
     "que_identificar": "El porcentaje de metano, su efecto invernadero 28 veces mayor y los 2,75 kg de CO₂ que produce cada kilogramo quemado.",
     "que_revisar": "Gases de efecto invernadero; combustión del metano; descomposición anaerobia; manejo de residuos sólidos.",
-    "refuerzo_ids": ["CIE-052","CIE-098"],
+    "refuerzo_ids": [
+      "CIE-052",
+      "CIE-098"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 110,
-    "etiquetas": ["biogas","metano","residuos","efecto invernadero","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "biogas",
+      "metano",
+      "residuos",
+      "efecto invernadero",
+      "tabla",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-185",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basado en el análisis de información y conceptos propios del conocimiento científico",
@@ -310,12 +446,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Rendimiento del maíz según la densidad de siembra",
-      "columnas": ["Plantas por hectárea","Grano por planta (g)","Grano por hectárea (kg)"],
+      "columnas": [
+        "Plantas por hectárea",
+        "Grano por planta (g)",
+        "Grano por hectárea (kg)"
+      ],
       "filas": [
-        [40000,150,6000],
-        [60000,120,7200],
-        [80000,95,7600],
-        [100000,70,7000]
+        [
+          40000,
+          150,
+          6000
+        ],
+        [
+          60000,
+          120,
+          7200
+        ],
+        [
+          80000,
+          95,
+          7600
+        ],
+        [
+          100000,
+          70,
+          7000
+        ]
       ],
       "nota": "Promedio de tres repeticiones por densidad."
     },
@@ -361,17 +517,30 @@
     "explicacion": "LEER: con 40 000, 60 000, 80 000 y 100 000 plantas por hectárea, el grano por planta fue 150, 120, 95 y 70 g, y el grano por hectárea 6 000, 7 200, 7 600 y 7 000 kg. COMPRENDER: se pide la relación entre densidad y producción y el proceso ecológico que la explica. INTERPRETAR: la columna por planta baja de forma continua; la columna por hectárea sube hasta 80 000 plantas y luego baja. REPRESENTAR: más plantas → menos luz, agua y nutrientes para cada una → menos grano por planta; el total crece mientras el aumento de plantas compensa la pérdida individual y decrece cuando ya no lo hace. RAZONAR: individuos de la misma especie que usan los mismos recursos limitados compiten entre sí: competencia intraespecífica. RESOLVER: la respuesta es la opción que describe la caída por planta, el máximo por hectárea y la competencia intraespecífica. VERIFICAR: la opción de aumento continuo contradice la última fila; la de parasitismo y la de depredación no corresponden a plantas de una misma especie que se quitan recursos.",
     "que_identificar": "Que el grano por planta baja en toda la tabla y que el grano por hectárea tiene un máximo en 80 000 plantas.",
     "que_revisar": "Relaciones intraespecíficas; competencia por recursos limitados; densidad de población; lectura de tablas con dos variables dependientes.",
-    "refuerzo_ids": ["CIE-046","CIE-121"],
+    "refuerzo_ids": [
+      "CIE-046",
+      "CIE-121"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 130,
-    "etiquetas": ["competencia intraespecifica","densidad","agricultura","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "competencia intraespecifica",
+      "densidad",
+      "agricultura",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-186",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza, basándose en conocimientos científicos y en la evidencia de su propia investigación y la de otros",
@@ -384,12 +553,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Poder calorífico y dióxido de carbono producido por cuatro combustibles",
-      "columnas": ["Combustible","Energía liberada (kJ/g)","CO₂ producido (g de CO₂ por g de combustible)"],
+      "columnas": [
+        "Combustible",
+        "Energía liberada (kJ/g)",
+        "CO₂ producido (g de CO₂ por g de combustible)"
+      ],
       "filas": [
-        ["Gas natural (metano)",55,2.75],
-        ["Gas propano",50,3.0],
-        ["Carbón",30,2.9],
-        ["Leña seca",16,1.8]
+        [
+          "Gas natural (metano)",
+          55,
+          2.75
+        ],
+        [
+          "Gas propano",
+          50,
+          3
+        ],
+        [
+          "Carbón",
+          30,
+          2.9
+        ],
+        [
+          "Leña seca",
+          16,
+          1.8
+        ]
       ],
       "nota": "Valores aproximados para combustión completa. 1 MJ = 1 000 kJ."
     },
@@ -435,17 +624,31 @@
     "explicacion": "LEER: la tabla da la energía por gramo (55, 50, 30 y 16 kJ/g) y el CO₂ por gramo (2,75; 3,0; 2,9 y 1,8 g) de gas natural, propano, carbón y leña; el estudiante afirma que más energía por gramo implica más CO₂ y que no se pueden ahorrar emisiones. COMPRENDER: se pide evaluar esa afirmación. INTERPRETAR: lo que importa al cocinar es la energía obtenida, así que las emisiones deben compararse por unidad de energía. REPRESENTAR: g CO₂/MJ = (g CO₂/g) / (kJ/g) × 1 000: gas natural 50; propano 60; carbón 97; leña 113. RAZONAR: el combustible con más energía por gramo es el que menos emite por megajulio; la afirmación confunde emisión por gramo con emisión por energía. RESOLVER: la respuesta es la opción que calcula el CO₂ por MJ y concluye que sí se pueden reducir emisiones con el gas natural. VERIFICAR: la opción que elige la leña compara por gramo; la del carbón limpio no comparó cocientes; la que dice que no se puede concluir ignora que ambas columnas se refieren al mismo gramo.",
     "que_identificar": "Que la afirmación compara por gramo de combustible y que las dos columnas permiten calcular CO₂ por unidad de energía.",
     "que_revisar": "Reacciones de combustión; poder calorífico; relaciones por unidad de energía; evaluación de afirmaciones con datos.",
-    "refuerzo_ids": ["CIE-133","CIE-113"],
+    "refuerzo_ids": [
+      "CIE-133",
+      "CIE-113"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["combustibles","poder calorifico","emisiones","indagacion","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "combustibles",
+      "poder calorifico",
+      "emisiones",
+      "indagacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-187",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos propios del conocimiento científico",
@@ -458,12 +661,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Resistencia de alambres de nicromo según su longitud y su sección",
-      "columnas": ["Alambre","Longitud (m)","Área de la sección (mm²)","Resistencia (Ω)"],
+      "columnas": [
+        "Alambre",
+        "Longitud (m)",
+        "Área de la sección (mm²)",
+        "Resistencia (Ω)"
+      ],
       "filas": [
-        ["1",1.0,0.5,2.2],
-        ["2",2.0,0.5,4.4],
-        ["3",1.0,1.0,1.1],
-        ["4",2.0,1.0,2.2]
+        [
+          "1",
+          1,
+          0.5,
+          2.2
+        ],
+        [
+          "2",
+          2,
+          0.5,
+          4.4
+        ],
+        [
+          "3",
+          1,
+          1,
+          1.1
+        ],
+        [
+          "4",
+          2,
+          1,
+          2.2
+        ]
       ],
       "nota": "Mismo material y misma temperatura en todas las medidas."
     },
@@ -509,17 +737,30 @@
     "explicacion": "LEER: alambre 1: 1,0 m, 0,5 mm², 2,2 Ω; alambre 2: 2,0 m, 0,5 mm², 4,4 Ω; alambre 3: 1,0 m, 1,0 mm², 1,1 Ω; alambre 4: 2,0 m, 1,0 mm², 2,2 Ω; mismo material y temperatura. COMPRENDER: se pide explicar las relaciones entre longitud, área y resistencia. INTERPRETAR: comparando filas que cambian una sola variable: doble longitud → doble resistencia; doble área → mitad de resistencia. REPRESENTAR: R ∝ longitud / área. Un alambre más largo impone más choques en el camino; una sección mayor ofrece más caminos paralelos para la corriente. RAZONAR: el alambre 4 duplica ambas variables respecto al 1 y por eso su resistencia es igual: los efectos se compensan. RESOLVER: la respuesta es la opción que describe proporcionalidad directa con la longitud e inversa con el área. VERIFICAR: la opción de la cantidad de material no concuerda con los alambres 2 y 3; la de la temperatura contradice la nota; la de proporcionalidad directa con el área contradice las filas 1 y 3.",
     "que_identificar": "Qué pares de filas cambian una sola variable y cómo cambia la resistencia en cada comparación.",
     "que_revisar": "Resistencia eléctrica; resistividad; relación con longitud y sección; control de variables en tablas.",
-    "refuerzo_ids": ["CIE-110","CIE-072"],
+    "refuerzo_ids": [
+      "CIE-110",
+      "CIE-072"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 170,
-    "etiquetas": ["electricidad","resistencia","conductores","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "electricidad",
+      "resistencia",
+      "conductores",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIE-188",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basado en el análisis de información y conceptos propios del conocimiento científico",
@@ -535,8 +776,88 @@
       "eje_x": "Año",
       "eje_y": "Producción de CFC (miles de toneladas) / Ozono mínimo (unidades Dobson)",
       "series": [
-        { "nombre": "Producción de CFC (miles de t)", "valores": [["1980",900],["1985",1050],["1990",700],["1995",250],["2000",150],["2005",60],["2010",30],["2015",15],["2020",10]] },
-        { "nombre": "Ozono mínimo (unidades Dobson)", "valores": [["1980",220],["1985",170],["1990",130],["1995",105],["2000",100],["2005",105],["2010",110],["2015",115],["2020",120]] }
+        {
+          "nombre": "Producción de CFC (miles de t)",
+          "valores": [
+            [
+              "1980",
+              900
+            ],
+            [
+              "1985",
+              1050
+            ],
+            [
+              "1990",
+              700
+            ],
+            [
+              "1995",
+              250
+            ],
+            [
+              "2000",
+              150
+            ],
+            [
+              "2005",
+              60
+            ],
+            [
+              "2010",
+              30
+            ],
+            [
+              "2015",
+              15
+            ],
+            [
+              "2020",
+              10
+            ]
+          ]
+        },
+        {
+          "nombre": "Ozono mínimo (unidades Dobson)",
+          "valores": [
+            [
+              "1980",
+              220
+            ],
+            [
+              "1985",
+              170
+            ],
+            [
+              "1990",
+              130
+            ],
+            [
+              "1995",
+              105
+            ],
+            [
+              "2000",
+              100
+            ],
+            [
+              "2005",
+              105
+            ],
+            [
+              "2010",
+              110
+            ],
+            [
+              "2015",
+              115
+            ],
+            [
+              "2020",
+              120
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Qué muestra la gráfica sobre la relación entre la producción de CFC y el ozono, y cómo se explica el ritmo de la recuperación?",
@@ -581,17 +902,31 @@
     "explicacion": "LEER: la producción de CFC sube hasta 1 050 mil t en 1985 y cae a 10 mil t en 2020; el ozono mínimo baja de 220 UD en 1980 a 100 UD en 2000 y sube despacio hasta 120 UD en 2020; los CFC permanecen de 50 a 100 años en la atmósfera. COMPRENDER: se pide la relación entre las curvas y la explicación del ritmo de recuperación. INTERPRETAR: el ozono siguió cayendo unos 15 años después de que la producción empezó a bajar y luego se recupera lentamente. REPRESENTAR: producción (1985) ↓ → cloro acumulado en la atmósfera permanece décadas → ozono mínimo en 2000 → recuperación lenta. RAZONAR: el daño depende del cloro acumulado, no de la producción del año; de ahí el desfase y la lentitud. RESOLVER: la respuesta es la opción que describe el retraso y lo explica con la permanencia de los CFC. VERIFICAR: la recuperación no fue inmediata ni total; el desfase no niega la relación; los CFC en neveras no afectan la atmósfera hasta que se liberan.",
     "que_identificar": "El año en que empieza a bajar la producción, el año del mínimo de ozono y el dato de permanencia de los CFC.",
     "que_revisar": "Capa de ozono y radiación ultravioleta; contaminantes persistentes; relaciones causa-efecto con retraso; lectura de gráficas de líneas con dos series.",
-    "refuerzo_ids": ["CIE-158","CIE-150"],
+    "refuerzo_ids": [
+      "CIE-158",
+      "CIE-150"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["capa de ozono","cfc","contaminacion","lineas"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "capa de ozono",
+      "cfc",
+      "contaminacion",
+      "lineas",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   },
   {
     "id": "CIE-189",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural",
@@ -604,10 +939,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Flores y frutos en ramas cubiertas y sin cubrir",
-      "columnas": ["Tratamiento","Ramas","Flores contadas","Frutos formados","Semillas promedio por fruto"],
+      "columnas": [
+        "Tratamiento",
+        "Ramas",
+        "Flores contadas",
+        "Frutos formados",
+        "Semillas promedio por fruto"
+      ],
       "filas": [
-        ["Ramas cubiertas con malla",10,120,9,15],
-        ["Ramas sin cubrir",10,118,86,110]
+        [
+          "Ramas cubiertas con malla",
+          10,
+          120,
+          9,
+          15
+        ],
+        [
+          "Ramas sin cubrir",
+          10,
+          118,
+          86,
+          110
+        ]
       ],
       "nota": "Las ramas cubiertas recibieron la misma luz, agua y abono que las demás."
     },
@@ -653,17 +1006,31 @@
     "explicacion": "LEER: diez ramas cubiertas con malla tuvieron 120 flores, 9 frutos y 15 semillas por fruto; diez ramas sin cubrir, 118 flores, 86 frutos y 110 semillas; luz, agua y abono iguales. COMPRENDER: se pide qué concluye el experimento y qué papel cumple la evidencia. INTERPRETAR: la única diferencia entre los grupos fue el acceso de los insectos a las flores. REPRESENTAR: sin insectos: 9 de 120 flores dan fruto (7,5 %); con insectos: 86 de 118 (73 %), con siete veces más semillas. RAZONAR: los insectos transportan polen entre flores; sin ellos casi no hay fecundación, lo que explica pocos frutos y pocas semillas. La comparación controlada es la evidencia que sostiene la relación entre insectos y cosecha. RESOLVER: la respuesta es la opción que concluye la necesidad de los insectos y reconoce la comparación como evidencia. VERIFICAR: la malla no bloqueó la luz según la nota; el insecticida no se midió y las flores no murieron; los 9 frutos son una excepción pequeña que no descarta a los insectos.",
     "que_identificar": "Que ambos grupos tuvieron casi las mismas flores y condiciones, y que difieren mucho en frutos y semillas según el acceso de insectos.",
     "que_revisar": "Polinización y fecundación en plantas con flor; papel de los polinizadores; grupo de comparación y control de variables.",
-    "refuerzo_ids": ["CIE-106","CIE-046"],
+    "refuerzo_ids": [
+      "CIE-106",
+      "CIE-046"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["polinizacion","polinizadores","indagacion","evidencia","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "polinizacion",
+      "polinizadores",
+      "indagacion",
+      "evidencia",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reproduccion_desarrollo"
   },
   {
     "id": "CIE-190",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos propios del conocimiento científico",
@@ -676,11 +1043,27 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Propiedades del cobre puro y del bronce",
-      "columnas": ["Propiedad","Cobre puro","Bronce (88 % Cu, 12 % Sn)"],
+      "columnas": [
+        "Propiedad",
+        "Cobre puro",
+        "Bronce (88 % Cu, 12 % Sn)"
+      ],
       "filas": [
-        ["Dureza (escala Brinell)",35,70],
-        ["Conductividad eléctrica (% respecto al cobre)",100,15],
-        ["Temperatura de fusión (°C)",1085,"aprox. 950"]
+        [
+          "Dureza (escala Brinell)",
+          35,
+          70
+        ],
+        [
+          "Conductividad eléctrica (% respecto al cobre)",
+          100,
+          15
+        ],
+        [
+          "Temperatura de fusión (°C)",
+          1085,
+          "aprox. 950"
+        ]
       ],
       "nota": "Valores aproximados de referencia."
     },
@@ -726,17 +1109,31 @@
     "explicacion": "LEER: el bronce (88 % Cu, 12 % Sn) tiene dureza 70 frente a 35 del cobre y conductividad del 15 % frente al 100 %; el contexto explica el modelo del metal: capas de átomos que se deslizan y electrones externos libres; el estaño tiene átomos más grandes. COMPRENDER: se pide explicar la mayor dureza y la menor conductividad del bronce. INTERPRETAR: las propiedades metálicas dependen del orden de los átomos y del movimiento de los electrones. REPRESENTAR: átomos de estaño intercalados → capas deformadas → deslizamiento difícil → más dureza; átomos extraños → dispersión de electrones → menos conductividad. RAZONAR: un 12 % de átomos de otro tamaño basta para alterar todo el ordenamiento, por eso los cambios son grandes y no proporcionales. RESOLVER: la respuesta es la opción que describe la intercalación de átomos grandes, el bloqueo del deslizamiento y la dispersión de electrones. VERIFICAR: el bronce no es un compuesto con enlaces fijos; sus propiedades no son el promedio de las de sus componentes; los átomos no reemplazan electrones.",
     "que_identificar": "Los cambios de dureza y conductividad entre cobre y bronce y el modelo de capas y electrones libres del contexto.",
     "que_revisar": "Enlace metálico; aleaciones como mezclas homogéneas sólidas; relación entre estructura y propiedades de los materiales.",
-    "refuerzo_ids": ["CIE-034","CIE-082"],
+    "refuerzo_ids": [
+      "CIE-034",
+      "CIE-082"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["aleaciones","enlace metalico","bronce","propiedades","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "aleaciones",
+      "enlace metalico",
+      "bronce",
+      "propiedades",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   },
   {
     "id": "CIE-191",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -752,7 +1149,31 @@
       "eje_x": "Material de la cuchara",
       "eje_y": "Tiempo (segundos)",
       "series": [
-        { "nombre": "Tiempo (s)", "valores": [["Cobre",40],["Aluminio",55],["Acero inoxidable",120],["Madera",600],["Plástico",600]] }
+        {
+          "nombre": "Tiempo (s)",
+          "valores": [
+            [
+              "Cobre",
+              40
+            ],
+            [
+              "Aluminio",
+              55
+            ],
+            [
+              "Acero inoxidable",
+              120
+            ],
+            [
+              "Madera",
+              600
+            ],
+            [
+              "Plástico",
+              600
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "La mantequilla de las cucharas de madera y plástico no se había derretido cuando se detuvo el experimento a los 600 segundos. ¿Qué indican los resultados sobre los materiales?",
@@ -797,17 +1218,30 @@
     "explicacion": "LEER: la gráfica da el tiempo para que se derrita la mantequilla en el extremo de cucharas de cobre (40 s), aluminio (55 s), acero inoxidable (120 s), madera y plástico (más de 600 s), todas en agua a 90 °C. COMPRENDER: se pide qué indican los resultados sobre los materiales. INTERPRETAR: el calor pasa del agua a la parte sumergida y viaja por conducción hasta el extremo seco; cuanto más rápido se derrite la mantequilla, mejor conduce el material. REPRESENTAR: orden de conductividad: cobre > aluminio > acero >> madera ≈ plástico. RAZONAR: los metales conducen bien porque sus electrones libres y sus átomos transmiten la energía con rapidez; madera y plástico la transmiten muy despacio: son aislantes. RESOLVER: la respuesta es la opción que identifica a los metales como buenos conductores y a la madera y el plástico como aislantes. VERIFICAR: el cobre no almacena el calor; todas las cucharas estaban igual de sumergidas; el brillo no determina la conducción.",
     "que_identificar": "El orden de los tiempos en la gráfica y que la madera y el plástico no alcanzaron a derretir la mantequilla.",
     "que_revisar": "Transferencia de calor por conducción; conductores y aislantes térmicos; usos cotidianos de los materiales.",
-    "refuerzo_ids": ["CIE-002","CIE-031"],
+    "refuerzo_ids": [
+      "CIE-002",
+      "CIE-031"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["calor","conduccion","materiales","barras"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "calor",
+      "conduccion",
+      "materiales",
+      "barras"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "calor_termodinamica"
   },
   {
     "id": "CIE-192",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos propios del conocimiento científico",
@@ -823,8 +1257,80 @@
       "eje_x": "Año",
       "eje_y": "Individuos estimados (ratones en cientos, lechuzas en unidades)",
       "series": [
-        { "nombre": "Ratones (cientos)", "valores": [["1",20],["2",45],["3",60],["4",35],["5",15],["6",25],["7",50],["8",58]] },
-        { "nombre": "Lechuzas", "valores": [["1",10],["2",12],["3",22],["4",30],["5",24],["6",12],["7",9],["8",18]] }
+        {
+          "nombre": "Ratones (cientos)",
+          "valores": [
+            [
+              "1",
+              20
+            ],
+            [
+              "2",
+              45
+            ],
+            [
+              "3",
+              60
+            ],
+            [
+              "4",
+              35
+            ],
+            [
+              "5",
+              15
+            ],
+            [
+              "6",
+              25
+            ],
+            [
+              "7",
+              50
+            ],
+            [
+              "8",
+              58
+            ]
+          ]
+        },
+        {
+          "nombre": "Lechuzas",
+          "valores": [
+            [
+              "1",
+              10
+            ],
+            [
+              "2",
+              12
+            ],
+            [
+              "3",
+              22
+            ],
+            [
+              "4",
+              30
+            ],
+            [
+              "5",
+              24
+            ],
+            [
+              "6",
+              12
+            ],
+            [
+              "7",
+              9
+            ],
+            [
+              "8",
+              18
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál es la mejor explicación de que la población de lechuzas alcance su máximo un año después que la de ratones y luego ambas disminuyan?",
@@ -869,17 +1375,30 @@
     "explicacion": "LEER: los ratones suben de 2 000 a 6 000 entre los años 1 y 3, caen a 1 500 en el año 5 y vuelven a subir; las lechuzas suben de 10 a 30 entre los años 1 y 4, caen a 9 en el año 7 y repuntan; las lechuzas comen casi solo ratones y el clima no cambió. COMPRENDER: se pide explicar el desfase de un año entre máximos y la caída posterior de ambas. INTERPRETAR: es una relación depredador-presa. REPRESENTAR: más ratones → más alimento → más crías de lechuza (con retraso) → muchas lechuzas → más caza → menos ratones → menos alimento → menos lechuzas → los ratones se recuperan. RAZONAR: el retraso aparece porque la reproducción del depredador toma tiempo y porque su población responde al alimento del año anterior. RESOLVER: la respuesta es la opción que describe el ciclo con el retraso reproductivo y la presión de caza. VERIFICAR: la competencia contradice que las lechuzas comen ratones; el ciclo de lluvias está descartado por el contexto; la enfermedad no tiene apoyo en los datos.",
     "que_identificar": "Los años de los máximos y mínimos de cada curva y el dato de que las lechuzas dependen de los ratones como alimento.",
     "que_revisar": "Relaciones depredador-presa; dinámica de poblaciones; factores que regulan el tamaño de una población; lectura de gráficas con dos series.",
-    "refuerzo_ids": ["CIE-121","CIE-013"],
+    "refuerzo_ids": [
+      "CIE-121",
+      "CIE-013"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 170,
-    "etiquetas": ["depredador-presa","poblaciones","ecologia","lineas"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "depredador-presa",
+      "poblaciones",
+      "ecologia",
+      "lineas"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-193",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza, basándose en conocimientos científicos y en la evidencia de su propia investigación y la de otros",
@@ -892,12 +1411,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Flúor en el agua, consumo de azúcar y caries en cuatro municipios",
-      "columnas": ["Municipio","Flúor en el agua (mg/L)","Niños que consumen bebidas azucaradas a diario (%)","Dientes con caries por niño"],
+      "columnas": [
+        "Municipio",
+        "Flúor en el agua (mg/L)",
+        "Niños que consumen bebidas azucaradas a diario (%)",
+        "Dientes con caries por niño"
+      ],
       "filas": [
-        ["Municipio 1",0.1,30,4.5],
-        ["Municipio 2",0.7,30,2.1],
-        ["Municipio 3",0.7,75,3.9],
-        ["Municipio 4",1.0,25,1.8]
+        [
+          "Municipio 1",
+          0.1,
+          30,
+          4.5
+        ],
+        [
+          "Municipio 2",
+          0.7,
+          30,
+          2.1
+        ],
+        [
+          "Municipio 3",
+          0.7,
+          75,
+          3.9
+        ],
+        [
+          "Municipio 4",
+          1,
+          25,
+          1.8
+        ]
       ],
       "nota": "Niños de 12 años evaluados en escuelas públicas el mismo año."
     },
@@ -943,17 +1487,32 @@
     "explicacion": "LEER: la tabla da flúor, consumo diario de bebidas azucaradas y caries por niño en cuatro municipios; el concejal compara el 3 (0,7 mg/L; 75 %; 3,9) con el 4 (1,0 mg/L; 25 %; 1,8) y concluye que el flúor no sirve. COMPRENDER: se pide evaluar esa conclusión. INTERPRETAR: los municipios 3 y 4 difieren en dos variables a la vez, así que la comparación no aísla el efecto del flúor. REPRESENTAR: pares con una sola variable distinta: municipios 1 y 2 (mismo azúcar): más flúor → menos caries (4,5 → 2,1); municipios 2 y 3 (mismo flúor): más azúcar → más caries (2,1 → 3,9). RAZONAR: los datos indican que el flúor reduce la caries y el azúcar la aumenta; la mayor caries del municipio 3 se explica por su consumo de azúcar. RESOLVER: la respuesta es la opción que señala la variable no controlada y usa las comparaciones válidas. VERIFICAR: aceptar la afirmación ignora el azúcar; negar el azúcar contradice los municipios 2 y 3; rechazar toda conclusión desaprovecha las comparaciones posibles.",
     "que_identificar": "Qué pares de municipios coinciden en una variable y difieren en la otra, y en qué difieren los dos que comparó el concejal.",
     "que_revisar": "Variables confundidas; comparaciones controladas; salud bucal, flúor y azúcar; evaluación de argumentos con datos.",
-    "refuerzo_ids": ["CIE-138","CIE-137"],
+    "refuerzo_ids": [
+      "CIE-138",
+      "CIE-137"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["fluor","caries","salud publica","variables confundidas","indagacion","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fluor",
+      "caries",
+      "salud publica",
+      "variables confundidas",
+      "indagacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "metodo_experimentos"
   },
   {
     "id": "CIE-194",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -966,13 +1525,31 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Tiempo hasta el pardeamiento de rodajas de manzana con distintos tratamientos",
-      "columnas": ["Tratamiento","Tiempo hasta el pardeamiento (min)"],
+      "columnas": [
+        "Tratamiento",
+        "Tiempo hasta el pardeamiento (min)"
+      ],
       "filas": [
-        ["Sin tratamiento, al aire",8],
-        ["Cubierta con agua",20],
-        ["Rociada con jugo de limón (ácido y con vitamina C)",90],
-        ["Cubierta con una capa de aceite",75],
-        ["Sin tratamiento, en bolsa sin aire",80]
+        [
+          "Sin tratamiento, al aire",
+          8
+        ],
+        [
+          "Cubierta con agua",
+          20
+        ],
+        [
+          "Rociada con jugo de limón (ácido y con vitamina C)",
+          90
+        ],
+        [
+          "Cubierta con una capa de aceite",
+          75
+        ],
+        [
+          "Sin tratamiento, en bolsa sin aire",
+          80
+        ]
       ],
       "nota": "Todas las rodajas a la misma temperatura ambiente."
     },
@@ -1018,17 +1595,31 @@
     "explicacion": "LEER: la manzana sin tratamiento se oscurece en 8 min; con agua en 20; con aceite en 75; en bolsa sin aire en 80; con jugo de limón en 90; el contexto explica que una enzima oxida la pulpa en presencia de oxígeno. COMPRENDER: se pide una explicación que cubra todos los resultados. INTERPRETAR: los tratamientos actúan sobre dos factores: el acceso de oxígeno y la actividad de la enzima. REPRESENTAR: aceite y bolsa → barrera al oxígeno → gran retraso; agua → barrera parcial → retraso pequeño; limón → pH ácido que frena la enzima + vitamina C que se oxida antes → el mayor retraso. RAZONAR: el limón supera a las barreras físicas pese a ser una película delgada, lo que muestra que no actúa solo como barrera. RESOLVER: la respuesta es la opción que combina la falta de oxígeno con la acidez y el antioxidante. VERIFICAR: no es combustión ni cambió la temperatura; no intervienen bacterias en 8 minutos; el limón no es la barrera más gruesa.",
     "que_identificar": "Qué tratamientos bloquean el oxígeno y cuál actúa además sobre la enzima, según los tiempos de la tabla.",
     "que_revisar": "Reacciones de oxidación; enzimas y efecto del pH; antioxidantes; conservación de alimentos.",
-    "refuerzo_ids": ["CIE-105","CIE-153"],
+    "refuerzo_ids": [
+      "CIE-105",
+      "CIE-153"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["oxidacion","antioxidantes","enzimas","alimentos","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "oxidacion",
+      "antioxidantes",
+      "enzimas",
+      "alimentos",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-195",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos propios del conocimiento científico",
@@ -1041,12 +1632,27 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Temperatura de láminas iguales tras 30 minutos al sol (aire a 28 °C)",
-      "columnas": ["Acabado de la lámina","Temperatura final (°C)"],
+      "columnas": [
+        "Acabado de la lámina",
+        "Temperatura final (°C)"
+      ],
       "filas": [
-        ["Pintura negra mate",58],
-        ["Pintura roja",50],
-        ["Pintura blanca",38],
-        ["Aluminio pulido (sin pintura)",35]
+        [
+          "Pintura negra mate",
+          58
+        ],
+        [
+          "Pintura roja",
+          50
+        ],
+        [
+          "Pintura blanca",
+          38
+        ],
+        [
+          "Aluminio pulido (sin pintura)",
+          35
+        ]
       ],
       "nota": "Láminas del mismo metal, tamaño y grosor, colocadas una al lado de la otra."
     },
@@ -1092,17 +1698,31 @@
     "explicacion": "LEER: tras 30 minutos al sol, con aire a 28 °C, la lámina negra mate llegó a 58 °C, la roja a 50 °C, la blanca a 38 °C y el aluminio pulido a 35 °C; las láminas eran iguales y estaban juntas. COMPRENDER: se pide explicar las diferencias de temperatura. INTERPRETAR: todas reciben la misma radiación solar; la diferencia está en la fracción que absorben frente a la que reflejan. REPRESENTAR: superficie oscura y mate → alta absorción → mucha energía térmica → 58 °C; superficie clara o pulida → alta reflexión → poca energía absorbida → 35 a 38 °C, cerca del aire. RAZONAR: el aire a 28 °C no puede calentar nada por encima de 28 °C; la energía extra proviene de la radiación absorbida. RESOLVER: la respuesta es la opción que relaciona color y acabado con absorción y reflexión de la radiación. VERIFICAR: la pintura más gruesa no explica superar la temperatura del aire; los colores no atraen la luz; la conducción era igual en todas las láminas.",
     "que_identificar": "Que las láminas iguales y expuestas al mismo sol alcanzan temperaturas muy distintas según su color y acabado.",
     "que_revisar": "Transferencia de calor por radiación; absorción y reflexión según el color; aplicaciones en construcción y ropa.",
-    "refuerzo_ids": ["CIE-150","CIE-031"],
+    "refuerzo_ids": [
+      "CIE-150",
+      "CIE-031"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["radiacion","absorcion","color","calor","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "radiacion",
+      "absorcion",
+      "color",
+      "calor",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "calor_termodinamica"
   },
   {
     "id": "CIE-196",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones",
@@ -1115,11 +1735,35 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Bacterias por gramo de pollo crudo según la temperatura y el tiempo de almacenamiento",
-      "columnas": ["Temperatura","Al inicio","A las 12 horas","A las 24 horas","A las 48 horas"],
+      "columnas": [
+        "Temperatura",
+        "Al inicio",
+        "A las 12 horas",
+        "A las 24 horas",
+        "A las 48 horas"
+      ],
       "filas": [
-        ["4 °C (nevera)","1 000","1 500","2 500","6 000"],
-        ["15 °C (cocina fresca)","1 000","20 000","400 000","8 000 000"],
-        ["25 °C (ambiente cálido)","1 000","500 000","250 000 000","más de 1 000 000 000"]
+        [
+          "4 °C (nevera)",
+          "1 000",
+          "1 500",
+          "2 500",
+          "6 000"
+        ],
+        [
+          "15 °C (cocina fresca)",
+          "1 000",
+          "20 000",
+          "400 000",
+          "8 000 000"
+        ],
+        [
+          "25 °C (ambiente cálido)",
+          "1 000",
+          "500 000",
+          "250 000 000",
+          "más de 1 000 000 000"
+        ]
       ],
       "nota": "Se considera riesgoso para la salud un pollo con más de 1 000 000 de bacterias por gramo."
     },
@@ -1165,17 +1809,31 @@
     "explicacion": "LEER: a 4 °C las bacterias pasan de 1 000 a 1 500, 2 500 y 6 000 por gramo en 48 horas; a 15 °C llegan a 8 000 000 y a 25 °C a más de 1 000 000 000; el límite de riesgo es 1 000 000; el estudiante predijo que a 4 °C las bacterias dejan de reproducirse por completo. COMPRENDER: se pide evaluar la predicción con los datos. INTERPRETAR: a 4 °C el número sí aumenta, aunque despacio; a mayor temperatura el crecimiento es explosivo. REPRESENTAR: 4 °C: ×6 en 48 h, por debajo del límite; 15 °C: límite superado entre 24 y 48 h; 25 °C: límite superado antes de 24 h. RAZONAR: el frío frena el crecimiento pero no lo detiene; si el conteo sigue subiendo, el pollo no puede guardarse indefinidamente. RESOLVER: la respuesta es la opción que rechaza la predicción y reconoce que la refrigeración alarga, sin hacer ilimitado, el tiempo seguro. VERIFICAR: la opción que acepta la predicción confunde lento con nulo; la del frío estimulante invierte la tabla; la que pide meses de datos ignora que la primera parte ya fue refutada.",
     "que_identificar": "Que la fila de 4 °C aumenta aunque lentamente y en qué momento cada temperatura supera el millón de bacterias por gramo.",
     "que_revisar": "Crecimiento de poblaciones bacterianas; efecto de la temperatura; conservación de alimentos; evaluación de predicciones.",
-    "refuerzo_ids": ["CIE-028","CIE-126"],
+    "refuerzo_ids": [
+      "CIE-028",
+      "CIE-126"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["bacterias","conservacion de alimentos","temperatura","indagacion","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "bacterias",
+      "conservacion de alimentos",
+      "temperatura",
+      "indagacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-197",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basado en el análisis de información y conceptos propios del conocimiento científico",
@@ -1188,14 +1846,42 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Caudal mensual promedio del río antes y después de la represa (m³/s)",
-      "columnas": ["Mes","Caudal antes de la represa","Caudal después de la represa"],
+      "columnas": [
+        "Mes",
+        "Caudal antes de la represa",
+        "Caudal después de la represa"
+      ],
       "filas": [
-        ["Enero",150,420],
-        ["Marzo",120,420],
-        ["Mayo",900,450],
-        ["Julio",600,430],
-        ["Septiembre",400,420],
-        ["Noviembre",800,440]
+        [
+          "Enero",
+          150,
+          420
+        ],
+        [
+          "Marzo",
+          120,
+          420
+        ],
+        [
+          "Mayo",
+          900,
+          450
+        ],
+        [
+          "Julio",
+          600,
+          430
+        ],
+        [
+          "Septiembre",
+          400,
+          420
+        ],
+        [
+          "Noviembre",
+          800,
+          440
+        ]
       ],
       "nota": "Caudales medidos 20 km aguas abajo de la represa."
     },
@@ -1241,17 +1927,31 @@
     "explicacion": "LEER: antes de la represa el caudal variaba entre 120 m³/s (marzo) y 900 m³/s (mayo), con otro pico en noviembre (800); después se mantiene entre 420 y 450 m³/s todo el año; el bocachico desova con la creciente fuerte y sus larvas dependen de las ciénagas inundadas. COMPRENDER: se pide el cambio del río que explica la caída de la reproducción. INTERPRETAR: la represa no quitó el agua, quitó su variación: ya no hay crecientes ni estiajes. REPRESENTAR: antes: creciente de mayo → señal de desove + inundación de ciénagas → larvas con alimento y refugio; después: caudal plano → sin señal → sin ciénagas inundadas → sin reproducción. RAZONAR: el ciclo de vida del pez está acoplado al pulso de inundación, que la regulación para generar energía constante eliminó. RESOLVER: la respuesta es la opción que identifica la pérdida de las crecientes. VERIFICAR: el total de agua es similar; los meses secos no son la época de desove y no hay datos de temperatura; el pez no se reproduce en cualquier mes.",
     "que_identificar": "Los picos de caudal de mayo y noviembre antes de la represa y el caudal casi constante después.",
     "que_revisar": "Efectos de las represas en los ecosistemas de río; pulsos de inundación; ciclos reproductivos acoplados al ambiente; costos y beneficios de la energía hidroeléctrica.",
-    "refuerzo_ids": ["CIE-020","CIE-139"],
+    "refuerzo_ids": [
+      "CIE-020",
+      "CIE-139"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["hidroelectrica","caudal","peces","ecosistemas","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "hidroelectrica",
+      "caudal",
+      "peces",
+      "ecosistemas",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ciencia_y_decisiones"
   },
   {
     "id": "CIE-198",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Modela fenómenos de la naturaleza basado en el análisis de variables, la relación entre dos o más conceptos del conocimiento científico y de la evidencia derivada de investigaciones científicas",
@@ -1304,17 +2004,30 @@
     "explicacion": "LEER: la vinagreta (aceite y vinagre) se separa en cinco minutos; la mayonesa (aceite, vinagre y yema) se mantiene uniforme por días; la yema aporta lecitina, con un extremo afín al agua y otro afín al aceite; el agua y el aceite no se mezclan por la atracción entre moléculas de agua. COMPRENDER: se pide un modelo que explique la diferencia de estabilidad. INTERPRETAR: al batir, el aceite se dispersa en gotas; la pregunta es qué impide que se reúnan. REPRESENTAR: gota de aceite rodeada de moléculas de lecitina con el extremo afín al aceite hacia adentro y el afín al agua hacia afuera: la gota queda con una superficie compatible con el vinagre y no se une a otras. RAZONAR: sin lecitina, las gotas se unen al chocar y el aceite, menos denso, forma la capa superior; con lecitina, la emulsión es estable. RESOLVER: la respuesta es la opción que describe la lecitina recubriendo las gotas con la orientación adecuada. VERIFICAR: no hay reacción que transforme el aceite; la yema no forma una capa intermedia; el aire no sostiene una mezcla durante días.",
     "que_identificar": "La propiedad de la lecitina descrita en el contexto (dos extremos con distinta afinidad) y la diferencia de comportamiento entre las dos mezclas.",
     "que_revisar": "Mezclas heterogéneas y emulsiones; sustancias polares y no polares; agentes emulsionantes y tensoactivos.",
-    "refuerzo_ids": ["CIE-094","CIE-154"],
+    "refuerzo_ids": [
+      "CIE-094",
+      "CIE-154"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 140,
-    "etiquetas": ["emulsiones","mezclas","polaridad","cocina"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "emulsiones",
+      "mezclas",
+      "polaridad",
+      "cocina"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-199",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza, basándose en conocimientos científicos y en la evidencia de su propia investigación y la de otros",
@@ -1327,16 +2040,52 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Objetos probados con el imán",
-      "columnas": ["Objeto","Material","¿Es atraído por el imán?"],
+      "columnas": [
+        "Objeto",
+        "Material",
+        "¿Es atraído por el imán?"
+      ],
       "filas": [
-        ["Clavo","Hierro","Sí"],
-        ["Moneda antigua","Cobre","No"],
-        ["Lata de gaseosa","Aluminio","No"],
-        ["Tornillo","Acero","Sí"],
-        ["Llave","Latón (cobre y zinc)","No"],
-        ["Lámina pequeña","Níquel","Sí"],
-        ["Regla","Plástico","No"],
-        ["Corcho","Madera","No"]
+        [
+          "Clavo",
+          "Hierro",
+          "Sí"
+        ],
+        [
+          "Moneda antigua",
+          "Cobre",
+          "No"
+        ],
+        [
+          "Lata de gaseosa",
+          "Aluminio",
+          "No"
+        ],
+        [
+          "Tornillo",
+          "Acero",
+          "Sí"
+        ],
+        [
+          "Llave",
+          "Latón (cobre y zinc)",
+          "No"
+        ],
+        [
+          "Lámina pequeña",
+          "Níquel",
+          "Sí"
+        ],
+        [
+          "Regla",
+          "Plástico",
+          "No"
+        ],
+        [
+          "Corcho",
+          "Madera",
+          "No"
+        ]
       ],
       "nota": "Todos los objetos estaban limpios y secos."
     },
@@ -1382,17 +2131,31 @@
     "explicacion": "LEER: fueron atraídos el clavo (hierro), el tornillo (acero) y la lámina (níquel); no fueron atraídos la moneda (cobre), la lata (aluminio), la llave (latón), la regla (plástico) ni el corcho (madera); el estudiante concluye que el imán atrae a todos los metales y a ningún no metal. COMPRENDER: se pide evaluar esa conclusión con la tabla. INTERPRETAR: basta un metal no atraído para refutar la primera parte; la segunda parte se compara con los no metales probados. REPRESENTAR: metales atraídos: hierro, acero, níquel; metales no atraídos: cobre, aluminio, latón; no metales: ninguno atraído. RAZONAR: la primera parte de la conclusión es falsa (tres contraejemplos); la segunda concuerda con los dos no metales probados. RESOLVER: la respuesta es la opción que señala los metales no atraídos y mantiene la segunda parte. VERIFICAR: la pintura no explica los contraejemplos y los objetos estaban limpios; la forma no ordena los datos (la llave alargada no fue atraída); el cobre y el aluminio son metales puros.",
     "que_identificar": "Qué objetos metálicos de la tabla no fueron atraídos y qué tienen en común los que sí lo fueron.",
     "que_revisar": "Materiales magnéticos (hierro, níquel, cobalto y sus aleaciones); metales no magnéticos; uso de contraejemplos para evaluar conclusiones.",
-    "refuerzo_ids": ["CIE-071","CIE-012"],
+    "refuerzo_ids": [
+      "CIE-071",
+      "CIE-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["magnetismo","materiales","indagacion","conclusiones","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "magnetismo",
+      "materiales",
+      "indagacion",
+      "conclusiones",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "electricidad_circuitos"
   },
   {
     "id": "CIE-200",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basado en el análisis de información y conceptos propios del conocimiento científico",
@@ -1405,14 +2168,42 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Árboles contados por especie en dos fragmentos de bosque (100 árboles cada uno)",
-      "columnas": ["Especie","Fragmento 1","Fragmento 2"],
+      "columnas": [
+        "Especie",
+        "Fragmento 1",
+        "Fragmento 2"
+      ],
       "filas": [
-        ["Guadua",96,20],
-        ["Cedro",1,20],
-        ["Yarumo",1,20],
-        ["Guayacán",1,20],
-        ["Nogal",1,20],
-        ["Índice de diversidad",0.08,0.80]
+        [
+          "Guadua",
+          96,
+          20
+        ],
+        [
+          "Cedro",
+          1,
+          20
+        ],
+        [
+          "Yarumo",
+          1,
+          20
+        ],
+        [
+          "Guayacán",
+          1,
+          20
+        ],
+        [
+          "Nogal",
+          1,
+          20
+        ],
+        [
+          "Índice de diversidad",
+          0.08,
+          0.8
+        ]
       ],
       "nota": "Parcelas del mismo tamaño muestreadas con el mismo método."
     },
@@ -1458,10 +2249,20 @@
     "explicacion": "LEER: cada fragmento tiene 100 árboles de las mismas cinco especies; en el fragmento 1 la guadua tiene 96 y las otras cuatro especies 1 cada una (índice 0,08); en el fragmento 2 cada especie tiene 20 (índice 0,80); el contexto define riqueza, equidad y el significado del índice. COMPRENDER: se pide la conclusión sobre la diversidad de ambos fragmentos. INTERPRETAR: la riqueza es la misma; lo que cambia es la equidad. REPRESENTAR: fragmento 1: 96/1/1/1/1 → dominancia extrema → índice cercano a 0; fragmento 2: 20/20/20/20/20 → reparto uniforme → índice cercano a 1. RAZONAR: con igual riqueza, la comunidad más equitativa es la más diversa, y en el fragmento 1 cuatro especies están representadas por un solo individuo, en riesgo de desaparecer. RESOLVER: la respuesta es la opción que distingue riqueza igual y equidad distinta y concluye que el fragmento 2 es más diverso. VERIFICAR: igual riqueza no implica igual diversidad; la dominancia no indica mayor diversidad; el índice no mide valor comercial.",
     "que_identificar": "Que ambos fragmentos tienen cinco especies y 100 árboles, pero difieren en cómo se reparten los individuos y en el índice.",
     "que_revisar": "Biodiversidad: riqueza y equidad; índices de diversidad; dominancia de especies; criterios para priorizar la conservación.",
-    "refuerzo_ids": ["CIE-056","CIE-146"],
+    "refuerzo_ids": [
+      "CIE-056",
+      "CIE-146"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 160,
-    "etiquetas": ["biodiversidad","riqueza","equidad","conservacion","tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "biodiversidad",
+      "riqueza",
+      "equidad",
+      "conservacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "evolucion"
   }
 ]

@@ -3,7 +3,11 @@
     "id": "LC-015",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -56,17 +60,29 @@
     "explicacion": "LEER: ubico la frase en el segundo párrafo y leo las oraciones vecinas. COMPRENDER: la pregunta pide qué sugiere la comparación en este contexto, no una definición de «teja» o «diente». INTERPRETAR: «ceden una a una» describe una caída lenta y progresiva; «como dientes» remite a los dientes que se pierden de a uno con los años. REPRESENTAR: tejas que caen de a una = dientes que se caen con la vejez = casa que envejece y se deteriora. RAZONAR: A lee la comparación como material; C introduce un saqueo que no está en el texto; D convierte la pérdida en dolor. RESOLVER: B recoge el deterioro progresivo y el matiz de vejez. VERIFICAR: la frase siguiente («midió lo que queda») confirma que la casa está perdiendo partes poco a poco.",
     "que_identificar": "El verbo «ceden» y la expresión «una a una», que fijan el sentido de la comparación con los dientes.",
     "que_revisar": "Comparaciones y sentido figurado en textos literarios; uso del contexto inmediato para interpretar una imagen.",
-    "refuerzo_ids": ["LC-001"],
+    "refuerzo_ids": [
+      "LC-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T05", "literario"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T05",
+      "literario",
+      "clasificacion_revisar",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-016",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -119,17 +135,29 @@
     "explicacion": "LEER: leo el relato completo subrayando cada palabra que se refiera al «yo»: «me quedé», «me habitó», «me dejó un cuadrado más claro», «hablan de mí o del jardín», «no me miró», «tumbarme». COMPRENDER: la pregunta pide identificar quién habla, algo que el texto no dice de forma explícita. INTERPRETAR: ser habitado, tener pintura, ser medido con un metro y poder ser tumbado son rasgos de una construcción, no de una persona. REPRESENTAR: personajes que se van (el mayor, la niña, ella) frente a un «yo» que permanece y tiene paredes, pintura, tejas y puerta. RAZONAR: B, C y D asignan la voz a personajes que el texto presenta en tercera persona o de los que el narrador se distingue. RESOLVER: A. VERIFICAR: releo el título, «Inventario», y la última línea: una casa que enumera lo que le queda y quiere ver quién se lleva la puerta; todo es coherente.",
     "que_identificar": "Las marcas de primera persona («me habitó», «tumbarme», «me dejó un cuadrado más claro») que solo pueden aplicarse a la casa, y la tercera persona con que se nombra a la familia.",
     "que_revisar": "Voz narrativa y narradores no humanos; distinción entre el «yo» que narra y los personajes de los que habla.",
-    "refuerzo_ids": ["LC-009"],
+    "refuerzo_ids": [
+      "LC-009"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T05", "literario"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T05",
+      "literario",
+      "clasificacion_revisar",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-017",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -182,17 +210,28 @@
     "explicacion": "LEER: leo el relato completo y me detengo en el tercer párrafo, frase por frase. COMPRENDER: la pregunta pide la función de ese párrafo dentro del conjunto, es decir, qué aporta que los otros dos no tenían. INTERPRETAR: el párrafo 1 cuenta las partidas; el párrafo 2, el deterioro y la indiferencia del muchacho; el párrafo 3 expresa la actitud del narrador («No guardo rencor»), lo que atesora (las voces) y su deseo final. REPRESENTAR: pérdida → deterioro → aceptación y último deseo. RAZONAR: A busca causas que el párrafo no da; B inventa un rescate que «Cuando vengan a tumbarme» descarta; D confunde aceptación con final feliz. RESOLVER: C. VERIFICAR: cada frase del último párrafo (rencor, voces, tumbarme, puerta) cabe en la descripción de la opción C.",
     "que_identificar": "La frase «No guardo rencor» que abre el párrafo y la petición «que sea de día», que fijan el tono de aceptación del cierre.",
     "que_revisar": "Función de las partes de un relato (inicio, desarrollo, cierre); diferencia entre tono y desenlace.",
-    "refuerzo_ids": ["LC-006"],
+    "refuerzo_ids": [
+      "LC-006"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T05", "literario"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T05",
+      "literario",
+      "tema:narrativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-018",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -245,17 +284,29 @@
     "explicacion": "LEER: ubico «eslabón» en el último párrafo y leo la oración siguiente. COMPRENDER: la pregunta pide qué idea transmite la palabra en este lugar, no el dato más llamativo del texto. INTERPRETAR: un eslabón es una pieza de una cadena; «el primer» indica que hay más piezas después, y la oración siguiente las nombra: cables, acuerdos y tiempo. REPRESENTAR: radiación → cables → acuerdos → tiempo → energía útil. RAZONAR: B es cierta pero no responde a la palabra; C convierte la ventaja en obstáculo; D contradice «más escasos que el sol». RESOLVER: A. VERIFICAR: sustituyo «eslabón» por «paso» y la oración conserva el sentido: «la radiación es solo el primer paso».",
     "que_identificar": "La expresión «el primer eslabón» y la enumeración que sigue («cables, acuerdos y tiempo»), que completa la imagen de la cadena.",
     "que_revisar": "Metáforas de uso común (cadena, eslabón, puerta, motor) y cómo el contexto inmediato fija su sentido.",
-    "refuerzo_ids": ["LC-008"],
+    "refuerzo_ids": [
+      "LC-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T06", "expositivo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T06",
+      "expositivo",
+      "clasificacion_revisar",
+      "tema:expositivo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-019",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -308,17 +359,28 @@
     "explicacion": "LEER: leo los dos primeros párrafos completos y marco la primera palabra del segundo: «Sin embargo». COMPRENDER: la pregunta pide la relación entre las dos partes, no el contenido de cada una por separado. INTERPRETAR: el párrafo 1 presenta ventajas y anuncios optimistas; el párrafo 2 introduce una dificultad (líneas de transmisión incompletas) que impide aprovechar del todo esa ventaja. REPRESENTAR: ventaja (sol y viento) → pero → obstáculo (no hay por dónde sacar la energía). RAZONAR: B exagera el contraste hasta la refutación; C ignora el conector; D confunde una mención con una explicación técnica. RESOLVER: A. VERIFICAR: el título («Sol de sobra, cables de menos») resume exactamente esa relación entre los dos párrafos.",
     "que_identificar": "El conector «Sin embargo» al inicio del segundo párrafo y la oposición entre «producir energía» y «llevarla a donde se necesita».",
     "que_revisar": "Conectores de contraste (sin embargo, pero, no obstante) y su función para relacionar párrafos; diferencia entre matizar y refutar.",
-    "refuerzo_ids": ["LC-006"],
+    "refuerzo_ids": [
+      "LC-006"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T06", "expositivo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T06",
+      "expositivo",
+      "tema:expositivo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-020",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -371,17 +433,28 @@
     "explicacion": "LEER: leo los cuatro párrafos y anoto una frase corta para cada uno. COMPRENDER: la idea principal es la que todos los párrafos sostienen, no el dato más llamativo ni una oración aislada. INTERPRETAR: párrafo 1, ventaja natural y anuncios; párrafo 2, faltan líneas de transmisión; párrafo 3, faltan consultas y acuerdos; párrafo 4, la radiación es solo el comienzo. REPRESENTAR: sol y viento (ventaja) − cables − acuerdos − tiempo = energía que aún no llega. RAZONAR: A y D cubren un solo párrafo (A además predice); C deforma el tercer párrafo. RESOLVER: B enlaza ventaja, obstáculos y conclusión. VERIFICAR: releo el título, «Sol de sobra, cables de menos», y coincide con la opción B.",
     "que_identificar": "El contraste que estructura el texto (ventaja natural frente a obstáculos técnicos y sociales) y la síntesis del último párrafo.",
     "que_revisar": "Idea principal frente a ideas de apoyo; uso del título y del párrafo de cierre para confirmar el sentido global.",
-    "refuerzo_ids": ["LC-005"],
+    "refuerzo_ids": [
+      "LC-005"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T06", "expositivo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T06",
+      "expositivo",
+      "tema:expositivo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "idea_principal"
   },
   {
     "id": "LC-021",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -434,17 +507,29 @@
     "explicacion": "LEER: ubico la frase al final del tercer párrafo y releo también el segundo y el cuarto. COMPRENDER: la pregunta pide una conclusión que se desprenda del enunciado, no una repetición ni una exageración. INTERPRETAR: «Paradójicamente» marca una contradicción aparente: hay proyectos de energía junto a casas sin electricidad. REPRESENTAR: producir energía (sí) ≠ recibir energía (no) en el mismo lugar. RAZONAR: B inventa un rechazo; C niega la producción que el texto da por hecha; D reduce a una sola causa lo que el texto explica con varias. RESOLVER: A expresa la implicación justa: producir cerca no garantiza abastecer. VERIFICAR: la conclusión es coherente con «producir energía (…) no es lo mismo que llevarla a donde se necesita» y con el título del texto.",
     "que_identificar": "La palabra «Paradójicamente» y la distinción del segundo párrafo entre producir energía y llevarla a donde se necesita.",
     "que_revisar": "Implicaciones válidas de un enunciado frente a exageraciones y causas únicas; sentido de «paradoja».",
-    "refuerzo_ids": ["LC-007"],
+    "refuerzo_ids": [
+      "LC-007"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T06", "expositivo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T06",
+      "expositivo",
+      "clasificacion_revisar",
+      "tema:expositivo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-022",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC1",
     "componente": "texto_continuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -497,17 +582,29 @@
     "explicacion": "LEER: busco en el texto la expresión «mejores herramientas»; está en el segundo párrafo. COMPRENDER: la pregunta pide información explícita: qué enumera el autor justo después de esa expresión. INTERPRETAR: tras los dos puntos aparece la lista: teatro, música, debate, periódico escolar. REPRESENTAR: identidad → herramientas del colegio → cuatro actividades. RAZONAR: B toma los argumentos de otros; C y D mezclan elementos de los párrafos 3 y 4. RESOLVER: A reproduce la lista textual. VERIFICAR: la oración siguiente («Ninguna de ellas depende de la camiseta») confirma que se trata de actividades y no de prendas.",
     "que_identificar": "La oración del segundo párrafo que sigue a «mejores herramientas:» y su enumeración.",
     "que_revisar": "Localización de información explícita; distinguir lo que dice el autor de lo que atribuye a otros.",
-    "refuerzo_ids": ["LC-004"],
+    "refuerzo_ids": [
+      "LC-004"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T07", "argumentativo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T07",
+      "argumentativo",
+      "clasificacion_revisar",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-023",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC2",
     "componente": "texto_continuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -560,17 +657,28 @@
     "explicacion": "LEER: leo el cuarto párrafo completo, de la concesión inicial a la comparación final. COMPRENDER: se pregunta para qué sirve la comparación dentro del argumento, no si el comedor es caro. INTERPRETAR: el autor acaba de decir que el costo es «un problema del precio del uniforme, no del uniforme en sí»; la comparación pone ese razonamiento en un caso evidente. REPRESENTAR: comedor = uniforme; almuerzo caro = uniforme costoso; cerrar el comedor = eliminar el uniforme; solución razonable = abaratar, no eliminar. RAZONAR: B lee la imagen como propuesta; C invierte su sentido; D inventa una comparación de precios. RESOLVER: A. VERIFICAR: la comparación responde exactamente a la objeción del costo que el párrafo había planteado, lo que confirma su función.",
     "que_identificar": "La frase «eso es un problema del precio del uniforme, no del uniforme en sí», que la comparación ilustra, y las correspondencias entre sus términos.",
     "que_revisar": "Analogías y comparaciones como recurso argumentativo; traducir cada término de la comparación a su equivalente en el tema.",
-    "refuerzo_ids": ["LC-017"],
+    "refuerzo_ids": [
+      "LC-017"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T07", "argumentativo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T07",
+      "argumentativo",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-024",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -623,17 +731,28 @@
     "explicacion": "LEER: leo el tercer párrafo y separo la afirmación central de lo que la respalda. COMPRENDER: la pregunta pide evaluar la solidez del argumento, no decir si estoy a favor del uniforme. INTERPRETAR: la afirmación es que sin uniforme la ropa se vuelve una competencia que perjudica a los de menos recursos; el apoyo es lo que «cuentan» docentes de «varios colegios». REPRESENTAR: afirmación (competencia diaria, burlas) ← apoyo (testimonios sin cifras ni fuente precisa) = brecha. RAZONAR: B invierte una frase del texto; C confunde concesión con contradicción; D objeta algo que no se afirmó. RESOLVER: A señala la brecha real entre la afirmación y su evidencia. VERIFICAR: releo el párrafo buscando cifras, estudios o nombres de colegios: no hay ninguno, lo que confirma la objeción.",
     "que_identificar": "La expresión «Docentes de varios colegios públicos cuentan que», que revela el carácter testimonial e impreciso de la evidencia.",
     "que_revisar": "Criterios para evaluar un argumento: relación entre afirmación y evidencia; testimonio frente a dato verificable; concesión frente a contradicción.",
-    "refuerzo_ids": ["LC-011"],
+    "refuerzo_ids": [
+      "LC-011"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T07", "argumentativo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T07",
+      "argumentativo",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-025",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC3",
     "componente": "texto_continuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -686,17 +805,28 @@
     "explicacion": "LEER: ubico la frase en el segundo párrafo y leo la oración anterior (el argumento contrario) y la siguiente (el «Pero»). COMPRENDER: se pregunta por la estrategia, es decir, qué hace el autor con esa frase dentro de su argumentación. INTERPRETAR: «eso» es el argumento de la expresión personal; el autor lo admite en parte y luego lo limita. REPRESENTAR: contraargumento → concesión («hay algo de cierto») → refutación («Pero la ropa no es la única forma…»). RAZONAR: B confunde conceder con rendirse; C y D relacionan la frase con el argumento económico, que aún no aparece. RESOLVER: A describe la concesión seguida de refutación. VERIFICAR: la tesis se conserva hasta el final del texto, lo que confirma que el autor solo cedió un punto y no la posición.",
     "que_identificar": "El pronombre «eso», que remite al argumento de la expresión personal, y el «Pero» que introduce la refutación.",
     "que_revisar": "Estrategias discursivas en la argumentación: concesión, refutación, presentación del contraargumento antes de responderlo.",
-    "refuerzo_ids": ["LC-010"],
+    "refuerzo_ids": [
+      "LC-010"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T07", "argumentativo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T07",
+      "argumentativo",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-026",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC1",
     "componente": "texto_discontinuo",
     "afirmacion": "Identifica y entiende los contenidos locales que conforman un texto",
@@ -749,17 +879,30 @@
     "explicacion": "LEER: la pregunta se refiere solo al Texto 2; leo su primera oración, donde están las cifras. COMPRENDER: se pregunta por «la mayoría» del curso, así que debo identificar el grupo más numeroso. INTERPRETAR: cinco terminaron la novela; «el resto» (27 de 32) leyó un resumen la noche anterior. REPRESENTAR: 32 estudiantes = 5 (novela completa) + 27 (resumen). RAZONAR: B toma la minoría por mayoría; C relaciona el club con el curso sin apoyo; D ignora la negación «No pido». RESOLVER: A. VERIFICAR: releo «el resto leyó un resumen en internet» y compruebo que coincide con la opción elegida.",
     "que_identificar": "La primera oración del Texto 2, con las cifras «treinta y dos» y «apenas cinco», y la expresión «el resto».",
     "que_revisar": "Localización de información explícita en textos múltiples; interpretar cantidades («apenas», «el resto») en relación con el total.",
-    "refuerzo_ids": ["LC-012"],
+    "refuerzo_ids": [
+      "LC-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["texto:LC-T08", "texto_multiple", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T08",
+      "texto_multiple",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-027",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC2",
     "componente": "texto_discontinuo",
     "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
@@ -812,17 +955,30 @@
     "explicacion": "LEER: leo los dos textos completos, uno después del otro. COMPRENDER: la pregunta pide un punto en común, así que cada opción debe cumplirse en ambos textos, no en uno solo. INTERPRETAR: el Texto 1 defiende la lectura obligatoria porque abre puertas; el Texto 2 critica la obligación pero aclara que no quiere eliminar los libros y valora el club de lectura. REPRESENTAR: tabla mental con dos columnas (T1, T2) y una fila por opción: A cumple solo en T2; B cumple en T1 y T2; C no cumple en ninguno; D no cumple en ninguno. RAZONAR: solo B tiene apoyo en las dos columnas. RESOLVER: B. VERIFICAR: releo «les abrió una puerta» (T1) y «No pido que se eliminen los libros» (T2): ambos suponen que leer vale la pena.",
     "que_identificar": "Las frases que muestran el aprecio por la lectura en cada texto: «les abrió una puerta» (Texto 1) y «No pido que se eliminen los libros» (Texto 2).",
     "que_revisar": "Comparación de textos con posturas distintas: separar el punto de acuerdo (el valor de leer) del punto de desacuerdo (obligación o elección); verificar cada opción contra ambos textos.",
-    "refuerzo_ids": ["LC-013"],
+    "refuerzo_ids": [
+      "LC-013"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["texto:LC-T08", "texto_multiple", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T08",
+      "texto_multiple",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-028",
     "prueba": "lectura_critica",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "LC3",
     "componente": "texto_discontinuo",
     "afirmacion": "Reflexiona a partir de un texto y evalúa su contenido",
@@ -875,10 +1031,17 @@
     "explicacion": "LEER: leo los dos textos y ubico el dato del Texto 2 (cinco de treinta y dos) y las ideas centrales del Texto 1. COMPRENDER: la pregunta pide ponerme en el lugar de la autora del Texto 1 y deducir cómo respondería a ese dato; no pide mi opinión ni la del estudiante. INTERPRETAR: para la profesora, el plan lector «no existe para dar gusto» y las lecturas impuestas abren puertas aunque nadie las escogería por su cuenta. REPRESENTAR: dato (pocos terminaron) → lectura desde T1: era esperable que no gustara al principio; el valor aparece después. RAZONAR: B responde desde el Texto 2; C atribuye a la profesora un juicio que no hace; D contradice su ejemplo de la novela de doscientas páginas. RESOLVER: A. VERIFICAR: cada parte de la opción A puede rastrearse en una frase del Texto 1 («no existe para dar gusto», «lugares a los que no irían solos», «les abrió una puerta»).",
     "que_identificar": "Las tesis del Texto 1 («no existe para dar gusto», «lugares a los que no irían solos») que permiten anticipar su respuesta al dato del Texto 2.",
     "que_revisar": "Relación entre textos con posturas opuestas: responder desde el punto de vista de un autor usando solo sus ideas; distinguir la propia opinión de la del texto.",
-    "refuerzo_ids": ["LC-003"],
+    "refuerzo_ids": [
+      "LC-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["texto:LC-T08", "texto_multiple"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "texto:LC-T08",
+      "texto_multiple",
+      "tema:argumentativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "intertextualidad"
   }
 ]

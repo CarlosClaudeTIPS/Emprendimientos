@@ -99,7 +99,8 @@
       "narino",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mapas_escalas"
   },
   {
     "id": "SOC-162",
@@ -175,7 +176,8 @@
       "fuente_primaria",
       "lutero"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "revoluciones"
   },
   {
     "id": "SOC-163",
@@ -279,7 +281,8 @@
       "equidad_territorial",
       "barras"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "organizacion_territorial"
   },
   {
     "id": "SOC-164",
@@ -355,7 +358,8 @@
       "ramas_del_poder",
       "emergencia"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ramas_poder"
   },
   {
     "id": "SOC-165",
@@ -431,7 +435,8 @@
       "perspectivas",
       "rio_cauca"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-166",
@@ -538,7 +543,8 @@
       "dimensiones",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-167",
@@ -641,7 +647,8 @@
       "geografia_historica",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "independencia_siglo_xix"
   },
   {
     "id": "SOC-168",
@@ -717,7 +724,8 @@
       "reciclaje",
       "debate_publico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-169",
@@ -822,7 +830,8 @@
       "planeacion_urbana",
       "barras"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-170",
@@ -898,7 +907,8 @@
       "politica_monetaria",
       "economia"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mercado_estado"
   },
   {
     "id": "SOC-171",
@@ -975,7 +985,8 @@
       "siglo_xx",
       "perspectivas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   },
   {
     "id": "SOC-172",
@@ -1014,7 +1025,7 @@
             ],
             [
               "2025",
-              6.0
+              6
             ],
             [
               "2035",
@@ -1084,7 +1095,8 @@
       "dimensiones",
       "lineas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-173",
@@ -1161,7 +1173,8 @@
       "mineria_ilegal",
       "corte_constitucional"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-174",
@@ -1237,7 +1250,8 @@
       "perspectivas",
       "derechos_en_tension"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-175",
@@ -1344,7 +1358,8 @@
       "dimensiones",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-176",
@@ -1420,7 +1435,8 @@
       "siglo_xx",
       "porfiriato"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-177",
@@ -1496,7 +1512,8 @@
       "perspectivas",
       "acuerdos_de_conservacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-178",
@@ -1607,7 +1624,8 @@
       "ciencias_sociales",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "pensamiento_sistemico"
   },
   {
     "id": "SOC-179",
@@ -1683,7 +1701,8 @@
       "ramas_del_poder",
       "ministros"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ramas_poder"
   },
   {
     "id": "SOC-180",
@@ -1758,8 +1777,10 @@
       "fuentes",
       "barrios",
       "cali",
-      "memoria"
+      "memoria",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   }
 ]

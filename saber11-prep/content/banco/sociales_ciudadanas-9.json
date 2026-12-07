@@ -99,7 +99,8 @@
       "pisos_termicos",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conquista_colonia"
   },
   {
     "id": "SOC-142",
@@ -174,7 +175,8 @@
       "margen_de_error",
       "medios"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-143",
@@ -282,7 +284,8 @@
       "periferia",
       "barras"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-144",
@@ -384,7 +387,8 @@
       "participacion",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-145",
@@ -458,9 +462,11 @@
       "fuentes",
       "republica_liberal",
       "ley_200_1936",
-      "tierra"
+      "tierra",
+      "clasificacion_revisar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-146",
@@ -536,7 +542,8 @@
       "equidad",
       "dimensiones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mercado_estado"
   },
   {
     "id": "SOC-147",
@@ -648,7 +655,8 @@
       "geografia",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mapas_escalas"
   },
   {
     "id": "SOC-148",
@@ -723,7 +731,8 @@
       "ideologias",
       "derechos_humanos"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   },
   {
     "id": "SOC-149",
@@ -798,7 +807,8 @@
       "prejuicios",
       "discurso"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-150",
@@ -907,7 +917,8 @@
       "lineas",
       "revisar_docente"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-151",
@@ -1012,7 +1023,8 @@
       "economia",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-152",
@@ -1087,7 +1099,8 @@
       "perspectivas",
       "municipios"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-153",
@@ -1162,7 +1175,8 @@
       "normas",
       "politica_publica"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "convivencia_conflicto"
   },
   {
     "id": "SOC-154",
@@ -1267,7 +1281,8 @@
       "organismos_internacionales",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "globalizacion"
   },
   {
     "id": "SOC-155",
@@ -1343,7 +1358,8 @@
       "fuente_primaria",
       "siglo_xviii"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mercado_estado"
   },
   {
     "id": "SOC-156",
@@ -1451,7 +1467,8 @@
       "dimensiones",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-157",
@@ -1559,7 +1576,8 @@
       "barras",
       "territorio"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-158",
@@ -1636,7 +1654,8 @@
       "perspectivas",
       "solucion_de_conflictos"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-159",
@@ -1712,7 +1731,8 @@
       "participacion",
       "dimensiones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-160",
@@ -1814,6 +1834,7 @@
       "cronologia",
       "tabla"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   }
 ]

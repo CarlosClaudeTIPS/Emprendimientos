@@ -3,7 +3,13 @@
     "id": "ING-029",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/74", "anio": 2026, "texto_autor": "Mark Twain", "texto_titulo": "The Adventures of Tom Sawyer" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "anio": 2026,
+      "texto_autor": "Mark Twain",
+      "texto_titulo": "The Adventures of Tom Sawyer"
+    },
     "competencia": "I2",
     "componente": "parte_5",
     "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
@@ -56,17 +62,34 @@
     "explicacion": "LEER: el texto cuenta la mañana en que Tom debe pintar una cerca. COMPRENDER: la pregunta pide QUÉ le dijo la tía Polly que hiciera; hay que buscar el nombre \"Aunt Polly\" en el texto. INTERPRETAR: la oración \"Aunt Polly had told him to paint the whole fence before lunch\" contiene la instrucción. REPRESENTAR: tía Polly → pintar cerca → antes del almuerzo. RAZONAR: B toma la manzana, que es de Ben; C no está en el texto; D es la causa de la tristeza, no una orden. RESOLVER: la opción A. VERIFICAR: A repite la instrucción con las mismas palabras (paint, fence, before lunch).",
     "que_identificar": "La oración del primer párrafo que empieza con \"Aunt Polly had told him to...\".",
     "que_revisar": "Estrategia de buscar el nombre propio de la pregunta en el texto; vocabulario de tareas del hogar (paint, fence, brush, bucket).",
-    "refuerzo_ids": ["ING-030", "ING-023"],
+    "refuerzo_ids": [
+      "ING-030",
+      "ING-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 80,
-    "etiquetas": ["lectura", "informacion_explicita", "texto:ING-T05", "dominio_publico", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "informacion_explicita",
+      "texto:ING-T05",
+      "dominio_publico",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-030",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/74", "anio": 2026, "texto_autor": "Mark Twain", "texto_titulo": "The Adventures of Tom Sawyer" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "anio": 2026,
+      "texto_autor": "Mark Twain",
+      "texto_titulo": "The Adventures of Tom Sawyer"
+    },
     "competencia": "I2",
     "componente": "parte_5",
     "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
@@ -119,17 +142,35 @@
     "explicacion": "LEER: el primer párrafo describe la situación de Tom el sábado por la mañana. COMPRENDER: la pregunta pide la CAUSA de la tristeza de Tom al comienzo. INTERPRETAR: después de los dos puntos en \"felt very sad: all the other boys were free that day, and he had to work\" está la razón; la oración anterior añade el tamaño de la cerca. REPRESENTAR: cerca enorme + otros niños libres → Tom triste. RAZONAR: A ocurre después; C usa una palabra ajena a la pregunta; D no está en el texto. RESOLVER: la opción B. VERIFICAR: B contiene las dos ideas que siguen a \"felt very sad\" en el texto.",
     "que_identificar": "La oración \"Tom looked at it and felt very sad: all the other boys were free that day, and he had to work\" y la descripción del tamaño de la cerca.",
     "que_revisar": "Preguntas de causa (Why...?): buscar el sentimiento en el texto y leer lo que viene inmediatamente después (dos puntos, because, so); respetar el orden de los hechos.",
-    "refuerzo_ids": ["ING-029", "ING-009"],
+    "refuerzo_ids": [
+      "ING-029",
+      "ING-009"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["lectura", "informacion_explicita", "causa", "texto:ING-T05", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "informacion_explicita",
+      "causa",
+      "texto:ING-T05",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-031",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/74", "anio": 2026, "texto_autor": "Mark Twain", "texto_titulo": "The Adventures of Tom Sawyer" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "anio": 2026,
+      "texto_autor": "Mark Twain",
+      "texto_titulo": "The Adventures of Tom Sawyer"
+    },
     "competencia": "I2",
     "componente": "parte_5",
     "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
@@ -182,17 +223,35 @@
     "explicacion": "LEER: en el segundo párrafo hay un diálogo entre Ben y Tom. COMPRENDER: la pregunta pide lo que TOM le dijo a Ben, no lo que dijo Ben ni lo que describe el narrador. INTERPRETAR: la respuesta de Tom está en \"But Tom answered that painting a fence was not work: it was a special job, and not every boy could do it well\". REPRESENTAR: Ben: \"tienes que trabajar\" → Tom: \"no es trabajo, es un trabajo especial que no todos hacen bien\". RAZONAR: A contradice \"was not work\"; B inventa un pago; D toma la comparación \"like an artist\" como si fuera una afirmación. RESOLVER: la opción C. VERIFICAR: C reproduce las palabras de Tom después de \"answered that\".",
     "que_identificar": "La oración que empieza con \"But Tom answered that...\" en el segundo párrafo, y distinguirla de la descripción \"like an artist\".",
     "que_revisar": "Distinguir quién dice qué en un diálogo (said, answered); reconocer comparaciones con \"like\" y no tomarlas de forma literal.",
-    "refuerzo_ids": ["ING-032", "ING-024"],
+    "refuerzo_ids": [
+      "ING-032",
+      "ING-024"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 95,
-    "etiquetas": ["lectura", "informacion_explicita", "dialogo", "texto:ING-T05", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "informacion_explicita",
+      "dialogo",
+      "texto:ING-T05",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-032",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/74", "anio": 2026, "texto_autor": "Mark Twain", "texto_titulo": "The Adventures of Tom Sawyer" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "anio": 2026,
+      "texto_autor": "Mark Twain",
+      "texto_titulo": "The Adventures of Tom Sawyer"
+    },
     "competencia": "I2",
     "componente": "parte_5",
     "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
@@ -245,17 +304,34 @@
     "explicacion": "LEER: hay que leer el texto completo, porque las cuatro opciones toman datos de distintas partes. COMPRENDER: se pide la afirmación VERDADERA; las otras tres distorsionan el texto. INTERPRETAR: el intercambio final (\"he gave Ben the brush, and Ben gave Tom his apple\") es la clave. REPRESENTAR: Tom → brocha → Ben; Ben → manzana → Tom. RAZONAR: A ignora que Ben pintó; C invierte quién dijo que no; D confunde \"before lunch\" con \"By the afternoon\". RESOLVER: la opción D. VERIFICAR: cada parte de B (Ben pinta, Tom recibe la manzana) coincide con una oración del texto.",
     "que_identificar": "La oración \"Finally, he gave Ben the brush, and Ben gave Tom his apple\" y el cierre \"By the afternoon...\".",
     "que_revisar": "Preguntas de verdadero/falso: comprobar cada opción contra una oración concreta del texto; cuidado con los datos verdaderos usados en afirmaciones falsas (three coats, before lunch).",
-    "refuerzo_ids": ["ING-031", "ING-010"],
+    "refuerzo_ids": [
+      "ING-031",
+      "ING-010"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 110,
-    "etiquetas": ["lectura", "verificacion", "texto:ING-T05", "dominio_publico", "B1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "verificacion",
+      "texto:ING-T05",
+      "dominio_publico",
+      "B1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-033",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/902", "anio": 2026, "texto_autor": "Oscar Wilde", "texto_titulo": "The Happy Prince" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/902",
+      "anio": 2026,
+      "texto_autor": "Oscar Wilde",
+      "texto_titulo": "The Happy Prince"
+    },
     "competencia": "I2",
     "componente": "parte_6",
     "afirmacion": "Comprende textos de mayor complejidad, identificando ideas principales, detalles y la opinión del autor o de las voces citadas",
@@ -308,17 +384,35 @@
     "explicacion": "LEER: la cita del concejal está en el primer párrafo, entre comillas. COMPRENDER: la pregunta pide qué SUGIERE el comentario sobre su opinión; hay que interpretar, no solo repetir. INTERPRETAR: \"as beautiful as a weathercock\" = tan bello como una veleta; \"only not quite so useful\" = solo que no tan útil. REPRESENTAR: belleza ✔, utilidad ✘. RAZONAR: B invierte la negación; C usa \"gold\", que no está en la cita; D ignora la primera parte de la comparación. RESOLVER: la opción A. VERIFICAR: A conserva el contraste belleza/utilidad que marca la palabra \"only\".",
     "que_identificar": "La cita \"He is as beautiful as a weathercock, only not quite so useful\" y, en especial, la negación \"not quite so useful\".",
     "que_revisar": "Comparaciones con \"as... as\" y su negación (\"not so... as\"); interpretar el contraste que introduce \"only\" o \"but\" en una opinión.",
-    "refuerzo_ids": ["ING-034", "ING-012"],
+    "refuerzo_ids": [
+      "ING-034",
+      "ING-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 100,
-    "etiquetas": ["lectura", "interpretacion", "opinion", "texto:ING-T06", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "interpretacion",
+      "opinion",
+      "texto:ING-T06",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-034",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/902", "anio": 2026, "texto_autor": "Oscar Wilde", "texto_titulo": "The Happy Prince" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/902",
+      "anio": 2026,
+      "texto_autor": "Oscar Wilde",
+      "texto_titulo": "The Happy Prince"
+    },
     "competencia": "I2",
     "componente": "parte_6",
     "afirmacion": "Comprende textos de mayor complejidad, identificando ideas principales, detalles y la opinión del autor o de las voces citadas",
@@ -371,17 +465,35 @@
     "explicacion": "LEER: la oración está en el segundo párrafo: \"His friends had gone away to Egypt, but he had stayed behind\". COMPRENDER: se pide el referente del pronombre \"he\". INTERPRETAR: el párrafo empieza con \"a little Swallow\"; \"His friends\" son los amigos del Golondrina; \"but\" marca el contraste entre los que se fueron (they) y el que se quedó (he). REPRESENTAR: amigos → se fueron; Golondrina → se quedó. RAZONAR: A pertenece al párrafo anterior; B es plural; D no interviene en la escena. RESOLVER: la opción B. VERIFICAR: la oración siguiente (\"He was tired, so he decided to sleep between the feet of the statue\") solo tiene sentido si \"he\" es el Golondrina.",
     "que_identificar": "El sujeto que abre el segundo párrafo (\"a little Swallow\") y el contraste \"gone away... but he had stayed behind\".",
     "que_revisar": "Referentes de pronombres (he, she, they, it): buscar el último sustantivo compatible en número y género y comprobar con la oración siguiente.",
-    "refuerzo_ids": ["ING-033", "ING-025"],
+    "refuerzo_ids": [
+      "ING-033",
+      "ING-025"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["lectura", "referencia", "pronombres", "texto:ING-T06", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "referencia",
+      "pronombres",
+      "texto:ING-T06",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-035",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/902", "anio": 2026, "texto_autor": "Oscar Wilde", "texto_titulo": "The Happy Prince" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/902",
+      "anio": 2026,
+      "texto_autor": "Oscar Wilde",
+      "texto_titulo": "The Happy Prince"
+    },
     "competencia": "I2",
     "componente": "parte_6",
     "afirmacion": "Comprende textos de mayor complejidad, identificando ideas principales, detalles y la opinión del autor o de las voces citadas",
@@ -434,17 +546,34 @@
     "explicacion": "LEER: las palabras del Príncipe están en el último párrafo. COMPRENDER: la pregunta pide una INFERENCIA sobre su vida pasada; la respuesta no está escrita literalmente. INTERPRETAR: \"a palace where sorrow was not allowed to enter\" = un lugar sin tristeza; \"Now I can see all the misery\" = solo ahora ve el sufrimiento. REPRESENTAR: antes: palacio sin tristeza, sin ver la ciudad → ahora: ve la miseria y llora. RAZONAR: A y B invierten el contraste antes/ahora; D no está en el fragmento. RESOLVER: la opción C. VERIFICAR: C es la única que se deduce de las dos oraciones sin contradecir ninguna.",
     "que_identificar": "El contraste entre \"When I was alive... a palace where sorrow was not allowed to enter\" y \"Now I can see all the misery of my city\".",
     "que_revisar": "Inferencias a partir de contrastes temporales (when I was alive / now); no completar el texto con conocimiento previo de la obra.",
-    "refuerzo_ids": ["ING-036", "ING-025"],
+    "refuerzo_ids": [
+      "ING-036",
+      "ING-025"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["lectura", "inferencia", "texto:ING-T06", "dominio_publico", "B1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "inferencia",
+      "texto:ING-T06",
+      "dominio_publico",
+      "B1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-036",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/902", "anio": 2026, "texto_autor": "Oscar Wilde", "texto_titulo": "The Happy Prince" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/902",
+      "anio": 2026,
+      "texto_autor": "Oscar Wilde",
+      "texto_titulo": "The Happy Prince"
+    },
     "competencia": "I2",
     "componente": "parte_6",
     "afirmacion": "Comprende textos de mayor complejidad, identificando ideas principales, detalles y la opinión del autor o de las voces citadas",
@@ -497,17 +626,35 @@
     "explicacion": "LEER: la frase cierra las palabras del Príncipe: \"though my heart is made of lead, I cannot choose but weep\". COMPRENDER: se pide el SIGNIFICADO de una expresión, no su traducción literal. INTERPRETAR: \"cannot choose but + verbo\" es una expresión fija: no poder evitar hacer algo; \"though\" introduce una concesión (aunque). REPRESENTAR: ve la miseria → aunque su corazón es de plomo → no puede evitar llorar. RAZONAR: A traduce literalmente; B ignora \"though\" y contradice las lágrimas del párrafo 2; D inventa una intención. RESOLVER: la opción C. VERIFICAR: C es coherente con \"The eyes of the Happy Prince were full of tears\" y con la causa \"Now I can see all the misery of my city\".",
     "que_identificar": "La expresión \"cannot choose but weep\" y la concesiva \"though my heart is made of lead\", junto con la causa en la oración anterior.",
     "que_revisar": "Expresiones no literales (cannot help / cannot choose but + verbo); conectores concesivos (though, although, even though) y su efecto en el sentido.",
-    "refuerzo_ids": ["ING-035", "ING-026"],
+    "refuerzo_ids": [
+      "ING-035",
+      "ING-026"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["lectura", "interpretacion", "expresiones", "texto:ING-T06", "dominio_publico", "B1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "lectura",
+      "interpretacion",
+      "expresiones",
+      "texto:ING-T06",
+      "dominio_publico",
+      "B1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-037",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/271", "anio": 2026, "texto_autor": "Anna Sewell", "texto_titulo": "Black Beauty" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/271",
+      "anio": 2026,
+      "texto_autor": "Anna Sewell",
+      "texto_titulo": "Black Beauty"
+    },
     "competencia": "I1",
     "componente": "parte_7",
     "afirmacion": "Reconoce el vocabulario adecuado para completar un texto corto según el contexto",
@@ -551,17 +698,34 @@
     "explicacion": "LEER: el espacio (1) está en la primera oración: \"a large, pleasant ______ with a pond of clear water in it\". COMPRENDER: hay que elegir el lugar que encaje con la descripción. INTERPRETAR: las pistas son \"pond of clear water\", \"shady trees\", \"a small wood and a river\" y el hecho de que el narrador es un caballo. REPRESENTAR: agua + árboles + río + caballos → prado. RAZONAR: el desierto no tiene agua ni árboles; la cocina es un espacio cerrado; el prado cumple todas las pistas. RESOLVER: la opción A. VERIFICAR: releer el párrafo con \"meadow\": todas las oraciones son coherentes.",
     "que_identificar": "Las pistas \"pond of clear water\", \"shady trees\" y \"a small wood and a river\" que rodean el espacio.",
     "que_revisar": "Vocabulario de naturaleza y lugares (meadow, field, pond, wood, river, shed); estrategia de leer toda la oración antes y después del espacio.",
-    "refuerzo_ids": ["ING-038", "ING-007"],
+    "refuerzo_ids": [
+      "ING-038",
+      "ING-007"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 50,
-    "etiquetas": ["vocabulario", "naturaleza", "texto:ING-T07", "dominio_publico", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "naturaleza",
+      "texto:ING-T07",
+      "dominio_publico",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-038",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/271", "anio": 2026, "texto_autor": "Anna Sewell", "texto_titulo": "Black Beauty" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/271",
+      "anio": 2026,
+      "texto_autor": "Anna Sewell",
+      "texto_titulo": "Black Beauty"
+    },
     "competencia": "I1",
     "componente": "parte_7",
     "afirmacion": "Reconoce el vocabulario adecuado para completar un texto corto según el contexto",
@@ -605,17 +769,34 @@
     "explicacion": "LEER: el espacio (2) está en \"I lived on my mother's ______ because I could not eat grass\". COMPRENDER: hay que elegir el alimento que una madre caballo da a su cría. INTERPRETAR: \"live on\" = alimentarse de; \"could not eat grass\" explica que aún era muy pequeño; \"my mother's\" indica que el alimento viene de la madre. REPRESENTAR: cría pequeña + alimento de la madre → leche. RAZONAR: la carne no es alimento de caballos; el pan no viene de la madre; la leche cumple las dos condiciones. RESOLVER: la opción B. VERIFICAR: \"my mother's milk because I could not eat grass\" es una oración lógica y natural.",
     "que_identificar": "Las pistas \"my mother's\", \"because I could not eat grass\" y el hecho de que el narrador es un caballo joven.",
     "que_revisar": "Vocabulario de alimentos (milk, meat, bread, grass) y la expresión \"live on\" (alimentarse de); usar la información del narrador para elegir.",
-    "refuerzo_ids": ["ING-037", "ING-039"],
+    "refuerzo_ids": [
+      "ING-037",
+      "ING-039"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 50,
-    "etiquetas": ["vocabulario", "alimentos", "texto:ING-T07", "dominio_publico", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "alimentos",
+      "texto:ING-T07",
+      "dominio_publico",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-039",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/271", "anio": 2026, "texto_autor": "Anna Sewell", "texto_titulo": "Black Beauty" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/271",
+      "anio": 2026,
+      "texto_autor": "Anna Sewell",
+      "texto_titulo": "Black Beauty"
+    },
     "competencia": "I1",
     "componente": "parte_7",
     "afirmacion": "Reconoce el vocabulario adecuado para completar un texto corto según el contexto",
@@ -659,17 +840,35 @@
     "explicacion": "LEER: el espacio (3) está en \"we had great ______ running together\". COMPRENDER: hay que elegir la palabra que forma una expresión correcta con \"had great\". INTERPRETAR: \"have fun\" es la expresión para divertirse; \"funny\" es un adjetivo (gracioso) y no encaja después de \"great\"; \"party\" necesita artículo y no tiene sentido con caballos. REPRESENTAR: have + (great) fun = divertirse. RAZONAR: solo \"fun\" es sustantivo, forma la expresión fija y coincide con el contexto de juego. RESOLVER: la opción A. VERIFICAR: \"we had great fun running together\" es una oración natural y coherente con \"they played\".",
     "que_identificar": "La estructura \"had great ______\", que exige un sustantivo, y el contexto de juego entre los caballos jóvenes.",
     "que_revisar": "Diferencia entre \"fun\" (sustantivo: diversión) y \"funny\" (adjetivo: gracioso); expresiones con have (have fun, have a good time, have a party).",
-    "refuerzo_ids": ["ING-040", "ING-008"],
+    "refuerzo_ids": [
+      "ING-040",
+      "ING-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 55,
-    "etiquetas": ["vocabulario", "falsos_cognados", "expresiones", "texto:ING-T07", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "falsos_cognados",
+      "expresiones",
+      "texto:ING-T07",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-040",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/271", "anio": 2026, "texto_autor": "Anna Sewell", "texto_titulo": "Black Beauty" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/271",
+      "anio": 2026,
+      "texto_autor": "Anna Sewell",
+      "texto_titulo": "Black Beauty"
+    },
     "competencia": "I1",
     "componente": "parte_7",
     "afirmacion": "Reconoce el vocabulario adecuado para completar un texto corto según el contexto",
@@ -713,17 +912,35 @@
     "explicacion": "LEER: el espacio (4) cierra el texto: \"We were all very ______ of him\", después de describir al amo. COMPRENDER: las tres opciones forman estructuras con \"of\", así que la decisión depende del sentido. INTERPRETAR: el párrafo dice que el amo era amable, daba buena comida y hablaba con cariño; el sentimiento hacia él debe ser positivo. REPRESENTAR: amo bueno → cariño (fond of). RAZONAR: \"afraid of\" y \"tired of\" son sentimientos negativos que contradicen \"a kind man\"; \"fond of\" es positivo. RESOLVER: la opción B. VERIFICAR: \"We were all very fond of him\" resume de forma coherente todo el último párrafo.",
     "que_identificar": "La descripción positiva del amo (\"a kind man\", \"good food\", \"spoke to us as kindly as...\") que precede al espacio.",
     "que_revisar": "Adjetivos seguidos de \"of\" (fond of, afraid of, tired of, proud of) y su significado; comprobar que la palabra elegida sea coherente con el tono del párrafo.",
-    "refuerzo_ids": ["ING-039", "ING-028"],
+    "refuerzo_ids": [
+      "ING-039",
+      "ING-028"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 60,
-    "etiquetas": ["vocabulario", "adjetivos", "colocaciones", "texto:ING-T07", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "vocabulario",
+      "adjetivos",
+      "colocaciones",
+      "texto:ING-T07",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-041",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/1661", "anio": 2026, "texto_autor": "Arthur Conan Doyle", "texto_titulo": "A Scandal in Bohemia (The Adventures of Sherlock Holmes)" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/1661",
+      "anio": 2026,
+      "texto_autor": "Arthur Conan Doyle",
+      "texto_titulo": "A Scandal in Bohemia (The Adventures of Sherlock Holmes)"
+    },
     "competencia": "I1",
     "componente": "parte_4",
     "afirmacion": "Reconoce las estructuras gramaticales adecuadas para completar un texto",
@@ -767,17 +984,35 @@
     "explicacion": "LEER: la oración con el espacio es \"One night in March, I ______ walking home through Baker Street when I passed the door...\". COMPRENDER: hay que elegir el auxiliar correcto para la forma -ing. INTERPRETAR: \"One night in March\" y los verbos \"passed\", \"looked\", \"saw\" sitúan la historia en pasado; \"walking\" con \"when\" pide pasado continuo. REPRESENTAR: I + was + walking. RAZONAR: \"am\" es presente; \"were\" no concuerda con \"I\"; \"was\" cumple tiempo y concordancia. RESOLVER: la opción C. VERIFICAR: \"I was walking home when I passed the door\" es la estructura típica de acción larga interrumpida por otra corta.",
     "que_identificar": "El marcador de tiempo \"One night in March\" y los verbos en pasado simple (passed, looked, saw) que acompañan al espacio.",
     "que_revisar": "Pasado continuo (was/were + -ing) y concordancia del verbo \"to be\" en pasado (I/he/she/it was; you/we/they were); uso de \"when\" para acciones interrumpidas.",
-    "refuerzo_ids": ["ING-042", "ING-022"],
+    "refuerzo_ids": [
+      "ING-042",
+      "ING-022"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 45,
-    "etiquetas": ["gramatica", "pasado_continuo", "texto:ING-T08", "dominio_publico", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gramatica",
+      "pasado_continuo",
+      "texto:ING-T08",
+      "dominio_publico",
+      "A1",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-042",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/1661", "anio": 2026, "texto_autor": "Arthur Conan Doyle", "texto_titulo": "A Scandal in Bohemia (The Adventures of Sherlock Holmes)" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/1661",
+      "anio": 2026,
+      "texto_autor": "Arthur Conan Doyle",
+      "texto_titulo": "A Scandal in Bohemia (The Adventures of Sherlock Holmes)"
+    },
     "competencia": "I1",
     "componente": "parte_4",
     "afirmacion": "Reconoce las estructuras gramaticales adecuadas para completar un texto",
@@ -821,17 +1056,35 @@
     "explicacion": "LEER: la oración es \"I was sitting in the room ______ I had lived for so many years\". COMPRENDER: hay que elegir el relativo que une \"the room\" con \"I had lived\". INTERPRETAR: el antecedente es un lugar; \"live\" pide \"in\" + lugar; el relativo debe expresar \"en la que\". REPRESENTAR: the room + (in which = where) + I had lived. RAZONAR: \"who\" es para personas; \"which\" dejaría la oración sin preposición; \"where\" ya incluye la idea de lugar. RESOLVER: la opción B. VERIFICAR: \"the room where I had lived for so many years\" es correcta y natural.",
     "que_identificar": "El antecedente \"the room\" (lugar) y el verbo \"had lived\", que necesita \"in\" + lugar.",
     "que_revisar": "Pronombres relativos: who (personas), which/that (cosas), where (lugares = in which); cuándo hace falta preposición con which.",
-    "refuerzo_ids": ["ING-041", "ING-014"],
+    "refuerzo_ids": [
+      "ING-041",
+      "ING-014"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 55,
-    "etiquetas": ["gramatica", "relativos", "texto:ING-T08", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "gramatica",
+      "relativos",
+      "texto:ING-T08",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar",
+      "clasificacion_revisar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-043",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/74", "anio": 2026, "texto_autor": "Mark Twain", "texto_titulo": "The Adventures of Tom Sawyer" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "anio": 2026,
+      "texto_autor": "Mark Twain",
+      "texto_titulo": "The Adventures of Tom Sawyer"
+    },
     "competencia": "I2",
     "componente": "parte_2",
     "afirmacion": "Comprende el propósito y el significado de avisos y letreros de uso cotidiano",
@@ -875,17 +1128,33 @@
     "explicacion": "LEER: el aviso tiene dos partes: \"WET PAINT\" y \"PLEASE DO NOT TOUCH\". COMPRENDER: se pregunta qué SIGNIFICA el aviso. INTERPRETAR: \"wet paint\" = pintura húmeda, recién aplicada; \"do not touch\" = no tocar. REPRESENTAR: pintura fresca → no tocar. RAZONAR: A convierte el aviso en una venta; C convierte \"wet\" en una orden de lavar; B explica la causa y la prohibición. RESOLVER: la opción A. VERIFICAR: las dos partes del aviso quedan explicadas en B.",
     "que_identificar": "La relación entre \"wet paint\" (la causa) y \"do not touch\" (la instrucción).",
     "que_revisar": "Avisos de advertencia con \"do not\"; vocabulario de estados (wet, dry, fresh) y de prohibiciones (do not touch, keep off).",
-    "refuerzo_ids": ["ING-044", "ING-002"],
+    "refuerzo_ids": [
+      "ING-044",
+      "ING-002"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 45,
-    "etiquetas": ["avisos", "advertencias", "dominio_publico", "A1", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "avisos",
+      "advertencias",
+      "dominio_publico",
+      "A1",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-044",
     "prueba": "ingles",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia sobre texto de dominio público (adaptado)", "url": "https://www.gutenberg.org/ebooks/902", "anio": 2026, "texto_autor": "Oscar Wilde", "texto_titulo": "The Happy Prince" },
+    "fuente": {
+      "nombre": "Elaboración propia sobre texto de dominio público (adaptado)",
+      "url": "https://www.gutenberg.org/ebooks/902",
+      "anio": 2026,
+      "texto_autor": "Oscar Wilde",
+      "texto_titulo": "The Happy Prince"
+    },
     "competencia": "I2",
     "componente": "parte_2",
     "afirmacion": "Comprende el propósito y el significado de avisos y letreros de uso cotidiano",
@@ -929,10 +1198,21 @@
     "explicacion": "LEER: el aviso tiene dos frases: entrada gratis el último domingo de cada mes, y grupos de más de diez deben reservar con anticipación. COMPRENDER: se pregunta qué dice el aviso; hay que encontrar la opción que lo parafrasee sin cambiar las condiciones. INTERPRETAR: \"last Sunday\" limita la gratuidad; \"must book in advance\" es una obligación de reservar. REPRESENTAR: gratis → solo último domingo; grupos > 10 → reservar antes. RAZONAR: A elimina \"last\"; C lee \"book\" como libro; B reformula correctamente la segunda frase. RESOLVER: la opción C. VERIFICAR: \"large groups\" = \"more than 10 people\"; \"make a reservation before\" = \"book in advance\".",
     "que_identificar": "El verbo \"book\" (reservar) después de \"must\" y la expresión \"in advance\"; la palabra \"last\" en la primera frase.",
     "que_revisar": "Palabras con varios significados (book: libro / reservar); expresiones de avisos (in advance, free entry, must); cuantificadores y limitadores (last, more than).",
-    "refuerzo_ids": ["ING-043", "ING-018"],
+    "refuerzo_ids": [
+      "ING-043",
+      "ING-018"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 60,
-    "etiquetas": ["avisos", "condiciones", "polisemia", "dominio_publico", "A2", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "avisos",
+      "condiciones",
+      "polisemia",
+      "dominio_publico",
+      "A2",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   }
 ]
