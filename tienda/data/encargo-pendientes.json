@@ -8,30 +8,6 @@
       "precio": "59900",
       "modalidad": "Disponible ya",
       "foto": "https://m.media-amazon.com/images/I/6195eTgirnL._AC_SL500_.jpg"
-    },
-    {
-      "id": "enc-ninja-blast-18oz",
-      "nombre": "Ninja Blast licuadora portátil inalámbrica 18 oz",
-      "categoria": "Hogar y cocina",
-      "precio": "279900",
-      "modalidad": "Por encargo",
-      "foto": "https://m.media-amazon.com/images/I/710pmzvXYrL._AC_SL500_.jpg"
-    },
-    {
-      "id": "enc-cargador-45w-gan",
-      "nombre": "Cargador USB-C 45 W GaN de 2 puertos, plegable",
-      "categoria": "Tecnología",
-      "precio": "59900",
-      "modalidad": "Por encargo",
-      "foto": "https://m.media-amazon.com/images/I/51PZavkLR2L._AC_SL500_.jpg"
-    },
-    {
-      "id": "enc-lisen-84w-carro",
-      "nombre": "Cargador retráctil para carro 84 W, 4 en 1",
-      "categoria": "Carro y moto",
-      "precio": "79900",
-      "modalidad": "Por encargo",
-      "foto": "https://m.media-amazon.com/images/I/61oBX2dX29L._AC_SL500_.jpg"
     }
   ]
 }

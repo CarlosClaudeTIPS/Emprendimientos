@@ -236,42 +236,6 @@
         {
           "type": "query",
           "key": "p",
-          "value": "enc-secador-ionico-difusor"
-        }
-      ],
-      "destination": "/p/secador-ionico-difusor-rizos.html",
-      "permanent": true
-    },
-    {
-      "source": "/producto.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "p",
-          "value": "enc-tira-led-rgbic"
-        }
-      ],
-      "destination": "/p/tira-luces-led-rgbic-5m-app.html",
-      "permanent": true
-    },
-    {
-      "source": "/producto.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "p",
-          "value": "enc-plancha-revlon-ceramica"
-        }
-      ],
-      "destination": "/p/plancha-alisadora-revlon-ceramica.html",
-      "permanent": true
-    },
-    {
-      "source": "/producto.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "p",
           "value": "ya-dualsense-marathon"
         }
       ],
@@ -288,18 +252,6 @@
         }
       ],
       "destination": "/p/control-ps5-dualsense-cosmic-red.html",
-      "permanent": true
-    },
-    {
-      "source": "/producto.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "p",
-          "value": "enc-nivea-muy-seca-500"
-        }
-      ],
-      "destination": "/p/nivea-locion-500ml-piel-muy-seca.html",
       "permanent": true
     },
     {
