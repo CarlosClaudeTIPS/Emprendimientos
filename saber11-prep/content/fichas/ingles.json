@@ -1,0 +1,500 @@
+{
+ "_nota": "Fichas del glosario de Inglés (una por tema y una por subtema, ids de content/temas.json). Explicaciones en español, ejemplos en inglés. En borrador: el docente las revisa y publica desde el panel.",
+ "fichas": [
+  {
+   "id": "vocabulario",
+   "nivel": "tema",
+   "que_es": "Las palabras y expresiones del inglés cotidiano: objetos, lugares, oficios, acciones, avisos públicos y el vocabulario que completa un texto. En el Saber 11 corresponde a las partes 1, 2 y 7.",
+   "para_que": "Las partes 1 y 2 son las más fáciles de la prueba y valen igual: hay que asegurarlas. La parte 7 exige elegir la palabra que encaja en el sentido y en la gramática de una oración.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Elegir una palabra parecida en forma pero distinta en significado (library no es librería)."
+    },
+    {
+     "texto": "Leer un aviso sin pensar dónde estaría puesto."
+    },
+    {
+     "texto": "Completar un texto con una palabra que tiene sentido pero no concuerda gramaticalmente."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "definiciones",
+   "nivel": "subtema",
+   "que_es": "Relacionar una descripción corta con la palabra que define (parte 1): «You use this to open a door» → key. Vocabulario de casa, colegio, ciudad, comida, trabajo, cuerpo, ropa, transporte.",
+   "para_que": "Parte 1 del Saber 11: cinco descripciones y una lista de palabras (A-H); cada palabra se usa una vez.",
+   "formulas": [
+    "Lee la descripción y busca la palabra clave: qué es (a place, a person, a thing) y para qué sirve.",
+    "Si una palabra ya la usaste, descártala para las siguientes.",
+    "Falsos amigos: library (biblioteca), carpet (alfombra), exit (salida), actually (en realidad), embarrassed (avergonzado).",
+    "Agrupa el vocabulario por campos: kitchen (fridge, oven, sink), school (timetable, subject, break)."
+   ],
+   "ejemplo": {
+    "enunciado": "«This is a person who repairs cars». Options: driver, mechanic, passenger.",
+    "pasos": [
+     "Es una persona (who), no una cosa.",
+     "Repairs cars: arregla carros.",
+     "Driver maneja; passenger viaja; mechanic repara."
+    ],
+    "respuesta": "mechanic"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir por parecido con el español sin revisar el significado.",
+     "tipo_error": "vocabulario"
+    },
+    {
+     "texto": "Repetir una palabra que ya se usó en otra descripción.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "avisos_letreros",
+   "nivel": "subtema",
+   "que_es": "Entender avisos, letreros y mensajes cortos (parte 2): dónde se ven, qué piden o prohíben, a quién se dirigen. «Keep off the grass», «Staff only», «Buy one, get one free».",
+   "para_que": "Parte 2 del Saber 11: un aviso y tres opciones que dicen qué significa o dónde estaría.",
+   "formulas": [
+    "Verbos de instrucción: keep, do not, must, please, only, allowed, forbidden.",
+    "Pregúntate: ¿dónde estaría este aviso? (a shop, a school, a park, a road) y ¿qué quiere que la gente haga o no haga?",
+    "Vocabulario frecuente: closed, open, free, sale, discount, danger, wet floor, no entry, out of order.",
+    "La opción correcta parafrasea el aviso; las incorrectas cambian quién, qué o dónde."
+   ],
+   "ejemplo": {
+    "enunciado": "Sign: «Children under 12 must be accompanied by an adult». What does it mean?",
+    "pasos": [
+     "Must: obligación. Accompanied by an adult: con un adulto.",
+     "Se refiere a menores de 12.",
+     "Significa que los niños menores de 12 no pueden entrar solos."
+    ],
+    "respuesta": "Children younger than 12 cannot enter without an adult"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir «under 12» (menores de 12) con «over 12».",
+     "tipo_error": "vocabulario"
+    },
+    {
+     "texto": "Elegir una opción que habla del lugar correcto pero cambia la instrucción.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lexico_en_contexto",
+   "nivel": "subtema",
+   "que_es": "Elegir la palabra que completa cada espacio de un texto corto (parte 7): sustantivos, verbos y adjetivos que encajan por significado y por gramática con lo que está alrededor.",
+   "para_que": "Parte 7 del Saber 11: un texto de unas 100 palabras con espacios y tres opciones cada uno.",
+   "formulas": [
+    "Lee la oración completa antes de elegir; a veces la pista está después del espacio.",
+    "Revisa qué tipo de palabra falta (verbo, sustantivo, adjetivo) y descarta las que no caben.",
+    "Colocaciones: make a decision, do homework, take a photo, spend time, catch a bus.",
+    "Si dos opciones tienen sentido, elige la que mejor combina con la palabra siguiente."
+   ],
+   "ejemplo": {
+    "enunciado": "«Last weekend we ___ a picnic by the river». Options: did, had, went.",
+    "pasos": [
+     "Falta un verbo en pasado con «a picnic».",
+     "Colocación: have a picnic.",
+     "Did y went no se combinan con «a picnic»."
+    ],
+    "respuesta": "had"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir una palabra que tiene sentido general pero no forma la colocación correcta.",
+     "tipo_error": "vocabulario"
+    },
+    {
+     "texto": "No leer el resto de la oración donde está la pista.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "gramatica",
+   "nivel": "tema",
+   "que_es": "Las estructuras que organizan la oración en inglés: tiempos verbales, preposiciones y artículos, conectores y pronombres, comparativos, modales y condicionales. En el Saber 11 corresponde a la parte 4 (texto con espacios) y aparece en todas las demás.",
+   "para_que": "La parte 4 presenta un texto con espacios y tres opciones por espacio; la pista casi siempre está en las palabras vecinas (un adverbio de tiempo, un sustantivo plural, un conector).",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Elegir el verbo sin mirar el marcador de tiempo (yesterday, now, since)."
+    },
+    {
+     "texto": "Confundir in, on, at."
+    },
+    {
+     "texto": "Elegir un conector por su sonido y no por la relación lógica."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "tiempos_verbales",
+   "nivel": "subtema",
+   "que_es": "Presente simple (hábitos: she works), presente continuo (ahora: is working), pasado simple (ayer: worked / went), presente perfecto (hasta ahora: has worked, since / for), futuro (will, going to). Tercera persona con -s; verbos irregulares; auxiliares do/does/did en preguntas y negaciones.",
+   "para_que": "Parte 4 y preguntas de lectura: elegir la forma correcta según el marcador de tiempo y el sujeto.",
+   "formulas": [
+    "Marcadores: every day / usually → presente simple; now / at the moment → continuo; yesterday / last / ago → pasado; since / for / already / yet / ever → presente perfecto; tomorrow / next → futuro.",
+    "Tercera persona singular (he, she, it) en presente simple lleva -s: she lives.",
+    "Pasado de irregulares: go → went, have → had, see → saw, take → took, buy → bought.",
+    "Presente perfecto: have/has + participio (gone, had, seen, taken, bought)."
+   ],
+   "ejemplo": {
+    "enunciado": "«My sister ___ in Medellín since 2019». Options: lives, lived, has lived.",
+    "pasos": [
+     "«Since 2019» indica algo que empezó en el pasado y continúa.",
+     "Esa idea se expresa con presente perfecto.",
+     "Sujeto singular: has lived."
+    ],
+    "respuesta": "has lived"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Olvidar la -s de tercera persona en presente simple.",
+     "tipo_error": "descuido"
+    },
+    {
+     "texto": "Usar pasado simple con since / for.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "preposiciones_articulos",
+   "nivel": "subtema",
+   "que_es": "Preposiciones de tiempo y lugar (in, on, at, to, from, for, with, by) y artículos (a, an, the, sin artículo). También determinantes y pronombres posesivos (my, his, her, their; mine, hers) y cuantificadores (some, any, much, many, a lot of).",
+   "para_que": "Parte 4 y textos: completar con la preposición, el artículo o el posesivo correcto.",
+   "formulas": [
+    "Tiempo: in (meses, años, partes del día: in July, in the morning), on (días y fechas: on Monday, on May 5th), at (horas y momentos: at 7, at night, at the weekend).",
+    "Lugar: in (dentro: in the box, in Bogotá), on (sobre: on the table, on the wall), at (punto: at school, at the door).",
+    "a + consonante (a car), an + vocal (an apple, an hour); the para algo ya conocido o único; sin artículo para generalidades (I like music).",
+    "some en afirmativas, any en negativas y preguntas; much + incontable, many + contable."
+   ],
+   "ejemplo": {
+    "enunciado": "«The meeting is ___ Monday ___ 9 o'clock». Options: in/at, on/at, at/in.",
+    "pasos": [
+     "Monday es un día: on.",
+     "9 o'clock es una hora: at."
+    ],
+    "respuesta": "on Monday at 9 o'clock"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Traducir «en» siempre como in.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Usar a antes de vocal (a apple).",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "conectores_ing",
+   "nivel": "subtema",
+   "que_es": "Palabras que unen ideas: and, but, or, so, because, although, when, while, before, after; pronombres relativos who (personas), which (cosas), where (lugares), that; también however, therefore, for example en textos más formales.",
+   "para_que": "Parte 4 y lectura: elegir el conector que expresa la relación correcta (causa, contraste, consecuencia, tiempo) y el relativo adecuado.",
+   "formulas": [
+    "because → causa; so → consecuencia; but / although / however → contraste; and → adición; or → alternativa.",
+    "who → persona; which / that → cosa; where → lugar; when → tiempo; whose → posesión.",
+    "Although + oración completa (although it rained); despite + sustantivo (despite the rain).",
+    "El conector correcto es el que hace lógica la relación: prueba cada uno en la oración."
+   ],
+   "ejemplo": {
+    "enunciado": "«She stayed at home ___ she was sick». Options: so, because, although.",
+    "pasos": [
+     "Estar enferma es la causa de quedarse en casa.",
+     "Causa → because.",
+     "So daría una consecuencia; although, un contraste."
+    ],
+    "respuesta": "because"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Invertir causa y consecuencia (so / because).",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Usar which para personas o who para cosas.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "comparativos_condicionales",
+   "nivel": "subtema",
+   "que_es": "Comparativos (taller than, more expensive than, as big as) y superlativos (the tallest, the most expensive); modales (can, could, must, should, may, have to); condicionales: cero (if + presente, presente: hechos), primero (if + presente, will: posible), segundo (if + pasado, would: hipotético).",
+   "para_que": "Parte 4 y lectura: elegir la forma del comparativo, el modal según el sentido (obligación, consejo, posibilidad) o el tiempo del condicional.",
+   "formulas": [
+    "Cortos: -er / -est (tall, taller, the tallest); largos: more / the most (more interesting); irregulares: good, better, best; bad, worse, worst.",
+    "as + adjetivo + as: igualdad; than: después del comparativo.",
+    "must / have to: obligación; should: consejo; can: habilidad o permiso; may / might: posibilidad.",
+    "If it rains, we will stay (posible). If I had money, I would travel (hipotético)."
+   ],
+   "ejemplo": {
+    "enunciado": "«This exam was ___ than the last one». Options: more easy, easier, the easiest.",
+    "pasos": [
+     "Hay «than»: es comparativo, no superlativo.",
+     "Easy es corto: easier.",
+     "More easy es incorrecto."
+    ],
+    "respuesta": "easier"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar more con adjetivos cortos (more easy).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir should (consejo) con must (obligación).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lectura_ing",
+   "nivel": "tema",
+   "que_es": "Entender textos en inglés: información explícita (parte 5), idea principal, propósito e inferencias (parte 6), y reconocer el tipo de texto y a quién se dirige.",
+   "para_que": "Las partes 5 y 6 traen textos de unas 150-250 palabras (correos, artículos, anuncios, biografías) con preguntas de opción múltiple. La estrategia es ubicar, no traducir todo.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Intentar traducir palabra por palabra y quedarse sin tiempo."
+    },
+    {
+     "texto": "Elegir una opción porque repite palabras del texto aunque cambie el sentido."
+    },
+    {
+     "texto": "Responder con conocimiento propio en vez de con el texto."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lectura_literal_ing",
+   "nivel": "subtema",
+   "que_es": "Encontrar en el texto lo que se pregunta: quién, qué, cuándo, dónde, cuánto. La respuesta está escrita, muchas veces con otras palabras (parte 5).",
+   "para_que": "Parte 5 del Saber 11: un texto y preguntas como «What time does…?», «Where did…?», «According to the text…».",
+   "formulas": [
+    "Lee las preguntas antes del texto y subraya las palabras clave.",
+    "Ubica el párrafo donde está la palabra clave o un sinónimo (cheap = inexpensive, kids = children).",
+    "Comprueba la opción contra el texto: los distractores cambian un número, una fecha o un nombre.",
+    "No todas las palabras importan: puedes responder sin entenderlas todas."
+   ],
+   "ejemplo": {
+    "enunciado": "Text: «The museum opens from Tuesday to Sunday, 9 a.m. to 5 p.m. Entrance is free for students on Wednesdays». Question: When can students enter for free?",
+    "pasos": [
+     "Palabra clave: free, students.",
+     "El texto dice: free for students on Wednesdays.",
+     "No es todos los días: solo los miércoles."
+    ],
+    "respuesta": "On Wednesdays"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir «every day» porque el texto menciona el horario general.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Confundir días o números parecidos (Tuesday / Thursday).",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lectura_inferencial_ing",
+   "nivel": "subtema",
+   "que_es": "Entender lo que el texto da a entender: la idea principal, el propósito del autor, cómo se siente alguien, qué pasará, qué significa una frase en contexto (parte 6).",
+   "para_que": "Parte 6 del Saber 11: «What is the main idea?», «Why did the writer…?», «How does Ana feel?», «What does “it” refer to?».",
+   "formulas": [
+    "Idea principal: de qué trata todo el texto, no una sola oración.",
+    "Propósito: to inform, to invite, to complain, to advertise, to warn, to thank.",
+    "Sentimientos: busca adjetivos y acciones (she didn't answer the phone → upset?).",
+    "Para «refer to», lee la oración anterior al pronombre."
+   ],
+   "ejemplo": {
+    "enunciado": "Email: «Hi Tom, thanks for inviting me to the concert, but I have an exam on Friday and I need to study. Maybe next time? Sorry! Laura». Why did Laura write?",
+    "pasos": [
+     "Thanks for inviting: responde a una invitación.",
+     "But… I need to study: no puede ir.",
+     "Propósito: declinar la invitación con cortesía."
+    ],
+    "respuesta": "To say that she cannot go to the concert"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir «to invite Tom» porque aparece la palabra inviting.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Tomar una frase de cortesía (thanks) como el propósito del mensaje.",
+     "tipo_error": "interpretacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "proposito_texto_ing",
+   "nivel": "subtema",
+   "que_es": "Reconocer el tipo de texto (email, ad, article, notice, review, recipe, timetable), para qué fue escrito y a quién se dirige, a partir de su formato y su lenguaje.",
+   "para_que": "Preguntas como «Where would you find this text?», «Who is this text for?», «What kind of text is this?».",
+   "formulas": [
+    "Formato: saludo y despedida → email o carta; precios y «call now» → anuncio; pasos numerados → instrucciones o receta; estrellas y opinión → reseña.",
+    "Lenguaje: imperativos (Don't miss!) → publicidad; datos y fechas → informativo; you should → consejo.",
+    "Destinatario: vocabulario y tono (parents, students, customers, tourists).",
+    "El propósito se nombra con un verbo: to sell, to inform, to warn, to entertain."
+   ],
+   "ejemplo": {
+    "enunciado": "Text: «Fresh bread every morning! Open 6 a.m. Two croissants for the price of one until Friday». What is it?",
+    "pasos": [
+     "Signos de admiración, precio, oferta.",
+     "Es un anuncio de una panadería.",
+     "Propósito: to sell / to attract customers."
+    ],
+    "respuesta": "An advertisement for a bakery"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Clasificar por el tema (comida) y no por la función (vender).",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Ignorar las marcas de formato (saludo, lista, precio).",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "comunicacion_ing",
+   "nivel": "tema",
+   "que_es": "Usar el inglés en situaciones reales: responder en una conversación corta (parte 3), reconocer funciones comunicativas (pedir, ofrecer, sugerir, invitar, disculparse) y elegir el registro adecuado (formal o informal).",
+   "para_que": "La parte 3 del Saber 11 presenta una frase y tres respuestas posibles; hay que elegir la que tiene sentido como respuesta.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Responder a la forma de la frase y no a su sentido (contestar «yes» a «How are you?»)."
+    },
+    {
+     "texto": "Confundir ofrecer (Would you like…?) con pedir (Could I have…?)."
+    },
+    {
+     "texto": "Usar un registro informal con un desconocido o una autoridad."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "conversaciones",
+   "nivel": "subtema",
+   "que_es": "Elegir la respuesta adecuada a lo que dice el otro en una conversación corta (parte 3): preguntas, invitaciones, saludos, agradecimientos, disculpas, peticiones.",
+   "para_que": "Parte 3 del Saber 11: cinco intercambios con tres opciones cada uno.",
+   "formulas": [
+    "Identifica la función: ¿pregunta por información, invita, pide ayuda, agradece, se disculpa?",
+    "Pregunta con Do/Does/Did → respuesta con yes/no + auxiliar; con Wh- (where, when, how) → respuesta con información.",
+    "Pares habituales: Thank you → You're welcome; I'm sorry → Don't worry / No problem; How are you? → Fine, thanks; Would you like…? → Yes, please / No, thanks.",
+    "La opción correcta responde a lo que se preguntó, no a otra pregunta parecida."
+   ],
+   "ejemplo": {
+    "enunciado": "«Would you like some more coffee?» Options: Yes, I do. / No, thanks, I'm fine. / I like it.",
+    "pasos": [
+     "Would you like…? es un ofrecimiento.",
+     "Se responde aceptando o rechazando: Yes, please / No, thanks.",
+     "«Yes, I do» respondería a «Do you like…?»."
+    ],
+    "respuesta": "No, thanks, I'm fine."
+   },
+   "errores_comunes": [
+    {
+     "texto": "Responder con el auxiliar equivocado (Yes, I do a una pregunta con would).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Elegir una respuesta sobre el mismo tema que no contesta la pregunta.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "funciones_comunicativas",
+   "nivel": "subtema",
+   "que_es": "Las intenciones con que se habla y las expresiones que las realizan: pedir (Could you…?), ofrecer (Would you like…?, Shall I…?), sugerir (Let's…, Why don't we…?, How about…?), invitar (Do you want to…?), aceptar y rechazar, disculparse, agradecer, pedir permiso (May I…?, Can I…?).",
+   "para_que": "Preguntas que piden identificar qué está haciendo quien habla o completar con la expresión que cumple esa función.",
+   "formulas": [
+    "Pedir algo: Can / Could you + verbo; Could I have + sustantivo.",
+    "Ofrecer: Would you like + sustantivo / to + verbo; Shall I…?",
+    "Sugerir: Let's + verbo; How about + -ing; Why don't we + verbo.",
+    "Permiso: May I / Can I + verbo. Disculpa: I'm sorry for + -ing. Agradecer: Thanks for + -ing."
+   ],
+   "ejemplo": {
+    "enunciado": "«How about going to the cinema tonight?» What is the speaker doing?",
+    "pasos": [
+     "How about + -ing es una estructura fija.",
+     "Propone un plan al otro.",
+     "Función: hacer una sugerencia."
+    ],
+    "respuesta": "Making a suggestion"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir una sugerencia con una pregunta de información.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Usar Would you like para pedir en vez de ofrecer.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "cortesia_registro",
+   "nivel": "subtema",
+   "que_es": "Adaptar el lenguaje a la situación: formal con desconocidos, jefes, clientes o en escritos oficiales (Could you…, I would like…, Dear Sir / Madam, Yours faithfully); informal con amigos y familia (Can you…, I want…, Hi!, See you!). Las formas con could / would / may y please suavizan.",
+   "para_que": "Preguntas sobre cuál expresión es adecuada para una situación, cómo empezar o terminar un correo, y cuál respuesta es más cortés.",
+   "formulas": [
+    "Formal: Could / Would / May, I would like, full sentences, Dear Mr. López, Best regards / Yours sincerely.",
+    "Informal: Can, I want, contractions (I'm, don't), Hi / Hey, See you / Take care / Love.",
+    "Para pedir con cortesía: Could you…, please? / Would you mind + -ing?",
+    "Para rechazar con cortesía: I'm afraid I can't; I'd love to, but…"
+   ],
+   "ejemplo": {
+    "enunciado": "You write an email to a company asking for information about a course. Which opening is appropriate? Options: Hey guys! / Dear Sir or Madam, / Hi there,",
+    "pasos": [
+     "Destinatario: una empresa, desconocido.",
+     "Registro formal.",
+     "Dear Sir or Madam es el saludo formal cuando no se conoce el nombre."
+    ],
+    "respuesta": "Dear Sir or Madam,"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar saludos informales en un correo a una empresa.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Creer que formal significa usar palabras largas y no estructuras de cortesía.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}
