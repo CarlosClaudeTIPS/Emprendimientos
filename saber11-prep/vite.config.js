@@ -19,10 +19,12 @@ const archivosBanco = readdirSync(carpetaBanco).filter(f => f.endsWith('.json'))
 // Conteo de preguntas por prueba (para la portada), calculado aquí para no cargar el banco al entrar.
 const conteoBanco = {}
 for (const f of archivosBanco) { const j = JSON.parse(readFileSync(resolve(carpetaBanco, f), 'utf8')); for (const p of (Array.isArray(j) ? j : j.preguntas ?? [])) if ((p.estado ?? 'aprobada') === 'aprobada') conteoBanco[p.prueba] = (conteoBanco[p.prueba] ?? 0) + 1 }
+const carpetaFichas = resolve(__dirname, 'content/fichas')
+const versionFichas = createHash('sha1').update(readdirSync(carpetaFichas).filter(f => f.endsWith('.json')).sort().map(f => f + readFileSync(resolve(carpetaFichas, f))).join('\n')).digest('hex').slice(0, 12)
 const versionBanco = createHash('sha1').update(readdirSync(carpetaBanco).filter(f => f.endsWith('.json')).sort().map(f => f + readFileSync(resolve(carpetaBanco, f))).join('\n')).digest('hex').slice(0, 12)
 
 export default defineConfig({
-  define: { __BANCO_VERSION__: JSON.stringify(versionBanco), __BANCO_CONTEO__: JSON.stringify(conteoBanco) },
+  define: { __BANCO_VERSION__: JSON.stringify(versionBanco), __BANCO_CONTEO__: JSON.stringify(conteoBanco), __FICHAS_VERSION__: JSON.stringify(versionFichas) },
   plugins: [
     react(),
     VitePWA({

@@ -4,6 +4,7 @@ import { ir } from './lib/nav'
 import CrearContrasena from './components/CrearContrasena'
 import Pendiente from './components/Pendiente'
 import { sembrarBanco, observarSiembra, estadoDeSiembra } from './lib/banco'
+import { sembrarFichas } from './lib/fichas'
 import { sembrarRecursos } from './lib/recursos'
 import { asegurarCiclos } from './lib/ciclo'
 import { asegurarDatosIniciales } from './lib/demo'
@@ -33,6 +34,7 @@ const MiRuta = cargar(() => import('./components/estudiante/MiRuta'))
 const Biblioteca = cargar(() => import('./components/Biblioteca'))
 const Materias = cargar(() => import('./components/estudiante/Materias'))
 const Temas = cargar(() => import('./components/estudiante/Temas'))
+const Ficha = cargar(() => import('./components/Ficha'))
 const Materia = cargar(() => import('./components/estudiante/Materia'))
 const Refuerzo = cargar(() => import('./components/estudiante/Refuerzo'))
 const Historial = cargar(() => import('./components/estudiante/Historial'))
@@ -58,6 +60,7 @@ let arranque = null
 function arrancar() {
   arranque ??= (async () => {
     aplicarExtension(await getConfig('taxonomia_extension'))
+    sembrarFichas() // glosario por temas (pequeño)
     sembrarBanco() // en segundo plano: descarga los trozos del banco y los vuelca a IndexedDB sin bloquear la pantalla
     await sembrarRecursos()
     await asegurarCiclos()
@@ -133,6 +136,7 @@ function elegirVista(rol, ruta, params, usuario) {
   if (ruta === 'sesion') return <SesionPrueba usuario={usuario} params={params} />
   if (ruta === 'materias') return <Materias usuario={usuario} params={params} />
   if (ruta === 'temas') return <Temas usuario={usuario} params={params} />
+  if (ruta === 'ficha') return <Ficha usuario={usuario} params={params} />
   if (ruta === 'materia') return <Materia usuario={usuario} params={params} />
   if (ruta === 'historial') return <Historial usuario={usuario} params={params} />
   if (ruta === 'informe') return <Informe usuario={usuario} params={params} />

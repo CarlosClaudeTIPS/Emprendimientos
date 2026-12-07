@@ -1,0 +1,1374 @@
+{
+ "_nota": "Fichas del glosario de Matemáticas (una por tema y una por subtema, ids de content/temas.json). Se siembran en la base local y el docente las publica desde el panel; el estudiante solo ve las publicadas. Las ediciones del panel mandan sobre esta semilla. tipo_error en errores_comunes: id de content/taxonomia.json.",
+ "fichas": [
+  {
+   "id": "aritmetica",
+   "nivel": "tema",
+   "que_es": "Los números y sus operaciones: fracciones, decimales, enteros, potencias, proporciones y porcentajes. Es la base con la que se leen recibos, descuentos, tasas y cambios de unidades.",
+   "para_que": "Aparece en casi todas las preguntas de contexto cotidiano de Matemáticas (compras, cuentas, intereses, recetas, planes de celular). Casi siempre se evalúa con la competencia de formulación y ejecución, pero también en interpretación cuando hay que leer una tabla con porcentajes.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Operar con porcentajes como si fueran cantidades fijas (sumar 20 % y luego 10 % no es sumar 30 %)."
+    },
+    {
+     "texto": "Confundir el todo con la parte en una razón o una fracción."
+    },
+    {
+     "texto": "Perder el signo al operar con enteros negativos."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "racionales",
+   "nivel": "subtema",
+   "que_es": "Las fracciones y los decimales representan partes de un todo o cocientes. Un mismo número puede escribirse como fracción, decimal o porcentaje (1/4 = 0,25 = 25 %).",
+   "para_que": "Comparar precios por unidad, repartir cantidades, leer recetas y medidas. Es frecuente en preguntas de formulación y ejecución.",
+   "formulas": [
+    "Suma y resta: mismo denominador y luego se suman los numeradores (a/b + c/b = (a+c)/b); si no, se amplifican primero.",
+    "Multiplicación: numerador por numerador y denominador por denominador.",
+    "División: se multiplica por el recíproco (a/b ÷ c/d = a·d / b·c).",
+    "Para comparar fracciones: llevar al mismo denominador o pasar a decimal."
+   ],
+   "ejemplo": {
+    "enunciado": "En una receta se usan 3/4 de taza de azúcar. Si se quiere hacer la mitad de la receta, ¿cuánta azúcar se necesita?",
+    "pasos": [
+     "La mitad de 3/4 es 3/4 × 1/2.",
+     "Se multiplica numerador con numerador y denominador con denominador: 3/8.",
+     "3/8 de taza equivale a 0,375 tazas."
+    ],
+    "respuesta": "3/8 de taza"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Sumar numeradores y denominadores por separado (1/2 + 1/3 ≠ 2/5).",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Creer que 0,25 es mayor que 0,3 porque tiene más cifras.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Olvidar simplificar o comparar con distinto denominador.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "enteros_orden",
+   "nivel": "subtema",
+   "que_es": "Los enteros incluyen los negativos, el cero y los positivos. Se ubican en la recta numérica: a la izquierda son menores. Las temperaturas bajo cero, las deudas y las profundidades se expresan con negativos.",
+   "para_que": "Lectura de temperaturas, saldos, alturas y profundidades, y preguntas de orden (mayor, menor, entre). Suele evaluarse en interpretación y representación.",
+   "formulas": [
+    "Sumar un negativo es restar: a + (−b) = a − b.",
+    "Restar un negativo es sumar: a − (−b) = a + b.",
+    "Producto o cociente de dos signos iguales da positivo; de signos distintos, negativo.",
+    "Valor absoluto: distancia al cero, siempre ≥ 0."
+   ],
+   "ejemplo": {
+    "enunciado": "En la madrugada la temperatura fue de −3 °C y al mediodía llegó a 14 °C. ¿Cuántos grados subió?",
+    "pasos": [
+     "La variación es la temperatura final menos la inicial: 14 − (−3).",
+     "Restar un negativo es sumar: 14 + 3 = 17."
+    ],
+    "respuesta": "Subió 17 °C"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Calcular 14 − 3 en vez de 14 − (−3).",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Pensar que −8 es mayor que −2 porque 8 > 2.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "divisibilidad",
+   "nivel": "subtema",
+   "que_es": "Un número es divisible por otro si la división es exacta. Con los múltiplos y divisores se encuentran el mínimo común múltiplo (mcm) y el máximo común divisor (MCD).",
+   "para_que": "Problemas de coincidencia (dos buses que salen cada 12 y 18 minutos), repartos exactos y empaques. Competencia típica: formulación y ejecución.",
+   "formulas": [
+    "Divisible por 2: termina en cifra par; por 3: la suma de sus cifras es múltiplo de 3; por 5: termina en 0 o 5.",
+    "mcm: el menor múltiplo común; MCD: el mayor divisor común.",
+    "Para hallarlos se descomponen en primos: mcm toma cada primo con su mayor exponente; MCD, con el menor."
+   ],
+   "ejemplo": {
+    "enunciado": "Dos semáforos se ponen en verde al mismo tiempo. Uno cambia cada 40 segundos y el otro cada 60. ¿En cuántos segundos vuelven a coincidir?",
+    "pasos": [
+     "Se busca el mcm de 40 y 60.",
+     "40 = 2³·5 y 60 = 2²·3·5; el mcm toma 2³·3·5 = 120."
+    ],
+    "respuesta": "A los 120 segundos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar el MCD cuando el problema pide coincidencias (mcm) o al revés.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Multiplicar los dos números en lugar de hallar el mcm (40 × 60 = 2400 no es la primera coincidencia).",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "potenciacion_radicacion",
+   "nivel": "subtema",
+   "que_es": "La potencia abrevia una multiplicación repetida (2⁵ = 32); la raíz es la operación inversa (√49 = 7). Las propiedades permiten simplificar expresiones con exponentes.",
+   "para_que": "Crecimientos que se duplican, áreas y volúmenes, notación científica y raíces en Pitágoras. Aparece en formulación y ejecución.",
+   "formulas": [
+    "aᵐ · aⁿ = aᵐ⁺ⁿ ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ ; (aᵐ)ⁿ = aᵐ·ⁿ",
+    "a⁰ = 1 (a ≠ 0) ; a⁻ⁿ = 1/aⁿ",
+    "√(a·b) = √a · √b ; ⁿ√a = a^(1/n)",
+    "(−a)² = a² pero −a² = −(a²)"
+   ],
+   "ejemplo": {
+    "enunciado": "Una bacteria se duplica cada hora. Si al inicio hay 5 bacterias, ¿cuántas hay a las 6 horas?",
+    "pasos": [
+     "Cada hora se multiplica por 2: a las 6 horas hay 5 · 2⁶.",
+     "2⁶ = 64, entonces 5 · 64 = 320."
+    ],
+    "respuesta": "320 bacterias"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Multiplicar la base por el exponente (2⁵ = 10).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Sumar exponentes al multiplicar bases distintas (2³ · 3² no es 6⁵).",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Olvidar que (−3)² es positivo.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "razones_proporciones",
+   "nivel": "subtema",
+   "que_es": "Una razón compara dos cantidades por cociente (3 de cada 5). Una proporción es la igualdad de dos razones. Dos magnitudes son directamente proporcionales si al duplicar una se duplica la otra, e inversamente proporcionales si al duplicar una la otra se reduce a la mitad.",
+   "para_que": "Escalas de mapas, mezclas, densidades, velocidades, repartos. Es uno de los contenidos más frecuentes en formulación y ejecución y en argumentación.",
+   "formulas": [
+    "Proporción: a/b = c/d ⇔ a·d = b·c",
+    "Directa: y = k·x (el cociente y/x es constante).",
+    "Inversa: x·y = k (el producto es constante).",
+    "Reparto proporcional: cada parte = total × (su razón / suma de razones)."
+   ],
+   "ejemplo": {
+    "enunciado": "Una mezcla de pintura lleva 2 partes de azul por 3 de blanco. ¿Cuánto azul se necesita para 15 litros de mezcla?",
+    "pasos": [
+     "La mezcla tiene 2 + 3 = 5 partes; el azul es 2/5 del total.",
+     "2/5 de 15 litros = 6 litros."
+    ],
+    "respuesta": "6 litros de azul"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Tomar la razón azul:blanco (2/3) como la fracción del total (2/5).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Tratar como directa una relación inversa (más obreros, menos días).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "porcentajes",
+   "nivel": "subtema",
+   "que_es": "El porcentaje es una fracción con denominador 100. Un aumento del 20 % multiplica por 1,20 y un descuento del 20 % multiplica por 0,80. Aumentos sucesivos se multiplican, no se suman.",
+   "para_que": "Descuentos, IVA, intereses, aumentos de salario, lectura de gráficas con porcentajes. Muy frecuente en las tres competencias.",
+   "formulas": [
+    "p % de C = C × p/100",
+    "Precio con aumento del p %: C × (1 + p/100) ; con descuento: C × (1 − p/100)",
+    "Variación porcentual = (final − inicial) / inicial × 100",
+    "Dos descuentos del 20 % y 10 % equivalen a multiplicar por 0,8 × 0,9 = 0,72 (28 %, no 30 %)."
+   ],
+   "ejemplo": {
+    "enunciado": "Un televisor cuesta 1.200.000 pesos y tiene un descuento del 15 %. Al pagar se agrega el IVA del 19 % sobre el precio con descuento. ¿Cuánto se paga?",
+    "pasos": [
+     "Precio con descuento: 1.200.000 × 0,85 = 1.020.000.",
+     "Con IVA: 1.020.000 × 1,19 = 1.213.800."
+    ],
+    "respuesta": "1.213.800 pesos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Sumar o restar los porcentajes en lugar de multiplicar factores sucesivos.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Calcular el porcentaje sobre la cantidad equivocada (sobre el precio original en vez del rebajado).",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Confundir puntos porcentuales con porcentaje (pasar de 10 % a 12 % es subir 2 puntos, pero 20 % relativo).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "regla_de_tres",
+   "nivel": "subtema",
+   "que_es": "Procedimiento para hallar una cantidad desconocida cuando dos magnitudes son proporcionales. Primero hay que decidir si la relación es directa o inversa.",
+   "para_que": "Conversiones, rendimientos (kilómetros por galón), tiempos de trabajo, recetas. Competencia típica: formulación y ejecución.",
+   "formulas": [
+    "Directa: x = (b · c) / a  cuando a → b y c → x",
+    "Inversa: x = (a · b) / c  cuando a trabajadores tardan b días y c trabajadores tardan x",
+    "Siempre verificar que la respuesta crece o decrece como se espera."
+   ],
+   "ejemplo": {
+    "enunciado": "Un carro gasta 9 litros de gasolina en 120 km. ¿Cuántos litros gasta en 200 km?",
+    "pasos": [
+     "Más kilómetros, más litros: relación directa.",
+     "x = 9 × 200 / 120 = 15."
+    ],
+    "respuesta": "15 litros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Aplicar regla de tres directa a situaciones inversas (más obreros, más días).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Invertir el orden de las cantidades al multiplicar.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "notacion_cientifica",
+   "nivel": "subtema",
+   "que_es": "Forma de escribir números muy grandes o muy pequeños como un número entre 1 y 10 multiplicado por una potencia de diez (3,2 × 10⁶ = 3.200.000).",
+   "para_que": "Datos de población, distancias astronómicas, tamaños de células, deuda pública. Aparece en interpretación y en formulación con unidades.",
+   "formulas": [
+    "a × 10ⁿ con 1 ≤ a < 10",
+    "Multiplicar: se multiplican los coeficientes y se suman los exponentes.",
+    "Dividir: se dividen los coeficientes y se restan los exponentes.",
+    "Mover la coma a la izquierda sube el exponente; a la derecha lo baja."
+   ],
+   "ejemplo": {
+    "enunciado": "La población de un país es 5,2 × 10⁷ habitantes y el presupuesto es 2,6 × 10¹⁴ pesos. ¿Cuánto corresponde por habitante?",
+    "pasos": [
+     "Se divide 2,6 × 10¹⁴ entre 5,2 × 10⁷.",
+     "Coeficientes: 2,6 / 5,2 = 0,5; exponentes: 14 − 7 = 7.",
+     "0,5 × 10⁷ = 5 × 10⁶."
+    ],
+    "respuesta": "5.000.000 de pesos por habitante"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Dejar un coeficiente mayor que 10 o menor que 1 (25 × 10⁵ no está normalizado).",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Sumar exponentes al dividir.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "finanzas_basicas",
+   "nivel": "subtema",
+   "que_es": "Conceptos para decisiones con dinero: interés simple y compuesto, cuotas, presupuesto, comparación de planes y promociones.",
+   "para_que": "Preguntas de créditos, ahorro, planes de celular, tarjetas. Suelen evaluar argumentación (cuál conviene y por qué).",
+   "formulas": [
+    "Interés simple: I = C · i · t (capital × tasa × tiempo, con la tasa en la misma unidad de tiempo).",
+    "Monto compuesto: M = C · (1 + i)ᵗ",
+    "Para comparar planes: calcular el costo total en el mismo periodo.",
+    "Tasa mensual ≈ tasa anual / 12 solo si es simple; en compuesto (1+i_anual) = (1+i_mes)¹²."
+   ],
+   "ejemplo": {
+    "enunciado": "Se ahorran 2.000.000 de pesos al 1 % mensual compuesto. ¿Cuánto hay después de 2 meses?",
+    "pasos": [
+     "Mes 1: 2.000.000 × 1,01 = 2.020.000.",
+     "Mes 2: 2.020.000 × 1,01 = 2.040.200."
+    ],
+    "respuesta": "2.040.200 pesos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar interés simple cuando el enunciado dice que los intereses se capitalizan.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Mezclar tasas anuales con tiempos en meses sin convertir.",
+     "tipo_error": "calculo"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sucesiones",
+   "nivel": "subtema",
+   "que_es": "Listas de números que siguen una regla. En una sucesión aritmética se suma siempre lo mismo; en una geométrica se multiplica siempre por lo mismo. También hay patrones con figuras.",
+   "para_que": "Preguntas de patrones (figuras con puntos, pagos que crecen, series) en formulación y argumentación.",
+   "formulas": [
+    "Aritmética: aₙ = a₁ + (n − 1)·d",
+    "Geométrica: aₙ = a₁ · rⁿ⁻¹",
+    "Suma de los n primeros términos aritméticos: Sₙ = n(a₁ + aₙ)/2"
+   ],
+   "ejemplo": {
+    "enunciado": "Un plan de ahorro empieza con 10.000 pesos la primera semana y cada semana se ahorran 5.000 más que la anterior. ¿Cuánto se ahorra la semana 12?",
+    "pasos": [
+     "Es aritmética con a₁ = 10.000 y d = 5.000.",
+     "a₁₂ = 10.000 + 11 × 5.000 = 65.000."
+    ],
+    "respuesta": "65.000 pesos en la semana 12"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Multiplicar n por la diferencia en vez de (n − 1).",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Confundir el término enésimo con la suma acumulada.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "algebra",
+   "nivel": "tema",
+   "que_es": "El álgebra traduce situaciones a expresiones con letras, las transforma (factorizar, despejar) y estudia cómo cambia una cantidad en función de otra. Las funciones lineal, cuadrática y exponencial son los modelos básicos del Saber 11.",
+   "para_que": "Modelar costos, ingresos, distancias y crecimientos; leer y comparar gráficas de funciones; resolver ecuaciones de contexto. Se evalúa en las tres competencias, sobre todo en formulación y ejecución.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir la pendiente con el punto de corte."
+    },
+    {
+     "texto": "Despejar restando donde hay que dividir."
+    },
+    {
+     "texto": "Creer que toda relación es lineal."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lenguaje_algebraico",
+   "nivel": "subtema",
+   "que_es": "Pasar del lenguaje común al algebraico: 'el doble de un número más tres' es 2x + 3. Una expresión tiene términos, coeficientes y variables; evaluar es reemplazar la variable por un valor.",
+   "para_que": "Es el primer paso de casi todo problema de formulación: escribir la ecuación que describe el enunciado.",
+   "formulas": [
+    "El doble: 2x; la mitad: x/2; el siguiente de n: n + 1; el cuadrado: x².",
+    "Términos semejantes se suman: 3x + 5x = 8x; 3x + 5x² no se simplifica.",
+    "Un costo con cargo fijo: C = fijo + variable × cantidad."
+   ],
+   "ejemplo": {
+    "enunciado": "Un taxi cobra 5.000 pesos de banderazo más 1.200 por kilómetro. Escribe el costo C de un viaje de k kilómetros y calcula un viaje de 8 km.",
+    "pasos": [
+     "Cargo fijo 5.000 y variable 1.200 por km: C = 5.000 + 1.200k.",
+     "Con k = 8: 5.000 + 9.600 = 14.600."
+    ],
+    "respuesta": "C = 5.000 + 1.200k; el viaje cuesta 14.600 pesos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Escribir 'tres menos que x' como 3 − x en lugar de x − 3.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Sumar términos no semejantes.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "productos_notables",
+   "nivel": "subtema",
+   "que_es": "Multiplicaciones de binomios con resultado conocido: cuadrado de una suma, cuadrado de una diferencia y producto de suma por diferencia.",
+   "para_que": "Áreas de figuras con lados (x + a), simplificación de expresiones y paso previo a factorizar.",
+   "formulas": [
+    "(a + b)² = a² + 2ab + b²",
+    "(a − b)² = a² − 2ab + b²",
+    "(a + b)(a − b) = a² − b²",
+    "(x + a)(x + b) = x² + (a + b)x + ab"
+   ],
+   "ejemplo": {
+    "enunciado": "Un terreno cuadrado de lado x metros se amplía 3 metros por cada lado. ¿Cuál es la expresión del área nueva?",
+    "pasos": [
+     "El nuevo lado mide x + 3.",
+     "Área = (x + 3)² = x² + 6x + 9."
+    ],
+    "respuesta": "x² + 6x + 9 metros cuadrados"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Escribir (a + b)² = a² + b² olvidando el término 2ab.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Errar el signo del término central en (a − b)².",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "factorizacion",
+   "nivel": "subtema",
+   "que_es": "Escribir una expresión como producto de factores: sacar factor común, diferencia de cuadrados, trinomio cuadrado perfecto y trinomio de la forma x² + bx + c.",
+   "para_que": "Resolver ecuaciones cuadráticas, simplificar fracciones algebraicas y hallar dimensiones a partir de un área.",
+   "formulas": [
+    "Factor común: ab + ac = a(b + c)",
+    "a² − b² = (a + b)(a − b)",
+    "a² ± 2ab + b² = (a ± b)²",
+    "x² + bx + c = (x + m)(x + n) con m + n = b y m·n = c"
+   ],
+   "ejemplo": {
+    "enunciado": "El área de un rectángulo es x² + 7x + 12. Si sus lados son expresiones lineales en x, ¿cuáles son?",
+    "pasos": [
+     "Se buscan dos números que sumen 7 y multipliquen 12: 3 y 4.",
+     "x² + 7x + 12 = (x + 3)(x + 4)."
+    ],
+    "respuesta": "Lados x + 3 y x + 4"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir dos números que multiplican c pero no suman b.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "No sacar primero el factor común.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ecuaciones_lineales",
+   "nivel": "subtema",
+   "que_es": "Una igualdad con una incógnita de grado 1. Resolverla es hallar el valor que la cumple, aplicando la misma operación a ambos lados.",
+   "para_que": "Problemas de edades, precios, repartos y mezclas sencillas. Competencia: formulación y ejecución.",
+   "formulas": [
+    "ax + b = c ⇒ x = (c − b)/a",
+    "Lo que está sumando pasa restando; lo que multiplica pasa dividiendo (misma operación a ambos lados).",
+    "Verificar reemplazando el valor en la ecuación original."
+   ],
+   "ejemplo": {
+    "enunciado": "Tres amigos pagan en total 54.000 pesos por una pizza y tres gaseosas de 3.000 cada una. ¿Cuánto costó la pizza?",
+    "pasos": [
+     "Si la pizza cuesta p: p + 3 × 3.000 = 54.000.",
+     "p + 9.000 = 54.000 ⇒ p = 45.000."
+    ],
+    "respuesta": "La pizza costó 45.000 pesos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Pasar un término sumando al otro lado sin cambiarle el signo.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Dividir solo un término del lado y no todos.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "No comprobar que la respuesta tenga sentido en el contexto.",
+     "tipo_error": "verificacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sistemas_ecuaciones",
+   "nivel": "subtema",
+   "que_es": "Dos ecuaciones lineales con dos incógnitas que deben cumplirse a la vez. Se resuelven por sustitución, igualación, reducción o leyendo el punto de corte de dos rectas.",
+   "para_que": "Problemas con dos cantidades desconocidas: entradas de adulto y de niño, mezclas, puntos de equilibrio entre dos planes.",
+   "formulas": [
+    "Sustitución: despejar una variable en una ecuación y reemplazarla en la otra.",
+    "Reducción: multiplicar para igualar coeficientes y sumar o restar las ecuaciones.",
+    "Gráficamente la solución es el punto donde se cruzan las rectas; rectas paralelas: sin solución."
+   ],
+   "ejemplo": {
+    "enunciado": "En un cine se vendieron 120 boletas entre adultos (10.000) y niños (6.000) por un total de 1.000.000 de pesos. ¿Cuántas boletas de adulto se vendieron?",
+    "pasos": [
+     "a + n = 120 y 10.000a + 6.000n = 1.000.000.",
+     "De la primera, n = 120 − a; se reemplaza: 10.000a + 720.000 − 6.000a = 1.000.000.",
+     "4.000a = 280.000 ⇒ a = 70."
+    ],
+    "respuesta": "70 boletas de adulto (y 50 de niño)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Plantear solo una ecuación con dos incógnitas.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Equivocar el signo al sustituir n = 120 − a.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ecuaciones_cuadraticas",
+   "nivel": "subtema",
+   "que_es": "Ecuaciones de grado 2: ax² + bx + c = 0. Pueden tener dos, una o ninguna solución real. Se resuelven factorizando, despejando la raíz o con la fórmula general.",
+   "para_que": "Áreas, trayectorias de proyectiles, ingresos que dependen del precio. Competencia: formulación y ejecución; en argumentación se pide interpretar cuál solución tiene sentido.",
+   "formulas": [
+    "x = [−b ± √(b² − 4ac)] / (2a)",
+    "Discriminante b² − 4ac: positivo dos soluciones, cero una, negativo ninguna real.",
+    "Si (x − m)(x − n) = 0 entonces x = m o x = n.",
+    "Soluciones negativas suelen descartarse cuando x es una longitud o un tiempo."
+   ],
+   "ejemplo": {
+    "enunciado": "Un rectángulo tiene 2 metros más de largo que de ancho y su área es 48 m². ¿Cuánto mide el ancho?",
+    "pasos": [
+     "Ancho x, largo x + 2: x(x + 2) = 48 ⇒ x² + 2x − 48 = 0.",
+     "Se factoriza: (x + 8)(x − 6) = 0 ⇒ x = −8 o x = 6.",
+     "Una longitud no puede ser negativa: x = 6."
+    ],
+    "respuesta": "El ancho mide 6 metros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Dar la solución negativa como respuesta de una longitud.",
+     "tipo_error": "verificacion"
+    },
+    {
+     "texto": "Olvidar el ± en la fórmula general.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Dividir entre x y perder la solución x = 0.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "inecuaciones",
+   "nivel": "subtema",
+   "que_es": "Desigualdades con incógnita (2x + 3 > 11). La solución es un intervalo. Al multiplicar o dividir por un negativo, el sentido de la desigualdad se invierte.",
+   "para_que": "Presupuestos máximos, mínimos para alcanzar una meta, rangos permitidos. Se evalúa en formulación y en argumentación.",
+   "formulas": [
+    "Se resuelven como ecuaciones, pero al multiplicar o dividir por un número negativo se cambia < por > (y viceversa).",
+    "Notación: x ≥ 3 es [3, ∞); x < 3 es (−∞, 3).",
+    "'Al menos' es ≥; 'como máximo' es ≤; 'más de' es >."
+   ],
+   "ejemplo": {
+    "enunciado": "Un estudiante tiene 50.000 pesos. Quiere comprar un cuaderno de 8.000 y lápices de 3.500 cada uno. ¿Cuántos lápices puede comprar como máximo?",
+    "pasos": [
+     "8.000 + 3.500n ≤ 50.000.",
+     "3.500n ≤ 42.000 ⇒ n ≤ 12."
+    ],
+    "respuesta": "Como máximo 12 lápices"
+   },
+   "errores_comunes": [
+    {
+     "texto": "No invertir la desigualdad al dividir por un negativo.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir 'al menos' con 'como máximo'.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "funcion_lineal",
+   "nivel": "subtema",
+   "que_es": "Relación en la que el cambio es constante: y = mx + b. La pendiente m indica cuánto cambia y por cada unidad de x; b es el valor inicial (corte con el eje y). Su gráfica es una recta.",
+   "para_que": "Tarifas, distancias a velocidad constante, costos con cargo fijo, depreciación. Muy frecuente en interpretación de gráficas y en formulación.",
+   "formulas": [
+    "y = mx + b",
+    "Pendiente entre dos puntos: m = (y₂ − y₁)/(x₂ − x₁)",
+    "m > 0 crece, m < 0 decrece, m = 0 constante.",
+    "Dos rectas con igual pendiente son paralelas."
+   ],
+   "ejemplo": {
+    "enunciado": "Un tanque tiene 200 litros y se vacía a 15 litros por minuto. Escribe el volumen V en función del tiempo t y di cuándo queda vacío.",
+    "pasos": [
+     "Valor inicial 200 y cambio −15 por minuto: V = 200 − 15t.",
+     "Vacío cuando V = 0: 200 − 15t = 0 ⇒ t = 13,3 minutos."
+    ],
+    "respuesta": "V = 200 − 15t; se vacía a los 13,3 minutos (13 min 20 s)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Intercambiar la pendiente con el intercepto al leer un enunciado.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Leer la pendiente como el valor de y en un punto.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Olvidar el signo negativo cuando la cantidad disminuye.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "funcion_cuadratica",
+   "nivel": "subtema",
+   "que_es": "Función de la forma y = ax² + bx + c. Su gráfica es una parábola con un vértice (máximo si a < 0, mínimo si a > 0) y simétrica respecto a una recta vertical.",
+   "para_que": "Alturas de lanzamientos, ingresos según el precio, áreas en función de un lado. Se pregunta por el máximo, los ceros y la lectura de la gráfica.",
+   "formulas": [
+    "Vértice: x = −b/(2a); el valor máximo o mínimo es y(−b/2a).",
+    "Ceros (cortes con el eje x): soluciones de ax² + bx + c = 0.",
+    "Corte con el eje y: c.",
+    "Si a > 0 abre hacia arriba; si a < 0 hacia abajo."
+   ],
+   "ejemplo": {
+    "enunciado": "La altura de un balón en metros es h(t) = −5t² + 20t. ¿En qué instante alcanza la altura máxima y cuál es?",
+    "pasos": [
+     "a = −5 (abre hacia abajo: hay máximo), b = 20.",
+     "t del vértice: −20 / (2 × −5) = 2 segundos.",
+     "h(2) = −5 × 4 + 40 = 20 metros."
+    ],
+    "respuesta": "A los 2 segundos, 20 metros de altura"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Dar el valor de x del vértice como si fuera el máximo (confundir el instante con la altura).",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Creer que el máximo está en uno de los ceros.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "funcion_exponencial",
+   "nivel": "subtema",
+   "que_es": "Función en la que la variable está en el exponente: y = a·bˣ. Si b > 1 crece cada vez más rápido (interés compuesto, bacterias); si 0 < b < 1 decrece (desintegración, depreciación).",
+   "para_que": "Crecimiento poblacional, interés compuesto, contagios, pérdida de valor. Se evalúa en interpretación de gráficas y argumentación (lineal frente a exponencial).",
+   "formulas": [
+    "y = a · bˣ, con a el valor inicial y b el factor por periodo.",
+    "Aumento del r % por periodo: b = 1 + r/100; disminución: b = 1 − r/100.",
+    "Se duplica cada periodo: b = 2; se reduce a la mitad: b = 1/2.",
+    "En una tabla, la razón entre valores consecutivos es constante (en la lineal, la diferencia es constante)."
+   ],
+   "ejemplo": {
+    "enunciado": "Un celular de 1.600.000 pesos pierde el 25 % de su valor cada año. ¿Cuánto vale a los 3 años?",
+    "pasos": [
+     "Factor anual: 1 − 0,25 = 0,75.",
+     "V = 1.600.000 × 0,75³ = 1.600.000 × 0,421875 = 675.000."
+    ],
+    "respuesta": "675.000 pesos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Tratar el crecimiento exponencial como lineal (restar 25 % del valor original cada año).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Usar b = 0,25 en lugar de 0,75 para una disminución del 25 %.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "variacion_y_cambio",
+   "nivel": "subtema",
+   "que_es": "Leer cómo cambia una cantidad: tasa de cambio, intervalos de crecimiento y decrecimiento, comparación entre modelos y lectura de tablas y gráficas de funciones.",
+   "para_que": "Preguntas de interpretación de gráficas (velocidad, temperatura, ventas) y argumentación sobre qué modelo describe mejor unos datos.",
+   "formulas": [
+    "Tasa de cambio promedio entre dos puntos: Δy/Δx.",
+    "En una gráfica distancia-tiempo la pendiente es la velocidad; horizontal significa detenido.",
+    "Lineal: diferencias constantes; cuadrática: segundas diferencias constantes; exponencial: razones constantes."
+   ],
+   "ejemplo": {
+    "enunciado": "Una tabla muestra las ventas de una tienda: mes 1: 100, mes 2: 200, mes 3: 400, mes 4: 800. ¿Qué modelo describe los datos?",
+    "pasos": [
+     "Diferencias: 100, 200, 400 (no constantes: no es lineal).",
+     "Razones: 200/100 = 2, 400/200 = 2, 800/400 = 2 (constantes).",
+     "Las ventas se duplican cada mes: modelo exponencial con factor 2."
+    ],
+    "respuesta": "Exponencial: V = 100 · 2ⁿ⁻¹"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Llamar lineal a cualquier gráfica que sube.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Leer el valor en un punto cuando se pregunta por el cambio entre dos puntos.",
+     "tipo_error": "interpretacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "geometria",
+   "nivel": "tema",
+   "que_es": "Figuras planas y cuerpos: medir perímetros, áreas y volúmenes; usar Pitágoras, semejanza y ángulos; ubicar puntos en el plano cartesiano; convertir unidades y leer escalas.",
+   "para_que": "Terrenos, envases, mapas, planos de construcción y empaques. Se evalúa sobre todo en formulación y ejecución (calcular) y en argumentación (justificar una medida).",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir perímetro con área o área con volumen."
+    },
+    {
+     "texto": "Usar el diámetro como radio."
+    },
+    {
+     "texto": "Olvidar que las unidades de área se elevan al cuadrado al convertir."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "perimetro_area_volumen",
+   "nivel": "subtema",
+   "que_es": "Perímetro: longitud del borde. Área: superficie que ocupa. Volumen: espacio que contiene un cuerpo. Cada figura tiene su fórmula, y las figuras compuestas se descomponen en figuras simples.",
+   "para_que": "Cercar terrenos, pintar paredes, llenar tanques, empacar. Es el contenido más frecuente de geometría en el Saber 11.",
+   "formulas": [
+    "Rectángulo: P = 2(b + h), A = b·h ; triángulo: A = b·h/2 ; círculo: P = 2πr, A = πr²",
+    "Trapecio: A = (B + b)·h/2",
+    "Prisma o cilindro: V = (área de la base) × altura ; cilindro V = πr²h",
+    "Esfera: V = (4/3)πr³ ; cono o pirámide: V = (base × altura)/3"
+   ],
+   "ejemplo": {
+    "enunciado": "Un tanque cilíndrico tiene 1 metro de diámetro y 2 metros de altura. ¿Cuántos litros le caben? (1 m³ = 1.000 litros)",
+    "pasos": [
+     "Radio = 0,5 m. V = π × 0,5² × 2 = π × 0,5 ≈ 1,57 m³.",
+     "1,57 m³ × 1.000 = 1.570 litros."
+    ],
+    "respuesta": "Aproximadamente 1.570 litros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar el diámetro en la fórmula que pide radio.",
+     "tipo_error": "descuido"
+    },
+    {
+     "texto": "Calcular el perímetro cuando se pide área o al revés.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Olvidar dividir entre 2 el área del triángulo.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "pitagoras",
+   "nivel": "subtema",
+   "que_es": "En un triángulo rectángulo, el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos. Permite hallar un lado conociendo los otros dos.",
+   "para_que": "Escaleras apoyadas en paredes, distancias en diagonal, cables tensores, pantallas (la medida es la diagonal).",
+   "formulas": [
+    "c² = a² + b² (c la hipotenusa, el lado opuesto al ángulo recto).",
+    "Cateto: a = √(c² − b²).",
+    "Ternas útiles: 3-4-5, 5-12-13, 6-8-10, 8-15-17."
+   ],
+   "ejemplo": {
+    "enunciado": "Una escalera de 5 metros se apoya en una pared y su base queda a 3 metros de ella. ¿A qué altura llega?",
+    "pasos": [
+     "La escalera es la hipotenusa (5) y la distancia a la pared un cateto (3).",
+     "h = √(5² − 3²) = √(25 − 9) = √16 = 4."
+    ],
+    "respuesta": "Llega a 4 metros de altura"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Sumar los cuadrados cuando se busca un cateto.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Tomar un cateto como hipotenusa.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Olvidar sacar la raíz al final.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "semejanza_congruencia",
+   "nivel": "subtema",
+   "que_es": "Dos figuras son semejantes si tienen la misma forma (ángulos iguales y lados proporcionales); son congruentes si además tienen el mismo tamaño. El teorema de Tales relaciona segmentos cortados por paralelas.",
+   "para_que": "Sombras y alturas de edificios, maquetas, ampliaciones de fotos, planos.",
+   "formulas": [
+    "Razón de semejanza k: cada lado de una figura es k veces el correspondiente de la otra.",
+    "Las áreas de figuras semejantes están en razón k²; los volúmenes en razón k³.",
+    "Tales: a/b = c/d para segmentos entre paralelas.",
+    "Triángulos con dos ángulos iguales son semejantes."
+   ],
+   "ejemplo": {
+    "enunciado": "Un poste de 2 metros proyecta una sombra de 3 metros. A la misma hora, un edificio proyecta una sombra de 24 metros. ¿Cuánto mide el edificio?",
+    "pasos": [
+     "Los triángulos que forman el sol son semejantes: altura/sombra es constante.",
+     "h/24 = 2/3 ⇒ h = 16."
+    ],
+    "respuesta": "El edificio mide 16 metros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Aplicar la razón k al área en vez de k².",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Emparejar lados no correspondientes.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "angulos_paralelas",
+   "nivel": "subtema",
+   "que_es": "Clasificación de ángulos y relaciones entre ellos: complementarios (suman 90°), suplementarios (180°), opuestos por el vértice (iguales) y los que forman dos paralelas cortadas por una secante. La suma de los ángulos interiores de un triángulo es 180°.",
+   "para_que": "Diseño, carpintería, lectura de planos y figuras con ángulos desconocidos.",
+   "formulas": [
+    "Triángulo: suma 180° ; cuadrilátero: 360° ; polígono de n lados: (n − 2)·180°",
+    "Paralelas y secante: alternos internos iguales, correspondientes iguales, conjugados suman 180°.",
+    "Ángulo exterior de un triángulo = suma de los dos interiores no adyacentes."
+   ],
+   "ejemplo": {
+    "enunciado": "En un triángulo, un ángulo mide 50° y otro es el doble del tercero. ¿Cuánto mide el tercero?",
+    "pasos": [
+     "Si el tercero mide x, el otro mide 2x: 50 + 2x + x = 180.",
+     "3x = 130 ⇒ x ≈ 43,3°."
+    ],
+    "respuesta": "El tercer ángulo mide 43,3°"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Sumar 360° en un triángulo.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir ángulos complementarios con suplementarios.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "circunferencia",
+   "nivel": "subtema",
+   "que_es": "La circunferencia es la línea; el círculo es la región. Elementos: radio, diámetro, cuerda, arco, sector. Longitud y área dependen del radio y de π.",
+   "para_que": "Ruedas, pistas, pizzas, relojes, sectores de gráficas circulares.",
+   "formulas": [
+    "Longitud: L = 2πr = πd ; Área: A = πr²",
+    "Arco de ángulo θ: L = 2πr · θ/360 ; sector: A = πr² · θ/360",
+    "Una vuelta de una rueda avanza 2πr."
+   ],
+   "ejemplo": {
+    "enunciado": "Una bicicleta tiene ruedas de 35 cm de radio. ¿Cuántas vueltas da cada rueda en 440 metros? (usa π ≈ 22/7)",
+    "pasos": [
+     "Una vuelta avanza 2πr = 2 × 22/7 × 35 = 220 cm = 2,2 m.",
+     "440 / 2,2 = 200 vueltas."
+    ],
+    "respuesta": "200 vueltas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar πr² para la longitud o 2πr para el área.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Mezclar centímetros y metros.",
+     "tipo_error": "calculo"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "geometria_analitica",
+   "nivel": "subtema",
+   "que_es": "Geometría en el plano cartesiano: ubicar puntos (x, y), distancia entre puntos, punto medio, pendiente y ecuación de la recta.",
+   "para_que": "Mapas con coordenadas, rutas, ubicación de antenas o tiendas, lectura de gráficas.",
+   "formulas": [
+    "Distancia: d = √[(x₂ − x₁)² + (y₂ − y₁)²]",
+    "Punto medio: ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+    "Pendiente: m = (y₂ − y₁)/(x₂ − x₁); recta: y − y₁ = m(x − x₁)",
+    "Rectas perpendiculares: m₁ · m₂ = −1"
+   ],
+   "ejemplo": {
+    "enunciado": "En un mapa, la casa está en (1, 2) y el colegio en (7, 10), con unidades en cuadras. ¿Cuál es la distancia en línea recta?",
+    "pasos": [
+     "d = √[(7 − 1)² + (10 − 2)²] = √(36 + 64) = √100."
+    ],
+    "respuesta": "10 cuadras"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Restar coordenadas de distinta variable.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Olvidar la raíz en la distancia.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "transformaciones",
+   "nivel": "subtema",
+   "que_es": "Movimientos en el plano que conservan la forma: traslación (deslizar), rotación (girar alrededor de un punto), reflexión (espejo) y homotecia (ampliar o reducir). Simetría de figuras.",
+   "para_que": "Logotipos, teselados, diseño, lectura de figuras que se repiten o se reflejan.",
+   "formulas": [
+    "Traslación: (x, y) → (x + a, y + b)",
+    "Reflexión respecto al eje y: (x, y) → (−x, y); respecto al eje x: (x, y) → (x, −y)",
+    "Rotación de 90° alrededor del origen: (x, y) → (−y, x)",
+    "Homotecia de razón k: las longitudes se multiplican por k."
+   ],
+   "ejemplo": {
+    "enunciado": "El punto A(3, −2) se refleja respecto al eje y y luego se traslada 4 unidades hacia arriba. ¿Dónde queda?",
+    "pasos": [
+     "Reflexión respecto al eje y: (−3, −2).",
+     "Traslación 4 hacia arriba: (−3, 2)."
+    ],
+    "respuesta": "A' = (−3, 2)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Cambiar el signo de la coordenada equivocada en una reflexión.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Aplicar las transformaciones en orden invertido.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "unidades_escalas",
+   "nivel": "subtema",
+   "que_es": "Convertir entre unidades (longitud, área, volumen, masa, tiempo) y usar escalas de mapas y planos (1:100 significa que 1 cm del plano son 100 cm reales).",
+   "para_que": "Planos, mapas, recetas, dosis, velocidades. Aparece en las tres competencias, con frecuencia como trampa en problemas de otros temas.",
+   "formulas": [
+    "1 km = 1.000 m ; 1 m = 100 cm ; 1 m² = 10.000 cm² ; 1 m³ = 1.000 L ; 1 L = 1.000 cm³",
+    "Escala 1:n → medida real = medida del plano × n",
+    "Velocidad: km/h ÷ 3,6 = m/s",
+    "1 hora = 60 min = 3.600 s"
+   ],
+   "ejemplo": {
+    "enunciado": "En un plano a escala 1:200, una habitación mide 2,5 cm por 3 cm. ¿Cuál es su área real?",
+    "pasos": [
+     "Medidas reales: 2,5 × 200 = 500 cm = 5 m y 3 × 200 = 600 cm = 6 m.",
+     "Área = 5 × 6 = 30 m²."
+    ],
+    "respuesta": "30 m²"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Multiplicar el área del plano por la escala en vez de por la escala al cuadrado.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Convertir m² a cm² multiplicando por 100.",
+     "tipo_error": "calculo"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "solidos_vistas",
+   "nivel": "subtema",
+   "que_es": "Cuerpos geométricos (prismas, pirámides, cilindros, conos, esferas), sus desarrollos planos y sus vistas (frontal, lateral, superior). Relación entre un sólido y su plantilla.",
+   "para_que": "Empaques, maquetas, planos de piezas, preguntas con figuras de cubos apilados.",
+   "formulas": [
+    "Un prisma tiene dos bases iguales; una pirámide, una sola base y un vértice.",
+    "Caras, vértices y aristas de un poliedro: C + V = A + 2 (Euler).",
+    "El desarrollo de un cilindro es un rectángulo (de base 2πr) más dos círculos.",
+    "Área total = suma de las áreas de todas las caras del desarrollo."
+   ],
+   "ejemplo": {
+    "enunciado": "¿Cuántas caras, vértices y aristas tiene un prisma de base hexagonal?",
+    "pasos": [
+     "Caras: 2 bases + 6 laterales = 8.",
+     "Vértices: 6 por base × 2 = 12.",
+     "Aristas: 6 + 6 + 6 = 18 (se comprueba: 8 + 12 = 18 + 2)."
+    ],
+    "respuesta": "8 caras, 12 vértices y 18 aristas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Contar las caras laterales de un prisma como triángulos (son rectángulos).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Elegir un desarrollo con el número correcto de caras pero mal ubicadas.",
+     "tipo_error": "lectura_grafico"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "trigonometria",
+   "nivel": "tema",
+   "que_es": "Relaciones entre los ángulos y los lados de los triángulos: seno, coseno y tangente, resolución de triángulos y algunas identidades. Es de lo que menos aparece en el Saber 11, pero sale en problemas de alturas y distancias.",
+   "para_que": "Alturas de edificios y árboles, inclinación de rampas, distancias inaccesibles. Competencia típica: formulación y ejecución.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir cateto opuesto con adyacente."
+    },
+    {
+     "texto": "Usar la calculadora en radianes cuando el ángulo está en grados (en el Saber 11 no hay calculadora: se dan los valores)."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "razones_trigonometricas",
+   "nivel": "subtema",
+   "que_es": "En un triángulo rectángulo, seno, coseno y tangente de un ángulo agudo son cocientes entre sus lados. Con ellas se halla un lado o un ángulo conociendo los otros datos.",
+   "para_que": "Rampas, escaleras, sombras, inclinación de un techo. La pregunta suele dar el valor de la razón (por ejemplo sen 30° = 0,5).",
+   "formulas": [
+    "sen θ = opuesto / hipotenusa ; cos θ = adyacente / hipotenusa ; tan θ = opuesto / adyacente",
+    "Valores notables: sen 30° = 1/2, cos 60° = 1/2, sen 45° = cos 45° = √2/2 ≈ 0,71, tan 45° = 1, sen 60° = √3/2 ≈ 0,87, tan 60° ≈ 1,73",
+    "Regla mnemotécnica: SOH-CAH-TOA."
+   ],
+   "ejemplo": {
+    "enunciado": "Una rampa forma un ángulo de 30° con el suelo y tiene 6 metros de largo. ¿Qué altura alcanza?",
+    "pasos": [
+     "La altura es el cateto opuesto al ángulo y la rampa es la hipotenusa: sen 30° = h/6.",
+     "h = 6 × 0,5 = 3."
+    ],
+    "respuesta": "3 metros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar coseno en vez de seno (intercambiar opuesto y adyacente).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Dividir en el orden contrario (hipotenusa sobre cateto).",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "resolucion_triangulos",
+   "nivel": "subtema",
+   "que_es": "Hallar todos los lados y ángulos de un triángulo cualquiera, no solo rectángulo, con la ley del seno y la ley del coseno.",
+   "para_que": "Distancias entre dos puntos inaccesibles, navegación, topografía.",
+   "formulas": [
+    "Ley del seno: a / sen A = b / sen B = c / sen C",
+    "Ley del coseno: c² = a² + b² − 2ab·cos C",
+    "Los ángulos de un triángulo suman 180°."
+   ],
+   "ejemplo": {
+    "enunciado": "Dos lados de un triángulo miden 5 m y 8 m y forman un ángulo de 60° (cos 60° = 0,5). ¿Cuánto mide el tercer lado?",
+    "pasos": [
+     "Ley del coseno: c² = 5² + 8² − 2 × 5 × 8 × 0,5.",
+     "c² = 25 + 64 − 40 = 49 ⇒ c = 7."
+    ],
+    "respuesta": "7 metros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Aplicar Pitágoras a un triángulo que no es rectángulo.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Olvidar el signo menos en la ley del coseno.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "identidades",
+   "nivel": "subtema",
+   "que_es": "Igualdades que se cumplen para cualquier ángulo, como sen²θ + cos²θ = 1. Sirven para hallar una razón conociendo otra y para simplificar expresiones.",
+   "para_que": "Aparece poco en el Saber 11; cuando sale, pide hallar cos θ a partir de sen θ o reconocer una identidad.",
+   "formulas": [
+    "sen²θ + cos²θ = 1",
+    "tan θ = sen θ / cos θ",
+    "sen(90° − θ) = cos θ ; cos(90° − θ) = sen θ"
+   ],
+   "ejemplo": {
+    "enunciado": "Si sen θ = 3/5 y θ es agudo, ¿cuánto vale cos θ?",
+    "pasos": [
+     "cos²θ = 1 − sen²θ = 1 − 9/25 = 16/25.",
+     "cos θ = 4/5 (positivo porque θ es agudo)."
+    ],
+    "respuesta": "cos θ = 4/5"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Escribir sen θ + cos θ = 1 sin los cuadrados.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Olvidar sacar la raíz cuadrada al final.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "estadistica",
+   "nivel": "tema",
+   "que_es": "Organizar, representar y resumir datos (tablas, gráficas, promedio, mediana, moda, rango y desviación), contar casos (combinatoria) y calcular probabilidades. Es el tema con más preguntas de Matemáticas en el Saber 11.",
+   "para_que": "Encuestas, resultados deportivos, notas, sorteos, lectura de gráficas de prensa. Se evalúa en las tres competencias; especialmente en interpretación y representación.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Leer una gráfica sin mirar la escala del eje."
+    },
+    {
+     "texto": "Confundir frecuencia con porcentaje."
+    },
+    {
+     "texto": "Creer que el promedio es siempre el dato 'típico' cuando hay valores extremos."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "tablas_graficas",
+   "nivel": "subtema",
+   "que_es": "Leer y comparar información en tablas de frecuencia, gráficas de barras, circulares, de líneas, histogramas y pictogramas. Reconocer cuándo una gráfica engaña (eje recortado, escalas distintas).",
+   "para_que": "Es la base de la competencia de interpretación y representación: casi todas sus preguntas traen una tabla o una gráfica.",
+   "formulas": [
+    "Frecuencia relativa = frecuencia / total ; porcentaje = frecuencia relativa × 100",
+    "En una gráfica circular, el sector de p % mide p % de 360°.",
+    "Comparar siempre con la misma unidad (porcentajes de totales distintos no se comparan directo)."
+   ],
+   "ejemplo": {
+    "enunciado": "En una gráfica circular sobre 400 estudiantes, el sector 'deporte' mide 90°. ¿Cuántos estudiantes eligieron deporte?",
+    "pasos": [
+     "90° de 360° es 1/4 (25 %).",
+     "25 % de 400 = 100."
+    ],
+    "respuesta": "100 estudiantes"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Comparar porcentajes de dos grupos de tamaño distinto como si fueran cantidades.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Leer el valor de una barra sin revisar la escala del eje (empieza en 50, no en 0).",
+     "tipo_error": "lectura_tabla"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "representar_datos",
+   "nivel": "subtema",
+   "que_es": "Elegir y construir la representación adecuada para unos datos: barras para categorías, líneas para evolución en el tiempo, circular para partes de un todo, histograma para datos agrupados.",
+   "para_que": "Preguntas que piden qué gráfica representa correctamente una tabla o cuál sería la mejor para comunicar algo. Competencia: representación.",
+   "formulas": [
+    "Barras: categorías separadas; histograma: intervalos numéricos contiguos.",
+    "Líneas: cambio a lo largo del tiempo.",
+    "Circular: solo si las partes suman el 100 % del mismo todo.",
+    "Los ejes deben partir de cero o indicar el corte."
+   ],
+   "ejemplo": {
+    "enunciado": "Se quiere mostrar cómo cambió la temperatura de un paciente cada hora durante un día. ¿Qué gráfica conviene?",
+    "pasos": [
+     "Es una variable que evoluciona en el tiempo.",
+     "La gráfica de líneas muestra la tendencia hora a hora."
+    ],
+    "respuesta": "Gráfica de líneas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar gráfica circular con datos que no son partes de un mismo todo.",
+     "tipo_error": "lectura_grafico"
+    },
+    {
+     "texto": "Elegir la gráfica que tiene los datos correctos pero el eje mal escalado.",
+     "tipo_error": "lectura_grafico"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "tendencia_central",
+   "nivel": "subtema",
+   "que_es": "Medidas que resumen un conjunto de datos: media (promedio), mediana (valor del centro al ordenar) y moda (el más frecuente). Cada una conviene en situaciones distintas.",
+   "para_que": "Notas, salarios, edades, encuestas. En argumentación se pregunta cuál medida representa mejor los datos.",
+   "formulas": [
+    "Media = suma de los datos / cantidad de datos",
+    "Mediana: dato central (o promedio de los dos centrales) con los datos ordenados.",
+    "Moda: el valor que más se repite (puede no haber o haber varias).",
+    "Con valores extremos (un salario muy alto) la mediana representa mejor que la media."
+   ],
+   "ejemplo": {
+    "enunciado": "Las notas de un estudiante son 3,0; 4,5; 4,0; 2,5 y 4,5. ¿Cuál es la media y cuál la mediana?",
+    "pasos": [
+     "Media: (3,0 + 4,5 + 4,0 + 2,5 + 4,5) / 5 = 18,5 / 5 = 3,7.",
+     "Ordenadas: 2,5; 3,0; 4,0; 4,5; 4,5. La del centro es 4,0."
+    ],
+    "respuesta": "Media 3,7 y mediana 4,0"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Calcular la mediana sin ordenar los datos.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Dividir entre un número distinto a la cantidad de datos.",
+     "tipo_error": "descuido"
+    },
+    {
+     "texto": "Usar la media con datos que tienen un valor extremo cuando se pide el 'valor típico'.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "dispersion",
+   "nivel": "subtema",
+   "que_es": "Medidas de qué tan separados están los datos: rango (máximo menos mínimo), desviación media y desviación estándar. Dos grupos pueden tener la misma media y dispersiones muy distintas.",
+   "para_que": "Comparar la regularidad de dos jugadores, la variabilidad de temperaturas o notas. Se evalúa en argumentación.",
+   "formulas": [
+    "Rango = máximo − mínimo",
+    "Desviación estándar: raíz del promedio de los cuadrados de las distancias a la media; mayor desviación, datos más dispersos.",
+    "Si todos los datos son iguales, la desviación es 0.",
+    "Mismo promedio y menor desviación: resultados más parejos."
+   ],
+   "ejemplo": {
+    "enunciado": "Dos jugadoras tienen promedio de 20 puntos por partido. Ana: 18, 20, 22; Bea: 5, 20, 35. ¿Quién es más regular?",
+    "pasos": [
+     "Rango de Ana: 22 − 18 = 4. Rango de Bea: 35 − 5 = 30.",
+     "Ana tiene menor dispersión."
+    ],
+    "respuesta": "Ana es más regular (menor dispersión con el mismo promedio)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Concluir que dos grupos con igual promedio son iguales.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir el rango con la cantidad de datos.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "conteo",
+   "nivel": "subtema",
+   "que_es": "Contar de cuántas maneras puede ocurrir algo: principio multiplicativo, permutaciones (importa el orden) y combinaciones (no importa el orden).",
+   "para_que": "Claves, menús, placas, comités, rutas. Es el paso previo de muchas preguntas de probabilidad.",
+   "formulas": [
+    "Principio multiplicativo: si algo se hace de m formas y luego de n, en total m × n.",
+    "Permutaciones de n elementos: n! = n·(n−1)·…·1",
+    "Combinaciones (elegir k de n sin orden): C(n,k) = n! / [k!(n−k)!]",
+    "Si importa el orden: permutación; si solo importa el grupo: combinación."
+   ],
+   "ejemplo": {
+    "enunciado": "Un restaurante ofrece 3 sopas, 4 platos fuertes y 2 postres. ¿Cuántos menús distintos de sopa, plato y postre se pueden armar?",
+    "pasos": [
+     "Principio multiplicativo: 3 × 4 × 2."
+    ],
+    "respuesta": "24 menús"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Sumar en vez de multiplicar las opciones de cada etapa.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Usar permutación cuando el orden no importa (comités).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "probabilidad",
+   "nivel": "subtema",
+   "que_es": "Medida de qué tan posible es un suceso, entre 0 (imposible) y 1 (seguro). En casos equiprobables es casos favorables sobre casos posibles. Sucesos independientes, complemento y probabilidad con tablas de doble entrada.",
+   "para_que": "Sorteos, dados, cartas, encuestas con tablas, pruebas médicas. Es uno de los contenidos más preguntados en Matemáticas.",
+   "formulas": [
+    "P(A) = casos favorables / casos posibles",
+    "P(no A) = 1 − P(A)",
+    "Independientes: P(A y B) = P(A) · P(B)",
+    "Excluyentes: P(A o B) = P(A) + P(B); en general P(A o B) = P(A) + P(B) − P(A y B)",
+    "Con tabla de doble entrada: la probabilidad condicional restringe el total a la fila o columna dada."
+   ],
+   "ejemplo": {
+    "enunciado": "En una bolsa hay 4 bolas rojas y 6 azules. Se sacan dos sin devolver la primera. ¿Cuál es la probabilidad de que las dos sean rojas?",
+    "pasos": [
+     "Primera roja: 4/10.",
+     "Segunda roja, quedando 3 rojas de 9: 3/9.",
+     "P = 4/10 × 3/9 = 12/90 = 2/15."
+    ],
+    "respuesta": "2/15 (≈ 0,13)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "No ajustar el total cuando no hay reposición.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Sumar probabilidades de sucesos que deben ocurrir a la vez.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Tomar el total de la tabla en vez del total de la fila en una probabilidad condicional.",
+     "tipo_error": "lectura_tabla"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "muestreo_inferencia",
+   "nivel": "subtema",
+   "que_es": "Cómo se escoge una muestra para que represente a una población y qué conclusiones se pueden sacar. Una muestra es sesgada si deja por fuera a parte de la población o la elige de forma no aleatoria.",
+   "para_que": "Encuestas de opinión, estudios de mercado, control de calidad. Competencia: argumentación (es válida o no la conclusión).",
+   "formulas": [
+    "Muestra aleatoria: todos tienen la misma probabilidad de ser elegidos.",
+    "Una muestra grande pero sesgada no representa a la población.",
+    "Correlación no implica causa.",
+    "Para estimar un total: proporción de la muestra × tamaño de la población."
+   ],
+   "ejemplo": {
+    "enunciado": "Para saber qué piensan los habitantes de una ciudad sobre el transporte, se encuesta a 2.000 personas en la estación central del metro. ¿Es una muestra adecuada?",
+    "pasos": [
+     "Solo incluye a quienes usan el metro; excluye a quienes se mueven en carro, bus o bicicleta.",
+     "Es grande, pero sesgada: no representa a toda la ciudad."
+    ],
+    "respuesta": "No: la muestra está sesgada hacia los usuarios del metro"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confiar en una muestra por ser grande sin mirar cómo se escogió.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Generalizar de un caso a toda la población.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}

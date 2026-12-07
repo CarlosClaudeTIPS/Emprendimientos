@@ -42,6 +42,7 @@ const TABLAS = {
   preguntas: { destino: 'preguntas', clave: 'id' },
   sesiones_docente: { destino: 'sesiones_docente', clave: 'id' },
   clases: { destino: 'clases', clave: 'id' },
+  fichas: { destino: 'fichas', clave: 'id' },
 }
 
 export async function sincronizar() {
@@ -93,6 +94,7 @@ function aFilaNube(tabla, d) {
   if (tabla === 'usuarios') { const { pin_hash, demo, ruta_config, futuro, grupo_solicitado, acudiente_nombre, autorizacion_acudiente, ...u } = resto; return u } // acudiente: se guarda en el insert del registro (migración 010) // ruta_config y futuro viajan por sus funciones (migraciones 005 y 006)
   if (tabla === 'preguntas') { const { editada_local, fecha_carga, fecha_edicion, ...p } = resto; return { ...p, actualizado: fecha_edicion ?? ahora() } }
   if (tabla === 'recursos') { const { editado_local, ...r } = resto; return r }
+  if (tabla === 'fichas') { const { editada_local, ...f } = resto; return f }
   if (tabla === 'sesiones') { const { con_pausas, ...s } = resto; return s } // la marca «con pausas» ya va dentro de config.pausas
   return resto
 }
@@ -130,6 +132,9 @@ export async function descargarDeNube(usuario) {
     }
     const { data: recursos } = await supabase.from('recursos').select('*')
     if (recursos) await db.recursos.bulkPut(recursos.map(r => ({ ...r, sincronizado: 1 })))
+    // Fichas del glosario editadas por el docente (mandan sobre la semilla). Si la tabla aún no existe en la nube (migración 011), se ignora.
+    const { data: fichas } = await supabase.from('fichas').select('*')
+    if (fichas) await db.fichas.bulkPut(fichas.map(f => ({ ...f, editada_local: true, sincronizado: 1 })))
   } catch (e) {
     set({ error: e.message })
   } finally {

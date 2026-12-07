@@ -5,6 +5,8 @@ import { listarPreguntas, guardarPregunta } from '../../lib/banco'
 import { db } from '../../lib/db'
 import { taxonomia, nombrePrueba, nombreCompetencia, competenciasDe } from '../../lib/taxonomia'
 import { TEMAS, temasDe, subtemaPorId, nombreSubtema, nombreTema } from '../../lib/temas'
+import Fichas from './Fichas'
+import { ir } from '../../lib/nav'
 import { LISTA_EXAMENES } from '../../lib/examenes-config'
 import PreguntaVista from '../PreguntaVista'
 import { Titulo, Badge, Vacio } from '../ui'
@@ -14,7 +16,7 @@ import { FileText } from 'lucide-react'
 // ─── Banco de preguntas (CMS interno) ────────────────────────────────────────
 // Ver, filtrar, editar (JSON), duplicar, archivar, aprobar, importar y exportar.
 
-export default function Banco({ usuario }) {
+export default function Banco({ usuario, params = {} }) {
   const [lista, setLista] = useState([])
   const [f, setF] = useState({ prueba: '', competencia: '', habilidad: '', estado: 'todas', buscar: '', clasificacion: '', tema_id: '', subtema_id: '' })
   const [abierta, setAbierta] = useState(null)
@@ -81,9 +83,16 @@ export default function Banco({ usuario }) {
     setAbierta(plantilla.id); setEdicion(JSON.stringify(plantilla, null, 2)); setError('')
   }
 
+  if (params.ver === 'fichas') return (
+    <div className="space-y-4">
+      <Titulo sub="Glosario por tema y subtema" accion={<button className="btn-secondary !py-1.5 text-xs" onClick={() => ir('banco')}>Preguntas</button>}>Fichas</Titulo>
+      <Fichas usuario={usuario} params={params} />
+    </div>
+  )
   return (
     <div className="space-y-4">
       <Titulo sub={`${lista.length} preguntas`} accion={<div className="flex gap-1 flex-wrap justify-end">
+        <button className="btn-ghost !px-2 text-xs" onClick={() => ir('banco', { ver: 'fichas' })}>Fichas</button>
         <button className="btn-ghost !px-2" title={vista === 'corrida' ? 'Ver como tarjetas' : 'Ver todas seguidas (1, 2, 3…)'} aria-label={vista === 'corrida' ? 'Ver como tarjetas' : 'Ver todas seguidas'} onClick={() => cambiarVista(vista === 'corrida' ? 'tarjetas' : 'corrida')}>{vista === 'corrida' ? <LayoutList size={16} /> : <List size={16} />}</button>
         <button className="btn-ghost !px-2" title="Exportar" aria-label="Exportar banco" onClick={exportar}><Download size={16} /></button>
         {editable && <label className="btn-ghost !px-2 cursor-pointer" title="Importar JSON"><Upload size={16} /><input type="file" accept=".json" className="hidden" onChange={e => e.target.files[0] && importar(e.target.files[0])} /></label>}
