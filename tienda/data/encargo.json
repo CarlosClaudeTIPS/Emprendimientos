@@ -498,6 +498,24 @@
       "fotos": [
         "img/productos/neutrogena-protector-solar-spf45-x2/1.jpg"
       ]
+    },
+    {
+      "id": "enc-revlon-one-step-plus",
+      "precio": 189000,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Cuidado personal y belleza",
+      "nombre": "Cepillo secador voluminizador Revlon One-Step Volumizer Plus",
+      "descripcion": "Seca, alisa y da volumen en un solo paso, con el cepillo secador más vendido de Revlon.",
+      "descripcionLarga": "Marca: Revlon (EE. UU.)\nCepillo secador y voluminizador One-Step Volumizer Plus: seca y peina en un solo paso.\n- Cepillo ovalado con cerdas mixtas que desenreda, alisa y levanta la raíz para dar volumen.\n- Tecnología iónica y recubrimiento de cerámica: menos frizz y más brillo, con menos daño por calor.\n- Varias temperaturas y velocidades, más opción de aire frío para fijar el peinado.\n- Funciona a 110 V (el voltaje de Colombia).\nCómo se usa:\n- Seca el exceso de agua con una toalla; el cabello debe estar húmedo, no empapado.\n- Divide el cabello en secciones y pasa el cepillo de la raíz a las puntas, girándolo en las puntas si quieres movimiento.\n- Termina con el aire frío para fijar y dar brillo.\nPrecauciones:\n- No lo uses cerca del agua ni con las manos mojadas.\n- No tapes la entrada de aire mientras funciona y deja que se enfríe antes de guardarlo.\n- Empieza con la temperatura baja si tu cabello es fino o está dañado.\n- Mantenlo fuera del alcance de los niños.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "img/productos/revlon-one-step-volumizer-plus-cepillo-secador/1.jpg",
+      "ofertaHasta": "",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://cdn1.telesco.pe/file/SOtNBN9cfrE7YharAl08CwykBaamxLjKRvHOkpf7KySHUOMTYUYEy_Ssf7WSJePzyoi7nLqXFnNSHWGwFuUhJenTvBibjLOXidqIyzUHkVFFLinpWdAbMLDz5k-OJwGmU76tQJGHs_5vvsn6WiV2NwCSvQ3rbysQNrCamOwoQMoFwuyUK3Txluv0RxDCR1q68px_-U7f3B-v32lTycevc6GeRmEymsI8P_D_7koocxtEP_ZL7KhM5zlmGLZvBhA_HcJH70bzuAQLsXaq_gHbizxhUbXA76dnRibZTDF_fZlYG-23oPsqzS0j9yLgw6yugiYsBCDZ9dXHn8WMTiH5ig.jpg",
+      "fotos": [
+        "img/productos/revlon-one-step-volumizer-plus-cepillo-secador/1.jpg"
+      ]
     }
   ]
 }

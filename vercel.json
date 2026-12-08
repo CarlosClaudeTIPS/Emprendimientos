@@ -332,6 +332,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-revlon-one-step-plus"
+        }
+      ],
+      "destination": "/p/revlon-one-step-volumizer-plus-cepillo-secador.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],
