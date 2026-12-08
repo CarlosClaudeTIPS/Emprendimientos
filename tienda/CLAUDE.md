@@ -95,3 +95,8 @@ Cuando la rutina publica un producto cosmético o de cuidado de la piel/cuerpo (
 - `Ranking!B2` tiene una fórmula matricial que arma todo el ranking (columnas B a Z) a partir de las pestañas por categoría. Escribir cualquier valor dentro de B:Z (por ejemplo el precio en O) rompe la fórmula y la pestaña queda vacía con `#REF!`. Solo son editables **A (Publicar)** y **AA (Publicado en la tienda)**.
 - El precio "Lo ofrezco a" (Ranking col. O) se escribe en la **pestaña de la categoría** (E de Ranking dice cuál), columna **L "Lo ofrezco a (escríbelo tú)"**, en la fila cuyo D (Producto) coincide con G de Ranking. La imagen (Ranking H) sale de la columna **E** de esa misma pestaña. Las decisiones del panel con `precio` se aplican ahí, nunca en Ranking!O.
 - Si Ranking aparece vacío con `#REF!` en B2: borrar lo que se haya escrito dentro de B:Z y la fórmula vuelve sola. No reconstruir a mano.
+
+## Margen frente al precio en Colombia (Carlos, 8/12/2026: «en Colombia vende a 30.000 y tú me lo estás sugiriendo a 65.000, no tiene sentido»)
+- Una oferta solo se sugiere si el precio sugerido (K) queda por debajo del precio en Colombia (J) con al menos 5 % de aire. Si no, es «sin margen»: el panel la saca del ranking de arriba (bloque ⛔ aparte, sin botón Comprar ya) y la rutina escribe en la pestaña de su categoría W = 0 y Y = «Sin margen DD/MM/AAAA: en Colombia vale ~$X (fuente) y el costo es $Y…».
+- Si bajando el sugerido al 88 % del precio en Colombia todavía quedan ≥ $15.000 de ganancia, se baja K a ese tope (redondeado a .900) y se anota en Y; si no, sin margen.
+- Nunca sugerir un precio igual o mayor al que se consigue en Colombia aunque la oferta en Amazon sea «−50 %».
