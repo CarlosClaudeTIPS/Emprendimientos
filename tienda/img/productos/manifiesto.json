@@ -1225,6 +1225,25 @@
       ]
     },
     {
+      "slug": "neutrogena-hydro-boost-agua-micelar-400ml",
+      "id": "enc-neutrogena-hydro-boost-micelar",
+      "nombre": "Neutrogena Hydro Boost agua micelar con ácido hialurónico 400 ml, piel sensible",
+      "og": "img/og/neutrogena-hydro-boost-agua-micelar-400ml.jpg",
+      "descargado": "2026-12-08",
+      "imagenes": [
+        {
+          "archivo": "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1.jpg",
+          "webp": "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1.webp",
+          "chica": "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1-400.jpg",
+          "original": "img/originales/neutrogena-hydro-boost-agua-micelar-400ml/1.jpg",
+          "ancho": 800,
+          "alto": 800,
+          "origen": "https://cdn1.telesco.pe/file/fly6Palo0iVzP5QtDuWBltb0anOZX2ZeRDTQg62w3WyRqA_pd9C74ovst9OqN70GzJNahkkBp5eeaJMmrR-hUINyW01aph5i0vIxj3eLRW-okxuZMC14OdnFuIZObpRuZWvXofjSjC72PaV0NZlOmBbmubZokrXcCwcCw9bSoylvO69gWaAXohotB5xCzyy96MZwnWmGAe26Q6-a2LLdbNW7kp02kfQKcaRZjjNYa10owVKyatriJSn2FTaXWF2SzRc9OdY2XaqgsbcgW3fmH3sT95je3OWXVfrQDHV21mTyMDrvH2wJ4kCeWRsiAnX17D_gY2uwGmBjhSiItSpNfw.jpg",
+          "descargado": "2026-12-08"
+        }
+      ]
+    },
+    {
       "slug": "combo-noche-cerave",
       "id": "combo-noche-cerave",
       "nombre": "Kit rutina de noche: Cetaphil + CeraVe PM",

@@ -308,6 +308,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-neutrogena-hydro-boost-micelar"
+        }
+      ],
+      "destination": "/p/neutrogena-hydro-boost-agua-micelar-400ml.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],
