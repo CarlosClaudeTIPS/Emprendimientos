@@ -1320,6 +1320,25 @@
       ]
     },
     {
+      "slug": "control-powera-alambrico-xbox-series-rojo",
+      "id": "enc-powera-xbox-rojo",
+      "nombre": "Control alámbrico PowerA para Xbox Series X|S, rojo",
+      "og": "img/og/control-powera-alambrico-xbox-series-rojo.jpg",
+      "descargado": "2026-12-08",
+      "imagenes": [
+        {
+          "archivo": "img/productos/control-powera-alambrico-xbox-series-rojo/1.jpg",
+          "webp": "img/productos/control-powera-alambrico-xbox-series-rojo/1.webp",
+          "chica": "img/productos/control-powera-alambrico-xbox-series-rojo/1-400.jpg",
+          "original": "img/originales/control-powera-alambrico-xbox-series-rojo/1.jpg",
+          "ancho": 800,
+          "alto": 800,
+          "origen": "https://cdn1.telesco.pe/file/f75KfGTAsfVHFA8MnROX_etZmY-biC-G1jl7fPduhuS6TX2FuDKkquQ01rEq2XR-On8neddA-s_OHRj0uHh7HLTAm-C73XDJX1WgnUuzlZTV6MEXjG6ge6lAY6iWnQgO2UGgKmso2wSQfL1x8v1Giexj5LgsIAI3gXyAm6n4025KwNCzpv5OFcHNxi-dOPkA2pZv20xCOUXI906vAsXL6qiZZiaY42OK5FQoBXa1-hRGvj_vfDCGlwGfIAgwxpzRcGiMCEFnwPUpsGy19cl1Kr1KON4kMbZVu-dexwCeMK4E9x7yOE-_x8Uuq_xuaxb8mQAGNUEwlmgDLVocYk14Kw.jpg",
+          "descargado": "2026-12-08"
+        }
+      ]
+    },
+    {
       "slug": "combo-noche-cerave",
       "id": "combo-noche-cerave",
       "nombre": "Kit rutina de noche: Cetaphil + CeraVe PM",

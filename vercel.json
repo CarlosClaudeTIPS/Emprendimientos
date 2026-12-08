@@ -392,6 +392,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-powera-xbox-rojo"
+        }
+      ],
+      "destination": "/p/control-powera-alambrico-xbox-series-rojo.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],
