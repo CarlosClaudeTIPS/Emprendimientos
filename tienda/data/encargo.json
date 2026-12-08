@@ -428,6 +428,24 @@
       ]
     },
     {
+      "id": "enc-neutrogena-balsamo-desmaquillante",
+      "precio": 61900,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Cuidado personal y belleza",
+      "nombre": "Neutrogena bálsamo desmaquillante con vitamina E, sin fragancia, 59 ml",
+      "descripcion": "Bálsamo que se vuelve aceite y disuelve el maquillaje, incluso el resistente al agua, sin fragancia.",
+      "descripcionLarga": "Marca: Neutrogena (EE. UU.)\nBálsamo desmaquillante de bálsamo a aceite con vitamina E, sin fragancia, 59 ml (2 oz).\n- Se derrite en la piel y disuelve el maquillaje, incluso el resistente al agua.\n- Con vitamina E; deja la piel suave y no tirante.\n- Sin fragancia; probado por oftalmólogos y dermatólogos según el fabricante.\n- Tamaño práctico para viajar.\nCómo se usa:\n- Con las manos y la cara secas, toma una pequeña cantidad y masajéala sobre el maquillaje.\n- Agrega agua para emulsionar y enjuaga bien.\nPrecauciones:\n- Solo uso externo. Evita el contacto directo con los ojos; si entra, enjuaga con agua.\n- Suspende el uso si aparece irritación.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "img/productos/neutrogena-balsamo-desmaquillante-59ml/1.jpg",
+      "ofertaHasta": "",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://cdn1.telesco.pe/file/OyGS8mTAaP3xbkDZkPDCovRxWtkm3usxtJDNLhhYdF7djnACeG1tXaCEGQLd7aCqowyNdA936-37zNYkJmfl9hA7Cu5hh4jaDhUfScxGL7_dJt6yC0YOv6Qb4l2JAjfAI0-NF10LHI1X0y1Wr4iz9C_8_x9VIWw_rLGGMR8eWzVbqBeZ302QCcoAOCBaxxZ9NUWT7bWq3pjbwOWwQxq9Oq72BdEf2yW96znC1ue-ZadRF28E8i6vtcUJR_aOWtJRRGPN1fPi26y7TBEXt7AbxUAMktuVqV_-OK8BXobHJ6AqYE7a30zqa5PElJLUGEplW2sEXh1UfNmJwU95vOC3kQ.jpg",
+      "fotos": [
+        "img/productos/neutrogena-balsamo-desmaquillante-59ml/1.jpg"
+      ]
+    },
+    {
       "id": "enc-neutrogena-collagen-bank-serum",
       "precio": 78900,
       "estado": "Disponible",
@@ -533,6 +551,24 @@
       "fotoOrigen": "https://cdn1.telesco.pe/file/BfmHk1olxQSzEhI6qVmucqddEGSw9Gjcn6sW__umztk8ijarlfiqzjMxsO5QXlenVT_ctJOEtWxRVvTc6OXtDg5EAxiMwKVbCpo_qkB1onMHjwv5t9ex_EYnlhv-FeQRJH8Vi8qH_QhUN-1ywsoK8dZPSVQpOk4moVqgGGxADcSM72zuJoOLiMvOgMipFlihaOlU4L7hQgPspVKMJTknw2TTTJSJYMANOhBhsPB1xT5CNayPFL6gHDVDLCG91DdAsUJOGBVgBkiIM6f_nw7xoAAqjrzq4Cb6CgY_OwMatiMS3r4xQfJWWfH7f0eP-C_Kk8RJvtMf9BjBGBMd8l38xQ.jpg",
       "fotos": [
         "img/productos/secador-shark-speedstyle-essential/1.jpg"
+      ]
+    },
+    {
+      "id": "enc-drmelaxin-balsamo-vitamina-c",
+      "precio": 80900,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Cuidado personal y belleza",
+      "nombre": "Bálsamo multiuso Dr.Melaxin con vitamina C y E y ácido ferúlico",
+      "descripcion": "Bálsamo coreano en barra con vitamina C, vitamina E y ácido ferúlico para iluminar y proteger la piel durante el día.",
+      "descripcionLarga": "Marca: Dr.Melaxin (Corea)\nBálsamo multiuso en barra Mela-C·E Ferulic Core Multi Balm.\n- Vitamina C y vitamina E con ácido ferúlico: ayudan a dar luminosidad y a proteger la piel del desgaste diario.\n- Formato en barra, cómodo y sin ensuciar: se aplica directo sobre la piel, encima o debajo del maquillaje.\n- Hidrata y suaviza zonas puntuales: mejillas, contorno de ojos, labios o cutículas.\nCómo se usa:\n- Sobre la piel limpia (o encima del maquillaje), pasa la barra por la zona y da golpecitos suaves con los dedos.\n- Para la rutina de día, úsalo antes del protector solar.\nPrecauciones:\n- Solo para uso externo; evita el contacto directo con los ojos.\n- La vitamina C puede picar en pieles muy sensibles: prueba primero en una zona pequeña.\n- No lo mezcles en la misma rutina con retinol ni exfoliantes fuertes.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "img/productos/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1.jpg",
+      "ofertaHasta": "",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://cdn1.telesco.pe/file/czZxY9_UBie_waVmpHyjqmnUxLtp9JyMBNuktm8CSrqJUZjsjmQ5nP_GhyR6YH9_ig9u4crg4z-5PgjLu75epboHjCBEFycPQDUg1_ybbgm6oRBRPu73rreelUIi3AhuA1R2lJq3D5ZoWsWbEYVhT9eIZPUmvgzpGdjHFtKgPAxLb2RiLJOVQEN2AexB45_Jb9xwF2sKmNdRaNt7v5GQDR_6MoTe-6eNq6MSzLAluZM13tstDHxd0UATcMkFD0O25iZ4D-HNUXhW-gH1-te7rjLipe0xXnGJCiv_IYZxRN877BWI2SltIdyAd8olBl6QnWG0NEoz2ouGEAdElkJdMg.jpg",
+      "fotos": [
+        "img/productos/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1.jpg"
       ]
     },
     {

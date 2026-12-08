@@ -284,6 +284,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-neutrogena-balsamo-desmaquillante"
+        }
+      ],
+      "destination": "/p/neutrogena-balsamo-desmaquillante-59ml.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "enc-neutrogena-collagen-bank-serum"
         }
       ],
@@ -348,6 +360,18 @@
         }
       ],
       "destination": "/p/secador-shark-speedstyle-essential.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "enc-drmelaxin-balsamo-vitamina-c"
+        }
+      ],
+      "destination": "/p/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico.html",
       "permanent": true
     },
     {
