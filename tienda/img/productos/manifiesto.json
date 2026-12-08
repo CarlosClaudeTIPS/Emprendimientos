@@ -1206,6 +1206,25 @@
       ]
     },
     {
+      "slug": "neutrogena-collagen-bank-serum-vitamina-c",
+      "id": "enc-neutrogena-collagen-bank-serum",
+      "nombre": "Neutrogena Collagen Bank sérum facial con vitamina C 15 %, péptidos y PHA 2 %",
+      "og": "img/og/neutrogena-collagen-bank-serum-vitamina-c.jpg",
+      "descargado": "2026-12-08",
+      "imagenes": [
+        {
+          "archivo": "img/productos/neutrogena-collagen-bank-serum-vitamina-c/1.jpg",
+          "webp": "img/productos/neutrogena-collagen-bank-serum-vitamina-c/1.webp",
+          "chica": "img/productos/neutrogena-collagen-bank-serum-vitamina-c/1-400.jpg",
+          "original": "img/originales/neutrogena-collagen-bank-serum-vitamina-c/1.jpg",
+          "ancho": 800,
+          "alto": 800,
+          "origen": "https://cdn1.telesco.pe/file/q-9X_vZu5ifSoVqKv5gjxG9kGu78xf1uw9v9XH2-xT_3y7M0PdePv7_O0FH5sPoQtUmOB4f4Z8ZVui1giHVl5fsY8U9K9FZMK8CNmhcVhX1ls1vWpV0aYzhWFGjWsy7jqw77lbapoFdKXVdPEfxYFjHS8ADJtHQaP1pAd7r2yM2FZ6bK8jAXMYEWmQG6KkTqNpFFgznYX4MalVTjwFSXpsbA0h_vDx1XiPeym1uo29QL2vOuEUNNgYc-IKr6HDiUMZO8bEKx22TQFm8-B8O1AQ2jevs7DragTAceuy4fMC0tQrX-SlA973pKngIDSH3xCcp9Jh-pjy1cAqr6XEvWJw.jpg",
+          "descargado": "2026-12-08"
+        }
+      ]
+    },
+    {
       "slug": "combo-noche-cerave",
       "id": "combo-noche-cerave",
       "nombre": "Kit rutina de noche: Cetaphil + CeraVe PM",

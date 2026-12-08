@@ -272,6 +272,42 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-cetaphil-aceite-espuma"
+        }
+      ],
+      "destination": "/p/cetaphil-limpiador-aceite-espuma-240ml.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "enc-neutrogena-balsamo-desmaquillante"
+        }
+      ],
+      "destination": "/p/neutrogena-balsamo-desmaquillante-59ml.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "enc-neutrogena-collagen-bank-serum"
+        }
+      ],
+      "destination": "/p/neutrogena-collagen-bank-serum-vitamina-c.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],
