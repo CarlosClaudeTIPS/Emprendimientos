@@ -1244,6 +1244,25 @@
       ]
     },
     {
+      "slug": "neutrogena-protector-solar-spf45-x2",
+      "id": "enc-neutrogena-solar-spf45-x2",
+      "nombre": "Neutrogena loción solar SPF 45 resistente al agua, paquete de 2",
+      "og": "img/og/neutrogena-protector-solar-spf45-x2.jpg",
+      "descargado": "2026-12-08",
+      "imagenes": [
+        {
+          "archivo": "img/productos/neutrogena-protector-solar-spf45-x2/1.jpg",
+          "webp": "img/productos/neutrogena-protector-solar-spf45-x2/1.webp",
+          "chica": "img/productos/neutrogena-protector-solar-spf45-x2/1-400.jpg",
+          "original": "img/originales/neutrogena-protector-solar-spf45-x2/1.jpg",
+          "ancho": 800,
+          "alto": 800,
+          "origen": "https://cdn1.telesco.pe/file/DbT63uN46vD_0iKh6Wa39w3IuZG30YHuz8F0SWkufuDHqiGoyS5KpD6z0ctn4XhANH0e1huerYtGGAg8oSh7NqT_kEzihP3WnO9rpNTJpBXTezWXWXXIlXQ8BwR3ohaBwq53ejXdlUufdLI7lN-se8Kt2okOHp6edwrrDmpNjuevXAo9O5_jVmHJMOlmwE8vHOrViH66FPYaRQpGO2x0C1Q15oyDFaHa2DcpUUqShosA6cl-P5iwr-hzolFafITqV71_V0gDVSTZjof-NeJOchFBIedl5P7CnAA-WE0IiokhhrafyK63KioqcPaRVOuZz-zK6Uxn4W9l4eF_SqhA2w.jpg",
+          "descargado": "2026-12-08"
+        }
+      ]
+    },
+    {
       "slug": "combo-noche-cerave",
       "id": "combo-noche-cerave",
       "nombre": "Kit rutina de noche: Cetaphil + CeraVe PM",

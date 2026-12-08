@@ -480,6 +480,24 @@
       "fotos": [
         "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1.jpg"
       ]
+    },
+    {
+      "id": "enc-neutrogena-solar-spf45-x2",
+      "precio": 78900,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Cuidado personal y belleza",
+      "nombre": "Neutrogena loción solar SPF 45 resistente al agua, paquete de 2",
+      "descripcion": "Dos protectores solares Neutrogena SPF 45 de amplio espectro, resistentes al agua, para cara y cuerpo.",
+      "descripcionLarga": "Marca: Neutrogena (EE. UU.)\nPaquete de 2 lociones protectoras solares SPF 45 de amplio espectro (UVA y UVB), resistentes al agua.\n- Protección alta para el día a día, la playa o el deporte.\n- Resistente al agua hasta 80 minutos, según el fabricante.\n- Textura ligera que se absorbe rápido.\n- Dos unidades: una para la casa y otra para llevar.\nCómo se usa:\n- Aplica generosamente 15 minutos antes de salir al sol.\n- Vuelve a aplicar por lo menos cada 2 horas, y después de nadar, sudar o secarte con toalla.\nPrecauciones:\n- Solo uso externo. Evita el contacto con los ojos; si entra, enjuaga con agua.\n- No lo apliques sobre piel lastimada.\n- Niños menores de 6 meses: consulta con el pediatra.\n- Suspende el uso si aparece sarpullido.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "img/productos/neutrogena-protector-solar-spf45-x2/1.jpg",
+      "ofertaHasta": "",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://cdn1.telesco.pe/file/DbT63uN46vD_0iKh6Wa39w3IuZG30YHuz8F0SWkufuDHqiGoyS5KpD6z0ctn4XhANH0e1huerYtGGAg8oSh7NqT_kEzihP3WnO9rpNTJpBXTezWXWXXIlXQ8BwR3ohaBwq53ejXdlUufdLI7lN-se8Kt2okOHp6edwrrDmpNjuevXAo9O5_jVmHJMOlmwE8vHOrViH66FPYaRQpGO2x0C1Q15oyDFaHa2DcpUUqShosA6cl-P5iwr-hzolFafITqV71_V0gDVSTZjof-NeJOchFBIedl5P7CnAA-WE0IiokhhrafyK63KioqcPaRVOuZz-zK6Uxn4W9l4eF_SqhA2w.jpg",
+      "fotos": [
+        "img/productos/neutrogena-protector-solar-spf45-x2/1.jpg"
+      ]
     }
   ]
 }

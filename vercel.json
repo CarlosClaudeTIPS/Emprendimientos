@@ -320,6 +320,18 @@
         {
           "type": "query",
           "key": "p",
+          "value": "enc-neutrogena-solar-spf45-x2"
+        }
+      ],
+      "destination": "/p/neutrogena-protector-solar-spf45-x2.html",
+      "permanent": true
+    },
+    {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
           "value": "combo-noche-cerave"
         }
       ],
