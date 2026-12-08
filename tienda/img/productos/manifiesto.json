@@ -1282,6 +1282,44 @@
       ]
     },
     {
+      "slug": "secador-shark-speedstyle-essential",
+      "id": "enc-shark-speedstyle-essential",
+      "nombre": "Secador Shark SpeedStyle Essential de alta velocidad con concentrador",
+      "og": "img/og/secador-shark-speedstyle-essential.jpg",
+      "descargado": "2026-12-08",
+      "imagenes": [
+        {
+          "archivo": "img/productos/secador-shark-speedstyle-essential/1.jpg",
+          "webp": "img/productos/secador-shark-speedstyle-essential/1.webp",
+          "chica": "img/productos/secador-shark-speedstyle-essential/1-400.jpg",
+          "original": "img/originales/secador-shark-speedstyle-essential/1.jpg",
+          "ancho": 800,
+          "alto": 800,
+          "origen": "https://cdn1.telesco.pe/file/BfmHk1olxQSzEhI6qVmucqddEGSw9Gjcn6sW__umztk8ijarlfiqzjMxsO5QXlenVT_ctJOEtWxRVvTc6OXtDg5EAxiMwKVbCpo_qkB1onMHjwv5t9ex_EYnlhv-FeQRJH8Vi8qH_QhUN-1ywsoK8dZPSVQpOk4moVqgGGxADcSM72zuJoOLiMvOgMipFlihaOlU4L7hQgPspVKMJTknw2TTTJSJYMANOhBhsPB1xT5CNayPFL6gHDVDLCG91DdAsUJOGBVgBkiIM6f_nw7xoAAqjrzq4Cb6CgY_OwMatiMS3r4xQfJWWfH7f0eP-C_Kk8RJvtMf9BjBGBMd8l38xQ.jpg",
+          "descargado": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "slug": "dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico",
+      "id": "enc-drmelaxin-balsamo-vitamina-c",
+      "nombre": "Bálsamo multiuso Dr.Melaxin con vitamina C y E y ácido ferúlico",
+      "og": "img/og/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico.jpg",
+      "descargado": "2026-12-08",
+      "imagenes": [
+        {
+          "archivo": "img/productos/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1.jpg",
+          "webp": "img/productos/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1.webp",
+          "chica": "img/productos/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1-400.jpg",
+          "original": "img/originales/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1.jpg",
+          "ancho": 800,
+          "alto": 800,
+          "origen": "https://cdn1.telesco.pe/file/czZxY9_UBie_waVmpHyjqmnUxLtp9JyMBNuktm8CSrqJUZjsjmQ5nP_GhyR6YH9_ig9u4crg4z-5PgjLu75epboHjCBEFycPQDUg1_ybbgm6oRBRPu73rreelUIi3AhuA1R2lJq3D5ZoWsWbEYVhT9eIZPUmvgzpGdjHFtKgPAxLb2RiLJOVQEN2AexB45_Jb9xwF2sKmNdRaNt7v5GQDR_6MoTe-6eNq6MSzLAluZM13tstDHxd0UATcMkFD0O25iZ4D-HNUXhW-gH1-te7rjLipe0xXnGJCiv_IYZxRN877BWI2SltIdyAd8olBl6QnWG0NEoz2ouGEAdElkJdMg.jpg",
+          "descargado": "2026-12-08"
+        }
+      ]
+    },
+    {
       "slug": "combo-noche-cerave",
       "id": "combo-noche-cerave",
       "nombre": "Kit rutina de noche: Cetaphil + CeraVe PM",
