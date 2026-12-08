@@ -516,6 +516,36 @@
       "fotos": [
         "img/productos/revlon-one-step-volumizer-plus-cepillo-secador/1.jpg"
       ]
+    },
+    {
+      "id": "enc-cetaphil-crema-hidratante-x3",
+      "precio": 75900,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Cuidado personal y belleza",
+      "nombre": "Cetaphil crema hidratante piel seca y sensible, pack de 3 × 85 g",
+      "descripcion": "Tres tubos de la crema hidratante Cetaphil sin fragancia, para cara y cuerpo de piel seca y sensible.",
+      "descripcionLarga": "Marca: Cetaphil (recomendada por dermatólogos)\nPack de 3 tubos de 85 g (3 oz) de crema hidratante para piel seca y sensible.\n- Sin fragancia, no comedogénica: no tapa los poros ni irrita.\n- Textura rica que hidrata intensamente y ayuda a reparar la barrera de la piel.\n- Sirve para cara y cuerpo; ideal para manos, codos y zonas muy resecas.\nCómo se usa:\n- Aplica sobre la piel limpia, una o dos veces al día, con un masaje suave hasta que se absorba.\n- El tamaño de 85 g es cómodo para llevar en el bolso o de viaje.\nPrecauciones:\n- Solo para uso externo; evita el contacto con los ojos.\n- Si aparece irritación, suspende el uso.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "",
+      "ofertaHasta": "",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://cdn1.telesco.pe/file/tt9-eDiSR0RHnAo_YYHiRnZSTC9zmDUXBBbfPGHVcLU1LxoM7X0Tlbzv0f6pNoaMfaWhqdTEFWEdmdax3uQNAUWvfpr7cp6TVnZbI_s181Q8_GlNZJ9Vq5rTm4xnKOj3imBQ0pzVH2m43HEmzJyeqGYvERd8uV3KuKnFewInN2zqyXXIQecsC5pSN51rvF9ODbHG4IqCi8Kgx56dyyWXT0uWjNLmYGFezmuTIUtiVRfLfXcQVjpYVGN8tF4Tgh34qlBQQyz0qDc1k8Q"
+    },
+    {
+      "id": "enc-comedero-automatico-4l",
+      "precio": 120900,
+      "estado": "Disponible",
+      "modalidad": "Por encargo",
+      "unidades": "",
+      "categoria": "Mascotas",
+      "nombre": "Comedero automático 4 L para perros y gatos con control por app",
+      "descripcion": "Programa las comidas de tu mascota desde el celular: horarios y porciones automáticas, con depósito de 4 litros.",
+      "descripcionLarga": "Marca: Lepestory\nComedero automático de 4 litros para perros y gatos, con control desde el celular por WiFi.\n- Programa desde la app los horarios y la cantidad de comida de cada ración.\n- Depósito de 4 L para comida seca (croquetas), suficiente para varios días.\n- Dispensa solo, así tu mascota come a su hora aunque no estés en casa.\n- Color blanco, fácil de limpiar.\nCómo se usa:\n- Conéctalo a la corriente, descarga la app indicada en el manual y vincúlalo a tu WiFi.\n- Llena el depósito con croquetas secas y programa las raciones.\nPrecauciones:\n- Solo para comida seca; no uses comida húmeda ni croquetas muy grandes.\n- Revisa el depósito y limpia el plato con frecuencia.\n- Las instrucciones y la app pueden venir en inglés.\n- Por encargo: llega en máximo 15 días.",
+      "foto": "",
+      "ofertaHasta": "",
+      "guia": "Guía de uso",
+      "fotoOrigen": "https://cdn1.telesco.pe/file/dD2Q5wWYMeNl1v015XkfHvyjnrjF7gxi_R2-_J-p8yw6g0_JNOS44rbqejUXKIb8SCYHxwao8pMnGqTsYPpWo4JBaRg2qJvklt1z8L1wpzVb1hfra0K9CGSgytzKfZpLHCoe7tp3cxo_ayfxdHG4KLEN4rUj4flomsFKlTem6SDxFyN2j-Wl8fSUMZ77TpWafJEJa--xTEZUYnLBd8eWggWlrk_x0mQUtGWSJA3nXViecoNiR0qmECcqcq_Xl7aSkCXyC2fGDX4wles"
     }
   ]
 }
