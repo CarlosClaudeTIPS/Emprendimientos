@@ -71,7 +71,7 @@ T.agregarEncargo(catalogo, encargo); T.agregarCombos(catalogo, combos);
 catalogo.productos = catalogo.productos.map(T.normalizarProducto);
 T.datos = { config, catalogo };
 
-const dataUri = (ruta) => { const f = join(raiz, ruta.replace(/\.jpg$/, '-400.webp')); return existsSync(f) ? 'data:image/webp;base64,' + readFileSync(f).toString('base64') : ''; };
+const dataUri = (ruta) => { if (!ruta) return ''; const f = join(raiz, ruta.replace(/\.jpg$/, '-400.webp')); return existsSync(f) ? 'data:image/webp;base64,' + readFileSync(f).toString('base64') : ''; };
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const precio = (n) => n == null ? '—' : '$' + Math.round(Number(n) || 0).toLocaleString('es-CO');
 const slug = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
