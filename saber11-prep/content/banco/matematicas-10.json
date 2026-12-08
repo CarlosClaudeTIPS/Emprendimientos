@@ -1,0 +1,2908 @@
+[
+  {
+    "id": "MAT-161",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Operaciones con racionales",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una receta de arroz con leche usa 3/4 de litro de leche. Para una reunión se prepara el triple de la receta y ya se tiene 1 litro y medio de leche. ¿Cuánta leche falta comprar?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "3/4 de litro",
+        "correcta": true,
+        "explicacion": "El triple de 3/4 es 9/4 de litro, es decir 2 litros y cuarto. Como ya hay 1 litro y medio, que equivale a 6/4, faltan 9/4 menos 6/4, o sea 3/4 de litro.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "1/4 de litro",
+        "correcta": false,
+        "explicacion": "Resulta de restar 3/4 de 1 litro, como si solo se preparara una receta y se dispusiera de un litro. El problema pide el triple de la receta y la leche disponible es 1,5 litros.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Ignoró que la receta se triplica."
+      },
+      {
+        "clave": "C",
+        "texto": "1 litro y cuarto",
+        "correcta": false,
+        "explicacion": "Aparece al restar 1 litro (en vez de 1,5) de los 9/4 que se necesitan. Hay que descontar también el medio litro ya disponible.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Olvidó el medio litro al restar."
+      },
+      {
+        "clave": "D",
+        "texto": "2 litros y cuarto",
+        "correcta": false,
+        "explicacion": "Es la cantidad total que se necesita para el triple de la receta, pero la pregunta es cuánto falta comprar después de descontar lo que ya se tiene.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Respondió el total necesario, no el faltante."
+      }
+    ],
+    "explicacion": "Primero se calcula lo necesario: 3 × 3/4 = 9/4 = 2,25 litros. Luego se descuenta lo disponible: 2,25 − 1,5 = 0,75 litros, que es 3/4 de litro.",
+    "que_identificar": "La operación encadenada: triplicar la fracción y luego restar la cantidad disponible, expresada en la misma unidad.",
+    "que_revisar": "Operaciones con fracciones y decimales: suma con común denominador, multiplicación y división de fracciones, conversión entre fracción, decimal y porcentaje.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "fracciones",
+      "problema"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "racionales"
+  },
+  {
+    "id": "MAT-162",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Aritmética y números",
+    "subtema": "Operaciones con racionales",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "En una encuesta escolar, 2/5 de los estudiantes prefieren fútbol, 0,35 prefieren baloncesto y el 25 % restante prefiere otros deportes. ¿Cuál de las siguientes afirmaciones es correcta?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "El baloncesto es la preferencia mayoritaria porque 0,35 es mayor que 2/5.",
+        "correcta": false,
+        "explicacion": "Compara una fracción con un decimal sin convertir: 2/5 = 0,40, que es mayor que 0,35. El fútbol tiene más preferencia que el baloncesto.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Comparó 2/5 con 0,35 sin pasarlos a la misma representación."
+      },
+      {
+        "clave": "B",
+        "texto": "Los datos son inconsistentes porque las tres partes suman más del 100 %.",
+        "correcta": false,
+        "explicacion": "40 % + 35 % + 25 % = 100 %, de modo que los datos sí son consistentes. El error suele venir de tomar 2/5 como 2,5 o como 25 %.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Convirtió mal la fracción 2/5 a porcentaje."
+      },
+      {
+        "clave": "C",
+        "texto": "El fútbol es la preferencia mayoritaria, con 5 puntos porcentuales más que el baloncesto.",
+        "correcta": true,
+        "explicacion": "2/5 equivale a 0,40, es decir al 40 %. Como el baloncesto tiene 35 % y otros deportes 25 %, el fútbol es la mayor preferencia y supera al baloncesto en 5 puntos. Las tres partes suman 100 %.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "Fútbol y baloncesto tienen la misma preferencia, pues 2/5 se escribe también como 0,35.",
+        "correcta": false,
+        "explicacion": "2/5 = 4/10 = 0,40, no 0,35. Los porcentajes son 40 % para fútbol y 35 % para baloncesto, así que no son iguales.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió la escritura decimal de 2/5."
+      }
+    ],
+    "explicacion": "Para comparar es necesario llevar todo a una misma representación: 2/5 = 0,40 = 40 %, 0,35 = 35 % y 25 %. Así se ve que el fútbol es mayoritario y que las partes suman 100 %.",
+    "que_identificar": "Que los datos vienen en tres representaciones distintas (fracción, decimal y porcentaje) y hay que unificarlas antes de comparar.",
+    "que_revisar": "Operaciones con fracciones y decimales: suma con común denominador, multiplicación y división de fracciones, conversión entre fracción, decimal y porcentaje.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "fracciones",
+      "porcentajes",
+      "decimales"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "racionales"
+  },
+  {
+    "id": "MAT-163",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Aritmética y números",
+    "subtema": "Números enteros y orden",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": {
+      "tipo": "tabla",
+      "titulo": "Temperatura mínima por ciudad",
+      "columnas": [
+        "Ciudad",
+        "Temperatura (°C)"
+      ],
+      "filas": [
+        [
+          "P",
+          "4"
+        ],
+        [
+          "Q",
+          "−3"
+        ],
+        [
+          "R",
+          "−12"
+        ],
+        [
+          "S",
+          "−7"
+        ]
+      ]
+    },
+    "enunciado": "La tabla muestra la temperatura mínima registrada en cuatro ciudades una misma noche. ¿En cuál ciudad la temperatura fue más baja?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Ciudad P, con 4 °C",
+        "correcta": false,
+        "explicacion": "La temperatura de 4 °C, la única positiva, resulta ser la mayor de todas, no la menor. Quien la elige está pensando en el número más pequeño sin considerar el signo.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Leyó los valores ignorando el signo."
+      },
+      {
+        "clave": "B",
+        "texto": "Ciudad R, con −12 °C",
+        "correcta": true,
+        "explicacion": "En los números negativos, el de mayor valor absoluto es el menor. −12 está más a la izquierda en la recta numérica que −7, −3 y 4, así que fue la temperatura más baja.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "Ciudad Q, con −3 °C",
+        "correcta": false,
+        "explicacion": "−3 es el negativo más cercano a cero, por lo que es la mayor de las tres temperaturas negativas, no la menor.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Pensó que el negativo con menor valor absoluto era el menor."
+      },
+      {
+        "clave": "D",
+        "texto": "Ciudad S, con −7 °C",
+        "correcta": false,
+        "explicacion": "−7 está entre −12 y −3 en la recta numérica; es más baja que −3 pero no tanto como −12.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Comparó solo dos de los valores negativos."
+      }
+    ],
+    "explicacion": "Al ordenar enteros, los negativos siempre son menores que los positivos y, entre negativos, es menor el que tiene mayor valor absoluto: −12 < −7 < −3 < 4. La temperatura más baja fue −12 °C.",
+    "que_identificar": "Que la pregunta pide la temperatura más baja, y que entre negativos el orden se invierte respecto al valor absoluto.",
+    "que_revisar": "Números enteros: recta numérica, comparación y orden de negativos, suma y resta con signo, valor absoluto como distancia.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 60,
+    "etiquetas": [
+      "enteros",
+      "orden",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enteros_orden"
+  },
+  {
+    "id": "MAT-164",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Números enteros y orden",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un ascensor parte del piso 3. Baja 5 pisos, luego sube 2 y finalmente baja 4. Los sótanos se numeran con enteros negativos y el edificio sí tiene un nivel 0 (la calle). ¿En qué nivel termina el ascensor?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Nivel −7",
+        "correcta": false,
+        "explicacion": "Resulta de sumar todos los movimientos como si fueran bajadas: 3 − 5 − 2 − 4 = −8, o de perder el signo del movimiento hacia arriba. El “sube 2” debe sumarse.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Trató la subida como una bajada más."
+      },
+      {
+        "clave": "B",
+        "texto": "Nivel 4",
+        "correcta": false,
+        "explicacion": "Es el resultado si se ignoran los signos y se calcula 3 − 5 + 2 + 4 o si se toma el valor absoluto del resultado. El recorrido neto es hacia abajo.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Perdió el signo del resultado final."
+      },
+      {
+        "clave": "C",
+        "texto": "Nivel −2",
+        "correcta": false,
+        "explicacion": "Es la posición después del primer movimiento (3 − 5 = −2), pero faltan los dos movimientos siguientes.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Se detuvo en el primer movimiento."
+      },
+      {
+        "clave": "D",
+        "texto": "Nivel −4",
+        "correcta": true,
+        "explicacion": "3 − 5 = −2; luego −2 + 2 = 0; finalmente 0 − 4 = −4. El ascensor termina cuatro niveles bajo la calle.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Cada movimiento se traduce en una suma con signo: 3 − 5 + 2 − 4 = −4. Es útil seguir el recorrido en una recta numérica vertical.",
+    "que_identificar": "Que bajar se representa con un número negativo y subir con uno positivo, y que las operaciones se encadenan en orden.",
+    "que_revisar": "Números enteros: recta numérica, comparación y orden de negativos, suma y resta con signo, valor absoluto como distancia.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "enteros",
+      "suma_con_signo",
+      "problema"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enteros_orden"
+  },
+  {
+    "id": "MAT-165",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Aritmética y números",
+    "subtema": "Números enteros y orden",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Camila afirma: “Si un número entero a es menor que otro entero b, entonces −a es menor que −b”. Para probar que la afirmación es falsa basta un contraejemplo. ¿Cuál de los siguientes sirve?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "a = 2 y b = 5, porque 2 < 5 pero −2 > −5.",
+        "correcta": true,
+        "explicacion": "Se cumple la hipótesis (2 < 5) y falla la conclusión, pues −2 está a la derecha de −5 en la recta numérica, es decir −2 > −5. Multiplicar por −1 invierte el orden, así que la afirmación es falsa.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "a = 5 y b = 2, porque −5 < −2.",
+        "correcta": false,
+        "explicacion": "Aquí no se cumple la hipótesis de la afirmación (5 no es menor que 2), de modo que el caso no dice nada sobre ella. Un contraejemplo debe cumplir la hipótesis y fallar la conclusión.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No verificó que el caso cumpliera la hipótesis a < b."
+      },
+      {
+        "clave": "C",
+        "texto": "a = −3 y b = −3, porque −a y −b son iguales.",
+        "correcta": false,
+        "explicacion": "Con a = b no se cumple a < b, así que no es un caso de la afirmación. Además, que los opuestos sean iguales no contradice nada.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó un caso donde la hipótesis no se cumple."
+      },
+      {
+        "clave": "D",
+        "texto": "a = 0 y b = 0, porque el opuesto de cero es cero.",
+        "correcta": false,
+        "explicacion": "Cero no es menor que cero; la hipótesis no se cumple y el ejemplo no refuta la afirmación.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Buscó un caso llamativo en lugar de uno que cumpla a < b."
+      }
+    ],
+    "explicacion": "Al multiplicar una desigualdad por −1 el orden se invierte: si a < b entonces −a > −b. El contraejemplo válido cumple a < b (2 < 5) y muestra que −a > −b (−2 > −5).",
+    "que_identificar": "Que un contraejemplo debe satisfacer la hipótesis y contradecir la conclusión.",
+    "que_revisar": "Números enteros: recta numérica, comparación y orden de negativos, suma y resta con signo, valor absoluto como distancia.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "enteros",
+      "orden",
+      "contraejemplo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enteros_orden"
+  },
+  {
+    "id": "MAT-166",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Divisibilidad, múltiplos y divisores",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Tres rutas de bus salen de la misma estación a las 6:00 a. m. La ruta 1 pasa cada 12 minutos, la ruta 2 cada 18 minutos y la ruta 3 cada 30 minutos. ¿A qué hora vuelven a salir las tres rutas al mismo tiempo por primera vez?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "A las 7:00 a. m.",
+        "correcta": false,
+        "explicacion": "60 minutos es múltiplo de 12 y de 30, pero no de 18 (60 ÷ 18 no es entero). A las 7:00 la ruta 2 no sale.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Tomó el mcm de solo dos de las frecuencias."
+      },
+      {
+        "clave": "B",
+        "texto": "A las 6:06 a. m.",
+        "correcta": false,
+        "explicacion": "6 es el máximo común divisor de 12, 18 y 30, no el mínimo común múltiplo. A los 6 minutos no ha salido ningún bus todavía.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió mcd con mcm."
+      },
+      {
+        "clave": "C",
+        "texto": "A las 9:00 a. m.",
+        "correcta": true,
+        "explicacion": "Se busca el mínimo común múltiplo de 12, 18 y 30. Factorizando: 12 = 2²·3, 18 = 2·3², 30 = 2·3·5, así que el mcm es 2²·3²·5 = 180 minutos, es decir 3 horas. Coinciden a las 9:00 a. m.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "A las 12:00 m.",
+        "correcta": false,
+        "explicacion": "360 minutos sí es múltiplo común de los tres, pero no es el primero: 180 minutos también lo es y ocurre antes.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Multiplicó los números o tomó un múltiplo común que no es el mínimo."
+      }
+    ],
+    "explicacion": "Las coincidencias ocurren en los múltiplos comunes de las tres frecuencias. El primero es el mcm(12, 18, 30) = 180 minutos = 3 horas, de modo que la primera coincidencia después de las 6:00 es a las 9:00 a. m.",
+    "que_identificar": "Que la palabra “primera vez” pide el mínimo común múltiplo, no un múltiplo común cualquiera ni el mcd.",
+    "que_revisar": "Criterios de divisibilidad, mínimo común múltiplo y máximo común divisor, descomposición en factores primos.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "mcm",
+      "problema"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "divisibilidad"
+  },
+  {
+    "id": "MAT-167",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Aritmética y números",
+    "subtema": "Divisibilidad, múltiplos y divisores",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un estudiante dice que el número 4 731 es divisible por 3 y por 9 “porque la suma de sus cifras es 15, que es múltiplo de 3”. ¿Qué se puede afirmar sobre su razonamiento?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Es correcto en ambos casos, porque todo número divisible por 3 también lo es por 9.",
+        "correcta": false,
+        "explicacion": "Es al revés: todo múltiplo de 9 es múltiplo de 3, pero no todo múltiplo de 3 lo es de 9. Por ejemplo, 6 es divisible por 3 y no por 9.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió la relación entre múltiplos de 3 y de 9."
+      },
+      {
+        "clave": "B",
+        "texto": "Es correcto para el 3, pero no para el 9: la suma 15 es múltiplo de 3 y no de 9, así que 4 731 es divisible por 3 pero no por 9.",
+        "correcta": true,
+        "explicacion": "El criterio del 3 pide que la suma de cifras sea múltiplo de 3 (15 lo es). El criterio del 9 pide que la suma sea múltiplo de 9, y 15 no lo es. En efecto, 4 731 = 3 × 1 577 y 4 731 ÷ 9 no es entero.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "Es incorrecto en ambos casos, porque el número termina en 1 y los múltiplos de 3 terminan en 0, 3, 6 o 9.",
+        "correcta": false,
+        "explicacion": "La última cifra no determina la divisibilidad por 3; por ejemplo 21 termina en 1 y es múltiplo de 3. El criterio correcto es la suma de las cifras.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aplicó un criterio inventado basado en la última cifra."
+      },
+      {
+        "clave": "D",
+        "texto": "Es incorrecto porque la suma de las cifras debe ser exactamente 3 o 9, no un múltiplo.",
+        "correcta": false,
+        "explicacion": "El criterio pide que la suma sea múltiplo de 3 (o de 9), no que sea igual a 3 o 9. Por ejemplo, 48 suma 12 y es divisible por 3.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Entendió mal el enunciado del criterio."
+      }
+    ],
+    "explicacion": "Criterio del 3: la suma de las cifras es múltiplo de 3. Criterio del 9: la suma de las cifras es múltiplo de 9. Como 4 + 7 + 3 + 1 = 15, el número es divisible por 3 y no por 9.",
+    "que_identificar": "Que se están aplicando dos criterios distintos con la misma suma, y que hay que revisar cada uno por separado.",
+    "que_revisar": "Criterios de divisibilidad, mínimo común múltiplo y máximo común divisor, descomposición en factores primos.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "criterios_divisibilidad",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "divisibilidad"
+  },
+  {
+    "id": "MAT-168",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Potenciación y radicación",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un cultivo de bacterias duplica su población cada hora. Si al inicio hay 50 bacterias, ¿cuántas habrá al cabo de 6 horas?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "600",
+        "correcta": false,
+        "explicacion": "Resulta de multiplicar 50 × 2 × 6, como si el crecimiento fuera sumar 100 cada hora. Duplicar seis veces es multiplicar por 2⁶, no por 12.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Trató el crecimiento exponencial como lineal."
+      },
+      {
+        "clave": "B",
+        "texto": "1 600",
+        "correcta": false,
+        "explicacion": "Corresponde a 50 × 2⁵, es decir a 5 duplicaciones. Faltó una hora.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Contó una duplicación menos."
+      },
+      {
+        "clave": "C",
+        "texto": "15 000",
+        "correcta": false,
+        "explicacion": "Corresponde a 50 × 300, un error típico al calcular 6² × ... o al confundir 2⁶ con 6². Hay que elevar 2 a la sexta, no 6 al cuadrado.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió base y exponente."
+      },
+      {
+        "clave": "D",
+        "texto": "3 200",
+        "correcta": true,
+        "explicacion": "Cada hora se multiplica por 2, así que en 6 horas se multiplica por 2⁶ = 64. Entonces 50 × 64 = 3 200 bacterias.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Duplicar cada hora durante 6 horas equivale a multiplicar por 2⁶ = 64. Por tanto, 50 · 2⁶ = 3 200.",
+    "que_identificar": "Que “duplica cada hora” se modela con una potencia de base 2 cuyo exponente es el número de horas.",
+    "que_revisar": "Propiedades de potencias (producto, cociente, potencia de potencia, exponente cero y negativo), raíces cuadradas y cúbicas, relación entre potencia y raíz.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "potencias",
+      "crecimiento"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "potenciacion_radicacion"
+  },
+  {
+    "id": "MAT-169",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Aritmética y números",
+    "subtema": "Potenciación y radicación",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una caja cúbica tiene un volumen de 512 cm³. ¿Cuál es el área de una de sus caras?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "64 cm²",
+        "correcta": true,
+        "explicacion": "La arista es la raíz cúbica de 512, que es 8 cm (8³ = 512). Cada cara es un cuadrado de lado 8, con área 8² = 64 cm².",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "8 cm²",
+        "correcta": false,
+        "explicacion": "8 es la longitud de la arista en centímetros, no el área de la cara. Falta elevar al cuadrado.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Respondió la arista en vez del área."
+      },
+      {
+        "clave": "C",
+        "texto": "256 cm²",
+        "correcta": false,
+        "explicacion": "Resulta de tomar la raíz cuadrada de 512 (≈ 22,6) y luego hacer cuentas inexactas, o de dividir 512 entre 2. El volumen de un cubo es arista al cubo, no al cuadrado.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó raíz cuadrada en lugar de raíz cúbica."
+      },
+      {
+        "clave": "D",
+        "texto": "128 cm²",
+        "correcta": false,
+        "explicacion": "Es 512 ÷ 4, un intento de repartir el volumen entre caras. El volumen no se reparte así: hay que hallar la arista con la raíz cúbica.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Dividió el volumen por un número de caras."
+      }
+    ],
+    "explicacion": "Volumen del cubo = a³, así que a = ∛512 = 8 cm. El área de una cara es a² = 64 cm².",
+    "que_identificar": "Que el dato es un volumen (cubo de la arista) y lo pedido es un área (cuadrado de la arista): primero raíz cúbica, luego potencia cuadrada.",
+    "que_revisar": "Propiedades de potencias (producto, cociente, potencia de potencia, exponente cero y negativo), raíces cuadradas y cúbicas, relación entre potencia y raíz.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "raices",
+      "volumen",
+      "cubo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "potenciacion_radicacion"
+  },
+  {
+    "id": "MAT-170",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Aritmética y números",
+    "subtema": "Potenciación y radicación",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Para simplificar la expresión (3⁴ · 3²) ÷ 3³, un estudiante escribió 3⁸ ÷ 3³ = 3⁵. ¿Cuál es el error y cuál el resultado correcto?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Restó los exponentes en la división; lo correcto es dividirlos: 3⁸ ÷ 3³ = 3⁸ᐟ³.",
+        "correcta": false,
+        "explicacion": "La resta de exponentes en la división sí es correcta. El error estuvo antes, al multiplicar los exponentes del producto en vez de sumarlos.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Ubicó el error en el paso que estaba bien."
+      },
+      {
+        "clave": "B",
+        "texto": "No hay error: el resultado 3⁵ = 243 es correcto.",
+        "correcta": false,
+        "explicacion": "3⁴ · 3² = 81 · 9 = 729 = 3⁶, no 3⁸. Entonces 729 ÷ 27 = 27 = 3³, no 243.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No comprobó con valores numéricos."
+      },
+      {
+        "clave": "C",
+        "texto": "Multiplicó los exponentes en el producto; lo correcto es sumarlos: 3⁶ ÷ 3³ = 3³ = 27.",
+        "correcta": true,
+        "explicacion": "Al multiplicar potencias de igual base los exponentes se suman: 3⁴ · 3² = 3⁶. Luego, al dividir, se restan: 3⁶ ÷ 3³ = 3³ = 27.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "El error es no haber multiplicado las bases: debía quedar 9⁶ ÷ 3³.",
+        "correcta": false,
+        "explicacion": "Al multiplicar potencias de la misma base, la base se conserva; solo los exponentes se suman. Cambiar la base a 9 altera el valor.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aplicó mal la propiedad del producto de potencias."
+      }
+    ],
+    "explicacion": "Propiedades: aᵐ · aⁿ = aᵐ⁺ⁿ y aᵐ ÷ aⁿ = aᵐ⁻ⁿ. Así, 3⁴ · 3² = 3⁶ y 3⁶ ÷ 3³ = 3³ = 27. Comprobación numérica: (81 · 9) ÷ 27 = 729 ÷ 27 = 27.",
+    "que_identificar": "Cuál propiedad se aplica en cada paso y comprobar con números pequeños.",
+    "que_revisar": "Propiedades de potencias (producto, cociente, potencia de potencia, exponente cero y negativo), raíces cuadradas y cúbicas, relación entre potencia y raíz.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "propiedades_potencias",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "potenciacion_radicacion"
+  },
+  {
+    "id": "MAT-171",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Regla de tres simple y compuesta",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una impresora produce 150 páginas en 6 minutos trabajando a ritmo constante. ¿Cuántas páginas produce en 14 minutos?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "158 páginas",
+        "correcta": false,
+        "explicacion": "Resulta de sumar 8 páginas por los 8 minutos adicionales, como si cada minuto diera una página. La razón es 25 páginas por minuto.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Sumó en lugar de aplicar la proporción."
+      },
+      {
+        "clave": "B",
+        "texto": "350 páginas",
+        "correcta": true,
+        "explicacion": "Páginas y tiempo son directamente proporcionales. En 1 minuto imprime 150 ÷ 6 = 25 páginas; en 14 minutos imprime 25 × 14 = 350.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "64 páginas",
+        "correcta": false,
+        "explicacion": "Es 150 × 6 ÷ 14, es decir, se aplicó una proporción inversa. A más tiempo, más páginas: la relación es directa.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Planteó la regla de tres como inversa."
+      },
+      {
+        "clave": "D",
+        "texto": "300 páginas",
+        "correcta": false,
+        "explicacion": "Corresponde a duplicar las páginas pensando que 14 es el doble de 6. El doble de 6 es 12; para 14 minutos salen 350.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aproximó 14 como el doble de 6."
+      }
+    ],
+    "explicacion": "Regla de tres directa: 150/6 = x/14, de donde x = 150 · 14 ÷ 6 = 350 páginas.",
+    "que_identificar": "Que a más tiempo corresponden más páginas (proporcionalidad directa) y que la constante es 25 páginas por minuto.",
+    "que_revisar": "Proporcionalidad directa e inversa, regla de tres simple y compuesta, verificación de si la relación entre magnitudes es directa o inversa.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 70,
+    "etiquetas": [
+      "proporcionalidad_directa"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "regla_de_tres"
+  },
+  {
+    "id": "MAT-172",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Regla de tres simple y compuesta",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Para pintar un colegio, 6 pintores tardan 10 días. Si se contratan 4 pintores con el mismo rendimiento, ¿cuántos días tardarán?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "6,67 días",
+        "correcta": false,
+        "explicacion": "Es 10 × 4 ÷ 6, el resultado de aplicar una regla de tres directa. Con menos pintores no puede tardar menos tiempo.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Planteó una proporción directa en una situación inversa."
+      },
+      {
+        "clave": "B",
+        "texto": "12 días",
+        "correcta": false,
+        "explicacion": "Resulta de sumar 2 días por los 2 pintores que faltan. La relación no es aditiva sino inversamente proporcional.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Sumó la diferencia de pintores a los días."
+      },
+      {
+        "clave": "C",
+        "texto": "20 días",
+        "correcta": false,
+        "explicacion": "Correspondería a reducir los pintores a la mitad (3 pintores), lo que duplicaría los días. Con 4 pintores el tiempo se multiplica por 6/4, no por 2.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aproximó 4 pintores como la mitad de 6."
+      },
+      {
+        "clave": "D",
+        "texto": "15 días",
+        "correcta": true,
+        "explicacion": "Pintores y días son inversamente proporcionales: con menos pintores se necesita más tiempo. El trabajo total equivale a 6 × 10 = 60 jornadas de pintor; con 4 pintores: 60 ÷ 4 = 15 días.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Cuando una magnitud aumenta y la otra disminuye en la misma proporción, la relación es inversa: 6 · 10 = 4 · x, por lo que x = 15 días.",
+    "que_identificar": "Que menos pintores implican más días, lo que indica proporcionalidad inversa, y que el producto pintores × días es constante.",
+    "que_revisar": "Proporcionalidad directa e inversa, regla de tres simple y compuesta, verificación de si la relación entre magnitudes es directa o inversa.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "proporcionalidad_inversa"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "regla_de_tres"
+  },
+  {
+    "id": "MAT-173",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Aritmética y números",
+    "subtema": "Regla de tres simple y compuesta",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un grupo de 8 estudiantes recoge 120 kg de reciclaje en 3 jornadas. Se afirma que 12 estudiantes recogerán 240 kg en 4 jornadas. ¿Es correcta la afirmación?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Sí, porque cada estudiante recoge 5 kg por jornada y 12 estudiantes en 4 jornadas recogen 12 × 4 × 5 = 240 kg.",
+        "correcta": true,
+        "explicacion": "La cantidad recogida es directamente proporcional tanto al número de estudiantes como al de jornadas. La tasa es 120 ÷ (8 × 3) = 5 kg por estudiante y jornada. Con 12 estudiantes y 4 jornadas: 12 × 4 × 5 = 240 kg.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "No, porque con 12 estudiantes en 4 jornadas recogen 180 kg: 120 × 12 ÷ 8.",
+        "correcta": false,
+        "explicacion": "Ese cálculo solo ajusta por el número de estudiantes y deja fijas las 3 jornadas. Al pasar a 4 jornadas hay que multiplicar también por 4/3, lo que da 240 kg.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Hizo una regla de tres simple en una situación compuesta."
+      },
+      {
+        "clave": "C",
+        "texto": "No, porque con 12 estudiantes en 4 jornadas recogen 160 kg: 120 × 4 ÷ 3.",
+        "correcta": false,
+        "explicacion": "Ese cálculo ajusta solo las jornadas y deja fijos los 8 estudiantes. Falta multiplicar por 12/8.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Ignoró el cambio en el número de estudiantes."
+      },
+      {
+        "clave": "D",
+        "texto": "No, porque al aumentar los estudiantes cada uno recoge menos y los kilos no cambian.",
+        "correcta": false,
+        "explicacion": "El enunciado no indica que haya un límite de material; el supuesto es que cada estudiante mantiene su rendimiento. Con ese supuesto la cantidad crece con el número de estudiantes.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Introdujo un supuesto que el problema no plantea."
+      }
+    ],
+    "explicacion": "Regla de tres compuesta con dos relaciones directas: 240 = 120 × (12/8) × (4/3). Equivalentemente, 5 kg por estudiante por jornada × 12 × 4 = 240 kg.",
+    "que_identificar": "Que cambian dos magnitudes a la vez (estudiantes y jornadas) y ambas son directamente proporcionales a los kilos.",
+    "que_revisar": "Proporcionalidad directa e inversa, regla de tres simple y compuesta, verificación de si la relación entre magnitudes es directa o inversa.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 120,
+    "etiquetas": [
+      "regla_de_tres_compuesta",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "regla_de_tres"
+  },
+  {
+    "id": "MAT-174",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Aritmética y números",
+    "subtema": "Notación científica y unidades",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "La distancia promedio de la Tierra a la Luna es de unos 384 000 km. ¿Cuál es esa distancia expresada en metros y en notación científica?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "3,84 × 10⁵ m",
+        "correcta": false,
+        "explicacion": "3,84 × 10⁵ = 384 000, que es la distancia en kilómetros, no en metros. Faltó multiplicar por 1 000 (sumar 3 al exponente).",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "No convirtió de kilómetros a metros."
+      },
+      {
+        "clave": "B",
+        "texto": "38,4 × 10⁷ m",
+        "correcta": false,
+        "explicacion": "El valor es correcto, pero en notación científica el coeficiente debe estar entre 1 y 10: 38,4 × 10⁷ se escribe 3,84 × 10⁸.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "No ajustó el coeficiente al intervalo [1, 10)."
+      },
+      {
+        "clave": "C",
+        "texto": "3,84 × 10⁸ m",
+        "correcta": true,
+        "explicacion": "384 000 km = 384 000 000 m, que es 3,84 × 10⁸ m: la coma se mueve 8 lugares para dejar un número entre 1 y 10.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "3,84 × 10¹¹ m",
+        "correcta": false,
+        "explicacion": "Resulta de convertir como si 1 km fueran 10⁶ m. Un kilómetro tiene 10³ metros, así que el exponente correcto es 8.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó un factor de conversión equivocado."
+      }
+    ],
+    "explicacion": "Primero se convierte: 384 000 km × 1 000 m/km = 384 000 000 m. Luego se escribe con un coeficiente entre 1 y 10: 3,84 × 10⁸ m.",
+    "que_identificar": "Que se piden dos cosas: cambiar de unidad (km a m) y escribir en notación científica con coeficiente entre 1 y 10.",
+    "que_revisar": "Notación científica: escritura a × 10ⁿ con 1 ≤ a < 10, operaciones con potencias de 10, conversión de unidades (km, m, cm, mm; segundos, horas).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 70,
+    "etiquetas": [
+      "notacion_cientifica",
+      "unidades"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "notacion_cientifica"
+  },
+  {
+    "id": "MAT-175",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Aritmética y números",
+    "subtema": "Notación científica y unidades",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un glóbulo rojo mide aproximadamente 8 × 10⁻⁶ m de diámetro. ¿Cuántos glóbulos rojos puestos en fila ocuparían 2 × 10⁻² m (2 cm)?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "1,6 × 10⁻⁷ glóbulos",
+        "correcta": false,
+        "explicacion": "Resulta de multiplicar las dos cantidades en vez de dividirlas. El número de glóbulos es la longitud total dividida por el tamaño de cada uno.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Multiplicó en lugar de dividir."
+      },
+      {
+        "clave": "B",
+        "texto": "2,5 × 10³ glóbulos",
+        "correcta": true,
+        "explicacion": "Se divide la longitud total entre el diámetro: (2 × 10⁻²) ÷ (8 × 10⁻⁶) = (2 ÷ 8) × 10⁻² ⁻ ⁽⁻⁶⁾ = 0,25 × 10⁴ = 2,5 × 10³, es decir 2 500 glóbulos.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "2,5 × 10⁻⁴ glóbulos",
+        "correcta": false,
+        "explicacion": "Al dividir potencias de 10 los exponentes se restan: −2 − (−6) = 4, no −4. Un resultado menor que 1 no tiene sentido para una cantidad de glóbulos.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Erró el signo al restar exponentes negativos."
+      },
+      {
+        "clave": "D",
+        "texto": "4 × 10³ glóbulos",
+        "correcta": false,
+        "explicacion": "Aparece al dividir 8 ÷ 2 en lugar de 2 ÷ 8. El coeficiente correcto es 0,25, que se reescribe como 2,5 × 10⁻¹.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió el orden de la división de los coeficientes."
+      }
+    ],
+    "explicacion": "Número de glóbulos = longitud ÷ diámetro = (2 ÷ 8) × 10⁻² ⁻ ⁽⁻⁶⁾ = 0,25 × 10⁴ = 2,5 × 10³.",
+    "que_identificar": "Que es una división de cantidades en notación científica: se dividen los coeficientes y se restan los exponentes, cuidando el signo.",
+    "que_revisar": "Notación científica: escritura a × 10ⁿ con 1 ≤ a < 10, operaciones con potencias de 10, conversión de unidades (km, m, cm, mm; segundos, horas).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "notacion_cientifica",
+      "division"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "notacion_cientifica"
+  },
+  {
+    "id": "MAT-176",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "representar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Expresiones algebraicas y lenguaje algebraico",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un plan de telefonía cobra una tarifa fija de $18 000 al mes más $250 por cada minuto de llamada. Si m es el número de minutos usados en un mes, ¿qué expresión representa el costo mensual en pesos?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "(18 000 + 250)m",
+        "correcta": false,
+        "explicacion": "Esta expresión multiplica también la tarifa fija por los minutos, como si los $18 000 se cobraran cada minuto. La tarifa fija se cobra una sola vez.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aplicó la multiplicación a toda la suma."
+      },
+      {
+        "clave": "B",
+        "texto": "18 000m + 250",
+        "correcta": false,
+        "explicacion": "Intercambia los papeles: aquí la parte que crece con los minutos sería 18 000 y la fija 250. En el enunciado es al contrario.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió el coeficiente de m con el término constante."
+      },
+      {
+        "clave": "C",
+        "texto": "18 250m",
+        "correcta": false,
+        "explicacion": "Suma la tarifa fija y el precio por minuto como si ambos se cobraran por cada minuto. Solo el 250 depende de m.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Sumó cantidades que no son semejantes."
+      },
+      {
+        "clave": "D",
+        "texto": "18 000 + 250m",
+        "correcta": true,
+        "explicacion": "La parte fija (18 000) se paga siempre y la parte variable es 250 por cada minuto, es decir 250m. El costo total es la suma de ambas.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Costo = parte fija + (precio por minuto) × (minutos) = 18 000 + 250m. Comprobación: con 0 minutos se paga 18 000, lo que coincide con una tarifa fija.",
+    "que_identificar": "Cuál cantidad es constante y cuál se repite por cada minuto; probar con m = 0 ayuda a descartar expresiones.",
+    "que_revisar": "Traducción de enunciados verbales a expresiones algebraicas, valor numérico de una expresión, términos semejantes.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 70,
+    "etiquetas": [
+      "expresiones",
+      "modelacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lenguaje_algebraico"
+  },
+  {
+    "id": "MAT-177",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Álgebra y funciones",
+    "subtema": "Expresiones algebraicas y lenguaje algebraico",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "El perímetro de un rectángulo cuyo largo mide 3 cm más que el doble de su ancho x se expresa como P = 2x + 2(2x + 3). Si el perímetro es 36 cm, ¿cuánto mide el ancho?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "5 cm",
+        "correcta": true,
+        "explicacion": "P = 2x + 4x + 6 = 6x + 6. Igualando a 36: 6x = 30, así que x = 5 cm. Comprobación: ancho 5, largo 13, perímetro 2(5) + 2(13) = 36.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "6 cm",
+        "correcta": false,
+        "explicacion": "Resulta de resolver 6x = 36 olvidando restar el 6 que aparece al desarrollar 2(2x + 3). Con x = 6 el perímetro sería 42 cm.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Omitió el término constante al despejar."
+      },
+      {
+        "clave": "C",
+        "texto": "13 cm",
+        "correcta": false,
+        "explicacion": "13 cm es la medida del largo (2 · 5 + 3), no la del ancho que se pregunta.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Respondió el largo en lugar del ancho."
+      },
+      {
+        "clave": "D",
+        "texto": "3 cm",
+        "correcta": false,
+        "explicacion": "Aparece al tomar 2x + 2x + 3 = 36 sin distribuir el 2 sobre el 3, o al confundir el 3 del enunciado con la respuesta. Con x = 3 el perímetro sería 24 cm.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "No aplicó la propiedad distributiva."
+      }
+    ],
+    "explicacion": "Se desarrolla la expresión: 2x + 2(2x + 3) = 6x + 6. Luego 6x + 6 = 36 lleva a x = 5. Siempre conviene verificar reemplazando.",
+    "que_identificar": "Que la expresión dada ya modela el perímetro; solo falta simplificarla, igualarla al dato y despejar, verificando con la medida del largo.",
+    "que_revisar": "Traducción de enunciados verbales a expresiones algebraicas, valor numérico de una expresión, términos semejantes.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "expresiones",
+      "ecuacion_lineal",
+      "perimetro"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "lenguaje_algebraico"
+  },
+  {
+    "id": "MAT-178",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "representar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Productos notables",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un terreno cuadrado de lado x metros se amplía 4 metros en cada dirección, quedando un cuadrado de lado (x + 4). ¿Qué expresión da el área del terreno ampliado?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "x² + 16",
+        "correcta": false,
+        "explicacion": "Es el error clásico de “distribuir” el cuadrado sobre la suma. Falta el doble producto 2 · x · 4 = 8x, que corresponde a los dos rectángulos laterales del dibujo.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Olvidó el término del doble producto."
+      },
+      {
+        "clave": "B",
+        "texto": "x² + 4x + 16",
+        "correcta": false,
+        "explicacion": "Tiene el término cruzado una sola vez. En el cuadrado del binomio el producto cruzado aparece dos veces: 2 · x · 4 = 8x.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Contó el doble producto una sola vez."
+      },
+      {
+        "clave": "C",
+        "texto": "x² + 8x + 16",
+        "correcta": true,
+        "explicacion": "(x + 4)² = x² + 2 · 4 · x + 4² = x² + 8x + 16. Geométricamente: el cuadrado original x², dos rectángulos de 4x cada uno y un cuadrado pequeño de 16.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "4x² + 16",
+        "correcta": false,
+        "explicacion": "Aparece al elevar al cuadrado el 4 y multiplicarlo por x², como si el lado fuera 4x en lugar de x + 4. El lado es una suma, no un producto.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió x + 4 con 4x."
+      }
+    ],
+    "explicacion": "(x + 4)² = x² + 8x + 16. La figura ayuda: el cuadrado grande se descompone en x², dos rectángulos de 4x y un cuadrado de 4².",
+    "que_identificar": "Que el área de un cuadrado de lado (x + 4) es un cuadrado de binomio y que el doble producto representa los rectángulos laterales.",
+    "que_revisar": "Productos notables: cuadrado de un binomio (a ± b)² = a² ± 2ab + b², producto de suma por diferencia (a + b)(a − b) = a² − b², e interpretación geométrica.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 70,
+    "etiquetas": [
+      "cuadrado_binomio",
+      "area"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "productos_notables"
+  },
+  {
+    "id": "MAT-179",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Álgebra y funciones",
+    "subtema": "Productos notables",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Sin usar calculadora, ¿cuál es el valor de 103 × 97?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "10 009",
+        "correcta": false,
+        "explicacion": "Resulta de sumar 3² en vez de restarlo. La suma por diferencia da la diferencia de cuadrados: 100² − 3².",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aplicó mal el signo en la diferencia de cuadrados."
+      },
+      {
+        "clave": "B",
+        "texto": "9 991",
+        "correcta": true,
+        "explicacion": "103 × 97 = (100 + 3)(100 − 3) = 100² − 3² = 10 000 − 9 = 9 991.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "10 000",
+        "correcta": false,
+        "explicacion": "Es solo 100², como si 103 × 97 fuera igual a 100 × 100. Falta restar 9.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Redondeó ambos factores a 100 sin compensar."
+      },
+      {
+        "clave": "D",
+        "texto": "9 901",
+        "correcta": false,
+        "explicacion": "Aparece al restar 99 (como si 3² fuera 99 o al confundir 10 000 − 9 con 10 000 − 99). 3² = 9.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Error aritmético en la resta final."
+      }
+    ],
+    "explicacion": "Reescribir los factores como (100 + 3)(100 − 3) permite usar (a + b)(a − b) = a² − b² = 10 000 − 9 = 9 991.",
+    "que_identificar": "Que 103 y 97 están a la misma distancia de 100, lo que sugiere la suma por diferencia.",
+    "que_revisar": "Productos notables: cuadrado de un binomio (a ± b)² = a² ± 2ab + b², producto de suma por diferencia (a + b)(a − b) = a² − b², e interpretación geométrica.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 60,
+    "etiquetas": [
+      "suma_por_diferencia",
+      "calculo_mental"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "productos_notables"
+  },
+  {
+    "id": "MAT-180",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Productos notables",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Para comprobar si (2a − 5)² = 4a² − 25, Luis reemplaza a = 1 y obtiene en ambos lados valores distintos. ¿Qué concluye correctamente?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "La igualdad es verdadera, pero a = 1 no sirve para comprobarla porque da un negativo.",
+        "correcta": false,
+        "explicacion": "Una identidad debe cumplirse para todo valor de a, incluido a = 1. Que un lado dé negativo no invalida la prueba; invalida la igualdad.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Descartó el contraejemplo en lugar de la igualdad."
+      },
+      {
+        "clave": "B",
+        "texto": "No se puede concluir nada con un solo valor; se necesitan al menos tres.",
+        "correcta": false,
+        "explicacion": "Para demostrar que una igualdad es identidad no bastan ejemplos, pero para refutarla sí basta un solo valor en que falle.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió refutar con demostrar."
+      },
+      {
+        "clave": "C",
+        "texto": "La igualdad es falsa solo para a = 1 y verdadera para los demás valores.",
+        "correcta": false,
+        "explicacion": "Como (2a − 5)² = 4a² − 20a + 25, la igualdad propuesta solo se cumple cuando −20a + 25 = −25, es decir a = 2,5. Para casi todos los valores falla.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Generalizó sin desarrollar el producto notable."
+      },
+      {
+        "clave": "D",
+        "texto": "La igualdad es falsa, porque con a = 1 el lado izquierdo vale 9 y el derecho vale −21; falta el término −20a.",
+        "correcta": true,
+        "explicacion": "(2 − 5)² = 9 y 4 − 25 = −21. Basta un valor que falle para que la igualdad no sea una identidad. En efecto, (2a − 5)² = 4a² − 20a + 25.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "El cuadrado de un binomio tiene tres términos: (2a − 5)² = 4a² − 20a + 25. Un solo contraejemplo (a = 1: 9 ≠ −21) basta para mostrar que la igualdad propuesta no es una identidad.",
+    "que_identificar": "Que la verificación numérica es una forma válida de refutar y que el resultado correcto tiene el término −20a.",
+    "que_revisar": "Productos notables: cuadrado de un binomio (a ± b)² = a² ± 2ab + b², producto de suma por diferencia (a + b)(a − b) = a² − b², e interpretación geométrica.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "cuadrado_binomio",
+      "contraejemplo",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "productos_notables"
+  },
+  {
+    "id": "MAT-181",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "representar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Factorización",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un rectángulo tiene área 6x² + 9x. Si uno de sus lados mide 3x, ¿cuánto mide el otro lado?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "2x + 3",
+        "correcta": true,
+        "explicacion": "Se extrae el factor común 3x: 6x² + 9x = 3x(2x + 3). Como un lado es 3x, el otro es 2x + 3. Comprobación: 3x(2x + 3) = 6x² + 9x.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "2x + 9",
+        "correcta": false,
+        "explicacion": "Al dividir 9x entre 3x queda 3, no 9. El error está en dividir solo el coeficiente del primer término.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Dividió únicamente el primer término entre 3x."
+      },
+      {
+        "clave": "C",
+        "texto": "3x + 6",
+        "correcta": false,
+        "explicacion": "Resulta de dividir mal los coeficientes (6 ÷ 3 = 2, no 3) o de restar 3x en lugar de dividir. El área se obtiene multiplicando los lados, así que hay que dividir.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Operó con resta en lugar de división."
+      },
+      {
+        "clave": "D",
+        "texto": "2x² + 3x",
+        "correcta": false,
+        "explicacion": "Es el resultado de dividir solo entre 3, sin quitar la x. Al dividir 6x² entre 3x queda 2x y al dividir 9x entre 3x queda 3.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Extrajo solo el factor numérico."
+      }
+    ],
+    "explicacion": "El área de un rectángulo es el producto de sus lados, así que el lado desconocido es (6x² + 9x) ÷ 3x = 2x + 3, lo que equivale a factorizar 6x² + 9x = 3x(2x + 3).",
+    "que_identificar": "Que la pregunta es una factorización por factor común disfrazada de problema geométrico.",
+    "que_revisar": "Factorización: factor común, diferencia de cuadrados, trinomio cuadrado perfecto, trinomio de la forma x² + bx + c, y su uso para simplificar y resolver ecuaciones.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 70,
+    "etiquetas": [
+      "factor_comun",
+      "area"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "factorizacion"
+  },
+  {
+    "id": "MAT-182",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Álgebra y funciones",
+    "subtema": "Factorización",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una pelota se lanza y su altura en metros después de t segundos es h(t) = 20t − 5t². ¿En qué instante, distinto del inicial, la pelota vuelve al suelo?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "t = 2 s",
+        "correcta": false,
+        "explicacion": "En t = 2 la pelota alcanza su altura máxima (20 m), no el suelo. h(2) = 40 − 20 = 20, que no es cero.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió el vértice con el regreso al suelo."
+      },
+      {
+        "clave": "B",
+        "texto": "t = 20 s",
+        "correcta": false,
+        "explicacion": "Resulta de igualar 20t = 0 o de resolver 20 − t = 0 tras factorizar mal. El factor correcto es 5t(4 − t), por lo que la raíz es 4.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Factorizó incorrectamente el 5."
+      },
+      {
+        "clave": "C",
+        "texto": "t = 4 s",
+        "correcta": true,
+        "explicacion": "La pelota toca el suelo cuando h(t) = 0: 20t − 5t² = 5t(4 − t) = 0, cuyas soluciones son t = 0 (lanzamiento) y t = 4 s (regreso).",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "t = 5 s",
+        "correcta": false,
+        "explicacion": "Confunde el coeficiente 5 con la raíz. Reemplazando: h(5) = 100 − 125 = −25, que no es cero.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Tomó un coeficiente como respuesta sin verificar."
+      }
+    ],
+    "explicacion": "Igualar a cero y factorizar por factor común: 5t(4 − t) = 0. Las soluciones son t = 0 y t = 4; la pelota vuelve al suelo a los 4 segundos.",
+    "que_identificar": "Que “vuelve al suelo” significa h = 0 y que la ecuación se resuelve factorizando.",
+    "que_revisar": "Factorización: factor común, diferencia de cuadrados, trinomio cuadrado perfecto, trinomio de la forma x² + bx + c, y su uso para simplificar y resolver ecuaciones.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "factor_comun",
+      "ecuacion",
+      "movimiento"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "factorizacion"
+  },
+  {
+    "id": "MAT-183",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Factorización",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Para simplificar la fracción (x² − 9)/(x² − 6x + 9), con x ≠ 3, una estudiante escribe (x + 3)/(x − 3). ¿Es correcto su procedimiento?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "No: no se pueden cancelar términos de una suma, así que la fracción no se simplifica.",
+        "correcta": false,
+        "explicacion": "Es cierto que no se cancelan términos de una suma, pero aquí se cancelan factores después de factorizar ambas expresiones, lo cual sí es válido.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "No distinguió entre cancelar términos y cancelar factores."
+      },
+      {
+        "clave": "B",
+        "texto": "Sí: x² − 9 = (x + 3)(x − 3) y x² − 6x + 9 = (x − 3)², por lo que al cancelar un factor (x − 3) queda (x + 3)/(x − 3).",
+        "correcta": true,
+        "explicacion": "El numerador es una diferencia de cuadrados y el denominador un trinomio cuadrado perfecto. Como comparten el factor (x − 3) y x ≠ 3, se puede simplificar.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "No: el resultado correcto es 1, porque x² se cancela con x² y 9 con 9.",
+        "correcta": false,
+        "explicacion": "Cancelar “términos iguales” del numerador y del denominador es un error: −9 y +9 ni siquiera son iguales, y x² no es un factor de toda la expresión.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Canceló términos sueltos en lugar de factores."
+      },
+      {
+        "clave": "D",
+        "texto": "No: x² − 6x + 9 = (x + 3)(x − 3), así que el resultado es 1.",
+        "correcta": false,
+        "explicacion": "(x + 3)(x − 3) = x² − 9, no x² − 6x + 9. El denominador es (x − 3)², un trinomio cuadrado perfecto.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Factorizó mal el denominador."
+      }
+    ],
+    "explicacion": "Numerador: diferencia de cuadrados, (x + 3)(x − 3). Denominador: trinomio cuadrado perfecto, (x − 3)². Al cancelar un factor común (x − 3) resulta (x + 3)/(x − 3), válido para x ≠ 3.",
+    "que_identificar": "Reconocer los dos casos de factorización y que solo se cancelan factores, nunca términos.",
+    "que_revisar": "Factorización: factor común, diferencia de cuadrados, trinomio cuadrado perfecto, trinomio de la forma x² + bx + c, y su uso para simplificar y resolver ecuaciones.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 120,
+    "etiquetas": [
+      "diferencia_cuadrados",
+      "trinomio_cuadrado_perfecto",
+      "simplificacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "factorizacion"
+  },
+  {
+    "id": "MAT-184",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Álgebra y funciones",
+    "subtema": "Sistemas de ecuaciones",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "En una tienda, 3 cuadernos y 2 lápices cuestan $17 000, y 1 cuaderno y 4 lápices cuestan $9 000. ¿Cuánto cuesta un cuaderno?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "$1 000",
+        "correcta": false,
+        "explicacion": "$1 000 es el precio de un lápiz, no del cuaderno. Al terminar hay que leer qué incógnita se pregunta.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Respondió el valor de la otra incógnita."
+      },
+      {
+        "clave": "B",
+        "texto": "$3 000",
+        "correcta": false,
+        "explicacion": "Con c = 3 000 la segunda ecuación da l = 1 500 y la primera daría 9 000 + 3 000 = 12 000, no 17 000. No satisface ambas ecuaciones.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No comprobó la solución en las dos ecuaciones."
+      },
+      {
+        "clave": "C",
+        "texto": "$4 250",
+        "correcta": false,
+        "explicacion": "Resulta de dividir 17 000 entre 4, tratando los 5 artículos de la primera compra como si tuvieran el mismo precio. Cuadernos y lápices tienen precios distintos.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Promedió en lugar de plantear el sistema."
+      },
+      {
+        "clave": "D",
+        "texto": "$5 000",
+        "correcta": true,
+        "explicacion": "Sea c el cuaderno y l el lápiz: 3c + 2l = 17 000 y c + 4l = 9 000. Multiplicando la primera por 2: 6c + 4l = 34 000; restando la segunda: 5c = 25 000, así c = 5 000 y l = 1 000.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Se plantea el sistema 3c + 2l = 17 000, c + 4l = 9 000 y se resuelve por reducción o sustitución: c = 5 000, l = 1 000. Comprobación: 15 000 + 2 000 = 17 000 y 5 000 + 4 000 = 9 000.",
+    "que_identificar": "Las dos incógnitas, las dos condiciones y cuál de las incógnitas se pregunta.",
+    "que_revisar": "Sistemas de ecuaciones lineales 2 × 2: métodos de sustitución, igualación y reducción; verificación de la solución.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "sistema_2x2",
+      "problema"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "sistemas_ecuaciones"
+  },
+  {
+    "id": "MAT-185",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Álgebra y funciones",
+    "subtema": "Ecuaciones cuadráticas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "El área de un rectángulo es 54 cm² y su largo mide 3 cm más que su ancho. ¿Cuánto mide el ancho?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "6 cm",
+        "correcta": true,
+        "explicacion": "Si el ancho es x, el largo es x + 3 y x(x + 3) = 54, es decir x² + 3x − 54 = 0 = (x + 9)(x − 6). La raíz positiva es x = 6; la negativa (−9) no es una longitud.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "9 cm",
+        "correcta": false,
+        "explicacion": "9 cm es el largo (6 + 3). También aparece si se toma el valor absoluto de la raíz negativa −9 sin interpretar.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió el largo con el ancho o tomó la raíz descartada."
+      },
+      {
+        "clave": "C",
+        "texto": "27 cm",
+        "correcta": false,
+        "explicacion": "Resulta de dividir 54 entre 2, como si largo y ancho fueran iguales o el problema fuera de perímetro. El área es el producto de los lados.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Dividió el área entre 2."
+      },
+      {
+        "clave": "D",
+        "texto": "7 cm",
+        "correcta": false,
+        "explicacion": "Con x = 7 el área sería 7 × 10 = 70 cm², no 54. Es una estimación sin resolver la ecuación.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No comprobó el valor en la ecuación."
+      }
+    ],
+    "explicacion": "x(x + 3) = 54 lleva a x² + 3x − 54 = 0. Factorizando, (x + 9)(x − 6) = 0; la única solución con sentido es x = 6 cm, y el largo es 9 cm.",
+    "que_identificar": "Plantear el área como producto, resolver la cuadrática y descartar la raíz negativa por el contexto.",
+    "que_revisar": "Ecuaciones cuadráticas: solución por factorización, fórmula general, discriminante y número de soluciones, interpretación de las raíces en contexto.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "cuadratica",
+      "factorizacion",
+      "area"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecuaciones_cuadraticas"
+  },
+  {
+    "id": "MAT-186",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Ecuaciones cuadráticas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Se tienen las ecuaciones x² − 6x + 9 = 0, x² + 2x + 5 = 0 y x² − x − 6 = 0. ¿Cuál afirmación sobre el número de soluciones reales de cada una es correcta?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Las tres tienen dos soluciones, porque toda ecuación de segundo grado tiene dos raíces.",
+        "correcta": false,
+        "explicacion": "Una ecuación cuadrática puede tener dos, una o ninguna solución real según el signo del discriminante. Con discriminante 0 hay una sola y con discriminante negativo no hay reales.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Supuso que siempre hay dos soluciones reales."
+      },
+      {
+        "clave": "B",
+        "texto": "La primera no tiene solución, la segunda una y la tercera dos.",
+        "correcta": false,
+        "explicacion": "x² − 6x + 9 = (x − 3)² sí tiene solución (x = 3, repetida). La segunda es la que no tiene solución real, pues su discriminante es −16.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Intercambió los discriminantes de las dos primeras."
+      },
+      {
+        "clave": "C",
+        "texto": "La primera tiene una sola solución, la segunda ninguna y la tercera dos.",
+        "correcta": true,
+        "explicacion": "Discriminantes b² − 4ac: 36 − 36 = 0 (una solución, x = 3); 4 − 20 = −16 (ninguna real); 1 + 24 = 25 (dos: x = 3 y x = −2).",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "La primera tiene dos soluciones distintas, la segunda una y la tercera dos.",
+        "correcta": false,
+        "explicacion": "x² − 6x + 9 = (x − 3)² tiene una raíz doble, no dos distintas. Y x² + 2x + 5 tiene discriminante −16, sin soluciones reales.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Calculó mal los discriminantes."
+      }
+    ],
+    "explicacion": "El discriminante Δ = b² − 4ac determina el número de soluciones reales: Δ > 0 dos, Δ = 0 una, Δ < 0 ninguna. Aquí Δ vale 0, −16 y 25 respectivamente.",
+    "que_identificar": "Que la pregunta no pide las soluciones sino cuántas hay, lo que se decide con el discriminante.",
+    "que_revisar": "Ecuaciones cuadráticas: solución por factorización, fórmula general, discriminante y número de soluciones, interpretación de las raíces en contexto.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "discriminante",
+      "numero_soluciones"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecuaciones_cuadraticas"
+  },
+  {
+    "id": "MAT-187",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Ecuaciones cuadráticas",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Para resolver x² = 5x, un estudiante divide ambos lados entre x y obtiene x = 5. ¿Qué se puede decir de su procedimiento?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Es correcto: la ecuación tiene una única solución, x = 5.",
+        "correcta": false,
+        "explicacion": "x = 0 también cumple x² = 5x, pues 0² = 5 · 0. La ecuación tiene dos soluciones.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No probó x = 0 en la ecuación original."
+      },
+      {
+        "clave": "B",
+        "texto": "Pierde la solución x = 0, porque dividir entre x supone que x ≠ 0; lo correcto es factorizar: x(x − 5) = 0.",
+        "correcta": true,
+        "explicacion": "x = 0 satisface la ecuación (0 = 0). Al dividir entre x se descarta ese caso sin justificarlo. Factorizando, x(x − 5) = 0 da x = 0 o x = 5.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "Es incorrecto porque debía dividir entre 5 y obtener x²/5 = x, cuya solución es x = 1.",
+        "correcta": false,
+        "explicacion": "Dividir entre 5 es válido pero no resuelve nada, y x = 1 no cumple la ecuación: 1 ≠ 5. La forma de resolver es llevar todo a un lado y factorizar.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Propuso una manipulación que no conduce a la solución."
+      },
+      {
+        "clave": "D",
+        "texto": "Es incorrecto porque x² = 5x implica x = √5.",
+        "correcta": false,
+        "explicacion": "√5 no satisface la ecuación: (√5)² = 5, pero 5 · √5 ≈ 11,2. Confunde x² = 5 con x² = 5x.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió la ecuación con x² = 5."
+      }
+    ],
+    "explicacion": "Dividir entre una expresión con la incógnita puede eliminar soluciones. La forma segura es x² − 5x = 0, x(x − 5) = 0, con soluciones x = 0 y x = 5.",
+    "que_identificar": "Que dividir entre x no es válido cuando x puede ser cero, y que la factorización evita ese problema.",
+    "que_revisar": "Ecuaciones cuadráticas: solución por factorización, fórmula general, discriminante y número de soluciones, interpretación de las raíces en contexto.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "cuadratica_incompleta",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecuaciones_cuadraticas"
+  },
+  {
+    "id": "MAT-188",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "algebra_calculo",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Álgebra y funciones",
+    "subtema": "Inecuaciones",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un estudiante tiene $40 000 y quiere comprar un libro de $22 000 y la mayor cantidad posible de cuadernos de $3 500. ¿Cuál inecuación modela la situación y cuántos cuadernos puede comprar como máximo?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "22 000 + 3 500n ≤ 40 000; máximo 6 cuadernos",
+        "correcta": false,
+        "explicacion": "La inecuación es correcta, pero n ≤ 5,14 se redondea hacia abajo: con 6 cuadernos gastaría 22 000 + 21 000 = 43 000, más de lo que tiene.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Redondeó hacia arriba un máximo entero."
+      },
+      {
+        "clave": "B",
+        "texto": "22 000 + 3 500n ≥ 40 000; máximo 5 cuadernos",
+        "correcta": false,
+        "explicacion": "El sentido de la desigualdad está invertido: el gasto debe ser menor o igual que el dinero disponible, no mayor.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió el sentido de la desigualdad al modelar."
+      },
+      {
+        "clave": "C",
+        "texto": "3 500n ≤ 40 000; máximo 11 cuadernos",
+        "correcta": false,
+        "explicacion": "Omite el costo del libro. Con 11 cuadernos y el libro gastaría 60 500, muy por encima del presupuesto.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Olvidó incluir el libro en el gasto."
+      },
+      {
+        "clave": "D",
+        "texto": "22 000 + 3 500n ≤ 40 000; máximo 5 cuadernos",
+        "correcta": true,
+        "explicacion": "El gasto total no debe superar el dinero disponible: 22 000 + 3 500n ≤ 40 000, de donde 3 500n ≤ 18 000 y n ≤ 5,14. Como n es entero, el máximo es 5.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Modelo: 22 000 + 3 500n ≤ 40 000. Despejando, n ≤ 18 000/3 500 ≈ 5,14. Por ser una cantidad de objetos, se toma el mayor entero que cumple: 5.",
+    "que_identificar": "Qué se compara (gasto frente a dinero), el sentido de la desigualdad y que la respuesta debe ser un entero.",
+    "que_revisar": "Inecuaciones lineales: despeje con cambio de sentido al multiplicar o dividir por negativo, representación en la recta y en intervalos, interpretación en contexto.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "inecuacion_lineal",
+      "problema"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "inecuaciones"
+  },
+  {
+    "id": "MAT-189",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "algebra_calculo",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos",
+    "habilidad": "razonar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Inecuaciones",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Para resolver −3x + 6 > 12, Ana escribe −3x > 6 y luego x > −2. ¿Qué error cometió y cuál es la solución correcta?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Al dividir entre −3 debía invertir el sentido de la desigualdad; la solución es x < −2.",
+        "correcta": true,
+        "explicacion": "Dividir o multiplicar una desigualdad por un número negativo invierte su sentido: de −3x > 6 se pasa a x < −2. Comprobación: x = −3 da −3(−3) + 6 = 15 > 12, cumple; x = 0 da 6 > 12, no cumple.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "Al restar 6 debía obtener −3x > 18; la solución es x > −6.",
+        "correcta": false,
+        "explicacion": "Restar 6 a ambos lados de −3x + 6 > 12 da −3x > 6, no 18. Ese paso de Ana estaba bien; el error está en la división.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Ubicó el error en un paso correcto."
+      },
+      {
+        "clave": "C",
+        "texto": "No cometió error: la solución es x > −2.",
+        "correcta": false,
+        "explicacion": "Si x > −2 fuera correcto, x = 0 debería cumplir la inecuación, pero −3(0) + 6 = 6 no es mayor que 12. Al dividir por un negativo se invierte el sentido.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No probó un valor de la supuesta solución."
+      },
+      {
+        "clave": "D",
+        "texto": "Debía pasar el −3 restando: x > 6 + 3, es decir x > 9.",
+        "correcta": false,
+        "explicacion": "Un coeficiente que multiplica a la incógnita no “pasa restando”; se divide. Además x = 10 no cumple: −30 + 6 = −24 no es mayor que 12.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió la operación inversa de multiplicar."
+      }
+    ],
+    "explicacion": "La regla clave: al multiplicar o dividir una desigualdad por un número negativo, el sentido cambia. −3x > 6 implica x < −2.",
+    "que_identificar": "Que el coeficiente de x es negativo y que la verificación con un valor concreto delata el error.",
+    "que_revisar": "Inecuaciones lineales: despeje con cambio de sentido al multiplicar o dividir por negativo, representación en la recta y en intervalos, interpretación en contexto.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "inecuacion_lineal",
+      "cambio_sentido",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "inecuaciones"
+  },
+  {
+    "id": "MAT-190",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "algebra_calculo",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Álgebra y funciones",
+    "subtema": "Función cuadrática",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "La ganancia semanal (en miles de pesos) de un puesto de jugos según el precio p (en miles) de cada jugo es G(p) = −10p² + 80p − 70. ¿Con qué precio se obtiene la ganancia máxima y cuánto es?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Precio $8 000; ganancia máxima $0",
+        "correcta": false,
+        "explicacion": "p = 8 es un corte con el eje horizontal, no el vértice: con ese precio la ganancia es cero. El máximo ocurre a mitad de camino entre las raíces 1 y 7, en p = 4.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió una raíz con el vértice."
+      },
+      {
+        "clave": "B",
+        "texto": "Precio $4 000; ganancia máxima $250 000",
+        "correcta": false,
+        "explicacion": "El precio es correcto, pero al evaluar G(4) se olvidó el signo negativo del término cuadrático: −10 · 16 = −160, no +160.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Error de signo al evaluar la función."
+      },
+      {
+        "clave": "C",
+        "texto": "Precio $4 000; ganancia máxima $90 000",
+        "correcta": true,
+        "explicacion": "Es una parábola que abre hacia abajo (coeficiente −10), así que el vértice es un máximo. p = −b/(2a) = −80/(−20) = 4. G(4) = −160 + 320 − 70 = 90.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "Precio $1 000; ganancia máxima $0",
+        "correcta": false,
+        "explicacion": "p = 1 es la otra raíz de la función (ganancia cero), es decir el precio mínimo para no perder, no el que maximiza la ganancia.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Tomó el punto de equilibrio como el máximo."
+      }
+    ],
+    "explicacion": "El vértice de una parábola y = ax² + bx + c está en p = −b/(2a). Aquí p = 4 y G(4) = 90, es decir, $90 000 semanales con jugos a $4 000.",
+    "que_identificar": "Que la parábola abre hacia abajo y la ganancia máxima está en el vértice, no en las raíces.",
+    "que_revisar": "Función cuadrática: vértice, eje de simetría, concavidad según el signo de a, raíces y su interpretación en contexto.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "vertice",
+      "maximo",
+      "contexto"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "funcion_cuadratica"
+  },
+  {
+    "id": "MAT-191",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "geometria",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Resuelve un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Geometría y medición",
+    "subtema": "Sólidos, desarrollos y vistas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Se quiere forrar completamente una caja de cartón con forma de prisma rectangular de 30 cm de largo, 20 cm de ancho y 10 cm de alto. ¿Cuánto papel se necesita como mínimo, sin contar solapas?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "6 000 cm²",
+        "correcta": false,
+        "explicacion": "6 000 es el volumen (30 × 20 × 10) en cm³, no el área de la superficie. Forrar la caja involucra las seis caras.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Calculó volumen en lugar de área superficial."
+      },
+      {
+        "clave": "B",
+        "texto": "2 200 cm²",
+        "correcta": true,
+        "explicacion": "El área total de un prisma rectangular es 2(lw + lh + wh) = 2(600 + 300 + 200) = 2 · 1 100 = 2 200 cm².",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "1 100 cm²",
+        "correcta": false,
+        "explicacion": "Es la suma de las áreas de tres caras distintas (600 + 300 + 200). Cada una tiene su cara opuesta igual, así que hay que duplicar.",
+        "tipo_error": "descuido",
+        "diagnostico": "probable",
+        "razon_frecuente": "Olvidó que las caras vienen en pares."
+      },
+      {
+        "clave": "D",
+        "texto": "1 200 cm²",
+        "correcta": false,
+        "explicacion": "Resulta de contar solo las dos caras grandes (2 × 600). Hay seis caras: dos de 600, dos de 300 y dos de 200 cm².",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Contó solo una parte de las caras."
+      }
+    ],
+    "explicacion": "Las seis caras del prisma son tres pares de rectángulos: 30 × 20, 30 × 10 y 20 × 10. Área total = 2(600 + 300 + 200) = 2 200 cm².",
+    "que_identificar": "Que forrar es cubrir la superficie (seis caras), no llenar el volumen, y que las caras opuestas son iguales.",
+    "que_revisar": "Sólidos: prismas, cilindros, pirámides; área superficial a partir del desarrollo plano y volumen; vistas y desarrollos.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "prisma",
+      "area_superficial",
+      "desarrollo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "solidos_vistas"
+  },
+  {
+    "id": "MAT-192",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "geometria",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Resuelve un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Trigonometría",
+    "subtema": "Resolución de triángulos",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una escalera de 5 m se apoya en una pared formando un ángulo de 60° con el suelo. ¿A qué altura de la pared llega la escalera? (sen 60° ≈ 0,87; cos 60° = 0,5)",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "2,5 m",
+        "correcta": false,
+        "explicacion": "2,5 m es 5 · cos 60°, la distancia del pie de la escalera a la pared (cateto adyacente), no la altura alcanzada.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió cateto opuesto con adyacente."
+      },
+      {
+        "clave": "B",
+        "texto": "Aproximadamente 5,75 m",
+        "correcta": false,
+        "explicacion": "Resulta de dividir 5 entre 0,87. La altura no puede ser mayor que la escalera, que es la hipotenusa.",
+        "tipo_error": "verificacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No notó que la altura debe ser menor que la hipotenusa."
+      },
+      {
+        "clave": "C",
+        "texto": "10 m",
+        "correcta": false,
+        "explicacion": "Es 5 ÷ cos 60° = 5 ÷ 0,5. Dividir por el coseno daría la hipotenusa si se conociera el cateto adyacente, pero aquí la hipotenusa ya es 5.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aplicó la razón al revés."
+      },
+      {
+        "clave": "D",
+        "texto": "Aproximadamente 4,35 m",
+        "correcta": true,
+        "explicacion": "La altura es el cateto opuesto al ángulo de 60° y la escalera es la hipotenusa: altura = 5 · sen 60° ≈ 5 · 0,87 = 4,35 m.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "En el triángulo rectángulo, sen 60° = altura / 5, así que altura = 5 · sen 60° ≈ 4,35 m. El cateto adyacente sería 5 · cos 60° = 2,5 m.",
+    "que_identificar": "Identificar hipotenusa, cateto opuesto y adyacente respecto al ángulo dado antes de elegir la razón.",
+    "que_revisar": "Razones trigonométricas en el triángulo rectángulo (seno, coseno, tangente), teorema de Pitágoras y resolución de triángulos en contextos de alturas y distancias.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "seno",
+      "triangulo_rectangulo",
+      "problema"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "resolucion_triangulos"
+  },
+  {
+    "id": "MAT-193",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "geometria",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Trigonometría",
+    "subtema": "Resolución de triángulos",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Desde un punto a 40 m de la base de un edificio, el ángulo de elevación a la azotea es de 35°. ¿Qué expresión permite calcular la altura h del edificio?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "h = 40 · tan 35°",
+        "correcta": true,
+        "explicacion": "La distancia horizontal (40 m) es el cateto adyacente al ángulo y la altura es el cateto opuesto. tan 35° = h/40, de donde h = 40 · tan 35°.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "h = 40 · sen 35°",
+        "correcta": false,
+        "explicacion": "El seno relaciona el cateto opuesto con la hipotenusa, y 40 m no es la hipotenusa sino el cateto adyacente.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Tomó la distancia horizontal como hipotenusa."
+      },
+      {
+        "clave": "C",
+        "texto": "h = 40 / tan 35°",
+        "correcta": false,
+        "explicacion": "Esta expresión daría el cateto adyacente a partir del opuesto. Aquí el dato conocido es el adyacente, así que se multiplica por la tangente.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Despejó la razón al revés."
+      },
+      {
+        "clave": "D",
+        "texto": "h = 40 · cos 35°",
+        "correcta": false,
+        "explicacion": "El coseno relaciona el cateto adyacente con la hipotenusa; no involucra la altura buscada en esta configuración.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Eligió la razón que no contiene la altura."
+      }
+    ],
+    "explicacion": "Con el cateto adyacente conocido y el opuesto desconocido, la razón adecuada es la tangente: tan 35° = h / 40, así que h = 40 · tan 35° ≈ 28 m.",
+    "que_identificar": "Que el ángulo de elevación se mide desde la horizontal, lo que convierte la distancia al edificio en el cateto adyacente.",
+    "que_revisar": "Razones trigonométricas en el triángulo rectángulo (seno, coseno, tangente), teorema de Pitágoras y resolución de triángulos en contextos de alturas y distancias.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 80,
+    "etiquetas": [
+      "tangente",
+      "angulo_elevacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "resolucion_triangulos"
+  },
+  {
+    "id": "MAT-194",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "geometria",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Establece la validez o pertinencia de una solución propuesta a un problema dado",
+    "habilidad": "razonar",
+    "tema": "Trigonometría",
+    "subtema": "Resolución de triángulos",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un triángulo tiene lados de 7 cm, 24 cm y 25 cm. Un estudiante afirma que es rectángulo. ¿Cuál es la justificación correcta?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Es rectángulo porque 7 + 24 > 25 y los tres lados pueden formar un triángulo.",
+        "correcta": false,
+        "explicacion": "La desigualdad triangular solo garantiza que el triángulo existe, no que sea rectángulo. Cualquier triángulo cumple esa condición.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó la condición de existencia como prueba de rectángulo."
+      },
+      {
+        "clave": "B",
+        "texto": "No es rectángulo porque 7² + 24² no es igual a 25.",
+        "correcta": false,
+        "explicacion": "La comparación debe hacerse entre cuadrados: 7² + 24² = 625 y 25² = 625. Comparar con 25 sin elevar al cuadrado es un error.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Olvidó elevar al cuadrado el lado mayor."
+      },
+      {
+        "clave": "C",
+        "texto": "Es rectángulo porque 7² + 24² = 49 + 576 = 625 = 25², que cumple el recíproco del teorema de Pitágoras.",
+        "correcta": true,
+        "explicacion": "Si en un triángulo el cuadrado del lado mayor es igual a la suma de los cuadrados de los otros dos, el triángulo es rectángulo. Aquí se cumple exactamente.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "Es rectángulo porque sus lados están en la proporción 3 : 4 : 5.",
+        "correcta": false,
+        "explicacion": "7 : 24 : 25 no es equivalente a 3 : 4 : 5 (por ejemplo 7/3 ≠ 24/4). Es otra terna pitagórica, pero la razón válida es que cumple a² + b² = c².",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asumió que toda terna pitagórica es múltiplo de 3-4-5."
+      }
+    ],
+    "explicacion": "Recíproco del teorema de Pitágoras: si a² + b² = c² con c el lado mayor, el triángulo es rectángulo. 49 + 576 = 625 = 25².",
+    "que_identificar": "Que la justificación debe apoyarse en la relación entre los cuadrados de los lados, no en que el triángulo exista.",
+    "que_revisar": "Razones trigonométricas en el triángulo rectángulo (seno, coseno, tangente), teorema de Pitágoras y resolución de triángulos en contextos de alturas y distancias.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "pitagoras",
+      "terna_pitagorica",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "resolucion_triangulos"
+  },
+  {
+    "id": "MAT-195",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M2",
+    "componente": "geometria",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
+    "evidencia": "Resuelve un problema que involucra información cuantitativa o esquemática",
+    "habilidad": "resolver",
+    "tema": "Trigonometría",
+    "subtema": "Identidades y funciones trigonométricas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Si sen θ = 3/5 y θ es un ángulo agudo, ¿cuál es el valor de tan θ?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "4/3",
+        "correcta": false,
+        "explicacion": "4/3 es cos θ / sen θ, es decir la cotangente. La tangente es seno sobre coseno.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió la razón de la tangente."
+      },
+      {
+        "clave": "B",
+        "texto": "3/4",
+        "correcta": true,
+        "explicacion": "Con sen²θ + cos²θ = 1: cos²θ = 1 − 9/25 = 16/25, y como θ es agudo cos θ = 4/5. Entonces tan θ = sen θ / cos θ = (3/5)/(4/5) = 3/4.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "3/5",
+        "correcta": false,
+        "explicacion": "Es el valor del seno, no de la tangente. Hace falta calcular el coseno y dividir.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Repitió el dato sin calcular."
+      },
+      {
+        "clave": "D",
+        "texto": "4/5",
+        "correcta": false,
+        "explicacion": "4/5 es el valor del coseno, un paso intermedio. La tangente se obtiene al dividir el seno por ese coseno.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Se detuvo en el paso intermedio."
+      }
+    ],
+    "explicacion": "Se usa la identidad fundamental para hallar cos θ = 4/5 (positivo por ser agudo) y luego tan θ = sen θ / cos θ = 3/4. También se ve en el triángulo 3-4-5.",
+    "que_identificar": "Que faltan datos directos para la tangente y que la identidad fundamental permite hallar el coseno.",
+    "que_revisar": "Identidad fundamental sen²θ + cos²θ = 1, definiciones de tangente como seno sobre coseno, signos por cuadrante y gráficas de seno y coseno (periodo, amplitud).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 80,
+    "etiquetas": [
+      "identidad_fundamental",
+      "tangente"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "identidades"
+  },
+  {
+    "id": "MAT-196",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "geometria",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Transforma la representación de una o más piezas de información",
+    "habilidad": "interpretar",
+    "tema": "Trigonometría",
+    "subtema": "Identidades y funciones trigonométricas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "La altura de la marea en un puerto se modela con h(t) = 2 + 1,5 sen(πt/6), con h en metros y t en horas. ¿Cuál afirmación describe correctamente la marea?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Oscila entre −1,5 m y 1,5 m y se repite cada 6 horas.",
+        "correcta": false,
+        "explicacion": "−1,5 y 1,5 son los extremos de 1,5 sen(...), sin sumar el nivel medio de 2 m. Y el periodo de sen(πt/6) es 2π dividido por π/6, que da 12, no 6.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Ignoró el desplazamiento vertical y leyó mal el periodo."
+      },
+      {
+        "clave": "B",
+        "texto": "Oscila entre 2 m y 3,5 m y se repite cada 12 horas.",
+        "correcta": false,
+        "explicacion": "El periodo es correcto, pero el seno también toma valores negativos, lo que lleva la altura hasta 2 − 1,5 = 0,5 m.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Pensó que el seno solo toma valores positivos."
+      },
+      {
+        "clave": "C",
+        "texto": "Oscila entre 0,5 m y 3,5 m y se repite cada 2π horas.",
+        "correcta": false,
+        "explicacion": "Los extremos son correctos, pero el periodo de sen(bt) es 2π/b, no 2π. Con b = π/6 el periodo es 12 horas.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Olvidó dividir 2π por el coeficiente de t."
+      },
+      {
+        "clave": "D",
+        "texto": "Oscila entre 0,5 m y 3,5 m y se repite cada 12 horas.",
+        "correcta": true,
+        "explicacion": "El seno varía entre −1 y 1, así que h varía entre 2 − 1,5 = 0,5 y 2 + 1,5 = 3,5. El periodo es 2π/(π/6) = 12 horas.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "En h(t) = 2 + 1,5 sen(πt/6): el 2 es el nivel medio, 1,5 la amplitud (de 0,5 a 3,5 m) y el periodo es 2π/(π/6) = 12 h.",
+    "que_identificar": "Los tres parámetros de la función sinusoidal: nivel medio, amplitud y periodo.",
+    "que_revisar": "Identidad fundamental sen²θ + cos²θ = 1, definiciones de tangente como seno sobre coseno, signos por cuadrante y gráficas de seno y coseno (periodo, amplitud).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 100,
+    "etiquetas": [
+      "funcion_seno",
+      "amplitud",
+      "periodo",
+      "modelacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "identidades"
+  },
+  {
+    "id": "MAT-197",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "geometria",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Establece la validez o pertinencia de una solución propuesta a un problema dado",
+    "habilidad": "razonar",
+    "tema": "Trigonometría",
+    "subtema": "Identidades y funciones trigonométricas",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un estudiante afirma que existe un ángulo θ tal que sen θ = 0,8 y cos θ = 0,5. ¿Es posible?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "No, porque 0,8² + 0,5² = 0,89 ≠ 1, y la identidad sen²θ + cos²θ = 1 debe cumplirse para todo ángulo.",
+        "correcta": true,
+        "explicacion": "La identidad fundamental es consecuencia del teorema de Pitágoras en la circunferencia unitaria y vale para cualquier θ. Como 0,64 + 0,25 = 0,89, esos valores no corresponden a un mismo ángulo.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "Sí, porque ambos valores están entre −1 y 1.",
+        "correcta": false,
+        "explicacion": "Que cada valor esté en [−1, 1] es necesario pero no suficiente: además deben cumplir sen²θ + cos²θ = 1, y 0,64 + 0,25 ≠ 1.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió una condición necesaria con una suficiente."
+      },
+      {
+        "clave": "C",
+        "texto": "Sí, porque 0,8 + 0,5 = 1,3 es mayor que 1 y eso ocurre en el primer cuadrante.",
+        "correcta": false,
+        "explicacion": "La identidad involucra los cuadrados, no la suma simple. La suma sen θ + cos θ no tiene por qué valer 1.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó la suma en vez de la suma de cuadrados."
+      },
+      {
+        "clave": "D",
+        "texto": "No, porque el seno de un ángulo siempre es menor que su coseno.",
+        "correcta": false,
+        "explicacion": "Eso es falso: por ejemplo, para 60° el seno (≈ 0,87) es mayor que el coseno (0,5). La razón correcta es la identidad fundamental.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Inventó una relación de orden entre seno y coseno."
+      }
+    ],
+    "explicacion": "Para cualquier ángulo, sen²θ + cos²θ = 1. Con sen θ = 0,8 el coseno debe ser ±0,6; 0,5 no es posible.",
+    "que_identificar": "Que la pregunta se decide con la identidad fundamental, no con la suma directa ni con el rango de cada función.",
+    "que_revisar": "Identidad fundamental sen²θ + cos²θ = 1, definiciones de tangente como seno sobre coseno, signos por cuadrante y gráficas de seno y coseno (periodo, amplitud).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "identidad_fundamental",
+      "argumentacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "identidades"
+  },
+  {
+    "id": "MAT-198",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "estadistica",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Da cuenta de las características básicas de la información presentada en diferentes formatos",
+    "habilidad": "interpretar",
+    "tema": "Estadística y probabilidad",
+    "subtema": "Representación de datos",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": {
+      "tipo": "tabla",
+      "titulo": "Medio de transporte de 200 estudiantes",
+      "columnas": [
+        "Medio",
+        "Número de estudiantes"
+      ],
+      "filas": [
+        [
+          "Bus",
+          "80"
+        ],
+        [
+          "A pie",
+          "50"
+        ],
+        [
+          "Bicicleta",
+          "30"
+        ],
+        [
+          "Carro",
+          "40"
+        ]
+      ]
+    },
+    "enunciado": "La tabla muestra el medio de transporte que usan 200 estudiantes para llegar al colegio. Si se construye un diagrama circular, ¿qué ángulo corresponde al sector de “bus”?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "80°",
+        "correcta": false,
+        "explicacion": "80 es la frecuencia absoluta, no el ángulo. El ángulo se obtiene con la proporción 80/200 del total de 360°.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Tomó la frecuencia como si fuera el ángulo."
+      },
+      {
+        "clave": "B",
+        "texto": "40°",
+        "correcta": false,
+        "explicacion": "40 es el porcentaje de estudiantes que usan bus. Para pasar a grados hay que calcular el 40 % de 360°.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Se detuvo en el porcentaje."
+      },
+      {
+        "clave": "C",
+        "texto": "144°",
+        "correcta": true,
+        "explicacion": "Bus tiene 80 de 200 estudiantes, es decir el 40 %. En un círculo completo (360°), el 40 % equivale a 0,40 × 360° = 144°.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "90°",
+        "correcta": false,
+        "explicacion": "90° correspondería a un cuarto del total (50 estudiantes). Bus tiene 80, más que un cuarto.",
+        "tipo_error": "calculo",
+        "diagnostico": "probable",
+        "razon_frecuente": "Estimó sin calcular la proporción."
+      }
+    ],
+    "explicacion": "Ángulo del sector = (frecuencia / total) × 360° = (80/200) × 360° = 144°. Los demás sectores: a pie 90°, bicicleta 54°, carro 72°.",
+    "que_identificar": "Que la tabla da frecuencias absolutas y el gráfico circular reparte 360° en proporción a ellas.",
+    "que_revisar": "Lectura y construcción de tablas de frecuencias, gráficos de barras, circulares y de líneas; elección del gráfico adecuado según el tipo de variable.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 80,
+    "etiquetas": [
+      "diagrama_circular",
+      "tabla_frecuencias"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "representar_datos"
+  },
+  {
+    "id": "MAT-199",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M3",
+    "componente": "estadistica",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
+    "evidencia": "Plantea afirmaciones que sustentan o refutan una interpretación dada a la información disponible",
+    "habilidad": "razonar",
+    "tema": "Estadística y probabilidad",
+    "subtema": "Representación de datos",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un periódico publica un gráfico de barras sobre el precio del café en cuatro meses, pero el eje vertical empieza en $9 500 y termina en $10 000. Las barras muestran valores de 9 600, 9 700, 9 800 y 9 900. ¿Qué crítica es pertinente?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "El gráfico es incorrecto porque un gráfico de barras no sirve para mostrar precios a lo largo del tiempo.",
+        "correcta": false,
+        "explicacion": "Un gráfico de barras sí puede mostrar una variable en distintos meses; un gráfico de líneas sería otra opción válida. El problema no es el tipo de gráfico sino la escala del eje.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Atribuyó el problema al tipo de gráfico."
+      },
+      {
+        "clave": "B",
+        "texto": "El gráfico exagera visualmente el aumento: la última barra parece cuatro veces más alta que la primera, aunque el precio solo subió cerca del 3 %.",
+        "correcta": true,
+        "explicacion": "Al truncar el eje en 9 500, la primera barra mide 100 unidades y la última 400, así que parece cuadruplicarse. En realidad el precio pasó de 9 600 a 9 900, un aumento de aproximadamente 3 %.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "El gráfico está bien, porque los datos son correctos y el eje puede empezar en cualquier valor.",
+        "correcta": false,
+        "explicacion": "Los datos son correctos, pero empezar el eje lejos de cero distorsiona la comparación visual entre barras, cuya altura debería ser proporcional al valor.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No reconoció el efecto de truncar el eje."
+      },
+      {
+        "clave": "D",
+        "texto": "El gráfico subestima el aumento, porque las barras deberían llegar hasta $10 000.",
+        "correcta": false,
+        "explicacion": "Es al contrario: al recortar el eje las diferencias se ven más grandes de lo que son. Las barras no deben llegar al tope del eje.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió el efecto de la escala truncada."
+      }
+    ],
+    "explicacion": "En un gráfico de barras la altura debe ser proporcional al valor, lo que exige que el eje parta de cero. Al truncarlo, diferencias pequeñas (3 %) se ven enormes.",
+    "que_identificar": "El punto de inicio del eje vertical y cómo altera la comparación de alturas.",
+    "que_revisar": "Lectura y construcción de tablas de frecuencias, gráficos de barras, circulares y de líneas; elección del gráfico adecuado según el tipo de variable.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 100,
+    "etiquetas": [
+      "grafico_barras",
+      "eje_truncado",
+      "lectura_critica_graficos"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "representar_datos"
+  },
+  {
+    "id": "MAT-200",
+    "prueba": "matematicas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Matemáticas",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "M1",
+    "componente": "estadistica",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
+    "evidencia": "Da cuenta de las características básicas de la información presentada en diferentes formatos",
+    "habilidad": "representar",
+    "tema": "Estadística y probabilidad",
+    "subtema": "Representación de datos",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una profesora registró la estatura (en cm) de sus 30 estudiantes, con valores entre 148 y 182. ¿Cuál es la forma más adecuada de organizar y representar estos datos?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Hacer un diagrama circular con un sector por cada estatura distinta.",
+        "correcta": false,
+        "explicacion": "Con cerca de 30 valores diferentes el círculo tendría decenas de sectores diminutos. El diagrama circular es útil para pocas categorías, no para variables continuas.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Eligió un gráfico para pocas categorías."
+      },
+      {
+        "clave": "B",
+        "texto": "Hacer una tabla con una fila por estudiante y su estatura, sin gráfico.",
+        "correcta": false,
+        "explicacion": "La lista completa es el dato bruto; no permite ver cómo se distribuyen las estaturas. Organizar es agrupar y resumir.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió registrar con organizar."
+      },
+      {
+        "clave": "C",
+        "texto": "Hacer un gráfico de líneas uniendo las estaturas en el orden de la lista de clase.",
+        "correcta": false,
+        "explicacion": "Un gráfico de líneas sugiere una evolución en el tiempo o un orden con sentido. El orden alfabético de la lista no lo tiene.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó un gráfico de evolución para datos sin orden."
+      },
+      {
+        "clave": "D",
+        "texto": "Agrupar los datos en intervalos de igual amplitud (por ejemplo, de 5 cm) y hacer un histograma.",
+        "correcta": true,
+        "explicacion": "La estatura es una variable cuantitativa continua con muchos valores distintos; agruparla en intervalos y usar un histograma muestra la distribución de forma clara.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Para variables cuantitativas continuas con muchos valores, lo adecuado es una tabla de frecuencias por intervalos y un histograma. Barras y círculos se reservan para variables cualitativas o con pocas categorías.",
+    "que_identificar": "El tipo de variable (cuantitativa continua) y el número de valores distintos, que determinan el gráfico adecuado.",
+    "que_revisar": "Lectura y construcción de tablas de frecuencias, gráficos de barras, circulares y de líneas; elección del gráfico adecuado según el tipo de variable.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 70,
+    "etiquetas": [
+      "histograma",
+      "tipo_variable"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "representar_datos"
+  }
+]

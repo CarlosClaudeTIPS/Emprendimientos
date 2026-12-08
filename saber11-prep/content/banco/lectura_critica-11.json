@@ -1,0 +1,144 @@
+[
+  {
+    "id": "LC-181",
+    "prueba": "lectura_critica",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Lectura Crítica",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "LC2",
+    "componente": "texto_continuo",
+    "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "evidencia": "Identifica el tipo de relación existente entre diferentes elementos de un texto",
+    "habilidad": "comprender",
+    "tema": "Lengua y cohesión",
+    "subtema": "Conectores y puntuación",
+    "dificultad": 2,
+    "contexto": "Durante los últimos cinco años, la ciudad duplicó la extensión de sus ciclorrutas e invirtió en señalización. Sin embargo, el número de personas que se desplazan en bicicleta se mantuvo prácticamente igual. Los expertos atribuyen el estancamiento a la falta de parqueaderos seguros y a la percepción de inseguridad en algunas zonas.",
+    "estimulo": null,
+    "enunciado": "En el texto, el conector “Sin embargo” que inicia la segunda oración cumple la función de",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "introducir una idea que se opone a la expectativa creada por la primera oración.",
+        "correcta": true,
+        "explicacion": "La primera oración afirma que la ciudad amplió las ciclorrutas; la segunda, con “sin embargo”, presenta un hecho contrario a lo esperado: el número de ciclistas no aumentó. El conector marca oposición o contraste.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "señalar la causa por la cual el número de ciclistas no aumentó.",
+        "correcta": false,
+        "explicacion": "“Sin embargo” no introduce causas; para eso se usan conectores como “porque” o “debido a”. Aquí solo se contrasta un hecho con otro.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió un conector de oposición con uno causal."
+      },
+      {
+        "clave": "C",
+        "texto": "añadir un dato que refuerza lo dicho sobre la ampliación de las ciclorrutas.",
+        "correcta": false,
+        "explicacion": "Un refuerzo se introduciría con “además” o “de hecho”. La segunda oración no refuerza, sino que matiza o contradice la expectativa.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Leyó el conector como aditivo."
+      },
+      {
+        "clave": "D",
+        "texto": "indicar la consecuencia de haber ampliado las ciclorrutas.",
+        "correcta": false,
+        "explicacion": "La consecuencia esperada sería más ciclistas; el texto dice lo contrario. “Sin embargo” marca justamente que la consecuencia esperada no ocurrió.",
+        "tipo_error": "inferencia",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asumió una relación causa-efecto que el texto niega."
+      }
+    ],
+    "explicacion": "Los conectores adversativos (“sin embargo”, “no obstante”, “pero”) introducen una idea que contrasta con la anterior. La relación entre las dos oraciones es de oposición: inversión frente a resultado.",
+    "que_identificar": "La relación lógica entre la primera y la segunda oración, y qué tipo de conector la expresa.",
+    "que_revisar": "Conectores lógicos (causa, consecuencia, oposición, adición, condición) y signos de puntuación que organizan las ideas de un párrafo.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "conectores",
+      "adversativo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conectores_puntuacion"
+  },
+  {
+    "id": "LC-182",
+    "prueba": "lectura_critica",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Lectura Crítica",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "LC2",
+    "componente": "texto_continuo",
+    "afirmacion": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "evidencia": "Identifica el tipo de relación existente entre diferentes elementos de un texto",
+    "habilidad": "comprender",
+    "tema": "Lengua y cohesión",
+    "subtema": "Conectores y puntuación",
+    "dificultad": 2,
+    "contexto": "Durante los últimos cinco años, la ciudad duplicó la extensión de sus ciclorrutas e invirtió en señalización. Sin embargo, el número de personas que se desplazan en bicicleta se mantuvo prácticamente igual. Los expertos atribuyen el estancamiento a dos razones: la falta de parqueaderos seguros y la percepción de inseguridad en algunas zonas.",
+    "estimulo": null,
+    "enunciado": "En la última oración del texto, los dos puntos después de “razones” sirven para",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "indicar que la oración anterior es la causa de lo que sigue.",
+        "correcta": false,
+        "explicacion": "La relación causal del texto la expresa el verbo “atribuyen”, no los dos puntos. Estos solo abren la lista de razones.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Atribuyó al signo una función lógica que no tiene."
+      },
+      {
+        "clave": "B",
+        "texto": "separar dos ideas independientes sin relación entre sí.",
+        "correcta": false,
+        "explicacion": "Para separar ideas independientes se usa el punto. Los dos puntos conectan lo anunciado con su desarrollo.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió la función de los dos puntos con la del punto."
+      },
+      {
+        "clave": "C",
+        "texto": "anunciar la enumeración de las razones mencionadas.",
+        "correcta": true,
+        "explicacion": "Los dos puntos introducen lo que se anticipó en la oración: aquí anuncian las dos razones concretas (parqueaderos y seguridad). Es su uso enumerativo o explicativo.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "introducir una cita textual de los expertos.",
+        "correcta": false,
+        "explicacion": "Aunque los dos puntos pueden introducir citas, aquí no hay comillas ni palabras textuales; lo que sigue es la enumeración de razones.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asumió una cita por la mención de expertos."
+      }
+    ],
+    "explicacion": "Los dos puntos tienen varios usos; en este texto anticipan y presentan una enumeración (“dos razones: la falta de... y la percepción de...”). Reconocer la función del signo ayuda a entender cómo se articula el párrafo.",
+    "que_identificar": "Qué palabra anuncia lo que viene después de los dos puntos y qué sigue inmediatamente.",
+    "que_revisar": "Conectores lógicos (causa, consecuencia, oposición, adición, condición) y signos de puntuación que organizan las ideas de un párrafo.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "puntuacion",
+      "dos_puntos"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conectores_puntuacion"
+  }
+]
