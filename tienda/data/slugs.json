@@ -22,7 +22,6 @@
   "enc-tira-led-rgbic": "tira-luces-led-rgbic-5m-app",
   "enc-plancha-revlon-ceramica": "plancha-alisadora-revlon-ceramica",
   "ya-dualsense-marathon": "control-ps5-dualsense-marathon",
-  "ya-dualsense-cosmic-red": "control-ps5-dualsense-cosmic-red",
   "enc-nivea-muy-seca-500": "nivea-locion-500ml-piel-muy-seca",
   "ya-botella-powcan": "botella-termica-24oz-pitillo",
   "enc-cetaphil-aceite-espuma": "cetaphil-limpiador-aceite-espuma-240ml",
@@ -35,5 +34,6 @@
   "enc-comedero-automatico-4l": "comedero-automatico-4l-perros-gatos-app",
   "enc-shark-speedstyle-essential": "secador-shark-speedstyle-essential",
   "enc-drmelaxin-balsamo-vitamina-c": "dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico",
-  "enc-powera-xbox-rojo": "control-powera-alambrico-xbox-series-rojo"
+  "enc-powera-xbox-rojo": "control-powera-alambrico-xbox-series-rojo",
+  "ya-dualsense-techno-red": "control-ps5-dualsense-techno-red"
 }
