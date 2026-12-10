@@ -120,7 +120,7 @@ function Cuestionario({ f, actualizar, perfil, alTerminar }) {
         <p className="text-xs text-gray-500 mt-2">Marca cuánto te gustaría hacer cada actividad. No hay respuestas buenas ni malas y no es un examen: puedes parar y seguir después. Toma como referencia seis grandes áreas de interés (modelo RIASEC), pero no es una prueba psicométrica validada: el resultado es orientativo.</p>
       </div>
       {!pendientes.length || !bloque.length ? (
-        <div className="card text-center"><p className="font-medium">Terminaste el cuestionario.</p><button className="btn-primary mt-3" onClick={alTerminar}>Ver mi resultado</button></div>
+        <div className="card text-center"><p className="font-medium">Terminaste el cuestionario.</p><button className="btn-primary mt-3" onClick={() => { if (!f.intereses.terminado) actualizar(prev => ({ ...prev, intereses: { ...prev.intereses, terminado: true } })); alTerminar() }}>Ver mi resultado</button></div>
       ) : bloque.map(it => (
         <div key={it.id} className="card !p-3">
           <p className="text-sm font-medium">{it.texto}</p>

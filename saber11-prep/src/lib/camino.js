@@ -1,4 +1,4 @@
-import { leerFuturo } from './futuro'
+import { leerFuturo, cuestionarioTerminado } from './futuro'
 import { leerRutaConfig } from './ruta'
 import { rutasActivasIds } from './examenes'
 
@@ -15,7 +15,7 @@ export const RUTAS_POR_PASO = { futuro: 'futuro', carreras: 'carrera', ruta: 'ru
 export async function estadoCamino(usuario) {
   const [futuro, cfg] = await Promise.all([leerFuturo(usuario), leerRutaConfig(usuario)])
   const hecho = {
-    futuro: Boolean(futuro?.intereses?.terminado),
+    futuro: cuestionarioTerminado(futuro),
     carrera: Boolean(usuario.carreras_definidas),
     ruta: Boolean(cfg?.definida),
     admision: rutasActivasIds(cfg?.admision).length > 0,

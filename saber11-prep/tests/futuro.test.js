@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { CUESTIONARIO, OCUPACIONES, perfilIntereses, sugerirOcupaciones, conflictosDeValores, compararOpciones, CRITERIOS, planAccion, siguientePaso, FUTURO_VACIO, metaNueva, pruebasQuePesan, OPORTUNIDADES, FUENTES, ACTIVIDADES } from '../src/lib/futuro'
+import { CUESTIONARIO, OCUPACIONES, perfilIntereses, sugerirOcupaciones, conflictosDeValores, compararOpciones, CRITERIOS, planAccion, siguientePaso, FUTURO_VACIO, metaNueva, pruebasQuePesan, OPORTUNIDADES, FUENTES, ACTIVIDADES, cuestionarioTerminado } from '../src/lib/futuro'
 
 const responder = (fn) => Object.fromEntries(CUESTIONARIO.items.map(it => [it.id, fn(it)]))
 
@@ -77,4 +77,21 @@ describe('futuro: valores, comparador y plan', () => {
     for (const o of OPORTUNIDADES) { expect(['abierta', 'cerrada', 'anunciada', 'desconocida']).toContain(o.vigencia); expect(o.verificacion).toBeTruthy(); expect(o.consultado).toMatch(/^\d{4}-\d{2}-\d{2}$/) }
     for (const a of ACTIVIDADES) { expect(a.descubre).toBeTruthy(); expect(a.minutos).toBeGreaterThan(0); expect(a.registro).toBeTruthy() }
   })
+})
+
+describe('futuro: el cuestionario completo abre la práctica aunque falte la bandera', () => {
+  it('con todas las respuestas cuenta como terminado sin la bandera', () => {
+    const f = FUTURO_VACIO()
+    for (const it of CUESTIONARIO.items) f.intereses.respuestas[it.id] = 2
+    expect(f.intereses.terminado).toBe(false)
+    expect(cuestionarioTerminado(f)).toBe(true)
+  })
+  it('a medias no cuenta, salvo que la bandera esté puesta', () => {
+    const f = FUTURO_VACIO()
+    f.intereses.respuestas[CUESTIONARIO.items[0].id] = 3
+    expect(cuestionarioTerminado(f)).toBe(false)
+    f.intereses.terminado = true
+    expect(cuestionarioTerminado(f)).toBe(true)
+  })
+  it('sin datos no cuenta', () => { expect(cuestionarioTerminado(null)).toBe(false) })
 })
