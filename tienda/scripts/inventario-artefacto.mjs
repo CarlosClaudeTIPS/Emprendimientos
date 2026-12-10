@@ -243,9 +243,8 @@ const html = `<title>Administración Nivytek</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
 <style>
 /* Panel operativo: resumen, pestañas, filtro por categoría, una tarjeta por referencia, decisiones y pedidos guardados */
+/* Panel siempre en tema claro (Carlos, 9/12/2026: lo prefiere en blanco) */
 :root{--bg:#f6f7f9;--card:#ffffff;--fg:#1d2433;--muted:#5b6474;--line:#dfe3ea;--accent:#1e3a5f;--ok:#166534;--okbg:#dcfce7;--enc:#92400e;--encbg:#fef3c7;--combo:#5b21b6;--combobg:#ede9fe;--off:#6b7280;--offbg:#e5e7eb;--pend:#1d4ed8;--pendbg:#dbeafe;--btn:#1e3a5f;--btnfg:#ffffff;--rojo:#b91c1c}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f141b;--card:#171e28;--fg:#e8ecf2;--muted:#9aa4b2;--line:#2a3340;--accent:#9bbcf0;--ok:#86efac;--okbg:#14301f;--enc:#fcd34d;--encbg:#3a2a08;--combo:#c4b5fd;--combobg:#2a1f4a;--off:#9ca3af;--offbg:#2a2f38;--pend:#93c5fd;--pendbg:#172a4a;--btn:#9bbcf0;--btnfg:#0f141b;--rojo:#fca5a5;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f141b;--card:#171e28;--fg:#e8ecf2;--muted:#9aa4b2;--line:#2a3340;--accent:#9bbcf0;--ok:#86efac;--okbg:#14301f;--enc:#fcd34d;--encbg:#3a2a08;--combo:#c4b5fd;--combobg:#2a1f4a;--off:#9ca3af;--offbg:#2a2f38;--pend:#93c5fd;--pendbg:#172a4a;--btn:#9bbcf0;--btnfg:#0f141b;--rojo:#fca5a5;color-scheme:dark}
 body{background:var(--bg);color:var(--fg);font-family:"Plus Jakarta Sans",system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px;font-size:15px;line-height:1.45}
 .wrap{max-width:960px;margin:0 auto}
 h1{font-size:1.6rem;font-weight:800;margin:0;text-wrap:balance}
