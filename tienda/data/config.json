@@ -33,9 +33,7 @@
     "subtitulo": "Tecnología, cuidado personal y productos seleccionados para ti. Explora, compara y pide directamente por WhatsApp.",
     "imagen": "img/portada-nivytek.png",
     "etiqueta": "Envío gratis en Bogotá",
-    "ocultarEnPortada": [
-      "ya-botella-powcan"
-    ],
+    "ocultarEnPortada": [],
     "notaOcultar": "Ids que no salen en la portada (sí en el catálogo). Carlos, 10/12/2026: «quítale el termo»."
   },
   "confianza": [
