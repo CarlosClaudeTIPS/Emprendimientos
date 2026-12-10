@@ -89,7 +89,7 @@ const fuentes = `<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 const temporada = (() => { const t = config.temporada; if (!t || t.activo === false) return null; if (t.hasta && new Date().toISOString().slice(0, 10) > t.hasta) return null; return t; })();
 const htmlTag = temporada ? `<html lang="es" data-tema="${esc(temporada.tema || 'navidad')}">` : '<html lang="es">';
 const oro = (txt) => esc(txt).replace(/\*([^*]+)\*/g, '<em class="oro">$1</em>');
-const encabezado = `<div class="contenedor"><div class="encabezado-barra">
+const encabezado = `${T.barraAviso()}<div class="contenedor"><div class="encabezado-barra">
   <a class="logo" href="index.html"><img src="${esc(n.logo || 'img/logo-nivytek.svg')}" alt="Nivytek" width="32" height="32"><span class="logo-texto"${temporada && temporada.etiqueta ? ` data-temporada="${esc(temporada.etiqueta)}"` : ''}>${esc(n.nombre || '')}</span></a>
   <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a> <a href="catalogo.html">Catálogo</a> <a href="catalogo.html?f=ofertas">Ofertas</a> <a href="catalogo.html?f=nuevos">Novedades</a> <a href="preguntas.html">Preguntas</a></nav>
 </div></div>`;
@@ -131,7 +131,7 @@ for (const p of visibles) {
   };
   const msg = encodeURIComponent(T.plantilla(T.esEncargo(p) ? 'Hola, quiero pedir por encargo {nombre} ({precio}). ¿Me confirman si la oferta sigue activa para separarlo?\n{enlace}' : (wa.mensajeProducto || 'Hola, estoy interesado en {nombre} ({precio}). {enlace}'), { nombre: p.nombre, precio: precio(p.precio), enlace: url, variantes: '' }).trim());
   const specs = Object.entries(p.especificaciones || {});
-  const polItem = (t, v, ancla) => `<li><strong>${t}:</strong> ${esc(v || 'Consúltalo por WhatsApp')} <a href="politicas.html#${ancla}">Ver más</a></li>`;
+  const polItem = (t, v, ancla) => `<li><strong>${t}:</strong> ${esc(v ? T.resumen(v, 160) : 'Consúltalo por WhatsApp')} <a href="politicas.html#${ancla}">Ver más</a></li>`;
   const relacionados = ((p.relacionados || []).map(T.producto).filter(x => x && x.visible !== false).length ? (p.relacionados || []).map(T.producto).filter(x => x && x.visible !== false) : visibles.filter(x => x.id !== p.id && x.categoria === p.categoria)).slice(0, 4);
   const faqs = T.faqs(); const faqsDest = (faqs.filter(q => q.destacada).length ? faqs.filter(q => q.destacada) : faqs).slice(0, 4);
   const estado = T.esEncargo(p) ? (p.disponible ? (p.consultar ? '● Por encargo · consulta si la oferta sigue activa' : '● Disponible por encargo') : '○ Agotado por ahora') : p.disponible ? '● Disponible (sujeto a confirmación)' + (T.textoStock(p) ? ' · ' + T.textoStock(p) : '') : T.vendido(p) ? '○ Vendido' : '○ Agotado por ahora';
@@ -184,15 +184,18 @@ ${fuentes}
     <div class="ficha">
       ${cat ? `<span class="tarjeta-categoria-txt">${esc(cat.nombre)}</span>` : ''}
       <h1>${esc(p.nombre)}</h1>
-      ${p.descripcionCorta ? `<p class="descripcion-corta">${esc(p.descripcionCorta)}</p>` : ''}
       ${T.lineaResenas(p)}
-      <div class="precio"><span class="precio-actual">${precio(p.precio)}</span>${d > 0 ? `<span class="precio-anterior">${precio(p.precioAnterior)}</span>` : ''}</div>
+      ${p.descripcionCorta ? `<p class="descripcion-corta">${esc(p.descripcionCorta)}</p>` : ''}
+      ${T.lineaCompat(p)}
+      <div class="precio"><span class="precio-actual">${precio(p.precio)}</span>${d > 0 ? `<span class="precio-anterior">${precio(p.precioAnterior)}</span>` : ''}${T.lineaAhorro(p)}</div>
       <span class="disponibilidad ${p.disponible ? '' : 'agotado'}">${estado}</span>
       ${p.guia ? `<p class="aviso-encargo">${esc(p.guia)}</p>` : ''}
-      ${T.esEncargo(p) ? `<p class="aviso-encargo">${p.disponible ? esc(T.TEXTO_ENCARGO) : 'Esta oferta se acabó. Escríbenos y te avisamos cuando vuelva.'}</p>` : ''}
+      ${T.esEncargo(p) && !p.disponible ? '<p class="aviso-encargo">Esta oferta se acabó. Escríbenos y te avisamos por WhatsApp cuando vuelva.</p>' : ''}
+      ${T.lineaEntrega(p)}
       <div class="ficha-acciones">
-        ${numWA ? `<a class="btn btn-whatsapp" href="https://wa.me/${numWA}?text=${msg}" target="_blank" rel="noopener">${T.ico.wa} ${p.disponible ? 'Pedir por WhatsApp' : 'Preguntar por WhatsApp'}</a>` : ''}
+        ${numWA ? `<a class="btn btn-whatsapp" href="https://wa.me/${numWA}?text=${msg}" target="_blank" rel="noopener">${T.ico.wa} ${p.disponible ? 'Pedir por WhatsApp' : 'Avísame por WhatsApp cuando vuelva'}</a>` : ''}
       </div>
+      ${p.disponible ? T.mediosPago() : ''}
       <div class="micro-confianza">
         <div>${T.icoCat.chat}Atención por una persona real</div>
         <div>${T.icoCat.escudo}Pagas solo tras confirmar</div>
@@ -212,7 +215,7 @@ ${fuentes}
   ${p.instrucciones.length ? `<div class="bloque"><h2>Cómo se usa</h2>${listaNum(p.instrucciones)}</div>` : ''}
   ${p.precauciones.length ? `<div class="bloque"><h2>Recomendaciones y precauciones</h2>${lista(p.precauciones)}</div>` : ''}
   ${T.bloqueResenas(p)}
-  ${p.preguntas.length ? `<div class="bloque"><h2>Preguntas frecuentes</h2>${p.preguntas.map(q => `<details class="faq"><summary>${esc(q.p)}</summary><p>${esc(q.r)}</p></details>`).join('')}</div>` : ''}
+  ${(() => { const qs = p.preguntas.concat(T.faqsProducto(p)); return qs.length ? `<div class="bloque"><h2>Preguntas sobre este producto</h2>${T.renderFaq(qs)}</div>` : ''; })()}
   ${faqsDest.length ? `<div class="bloque"><h2>Compra con tranquilidad</h2>${T.renderFaq(faqsDest)}<p style="margin:.8rem 0 0"><a href="preguntas.html">Ver todas las preguntas frecuentes →</a></p></div>` : ''}
   ${relacionados.length ? `<section class="seccion"><div class="seccion-cabecera"><h2>Productos relacionados</h2></div><div class="grid-productos">${relacionados.map(T.tarjeta).join('')}</div></section>` : ''}
 </main>

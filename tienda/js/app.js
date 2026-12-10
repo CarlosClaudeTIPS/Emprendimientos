@@ -283,6 +283,86 @@
   T.esEncargo = (p) => p.modalidad === 'encargo';
   T.TEXTO_ENCARGO = 'Por encargo: llega en máximo 15 días. Lo separas con $20.000 o el 10% del valor.';
 
+  /* ---------- Entrega estimada, pagos, etiquetas y preguntas por ficha (mejoras de conversión, 10/12/2026) ----------
+     Todo sale de config.entrega / config.mediosPago / config.politicas: no se inventa ningún plazo ni medio de pago. */
+  T.DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  T.MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  T.cfgEntrega = () => ((T.datos && T.datos.config) || {}).entrega || {};
+  /* Fecha de hoy en Bogotá (la tienda se ve desde cualquier zona horaria y se construye en un servidor) */
+  T.hoyBogota = () => { try { const d = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Bogota' })); d.setHours(0, 0, 0, 0); return d; } catch (e) { const d = new Date(); d.setHours(0, 0, 0, 0); return d; } };
+  T.sumarDias = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  T.fechaDia = (d) => `${T.DIAS[d.getDay()]} ${d.getDate()}`;                // «jueves 11»
+  T.fechaLarga = (d) => `${T.DIAS[d.getDay()]} ${d.getDate()} de ${T.MESES[d.getMonth()]}`; // «jueves 11 de diciembre»
+  /* Próximo día de domicilio (lunes o jueves) estrictamente después de `desde` */
+  T.proximaEntrega = (desde) => {
+    const dias = T.cfgEntrega().diasDomicilio || [1, 4];
+    let d = T.sumarDias(desde || T.hoyBogota(), 1);
+    for (let i = 0; i < 8 && !dias.includes(d.getDay()); i++) d = T.sumarDias(d, 1);
+    return d;
+  };
+  T.fechaNavidad = () => { const t = T.temporada(); const n = T.cfgEntrega().navidad; if (!t || t.tema !== 'navidad' || !n) return null; const d = new Date(n + 'T00:00:00'); return isNaN(d) ? null : d; };
+  /* Entrega estimada del producto: {fecha, texto, corto, antesNavidad} o null si no aplica (agotado) */
+  T.entrega = (p) => {
+    if (!p.disponible) return null;
+    const hoy = T.hoyBogota();
+    if (T.esEncargo(p)) {
+      const f = T.sumarDias(hoy, T.cfgEntrega().diasEncargo || 15);
+      return { fecha: f, encargo: true, texto: `Por encargo: llega a más tardar el ${T.fechaLarga(f)}`, corto: `Llega máx. el ${f.getDate()} de ${T.MESES[f.getMonth()].slice(0, 3)}` };
+    }
+    const f = T.proximaEntrega(hoy); const nav = T.fechaNavidad();
+    const antesNavidad = !!(nav && f <= nav);
+    return { fecha: f, encargo: false, antesNavidad, texto: `Pide hoy y lo recibes el ${T.fechaDia(f)}`, corto: `Lo recibes el ${T.fechaDia(f)}` };
+  };
+  T.lineaEntrega = (p) => {
+    const e = T.entrega(p); if (!e) return '';
+    const c = T.cfgEntrega(); const ciudad = c.ciudad || 'Bogotá';
+    if (e.encargo) return `<p class="linea-entrega encargo">${T.icoCat.reloj}<span><b>${T.esc(e.texto)}</b> (máximo ${c.diasEncargo || 15} días). Te confirmamos por WhatsApp si la oferta sigue activa antes de que separes.</span></p>`;
+    return `<p class="linea-entrega">${T.icoCat.camion}<span><b>${T.esc(e.texto)}</b> a domicilio en ${T.esc(ciudad)}, con envío gratis${e.antesNavidad ? ' · <b class="antes-navidad">llega antes de Navidad</b>' : ''}${c.recogida ? `. O recógelo cualquier día ${T.esc(c.recogida)}` : ''}.</span></p>`;
+  };
+  /* Medios de pago junto al botón (config.mediosPago) */
+  T.mediosPago = () => {
+    const m = ((T.datos && T.datos.config) || {}).mediosPago || []; if (!m.length) return '';
+    return `<div class="medios-pago"><span>Pagas al confirmar:</span>${m.map(x => `<b>${T.esc(x.nombre)}${x.nota ? ` <small>${T.esc(x.nota)}</small>` : ''}</b>`).join('')}</div>`;
+  };
+  /* Ahorro frente al precio anterior (en combos, frente a comprar por separado) */
+  T.lineaAhorro = (p) => {
+    const d = T.descuento(p); if (d <= 0) return '';
+    return `<span class="precio-descuento">Ahorras ${T.formatoPrecio(p.precioAnterior - p.precio)} (${d} %)${p.esCombo ? ' frente a comprar por separado' : ''}</span>`;
+  };
+  /* Compatibilidad / para quién es: solo si la ficha ya trae ese dato en especificaciones */
+  T.lineaCompat = (p) => {
+    const e = p.especificaciones || {}; const v = e.Compatibilidad || e['Compatible con'] || e.Compatible || p.paraQuien; if (!v) return '';
+    return `<p class="compat">${T.icoCat.enchufe}<span><b>Compatible con:</b> ${T.esc(v)}</span></p>`;
+  };
+  /* Barra superior: envío gratis + fecha límite para recibir antes de Navidad (derivada de los días de domicilio) */
+  T.barraAviso = () => {
+    const c = T.cfgEntrega(); const ciudad = c.ciudad || 'Bogotá'; const hoy = T.hoyBogota(); const nav = T.fechaNavidad();
+    let txt = `${T.icoCat.camion}<span><b>Envío gratis</b> a domicilio en ${T.esc(ciudad)}</span>`;
+    if (nav && hoy <= nav) {
+      // última entrega a domicilio que cae en o antes del 24: hay que pedir hasta el día anterior
+      let ult = new Date(nav); const dias = c.diasDomicilio || [1, 4];
+      for (let i = 0; i < 8 && !dias.includes(ult.getDay()); i++) ult = T.sumarDias(ult, -1);
+      const limite = T.sumarDias(ult, -1);
+      if (hoy <= limite) txt += `<span class="sep">·</span><span>Pide hasta el <b>${T.esc(T.fechaDia(limite))} de ${T.MESES[limite.getMonth()]}</b> y lo recibes el ${T.esc(T.fechaDia(ult))}, <b class="oro">antes de Navidad</b></span>`;
+      else txt += `<span class="sep">·</span><span>Recogida en ${T.esc(ciudad)} todos los días ${T.esc(c.recogida || '')}</span>`;
+    } else txt += `<span class="sep">·</span><span>Pagas solo después de confirmar</span>`;
+    return `<div class="barra-aviso"><div class="contenedor">${txt}</div></div>`;
+  };
+  /* Preguntas por ficha (2–3): entrega, originalidad (solo si la propia ficha lo dice), garantía legal y pago. */
+  T.faqsProducto = (p) => {
+    const c = T.cfgEntrega(); const ciudad = c.ciudad || 'Bogotá'; const out = []; const e = T.entrega(p);
+    const pagos = ((T.datos && T.datos.config) || {}).mediosPago || [];
+    const txtPagos = pagos.map(x => x.nombre + (x.nota ? ` (${x.nota})` : '')).join(', ');
+    if (e && !e.encargo) out.push({ p: '¿Cuándo lo recibo?', r: `Si lo confirmas hoy, te lo entregamos el ${T.fechaLarga(e.fecha)} a domicilio en ${ciudad} sin costo de envío (entregamos los ${(c.diasDomicilio || [1, 4]).map(d => T.DIAS[d]).join(' y ')}). ${c.recogida ? `También puedes recogerlo cualquier día ${c.recogida}.` : ''} A otras ciudades va por transportadora con pago previo; el costo lo asume el comprador y te lo cotizamos antes.` });
+    else if (e && e.encargo) out.push({ p: '¿Cuánto tarda por encargo?', r: `${T.TEXTO_ENCARGO} Si lo separas hoy, llegaría a más tardar el ${T.fechaLarga(e.fecha)}. Antes de que separes te confirmamos por WhatsApp si la oferta sigue activa.` });
+    const texto = [p.nombre, p.descripcionCorta, p.descripcion].join('. ');
+    const frase = (texto.match(/[^.!?\n]*\b(original(?:es)?|sellad[oa]s?|nuev[oa]s? en (?:su )?caja)\b[^.!?\n]*/i) || [])[0];
+    if (frase) out.push({ p: '¿Es original y nuevo?', r: `Sí. Como dice la ficha: «${frase.trim().replace(/^[-•\s]+/, '')}». Revísalo al recibirlo: si algo no coincide, escríbenos ese mismo día.` });
+    out.push({ p: '¿Tiene garantía?', r: 'Sí: todo producto nuevo tiene la garantía legal por defectos de fábrica (Ley 1480 de 2011). Si llega dañado, revísalo al recibirlo y escríbenos ese mismo día con fotos; nosotros gestionamos el reclamo.' });
+    if (out.length < 3 && txtPagos) out.push({ p: '¿Cómo pago?', r: `${txtPagos}. Pagas solo después de que te confirmemos disponibilidad y total; para envíos a otras ciudades el pago es antes del despacho.` });
+    return out.slice(0, 3);
+  };
+
   T.normalizarProducto = (p) => Object.assign({
     precioAnterior: null, disponible: true, nuevo: false, oferta: false, destacado: false, popular: false,
     visible: true, orden: 0, imagenes: [], video: '', descripcionCorta: '', descripcion: '', problema: '',
@@ -384,7 +464,7 @@
 
   T.plantilla = (txt, vars) => String(txt || '').replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? vars[k] : ''));
 
-  T.mensajeProducto = (p, variantes, tipo, cantidad) => {
+  T.mensajeProducto = (p, variantes, tipo, cantidad, opciones) => {
     const wa = T.datos.config.whatsapp || {};
     const tpl = T.esEncargo(p)
       ? (!p.disponible ? 'Hola, vi que {nombre} está agotado. ¿Me avisan cuando vuelva?\n{enlace}'
@@ -394,9 +474,14 @@
     let vTxt = variantes && Object.keys(variantes).length
       ? Object.entries(variantes).map(([k, v]) => `${k}: ${v}`).join(', ') + '\n' : '';
     if (cantidad && cantidad > 1) vTxt = `Cantidad: ${cantidad}\n` + vTxt;
-    return T.plantilla(tpl || 'Hola, estoy interesado en {nombre}. {enlace}', {
-      nombre: p.nombre, precio: T.formatoPrecio(p.precio), enlace: T.urlProducto(p, true), variantes: vTxt
-    }).trim();
+    const extra = T.textoOpcionesPedido(opciones); if (extra) vTxt += extra + '\n';
+    const plantillaFinal = tpl || 'Hola, estoy interesado en {nombre}. {enlace}';
+    const enlace = T.urlProducto(p, true);
+    let txt = T.plantilla(plantillaFinal, { nombre: p.nombre, precio: T.formatoPrecio(p.precio), enlace, variantes: vTxt }).trim();
+    /* Si la plantilla de config no trae {variantes} o {enlace}, igual van al final: cantidad, entrega y pago nunca se pierden (10/12/2026) */
+    if (vTxt && !/\{variantes\}/.test(plantillaFinal)) txt += '\n' + vTxt.trim();
+    if (!/\{enlace\}/.test(plantillaFinal)) txt += '\n' + enlace;
+    return txt;
   };
 
   T.mensajeSugerencia = (texto) => T.plantilla((T.datos.config.whatsapp || {}).mensajeSugerencia || 'Hola, me gustaría que tuvieran en la tienda: {texto}', { texto });
@@ -484,16 +569,45 @@
     vaciar() { this.items = []; this.guardar(); T.renderCarrito(); },
     total() { return this.items.reduce((s, i) => { const p = T.producto(i.id); return s + (p ? p.precio * i.cantidad : 0); }, 0); },
     cantidad() { return this.items.reduce((s, i) => s + i.cantidad, 0); },
-    mensaje() {
+    mensaje(opciones) {
       const wa = T.datos.config.whatsapp || {};
       const lineas = this.items.map(i => {
         const p = T.producto(i.id); if (!p) return '';
         const v = Object.keys(i.variantes).length ? ' (' + Object.entries(i.variantes).map(([k, val]) => `${k}: ${val}`).join(', ') + ')' : '';
         return `• ${i.cantidad} x ${p.nombre}${v} — ${T.formatoPrecio(p.precio)}\n  ${T.urlProducto(p, true)}`;
       }).filter(Boolean).join('\n');
-      return T.plantilla(wa.mensajeCarrito || 'Hola, quiero pedir:\n{items}\nTotal: {total}', { items: lineas, total: T.formatoPrecio(this.total()) });
+      const extra = T.textoOpcionesPedido(opciones);
+      return T.plantilla(wa.mensajeCarrito || 'Hola, quiero pedir:\n{items}\nTotal: {total}', { items: lineas + (extra ? '\n' + extra : ''), total: T.formatoPrecio(this.total()) });
     }
   };
+
+  /* ---------- Opciones del pedido (dónde lo recibe y cómo paga) para el mensaje de WhatsApp ---------- */
+  T.selectoresPedido = (prefijo) => {
+    const c = T.cfgEntrega(); const pagos = (T.datos.config.mediosPago || []);
+    const ent = c.opciones || []; if (!ent.length && !pagos.length) return '';
+    const op = (arr) => arr.map(x => `<option>${T.esc(x)}</option>`).join('');
+    return `<div class="opciones-pedido">
+      ${ent.length ? `<label>¿Dónde lo recibes?<select id="${prefijo}-entrega"><option value="">Elegir…</option>${op(ent)}</select></label>` : ''}
+      ${pagos.length ? `<label>¿Cómo pagas?<select id="${prefijo}-pago"><option value="">Elegir…</option>${op(pagos.map(x => x.nombre + (x.nota ? ` (${x.nota})` : '')))}</select></label>` : ''}
+      <label class="op-ciudad" id="${prefijo}-ciudad-wrap" hidden>¿En qué ciudad?<input id="${prefijo}-ciudad" type="text" maxlength="60" placeholder="Ej.: Medellín"></label>
+    </div>`;
+  };
+  T.leerOpcionesPedido = (prefijo) => {
+    const v = (id) => { const el = $('#' + prefijo + '-' + id); return el ? String(el.value || '').trim() : ''; };
+    return { entrega: v('entrega'), pago: v('pago'), ciudad: v('ciudad') };
+  };
+  T.textoOpcionesPedido = (o) => {
+    if (!o) return '';
+    const l = [];
+    if (o.entrega) l.push(`Entrega: ${o.entrega}${/otra ciudad/i.test(o.entrega) && o.ciudad ? ` — ${o.ciudad}` : ''}`);
+    if (o.pago) l.push(`Pago: ${o.pago}`);
+    return l.join('\n');
+  };
+  /* Mostrar el campo de ciudad solo cuando se elige «Otra ciudad» */
+  document.addEventListener('change', (e) => {
+    const s = e.target; if (!s || !/-entrega$/.test(s.id || '')) return;
+    const w = $('#' + s.id.replace(/-entrega$/, '-ciudad-wrap')); if (w) w.hidden = !/otra ciudad/i.test(s.value || '');
+  });
 
   T.renderContador = () => {
     const n = T.carrito.cantidad();
@@ -600,7 +714,7 @@
       document.body.appendChild(caja);
       caja.addEventListener('click', (e) => { if (e.target.closest('[data-cerrar-aviso]')) { e.target.closest('div').remove(); } });
     }
-    el.innerHTML = `
+    el.innerHTML = `${T.barraAviso()}
       <div class="contenedor">
         <div class="encabezado-barra">
           <button class="icono-btn solo-movil" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">${T.ico.menu}</button>
@@ -665,9 +779,10 @@
           <div class="carrito-lista" id="carrito-lista"></div>
           <div class="carrito-pie">
             <div class="carrito-total"><span>Total estimado</span><span id="carrito-total">$0</span></div>
+            ${T.selectoresPedido('car')}
             <button class="btn btn-whatsapp btn-bloque" id="carrito-enviar">${T.ico.wa} Enviar pedido por WhatsApp</button>
             <button class="btn btn-suave btn-sm" id="carrito-vaciar">Vaciar carrito</button>
-            <p class="nota-legal">El total es estimado y no incluye envío. Te confirmamos disponibilidad y valor final por WhatsApp.</p>
+            <p class="nota-legal">El total es estimado. En Bogotá el domicilio ya va incluido; a otras ciudades te cotizamos el envío. Te confirmamos disponibilidad y valor final por WhatsApp.</p>
           </div>
         </aside>
         <a class="wa-flotante" id="wa-flotante" href="${T.enlaceWA((cfg.whatsapp || {}).mensajeGeneral)}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">${T.ico.wa}<span>WhatsApp</span></a>`;
@@ -675,7 +790,7 @@
       $('#capa').addEventListener('click', () => T.abrirCarrito(false));
       $('#cerrar-carrito').addEventListener('click', () => T.abrirCarrito(false));
       $('#carrito-vaciar').addEventListener('click', () => T.carrito.vaciar());
-      $('#carrito-enviar').addEventListener('click', () => { if (T.carrito.items.length) { T.pixel('InitiateCheckout', { value: T.carrito.total(), currency: 'COP', num_items: T.carrito.cantidad(), content_ids: T.carrito.items.map(i => i.id) }); T.abrirWA(T.carrito.mensaje(), 'whatsapp_carrito', { items: T.carrito.cantidad() }); } });
+      $('#carrito-enviar').addEventListener('click', () => { if (T.carrito.items.length) { T.pixel('InitiateCheckout', { value: T.carrito.total(), currency: 'COP', num_items: T.carrito.cantidad(), content_ids: T.carrito.items.map(i => i.id) }); T.abrirWA(T.carrito.mensaje(T.leerOpcionesPedido('car')), 'whatsapp_carrito', { items: T.carrito.cantidad() }); } });
       $('#carrito-lista').addEventListener('click', (e) => {
         const b = e.target.closest('button'); if (!b) return;
         if (b.dataset.mas) T.carrito.cambiar(b.dataset.mas, 1);
@@ -700,6 +815,7 @@
       T.esEncargo(p) && '<span class="etiqueta etiqueta-encargo">Por encargo</span>',
       p.nuevo && !T.esEncargo(p) && '<span class="etiqueta etiqueta-nuevo">Nuevo</span>',
       p.popular && '<span class="etiqueta etiqueta-popular">Popular</span>',
+      p.disponible && !T.esEncargo(p) && p.stock === 1 && '<span class="etiqueta etiqueta-stock">Última unidad</span>',
       (() => { const t = T.temporada(); if (!t || !p.disponible || T.esEncargo(p)) return ''; const kit = /^combo-/.test(String(p.id)) || /^Kit /.test(p.nombre || ''); return `<span class="etiqueta etiqueta-regalo">🎁 ${T.esc(kit ? (t.etiquetaKit || 'Kit de regalo') : (t.etiquetaRegalo || 'Regalo listo'))}</span>`; })()
     ].filter(Boolean).join('');
     const url = T.urlProducto(p);
@@ -717,7 +833,7 @@
         ${p.descripcionCorta ? `<p class="tarjeta-desc">${T.esc(p.descripcionCorta)}</p>` : ''}
         <div class="precio"><span class="precio-actual">${T.formatoPrecio(p.precio)}</span>${d > 0 ? `<span class="precio-anterior">${T.formatoPrecio(p.precioAnterior)}</span>` : ''}</div>
         ${T.textoStock(p) ? `<span class="stock-txt">${T.textoStock(p)}</span>` : ''}
-        ${T.esEncargo(p) && p.disponible ? '<span class="stock-txt">Llega en máximo 15 días</span>' : ''}
+        ${(() => { const e = T.entrega(p); return e ? `<span class="stock-txt entrega-txt">${e.encargo ? T.icoCat.reloj : T.icoCat.camion}${T.esc(e.corto)}${e.antesNavidad ? ' · antes de Navidad' : ''}</span>` : ''; })()}
         ${p.guia ? '<span class="stock-txt">Incluye guía en español</span>' : ''}
         <div class="tarjeta-acciones">
           ${p.disponible
@@ -766,6 +882,8 @@
 
   /* ---------- Preguntas frecuentes (reutilizable) ---------- */
   T.faqs = () => (T.datos.config.preguntasFrecuentes || []).filter(q => q.p && q.r);
+  /* Resumen corto de una política para la ficha (primeras frases hasta ~n caracteres; el texto completo está en politicas.html) */
+  T.resumen = (txt, n) => { const t = String(txt || '').replace(/\s+/g, ' ').trim(); n = n || 150; if (t.length <= n) return t; let fin = -1; const re = /[.;](?=\s+[A-ZÁÉÍÓÚÑ¿«])/g; let m; while ((m = re.exec(t)) && m.index < n) fin = m.index; return fin > 40 ? t.slice(0, fin + 1) : t.slice(0, n).replace(/\s+\S*$/, '') + '…'; };
   T.renderFaq = (lista) => lista.map(q => `<details class="faq"><summary>${T.esc(q.p)}</summary><p>${T.esc(q.r).replace(/\n/g, '<br>')}</p></details>`).join('');
 
 

@@ -37,7 +37,7 @@
     const pendiente = (txt) => `<p class="pendiente">${txt}</p>`;
     const specs = Object.entries(p.especificaciones || {});
     const pol = config.politicas || {};
-    const polItem = (t, v, ancla) => `<li><strong>${t}:</strong> ${v ? T.esc(v) : `<span class="pendiente">pendiente de confirmar</span>`} <a href="${T.ruta('politicas.html#' + ancla)}">Ver más</a></li>`;
+    const polItem = (t, v, ancla) => `<li><strong>${t}:</strong> ${v ? T.esc(T.resumen(v, 160)) : `<span class="pendiente">pendiente de confirmar</span>`} <a href="${T.ruta('politicas.html#' + ancla)}">Ver más</a></li>`;
 
     const comprable = x => x.disponible || x.recompra === true;
     const rel = (p.relacionados || []).map(T.producto).filter(x => x && x.visible !== false && comprable(x));
@@ -61,22 +61,26 @@
         <div class="ficha aparece">
           ${cat ? `<span class="tarjeta-categoria-txt">${T.esc(cat.nombre)}</span>` : ''}
           <h1>${T.esc(p.nombre)}</h1>
-          ${p.descripcionCorta ? `<p class="descripcion-corta">${T.esc(p.descripcionCorta)}</p>` : ''}
           ${T.lineaResenas(p)}
-          <div class="precio"><span class="precio-actual">${T.formatoPrecio(p.precio)}</span>${d > 0 ? `<span class="precio-anterior">${T.formatoPrecio(p.precioAnterior)}</span><span class="precio-descuento">Ahorras ${T.formatoPrecio(p.precioAnterior - p.precio)}</span>` : ''}</div>
+          ${p.descripcionCorta ? `<p class="descripcion-corta">${T.esc(p.descripcionCorta)}</p>` : ''}
+          ${T.lineaCompat(p)}
+          <div class="precio"><span class="precio-actual">${T.formatoPrecio(p.precio)}</span>${d > 0 ? `<span class="precio-anterior">${T.formatoPrecio(p.precioAnterior)}</span>` : ''}${T.lineaAhorro(p)}</div>
           <span class="disponibilidad ${p.disponible ? '' : 'agotado'}">${T.esEncargo(p) ? (p.disponible ? (p.consultar ? '● Por encargo · consulta si la oferta sigue activa' : '● Disponible por encargo') : '○ Agotado por ahora') : p.disponible ? '● Disponible (sujeto a confirmación)' + (T.textoStock(p) ? ' · ' + T.textoStock(p) : '') : T.vendido(p) ? '○ Vendido' : '○ Agotado por ahora'}</span>
           ${p.guia ? `<p class="aviso-encargo">${T.esc(p.guia)}</p>` : ''}
-          ${T.esEncargo(p) ? `<p class="aviso-encargo">${p.disponible ? T.esc(T.TEXTO_ENCARGO) + ' Te confirmamos el mismo día si la oferta sigue activa.' : 'Esta oferta se acabó. Escríbenos y te avisamos cuando vuelva.'}</p>` : ''}
+          ${T.esEncargo(p) && !p.disponible ? '<p class="aviso-encargo">Esta oferta se acabó. Escríbenos y te avisamos por WhatsApp cuando vuelva.</p>' : ''}
+          ${T.lineaEntrega(p)}
           ${T.vendido(p) ? '<p class="aviso-pendiente" style="margin:.5rem 0 0">Este producto ya se vendió. Si te interesa, pregúntanos: podemos conseguir otro igual o en otro color.</p>' : ''}
           ${p.variantes.length ? `<div class="variantes" id="variantes">${p.variantes.map(v => `<div class="variante"><label>${T.esc(v.nombre)}</label><div class="opciones" data-variante="${T.esc(v.nombre)}">${(v.opciones || []).map((o, i) => `<button type="button" class="opcion ${i === 0 ? 'activo' : ''}" data-opcion="${T.esc(o)}">${T.esc(o)}</button>`).join('')}</div></div>`).join('')}</div>` : ''}
           ${p.disponible ? `<div class="fila-cantidad"><span>Cantidad</span><div class="cantidad"><button type="button" id="cant-menos" aria-label="Menos">−</button><span id="cant-val">1</span><button type="button" id="cant-mas" aria-label="Más">+</button></div></div>` : ''}
+          ${p.disponible ? T.selectoresPedido('op') : ''}
           <div class="ficha-acciones">
             ${p.disponible
               ? `<button class="btn btn-whatsapp" id="btn-pedir">${T.ico.wa} Pedir por WhatsApp</button>
                  <button class="btn btn-contorno" id="btn-consultar">Consultar disponibilidad</button>
                  <button class="btn btn-suave" id="btn-carrito-add">${T.ico.carrito} Agregar al carrito</button>`
-              : `<button class="btn btn-whatsapp" id="btn-consultar">${T.ico.wa} ${T.vendido(p) ? '¿Otro igual u otro color?' : T.esEncargo(p) ? 'Avísame cuando vuelva' : 'Avísame cuando esté disponible'}</button>`}
+              : `<button class="btn btn-whatsapp" id="btn-consultar">${T.ico.wa} ${T.vendido(p) ? '¿Otro igual u otro color?' : 'Avísame por WhatsApp cuando vuelva'}</button>`}
           </div>
+          ${p.disponible ? T.mediosPago() : ''}
           ${config.negocio.horario ? `<p class="horario">${T.icoCat.reloj} Atención: ${T.esc(config.negocio.horario)}</p>` : ''}
           <div class="micro-confianza">
             <div>${T.icoCat.chat}Atención por una persona real</div>
@@ -104,7 +108,7 @@
       ${p.instrucciones.length ? `<div class="bloque"><h2>Cómo se usa</h2>${listaNum(p.instrucciones)}</div>` : ''}
       ${p.precauciones.length ? `<div class="bloque"><h2>Recomendaciones y precauciones</h2>${lista(p.precauciones)}</div>` : ''}
       ${T.bloqueResenas(p)}
-      ${p.preguntas.length ? `<div class="bloque"><h2>Preguntas frecuentes</h2>${p.preguntas.map(q => `<details class="faq"><summary>${T.esc(q.p)}</summary><p>${T.esc(q.r)}</p></details>`).join('')}</div>` : ''}
+      ${(() => { const qs = p.preguntas.concat(T.faqsProducto(p)); return qs.length ? `<div class="bloque"><h2>Preguntas sobre este producto</h2>${T.renderFaq(qs)}</div>` : ''; })()}
       ${T.faqs().length ? `<div class="bloque"><h2>Compra con tranquilidad</h2><p style="color:var(--texto-suave)">Respuestas a lo que más preguntan antes de pedir.</p>${T.renderFaq((T.faqs().filter(q => q.destacada).length ? T.faqs().filter(q => q.destacada) : T.faqs()).slice(0, 4))}<p style="margin:.8rem 0 0"><a href="${T.ruta('preguntas.html')}">Ver todas las preguntas frecuentes →</a></p></div>` : ''}
       ${relFinal.length ? `<section class="seccion"><div class="seccion-cabecera"><h2>Productos relacionados</h2></div><div class="grid-productos">${relFinal.slice(0, 4).map(T.tarjeta).join('')}</div></section>` : '<div style="height:1.5rem"></div>'}
 
@@ -165,7 +169,7 @@
     });
 
     /* acciones */
-    const pedir = () => T.abrirWA(T.mensajeProducto(p, seleccion, null, cantidad), 'whatsapp_click', { producto: p.id, origen: 'producto' });
+    const pedir = () => T.abrirWA(T.mensajeProducto(p, seleccion, null, cantidad, T.leerOpcionesPedido('op')), 'whatsapp_click', { producto: p.id, origen: 'producto' });
     const consultar = () => T.abrirWA(T.mensajeProducto(p, seleccion, T.vendido(p) ? 'interes' : 'disponibilidad'), 'whatsapp_click', { producto: p.id, origen: T.vendido(p) ? 'interes' : 'disponibilidad' });
     const on = (id, fn) => { const el = T.$(id); if (el) el.addEventListener('click', fn); };
     on('#btn-pedir', pedir); on('#btn-pedir-fijo', pedir); on('#btn-consultar', consultar);

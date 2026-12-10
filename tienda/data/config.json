@@ -225,5 +225,35 @@
       "titulo": "Pide tu regalo en *3 pasos.*",
       "nota": "Pide con tiempo: así tu regalo llega antes del 24."
     }
-  }
+  },
+  "entrega": {
+    "nota": "Fuente de la fecha de entrega que ve el cliente («Pide hoy y lo recibes el…»). Sale de politicas.entregas: domicilio gratis en Bogotá los lunes (1) y jueves (4); por encargo, máximo 15 días. Si cambian los días, cámbialos aquí.",
+    "ciudad": "Bogotá",
+    "diasDomicilio": [
+      1,
+      4
+    ],
+    "recogida": "cerca de Plaza de las Américas (antes de 11:00 a. m. o después de 7:00 p. m.)",
+    "diasEncargo": 15,
+    "navidad": "2026-12-24",
+    "opciones": [
+      "Domicilio en Bogotá (gratis)",
+      "Lo recojo cerca de Plaza de las Américas",
+      "Otra ciudad (transportadora, pago previo)"
+    ]
+  },
+  "mediosPago": [
+    {
+      "nombre": "Bre-B",
+      "nota": ""
+    },
+    {
+      "nombre": "Nequi",
+      "nota": ""
+    },
+    {
+      "nombre": "Efectivo contra entrega",
+      "nota": "+$10.000 en Bogotá"
+    }
+  ]
 }

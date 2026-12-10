@@ -178,7 +178,8 @@ ul, ol { padding-left: 1.25rem; margin: 0 0 .75rem; }
 }
 .tarjeta:hover { transform: translateY(-3px); box-shadow: var(--sombra-alta); }
 .tarjeta-imagen { position: relative; aspect-ratio: 1 / 1; background: #f1f5f9; overflow: hidden; display: block; }
-.tarjeta-imagen picture, .galeria-principal picture, .carrito-item picture, .sug picture { display: contents; }
+.tarjeta-imagen picture, .galeria-principal picture, .sug picture { display: contents; }
+.carrito-item picture { display: block; width: 64px; height: 64px; } /* con display:contents la foto quedaba en 0 px (10/12/2026) */
 .tarjeta-imagen img { width: 100%; height: 100%; object-fit: contain; background: #fff; transition: transform .3s ease; }
 .tarjeta:hover .tarjeta-imagen img { transform: scale(1.04); }
 .tarjeta.agotada .tarjeta-imagen img { filter: grayscale(.8); opacity: .75; }
@@ -585,3 +586,35 @@ html[data-tema="navidad"] .hero-caja .btn-contorno { border-color: rgba(255,255,
 .menu-categorias .cat-rail { flex-wrap: wrap; margin: 0; padding: 0; overflow: visible; }
 html[data-tema="navidad"] .cat-chip.activo { background: var(--oro); border-color: var(--oro); color: #1a1a1a; }
 html[data-tema="navidad"] .cat-chip.activo svg, html[data-tema="navidad"] .cat-chip.activo small { color: #1a1a1a; }
+
+/* ---------- Mejoras de conversión (10/12/2026): barra superior, entrega estimada, pagos, etiquetas, opciones del pedido ---------- */
+.barra-aviso { background: var(--primario); color: #fff; font-size: .82rem; line-height: 1.35; text-align: center; padding: .42rem .6rem; }
+.barra-aviso .contenedor { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .3rem .5rem; }
+.barra-aviso svg { width: 1.1em; height: 1.1em; vertical-align: -.15em; margin-right: .3rem; }
+.barra-aviso b { font-weight: 800; }
+.barra-aviso .sep { opacity: .6; }
+.barra-aviso .oro { color: #fde68a; font-style: normal; }
+html[data-tema="navidad"] .barra-aviso { background: #0d1b2e; color: var(--nav-texto); }
+html[data-tema="navidad"] .barra-aviso .oro { color: var(--oro); }
+.linea-entrega { display: flex; gap: .55rem; align-items: flex-start; margin: .7rem 0 0; padding: .65rem .8rem; border-radius: 10px; background: #f0fdf4; color: #14532d; font-size: .9rem; line-height: 1.45; }
+.linea-entrega.encargo { background: #E8F6F1; color: #14513F; }
+.linea-entrega svg { width: 20px; height: 20px; flex: none; margin-top: .15rem; }
+.linea-entrega b { font-weight: 800; }
+.linea-entrega .antes-navidad { color: #9a4a00; }
+.medios-pago { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: .5rem 0 0; font-size: .82rem; color: var(--texto-suave); }
+.medios-pago b { background: var(--fondo); border: 1px solid var(--borde); border-radius: 999px; padding: .2rem .6rem; font-weight: 700; color: var(--texto); }
+.medios-pago small { font-weight: 600; color: var(--texto-suave); }
+.compat { display: flex; gap: .45rem; align-items: flex-start; font-size: .88rem; color: var(--texto-suave); margin: .2rem 0 .4rem; line-height: 1.4; }
+.compat svg { width: 18px; height: 18px; flex: none; color: var(--primario); margin-top: .1rem; }
+.compat b { color: var(--texto); }
+.etiqueta-inmediata { background: #166534; }
+.etiqueta-stock { background: #b91c1c; }
+.entrega-txt { display: inline-flex; align-items: center; gap: .3rem; color: #166534; }
+.entrega-txt svg { width: 1em; height: 1em; flex: none; }
+.opciones-pedido { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: .8rem 0 0; }
+.opciones-pedido label { display: grid; gap: .25rem; font-size: .8rem; font-weight: 700; color: var(--texto-suave); }
+.opciones-pedido select, .opciones-pedido input { font: inherit; font-size: .9rem; padding: .5rem .6rem; border: 1px solid var(--borde); border-radius: var(--radio-sm); background: #fff; min-height: 42px; color: var(--texto); width: 100%; }
+.opciones-pedido .op-ciudad { grid-column: 1 / -1; }
+.opciones-pedido label[hidden] { display: none; }
+.carrito-pie .opciones-pedido { margin: 0; gap: .5rem; }
+@media (max-width: 480px) { .opciones-pedido { grid-template-columns: 1fr; } }
