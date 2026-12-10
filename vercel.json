@@ -332,18 +332,6 @@
         {
           "type": "query",
           "key": "p",
-          "value": "enc-comedero-automatico-4l"
-        }
-      ],
-      "destination": "/p/comedero-automatico-4l-perros-gatos-app.html",
-      "permanent": true
-    },
-    {
-      "source": "/producto.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "p",
           "value": "enc-shark-speedstyle-essential"
         }
       ],
