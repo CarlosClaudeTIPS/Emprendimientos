@@ -202,7 +202,7 @@ ${fuentes}
         <div>${T.icoCat.camion}Envío cotizado antes de pagar</div>
       </div>
       <p class="nota-legal">Abrir WhatsApp no confirma la compra ni garantiza inventario. Te confirmamos disponibilidad, precio final y envío en el chat.</p>
-      <ul style="font-size:.9rem;color:var(--texto-suave);margin-top:1rem;padding-left:1rem">
+      <ul class="politica-resumen" style="font-size:.9rem;color:var(--texto-suave);margin-top:1rem;padding-left:1rem">
         ${polItem('Entrega', pol.entregas, 'entregas')}${polItem('Pago', pol.pagos, 'pagos')}${polItem('Cambios', pol.cambios, 'cambios')}${polItem('Garantía', pol.garantia, 'cambios')}
       </ul>
     </div>

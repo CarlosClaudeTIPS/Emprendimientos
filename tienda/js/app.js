@@ -448,7 +448,7 @@
     const base = src.replace(/\.jpg$/, '');
     const webp = chica ? `${base}-400.webp 400w, ${base}.webp 1200w` : `${base}.webp`;
     const jpg = chica ? `${base}-400.jpg 400w, ${base}.jpg 1200w` : '';
-    const sizes = chica ? ` sizes="(max-width: 700px) 50vw, 300px"` : '';
+    const sizes = chica ? ` sizes="${w <= 200 ? '(max-width: 700px) 45vw, 240px' : '(max-width: 700px) 50vw, 300px'}"` : '';
     return `<picture><source type="image/webp" srcset="${T.esc(webp)}"${sizes}><img src="${T.esc(chica ? base + '-400.jpg' : src)}"${jpg ? ` srcset="${T.esc(jpg)}"${sizes}` : ''} alt="${alt_}" ${attrs}></picture>`;
   };
 
@@ -898,7 +898,7 @@
           <a class="btn btn-contorno" href="${T.ruta('catalogo.html')}">Todo el catálogo</a>
         </div>
       </div>
-      ${collage.length === 4 ? `<div class="hero-collage">${collage.map(p => `<a href="${T.esc(T.urlProducto(p))}"><img src="${T.esc(T.ruta(p.imagenes[0]))}" alt="${T.esc(p.nombre)}" loading="eager" width="200" height="200"></a>`).join('')}</div>` : h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${T.esc(T.ruta(h.imagen.replace(/\.png$/, '.webp')))}"><img src="${T.esc(T.ruta(h.imagen))}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
+      ${collage.length === 4 ? `<div class="hero-collage">${collage.map(p => `<a href="${T.esc(T.urlProducto(p))}">${T.picture(p, 0, 'loading="eager" fetchpriority="high" width="200" height="200"')}</a>`).join('')}</div>` : h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${T.esc(T.ruta(h.imagen.replace(/\.png$/, '.webp')))}"><img src="${T.esc(T.ruta(h.imagen))}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
   };
   T.confianzaHTML = (config) => (config.confianza || []).map(c => `<div class="confianza-item"><span class="icono">${T.icono(c.icono, 'svg:escudo')}</span><div><strong>${T.esc(c.titulo)}</strong><span>${T.esc(T.resumen(c.texto || '', 90))}</span></div></div>`).join('');
   T.textoOfertas = (catalogo) => {

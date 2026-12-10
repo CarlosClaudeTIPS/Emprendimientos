@@ -37,6 +37,15 @@
       if (estado.min !== '' && !isNaN(estado.min)) lista = lista.filter(p => p.precio >= Number(estado.min));
       if (estado.max !== '' && !isNaN(estado.max)) lista = lista.filter(p => p.precio <= Number(estado.max));
       if (estado.q) lista = T.buscar(lista, estado.q);
+      /* Auditoría 10/12/2026: «Novedades» y «Populares» no pueden quedar en blanco. Si ningún producto cumple, se muestran los 8 más recientes (o más relevantes) con un aviso. */
+      let aviso = '';
+      if (!lista.length && !estado.q && estado.f === 'nuevos' && estado.nuevos && !estado.cat) {
+        lista = T.visibles().slice().sort((a, b) => (b.fechaCreacion || '').localeCompare(a.fechaCreacion || '')).slice(0, 8);
+        aviso = 'No hay productos publicados en los últimos 30 días. Estos son los más recientes.';
+      } else if (!lista.length && !estado.q && estado.f === 'populares' && !estado.cat) {
+        lista = T.visibles().slice().sort(T.ordenRelevancia).slice(0, 8);
+        aviso = 'Estos son los productos que más se piden.';
+      }
       switch (estado.orden) {
         case 'precio-asc': lista = lista.slice().sort((a, b) => a.precio - b.precio); break;
         case 'precio-desc': lista = lista.slice().sort((a, b) => b.precio - a.precio); break;
@@ -46,7 +55,7 @@
       }
       const cat = T.categoria(estado.cat);
       T.$('#titulo-catalogo').textContent = estado.q ? `Resultados para “${estado.q}”` : cat ? cat.nombre : ({ nuevos: 'Novedades', ofertas: 'Ofertas', destacados: 'Destacados', populares: 'Populares', encargo: 'Por encargo', inmediata: 'Entrega inmediata' })[estado.f] || 'Catálogo';
-      T.$('#sub-catalogo').textContent = cat ? (cat.descripcion || '') : estado.f === 'encargo' ? T.TEXTO_ENCARGO : estado.f === 'inmediata' ? (() => { const f = T.proximaEntrega(); return `Lo tenemos en Bogotá: pide hoy y lo recibes el ${T.fechaDia(f)} a domicilio con envío gratis, o recógelo cualquier día.`; })() : '';
+      T.$('#sub-catalogo').textContent = aviso ? aviso : cat ? (cat.descripcion || '') : estado.f === 'encargo' ? T.TEXTO_ENCARGO : estado.f === 'inmediata' ? (() => { const f = T.proximaEntrega(); return `Lo tenemos en Bogotá: pide hoy y lo recibes el ${T.fechaDia(f)} a domicilio con envío gratis, o recógelo cualquier día.`; })() : '';
       T.$('#conteo').textContent = `${lista.length} producto${lista.length === 1 ? '' : 's'}`;
       T.renderGrid('#grid', lista, (estado.q ? 'No encontramos productos con esa búsqueda. Prueba con otra palabra o <a href="catalogo.html">mira todo el catálogo</a>.' : 'No hay productos con estos filtros.') + '<div style="margin-top:1.2rem;text-align:left">' + T.encuesta('¿Buscabas algo que no tenemos?') + '</div>');
       chips();

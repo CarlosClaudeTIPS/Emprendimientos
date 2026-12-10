@@ -17,7 +17,7 @@ const config = JSON.parse(readFileSync(join(raiz, 'data/config.json'), 'utf8'));
 const numWA = String((config.whatsapp || {}).numero || '').replace(/\D/g, '');
 const errores = [], avisos = [];
 const walk = (d) => readdirSync(d).flatMap((n) => { const p = join(d, n); return statSync(p).isDirectory() ? (/node_modules|originales/.test(p) ? [] : walk(p)) : [p]; });
-const htmls = walk(raiz).filter(f => f.endsWith('.html') && !/admin\.html$/.test(f));
+const htmls = walk(raiz).filter(f => f.endsWith('.html') && !/admin\.html$|404\.html$/.test(f)); /* 404.html: página de error de todo el sitio, sin indexar */
 const titulos = {}, descripciones = {};
 
 for (const f of htmls) {
