@@ -618,3 +618,28 @@ html[data-tema="navidad"] .barra-aviso .oro { color: var(--oro); }
 .opciones-pedido label[hidden] { display: none; }
 .carrito-pie .opciones-pedido { margin: 0; gap: .5rem; }
 @media (max-width: 480px) { .opciones-pedido { grid-template-columns: 1fr; } }
+
+/* ---------- Portada corta y franja de confianza (10/12/2026) ---------- */
+.seccion-confianza { padding: 1rem 0; }
+.confianza { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+@media (min-width: 900px) { .confianza { grid-template-columns: repeat(4, 1fr); } }
+.confianza-item { padding: .8rem .9rem; gap: .6rem; align-items: center; }
+.confianza-item .icono svg { width: 22px; height: 22px; }
+.confianza-item strong { font-size: .92rem; margin-bottom: 0; }
+.confianza-item span { font-size: .8rem; line-height: 1.35; }
+.faq-layout { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .faq-layout { grid-template-columns: 1.4fr 1fr; align-items: start; } }
+.faq-layout .franja-wa { margin: 0; }
+
+/* ---------- Catálogo: filtros a la izquierda en PC, panel deslizable en celular (10/12/2026) ---------- */
+.filtros-cabecera { display: none; align-items: center; justify-content: space-between; margin-bottom: .6rem; }
+.filtros-cabecera h2 { font-size: 1.1rem; margin: 0; }
+.capa-filtros { position: fixed; inset: 0; background: rgba(15,23,42,.45); z-index: 60; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.capa-filtros.abierta { opacity: 1; pointer-events: auto; }
+@media (max-width: 899px) {
+  .filtros { position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; max-height: 85vh; overflow-y: auto; border-radius: 18px 18px 0 0; padding: 1rem 1.1rem calc(1rem + env(safe-area-inset-bottom)); transform: translateY(105%); transition: transform .25s ease; display: block; box-shadow: 0 -8px 30px rgba(15,23,42,.2); }
+  .filtros.abierto { transform: none; }
+  .filtros-cabecera { display: flex; }
+  .chips { margin-bottom: .6rem; }
+}
+@media (min-width: 900px) { .solo-movil { display: none !important; } .filtros .solo-movil { display: none !important; } .catalogo-layout { grid-template-columns: 260px 1fr; } }

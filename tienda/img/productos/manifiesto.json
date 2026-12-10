@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09",
+  "generado": "2026-12-10",
   "nota": "Imágenes locales de los productos. \"origen\" es la URL o archivo del que se bajó; \"original\" es la copia intacta de respaldo.",
   "productos": [
     {
@@ -7,7 +7,7 @@
       "id": "control-xbox-forza-horizon-6",
       "nombre": "Control Xbox edición limitada Forza Horizon 6: nuevo en caja, para coleccionar o jugar",
       "og": "img/og/control-xbox-forza-horizon-6.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/control-xbox-forza-horizon-6/1.jpg",
@@ -17,7 +17,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-forza-horizon-6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-xbox-forza-horizon-6/2.jpg",
@@ -27,7 +27,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-forza-horizon-6-mesa.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-xbox-forza-horizon-6/3.jpg",
@@ -37,7 +37,7 @@
           "ancho": 1000,
           "alto": 1000,
           "origen": "img/productos/control-xbox-forza-horizon-6-estudio.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -46,7 +46,7 @@
       "id": "control-xbox-robot-white",
       "nombre": "Control inalámbrico Xbox Robot White: nuevo y sellado, compatible con Xbox, PC y celular",
       "og": "img/og/control-xbox-robot-white.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/control-xbox-robot-white/1.jpg",
@@ -56,7 +56,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-robot-white.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-xbox-robot-white/2.jpg",
@@ -66,7 +66,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "img/productos/control-xbox-robot-white-mesa.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-xbox-robot-white/3.jpg",
@@ -76,7 +76,7 @@
           "ancho": 1024,
           "alto": 765,
           "origen": "img/productos/control-xbox-robot-white-caja.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -85,7 +85,7 @@
       "id": "rastreadores-apple-buscar-x4",
       "nombre": "4 rastreadores para la app Buscar de Apple: llaves, maleta y mascota siempre ubicadas desde tu iPhone",
       "og": "img/og/rastreadores-apple-buscar-x4.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/rastreadores-apple-buscar-x4/1.jpg",
@@ -95,7 +95,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "tienda/img/productos/flyruit-tag-x4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/rastreadores-apple-buscar-x4/2.jpg",
@@ -105,7 +105,7 @@
           "ancho": 900,
           "alto": 900,
           "origen": "tienda/img/productos/flyruit-tag-x4-mesa.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -114,7 +114,7 @@
       "id": "ya-cargador-usbc-20w",
       "nombre": "Cargador rápido USB-C 20 W certificado por Apple (MFi): carga tu iPhone al 50 % en 30 minutos",
       "og": "img/og/cargador-usb-c-20w-iphone-mfi.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/1.jpg",
@@ -124,7 +124,7 @@
           "ancho": 1200,
           "alto": 1204,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/1.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/2.jpg",
@@ -134,7 +134,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/3.jpg",
@@ -144,7 +144,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/4.jpg",
@@ -154,7 +154,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/5.jpg",
@@ -164,7 +164,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/6.jpg",
@@ -174,7 +174,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/7.jpg",
@@ -184,7 +184,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/8.jpg",
@@ -194,7 +194,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cargador-usb-c-20w-iphone-mfi/9.jpg",
@@ -204,7 +204,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cargador-usb-c-20w-iphone-mfi/9.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -213,7 +213,7 @@
       "id": "ya-camara-yoton-2k",
       "nombre": "Cámara WiFi 2K que gira 360°: vigila tu casa, tu bebé o tu mascota desde el celular",
       "og": "img/og/camara-seguridad-wifi-2k-interior.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/1.jpg",
@@ -223,7 +223,7 @@
           "ancho": 1032,
           "alto": 1204,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/2.jpg",
@@ -233,7 +233,7 @@
           "ancho": 1200,
           "alto": 1165,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/1.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/3.jpg",
@@ -243,7 +243,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/4.jpg",
@@ -253,7 +253,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/5.jpg",
@@ -263,7 +263,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/6.jpg",
@@ -273,7 +273,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/7.jpg",
@@ -283,7 +283,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/8.jpg",
@@ -293,7 +293,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/9.jpg",
@@ -303,7 +303,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/camara-seguridad-wifi-2k-interior/10.jpg",
@@ -313,7 +313,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/camara-seguridad-wifi-2k-interior/9.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -322,7 +322,7 @@
       "id": "ya-medicube-vitamina-c",
       "nombre": "Medicube Deep Vita C: la crema popular en cápsulas de vitamina C que ilumina y unifica el tono",
       "og": "img/og/medicube-crema-capsula-vitamina-c.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/1.jpg",
@@ -332,7 +332,7 @@
           "ancho": 1200,
           "alto": 1329,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/2.jpg",
@@ -342,7 +342,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/3.jpg",
@@ -352,7 +352,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/4.jpg",
@@ -362,7 +362,7 @@
           "ancho": 1200,
           "alto": 1056,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/5.jpg",
@@ -372,7 +372,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/6.jpg",
@@ -382,7 +382,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/7.jpg",
@@ -392,7 +392,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/8.jpg",
@@ -402,7 +402,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-crema-capsula-vitamina-c/9.jpg",
@@ -412,7 +412,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-crema-capsula-vitamina-c/9.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -421,7 +421,7 @@
       "id": "ya-medicube-azelaico",
       "nombre": "Medicube Exosome Shot con ácido azelaico: el sérum coreano para granitos, marcas y piel reactiva",
       "og": "img/og/medicube-exosome-shot-acido-azelaico.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/1.jpg",
@@ -431,7 +431,7 @@
           "ancho": 1200,
           "alto": 1302,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/2.jpg",
@@ -441,7 +441,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/3.jpg",
@@ -451,7 +451,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/4.jpg",
@@ -461,7 +461,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/5.jpg",
@@ -471,7 +471,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/6.jpg",
@@ -481,7 +481,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/7.jpg",
@@ -491,7 +491,7 @@
           "ancho": 1200,
           "alto": 1279,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-acido-azelaico/8.jpg",
@@ -501,7 +501,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-acido-azelaico/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -510,7 +510,7 @@
       "id": "ya-medicube-exosome-poros",
       "nombre": "Medicube Exosome Shot Zero: el sérum popular para poros abiertos y piel grasa",
       "og": "img/og/medicube-exosome-shot-zero-poros.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/1.jpg",
@@ -520,7 +520,7 @@
           "ancho": 1015,
           "alto": 1500,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/2.jpg",
@@ -530,7 +530,7 @@
           "ancho": 1200,
           "alto": 1173,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/3.jpg",
@@ -540,7 +540,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/4.jpg",
@@ -550,7 +550,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/5.jpg",
@@ -560,7 +560,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/6.jpg",
@@ -570,7 +570,7 @@
           "ancho": 1200,
           "alto": 1164,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/7.jpg",
@@ -580,7 +580,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/medicube-exosome-shot-zero-poros/8.jpg",
@@ -590,7 +590,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/medicube-exosome-shot-zero-poros/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -599,7 +599,7 @@
       "id": "ya-cerave-pm",
       "nombre": "CeraVe PM: loción de noche con ceramidas y niacinamida, desarrollada con dermatólogos",
       "og": "img/og/cerave-pm-locion-noche.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/cerave-pm-locion-noche/1.jpg",
@@ -609,7 +609,7 @@
           "ancho": 1172,
           "alto": 1500,
           "origen": "img/originales/cerave-pm-locion-noche/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/2.jpg",
@@ -619,7 +619,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/3.jpg",
@@ -629,7 +629,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/4.jpg",
@@ -639,7 +639,7 @@
           "ancho": 991,
           "alto": 1500,
           "origen": "img/originales/cerave-pm-locion-noche/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/5.jpg",
@@ -649,7 +649,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/6.jpg",
@@ -659,7 +659,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/7.jpg",
@@ -669,7 +669,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/8.jpg",
@@ -679,7 +679,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-pm-locion-noche/9.jpg",
@@ -689,7 +689,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-pm-locion-noche/9.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -698,7 +698,7 @@
       "id": "ya-cerave-protector-mineral",
       "nombre": "CeraVe protector solar mineral FPS 30 con tinte: protege sin dejar la cara blanca",
       "og": "img/og/cerave-protector-solar-mineral-spf30.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/1.jpg",
@@ -708,7 +708,7 @@
           "ancho": 1200,
           "alto": 1249,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/2.jpg",
@@ -718,7 +718,7 @@
           "ancho": 1200,
           "alto": 1249,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/1.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/3.jpg",
@@ -728,7 +728,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/4.jpg",
@@ -738,7 +738,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/5.jpg",
@@ -748,7 +748,7 @@
           "ancho": 1200,
           "alto": 871,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/6.jpg",
@@ -758,7 +758,7 @@
           "ancho": 1000,
           "alto": 1000,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/7.jpg",
@@ -768,7 +768,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/8.jpg",
@@ -778,7 +778,7 @@
           "ancho": 1200,
           "alto": 1044,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cerave-protector-solar-mineral-spf30/9.jpg",
@@ -788,7 +788,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cerave-protector-solar-mineral-spf30/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -797,7 +797,7 @@
       "id": "ya-cetaphil-limpiador",
       "nombre": "Cetaphil limpiador facial diario 473 ml + loción hidratante de regalo: limpia sin resecar",
       "og": "img/og/cetaphil-limpiador-facial-473ml.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/1.jpg",
@@ -807,7 +807,7 @@
           "ancho": 1168,
           "alto": 1398,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/2.jpg",
@@ -817,7 +817,7 @@
           "ancho": 1168,
           "alto": 1398,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/1.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/3.jpg",
@@ -827,7 +827,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/4.jpg",
@@ -837,7 +837,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/5.jpg",
@@ -847,7 +847,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/6.jpg",
@@ -857,7 +857,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/7.jpg",
@@ -867,7 +867,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/8.jpg",
@@ -877,7 +877,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/cetaphil-limpiador-facial-473ml/9.jpg",
@@ -887,7 +887,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/cetaphil-limpiador-facial-473ml/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -896,7 +896,7 @@
       "id": "ya-nivea-locion",
       "nombre": "NIVEA loción corporal reparación intensa: 72 horas de hidratación para piel seca y muy seca",
       "og": "img/og/nivea-locion-corporal-piel-seca.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/1.jpg",
@@ -906,7 +906,7 @@
           "ancho": 506,
           "alto": 1500,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/1-es.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/2.jpg",
@@ -916,7 +916,7 @@
           "ancho": 896,
           "alto": 1500,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/1.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/3.jpg",
@@ -926,7 +926,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/4.jpg",
@@ -936,7 +936,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/5.jpg",
@@ -946,7 +946,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/6.jpg",
@@ -956,7 +956,7 @@
           "ancho": 506,
           "alto": 1500,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/7.jpg",
@@ -966,7 +966,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/8.jpg",
@@ -976,7 +976,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/7.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/9.jpg",
@@ -986,7 +986,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/8.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/10.jpg",
@@ -996,7 +996,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/9.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/11.jpg",
@@ -1006,7 +1006,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/10.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/nivea-locion-corporal-piel-seca/12.jpg",
@@ -1016,7 +1016,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "img/originales/nivea-locion-corporal-piel-seca/11.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1025,7 +1025,7 @@
       "id": "ya-dualsense-marathon",
       "nombre": "Control PS5 DualSense Edición Limitada Marathon: original Sony, nuevo y sellado",
       "og": "img/og/control-ps5-dualsense-marathon.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/control-ps5-dualsense-marathon/1.jpg",
@@ -1035,7 +1035,7 @@
           "ancho": 1200,
           "alto": 843,
           "origen": "img/originales/control-ps5-dualsense-marathon/1.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-ps5-dualsense-marathon/2.jpg",
@@ -1045,7 +1045,7 @@
           "ancho": 1200,
           "alto": 610,
           "origen": "img/originales/control-ps5-dualsense-marathon/2.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-ps5-dualsense-marathon/3.jpg",
@@ -1055,7 +1055,7 @@
           "ancho": 1200,
           "alto": 1081,
           "origen": "img/originales/control-ps5-dualsense-marathon/3.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-ps5-dualsense-marathon/4.jpg",
@@ -1065,7 +1065,7 @@
           "ancho": 1200,
           "alto": 594,
           "origen": "img/originales/control-ps5-dualsense-marathon/4.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-ps5-dualsense-marathon/5.jpg",
@@ -1075,7 +1075,7 @@
           "ancho": 1200,
           "alto": 1403,
           "origen": "img/originales/control-ps5-dualsense-marathon/5.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         },
         {
           "archivo": "img/productos/control-ps5-dualsense-marathon/6.jpg",
@@ -1085,7 +1085,7 @@
           "ancho": 1200,
           "alto": 462,
           "origen": "img/originales/control-ps5-dualsense-marathon/6.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1094,7 +1094,7 @@
       "id": "ya-dualsense-techno-red",
       "nombre": "Control PS5 DualSense Techno Red: original Sony, nuevo y sellado",
       "og": "img/og/control-ps5-dualsense-techno-red.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/control-ps5-dualsense-techno-red/1.jpg",
@@ -1153,7 +1153,7 @@
       "id": "ya-botella-powcan",
       "nombre": "Botella de agua térmica delgada 24 oz con pitillo, a prueba de fugas",
       "og": "img/og/botella-termica-24oz-pitillo.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/botella-termica-24oz-pitillo/1.jpg",
@@ -1163,7 +1163,7 @@
           "ancho": 705,
           "alto": 1500,
           "origen": "https://m.media-amazon.com/images/I/6195eTgirnL._AC_SL500_.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1172,17 +1172,17 @@
       "id": "enc-cetaphil-aceite-espuma",
       "nombre": "Cetaphil limpiador facial de aceite a espuma para piel seca, 240 ml",
       "og": "img/og/cetaphil-limpiador-aceite-espuma-240ml.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/cetaphil-limpiador-aceite-espuma-240ml/1.jpg",
           "webp": "img/productos/cetaphil-limpiador-aceite-espuma-240ml/1.webp",
           "chica": "img/productos/cetaphil-limpiador-aceite-espuma-240ml/1-400.jpg",
           "original": "img/originales/cetaphil-limpiador-aceite-espuma-240ml/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/j_s1PC0Vkx37JiYOGSxQI3OnMBEx-KjGeDf1NtXR3fdKNQqCQkbZt2R2a-T-fR-83LXmnYh8yMUsylUyjBSdrlplB9aZoZvMqCQ1DbAKIRb3xmILzVHxdPBdR8wpVzZcxHuKfHObYih9YpqyOk9pX_ojUf5BuRplmo6aHMmzT_6VCEyR1td1LSAjIsiuRX68pYrYXPGAiQd7rqwoCSOhNUgLNb_GmTld-u5tHpNz7-8ZMF0K-pe0ytTOuwk3ELrxVvYxROodu_Ao2WZxQNljnUADR4tay7n6V1IDT8fagtRwef4TBmx3rkZI65Rz6h53cYXcLOUu-g_I9Ce2ugytUg.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B0DZLJV56K.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1191,17 +1191,17 @@
       "id": "enc-neutrogena-balsamo-desmaquillante",
       "nombre": "Neutrogena bálsamo desmaquillante con vitamina E, sin fragancia, 59 ml",
       "og": "img/og/neutrogena-balsamo-desmaquillante-59ml.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/neutrogena-balsamo-desmaquillante-59ml/1.jpg",
           "webp": "img/productos/neutrogena-balsamo-desmaquillante-59ml/1.webp",
           "chica": "img/productos/neutrogena-balsamo-desmaquillante-59ml/1-400.jpg",
           "original": "img/originales/neutrogena-balsamo-desmaquillante-59ml/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/OyGS8mTAaP3xbkDZkPDCovRxWtkm3usxtJDNLhhYdF7djnACeG1tXaCEGQLd7aCqowyNdA936-37zNYkJmfl9hA7Cu5hh4jaDhUfScxGL7_dJt6yC0YOv6Qb4l2JAjfAI0-NF10LHI1X0y1Wr4iz9C_8_x9VIWw_rLGGMR8eWzVbqBeZ302QCcoAOCBaxxZ9NUWT7bWq3pjbwOWwQxq9Oq72BdEf2yW96znC1ue-ZadRF28E8i6vtcUJR_aOWtJRRGPN1fPi26y7TBEXt7AbxUAMktuVqV_-OK8BXobHJ6AqYE7a30zqa5PElJLUGEplW2sEXh1UfNmJwU95vOC3kQ.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B08221J29Y.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1210,17 +1210,17 @@
       "id": "enc-neutrogena-collagen-bank-serum",
       "nombre": "Neutrogena Collagen Bank sérum facial con vitamina C 15 %, péptidos y PHA 2 %",
       "og": "img/og/neutrogena-collagen-bank-serum-vitamina-c.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/neutrogena-collagen-bank-serum-vitamina-c/1.jpg",
           "webp": "img/productos/neutrogena-collagen-bank-serum-vitamina-c/1.webp",
           "chica": "img/productos/neutrogena-collagen-bank-serum-vitamina-c/1-400.jpg",
           "original": "img/originales/neutrogena-collagen-bank-serum-vitamina-c/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/q-9X_vZu5ifSoVqKv5gjxG9kGu78xf1uw9v9XH2-xT_3y7M0PdePv7_O0FH5sPoQtUmOB4f4Z8ZVui1giHVl5fsY8U9K9FZMK8CNmhcVhX1ls1vWpV0aYzhWFGjWsy7jqw77lbapoFdKXVdPEfxYFjHS8ADJtHQaP1pAd7r2yM2FZ6bK8jAXMYEWmQG6KkTqNpFFgznYX4MalVTjwFSXpsbA0h_vDx1XiPeym1uo29QL2vOuEUNNgYc-IKr6HDiUMZO8bEKx22TQFm8-B8O1AQ2jevs7DragTAceuy4fMC0tQrX-SlA973pKngIDSH3xCcp9Jh-pjy1cAqr6XEvWJw.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B0F6GBQ54G.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1229,17 +1229,17 @@
       "id": "enc-neutrogena-hydro-boost-micelar",
       "nombre": "Neutrogena Hydro Boost agua micelar con ácido hialurónico 400 ml, piel sensible",
       "og": "img/og/neutrogena-hydro-boost-agua-micelar-400ml.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1.jpg",
           "webp": "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1.webp",
           "chica": "img/productos/neutrogena-hydro-boost-agua-micelar-400ml/1-400.jpg",
           "original": "img/originales/neutrogena-hydro-boost-agua-micelar-400ml/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/fly6Palo0iVzP5QtDuWBltb0anOZX2ZeRDTQg62w3WyRqA_pd9C74ovst9OqN70GzJNahkkBp5eeaJMmrR-hUINyW01aph5i0vIxj3eLRW-okxuZMC14OdnFuIZObpRuZWvXofjSjC72PaV0NZlOmBbmubZokrXcCwcCw9bSoylvO69gWaAXohotB5xCzyy96MZwnWmGAe26Q6-a2LLdbNW7kp02kfQKcaRZjjNYa10owVKyatriJSn2FTaXWF2SzRc9OdY2XaqgsbcgW3fmH3sT95je3OWXVfrQDHV21mTyMDrvH2wJ4kCeWRsiAnX17D_gY2uwGmBjhSiItSpNfw.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B0CLSZX63K.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1248,17 +1248,17 @@
       "id": "enc-neutrogena-solar-spf45-x2",
       "nombre": "Neutrogena loción solar SPF 45 resistente al agua, paquete de 2",
       "og": "img/og/neutrogena-protector-solar-spf45-x2.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/neutrogena-protector-solar-spf45-x2/1.jpg",
           "webp": "img/productos/neutrogena-protector-solar-spf45-x2/1.webp",
           "chica": "img/productos/neutrogena-protector-solar-spf45-x2/1-400.jpg",
           "original": "img/originales/neutrogena-protector-solar-spf45-x2/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/DbT63uN46vD_0iKh6Wa39w3IuZG30YHuz8F0SWkufuDHqiGoyS5KpD6z0ctn4XhANH0e1huerYtGGAg8oSh7NqT_kEzihP3WnO9rpNTJpBXTezWXWXXIlXQ8BwR3ohaBwq53ejXdlUufdLI7lN-se8Kt2okOHp6edwrrDmpNjuevXAo9O5_jVmHJMOlmwE8vHOrViH66FPYaRQpGO2x0C1Q15oyDFaHa2DcpUUqShosA6cl-P5iwr-hzolFafITqV71_V0gDVSTZjof-NeJOchFBIedl5P7CnAA-WE0IiokhhrafyK63KioqcPaRVOuZz-zK6Uxn4W9l4eF_SqhA2w.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B004D2DR0Q.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1267,17 +1267,17 @@
       "id": "enc-revlon-one-step-plus",
       "nombre": "Cepillo secador voluminizador Revlon One-Step Volumizer Plus",
       "og": "img/og/revlon-one-step-volumizer-plus-cepillo-secador.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/revlon-one-step-volumizer-plus-cepillo-secador/1.jpg",
           "webp": "img/productos/revlon-one-step-volumizer-plus-cepillo-secador/1.webp",
           "chica": "img/productos/revlon-one-step-volumizer-plus-cepillo-secador/1-400.jpg",
           "original": "img/originales/revlon-one-step-volumizer-plus-cepillo-secador/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/SOtNBN9cfrE7YharAl08CwykBaamxLjKRvHOkpf7KySHUOMTYUYEy_Ssf7WSJePzyoi7nLqXFnNSHWGwFuUhJenTvBibjLOXidqIyzUHkVFFLinpWdAbMLDz5k-OJwGmU76tQJGHs_5vvsn6WiV2NwCSvQ3rbysQNrCamOwoQMoFwuyUK3Txluv0RxDCR1q68px_-U7f3B-v32lTycevc6GeRmEymsI8P_D_7koocxtEP_ZL7KhM5zlmGLZvBhA_HcJH70bzuAQLsXaq_gHbizxhUbXA76dnRibZTDF_fZlYG-23oPsqzS0j9yLgw6yugiYsBCDZ9dXHn8WMTiH5ig.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B096SVJZSW.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1286,7 +1286,7 @@
       "id": "enc-comedero-automatico-4l",
       "nombre": "Comedero automático 4 L para perros y gatos con control por app",
       "og": "img/og/comedero-automatico-4l-perros-gatos-app.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/comedero-automatico-4l-perros-gatos-app/1.jpg",
@@ -1296,7 +1296,7 @@
           "ancho": 800,
           "alto": 800,
           "origen": "https://cdn1.telesco.pe/file/dD2Q5wWYMeNl1v015XkfHvyjnrjF7gxi_R2-_J-p8yw6g0_JNOS44rbqejUXKIb8SCYHxwao8pMnGqTsYPpWo4JBaRg2qJvklt1z8L1wpzVb1hfra0K9CGSgytzKfZpLHCoe7tp3cxo_ayfxdHG4KLEN4rUj4flomsFKlTem6SDxFyN2j-Wl8fSUMZ77TpWafJEJa--xTEZUYnLBd8eWggWlrk_x0mQUtGWSJA3nXViecoNiR0qmECcqcq_Xl7aSkCXyC2fGDX4wlesgjcRQKoxp8naUv6EL36qOPVnWRKaenRbLSmFf9rJZDV3H22sUjXOKJcjAOQMIBT8gdiuVeg.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1305,17 +1305,17 @@
       "id": "enc-shark-speedstyle-essential",
       "nombre": "Secador Shark SpeedStyle Essential de alta velocidad con concentrador",
       "og": "img/og/secador-shark-speedstyle-essential.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/secador-shark-speedstyle-essential/1.jpg",
           "webp": "img/productos/secador-shark-speedstyle-essential/1.webp",
           "chica": "img/productos/secador-shark-speedstyle-essential/1-400.jpg",
           "original": "img/originales/secador-shark-speedstyle-essential/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/BfmHk1olxQSzEhI6qVmucqddEGSw9Gjcn6sW__umztk8ijarlfiqzjMxsO5QXlenVT_ctJOEtWxRVvTc6OXtDg5EAxiMwKVbCpo_qkB1onMHjwv5t9ex_EYnlhv-FeQRJH8Vi8qH_QhUN-1ywsoK8dZPSVQpOk4moVqgGGxADcSM72zuJoOLiMvOgMipFlihaOlU4L7hQgPspVKMJTknw2TTTJSJYMANOhBhsPB1xT5CNayPFL6gHDVDLCG91DdAsUJOGBVgBkiIM6f_nw7xoAAqjrzq4Cb6CgY_OwMatiMS3r4xQfJWWfH7f0eP-C_Kk8RJvtMf9BjBGBMd8l38xQ.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 500,
+          "origen": "https://m.media-amazon.com/images/P/B0DGQR6KRT.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1324,7 +1324,7 @@
       "id": "enc-drmelaxin-balsamo-vitamina-c",
       "nombre": "Bálsamo multiuso Dr.Melaxin con vitamina C y E y ácido ferúlico",
       "og": "img/og/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/dr-melaxin-balsamo-multiuso-vitamina-c-e-ferulico/1.jpg",
@@ -1334,7 +1334,7 @@
           "ancho": 800,
           "alto": 800,
           "origen": "https://cdn1.telesco.pe/file/czZxY9_UBie_waVmpHyjqmnUxLtp9JyMBNuktm8CSrqJUZjsjmQ5nP_GhyR6YH9_ig9u4crg4z-5PgjLu75epboHjCBEFycPQDUg1_ybbgm6oRBRPu73rreelUIi3AhuA1R2lJq3D5ZoWsWbEYVhT9eIZPUmvgzpGdjHFtKgPAxLb2RiLJOVQEN2AexB45_Jb9xwF2sKmNdRaNt7v5GQDR_6MoTe-6eNq6MSzLAluZM13tstDHxd0UATcMkFD0O25iZ4D-HNUXhW-gH1-te7rjLipe0xXnGJCiv_IYZxRN877BWI2SltIdyAd8olBl6QnWG0NEoz2ouGEAdElkJdMg.jpg",
-          "descargado": "2026-12-08"
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1343,17 +1343,17 @@
       "id": "enc-powera-xbox-rojo",
       "nombre": "Control alámbrico PowerA para Xbox Series X|S, rojo",
       "og": "img/og/control-powera-alambrico-xbox-series-rojo.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/control-powera-alambrico-xbox-series-rojo/1.jpg",
           "webp": "img/productos/control-powera-alambrico-xbox-series-rojo/1.webp",
           "chica": "img/productos/control-powera-alambrico-xbox-series-rojo/1-400.jpg",
           "original": "img/originales/control-powera-alambrico-xbox-series-rojo/1.jpg",
-          "ancho": 800,
-          "alto": 800,
-          "origen": "https://cdn1.telesco.pe/file/f75KfGTAsfVHFA8MnROX_etZmY-biC-G1jl7fPduhuS6TX2FuDKkquQ01rEq2XR-On8neddA-s_OHRj0uHh7HLTAm-C73XDJX1WgnUuzlZTV6MEXjG6ge6lAY6iWnQgO2UGgKmso2wSQfL1x8v1Giexj5LgsIAI3gXyAm6n4025KwNCzpv5OFcHNxi-dOPkA2pZv20xCOUXI906vAsXL6qiZZiaY42OK5FQoBXa1-hRGvj_vfDCGlwGfIAgwxpzRcGiMCEFnwPUpsGy19cl1Kr1KON4kMbZVu-dexwCeMK4E9x7yOE-_x8Uuq_xuaxb8mQAGNUEwlmgDLVocYk14Kw.jpg",
-          "descargado": "2026-12-08"
+          "ancho": 500,
+          "alto": 433,
+          "origen": "https://m.media-amazon.com/images/P/B08F43M1F4.01.LZZZZZZZ.jpg",
+          "descargado": "2026-12-09"
         }
       ]
     },
@@ -1362,7 +1362,7 @@
       "id": "combo-noche-cerave",
       "nombre": "Kit rutina de noche: Cetaphil + CeraVe PM",
       "og": "img/og/combo-noche-cerave.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/combo-noche-cerave/1.jpg",
@@ -1372,7 +1372,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "montaje: ya-cetaphil-limpiador + ya-cerave-pm",
-          "descargado": "2026-12-09"
+          "descargado": "2026-12-10"
         }
       ]
     },
@@ -1381,7 +1381,7 @@
       "id": "combo-piel-sensible",
       "nombre": "Kit rutina completa piel sensible: Cetaphil + CeraVe PM + protector SPF 30",
       "og": "img/og/combo-piel-sensible.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/combo-piel-sensible/1.jpg",
@@ -1391,7 +1391,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "montaje: ya-cetaphil-limpiador + ya-cerave-pm + ya-cerave-protector-mineral",
-          "descargado": "2026-12-09"
+          "descargado": "2026-12-10"
         }
       ]
     },
@@ -1400,7 +1400,7 @@
       "id": "combo-poros-medicube",
       "nombre": "Kit poros y grasa Medicube: Exosome Shot Zero + ácido azelaico",
       "og": "img/og/combo-poros-medicube.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/combo-poros-medicube/1.jpg",
@@ -1410,7 +1410,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "montaje: ya-medicube-exosome-poros + ya-medicube-azelaico",
-          "descargado": "2026-12-09"
+          "descargado": "2026-12-10"
         }
       ]
     },
@@ -1419,7 +1419,7 @@
       "id": "combo-luminosidad",
       "nombre": "Kit luminosidad: Medicube vitamina C + CeraVe protector mineral SPF 30",
       "og": "img/og/combo-luminosidad.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/combo-luminosidad/1.jpg",
@@ -1429,7 +1429,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "montaje: ya-medicube-vitamina-c + ya-cerave-protector-mineral",
-          "descargado": "2026-12-09"
+          "descargado": "2026-12-10"
         }
       ]
     },
@@ -1438,7 +1438,7 @@
       "id": "combo-dia-noche",
       "nombre": "Kit día y noche: Medicube vitamina C + CeraVe PM",
       "og": "img/og/combo-dia-noche.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/combo-dia-noche/1.jpg",
@@ -1448,7 +1448,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "montaje: ya-medicube-vitamina-c + ya-cerave-pm",
-          "descargado": "2026-12-09"
+          "descargado": "2026-12-10"
         }
       ]
     },
@@ -1457,7 +1457,7 @@
       "id": "combo-cuerpo-rostro",
       "nombre": "Kit cuerpo y rostro: NIVEA loción corporal + Cetaphil limpiador",
       "og": "img/og/combo-cuerpo-rostro.jpg",
-      "descargado": "2026-12-09",
+      "descargado": "2026-12-10",
       "imagenes": [
         {
           "archivo": "img/productos/combo-cuerpo-rostro/1.jpg",
@@ -1467,7 +1467,7 @@
           "ancho": 1200,
           "alto": 1200,
           "origen": "montaje: ya-nivea-locion + ya-cetaphil-limpiador",
-          "descargado": "2026-12-09"
+          "descargado": "2026-12-10"
         }
       ]
     }

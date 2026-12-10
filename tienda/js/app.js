@@ -880,6 +880,33 @@
   };
 
 
+  /* ---------- Portada: hero, franja de confianza y texto de ofertas (lo usan inicio.js y generar-paginas.mjs) ---------- */
+  T.heroHTML = (h, n, vis) => {
+    /* Collage: los ids de portada.collageIds (config); si faltan, los 4 disponibles con foto de más relevancia */
+    let collage = [];
+    if (h.collage) {
+      const ids = h.collageIds || [];
+      collage = ids.map(id => vis.find(p => p.id === id)).filter(p => p && p.disponible && (p.imagenes || [])[0]);
+      if (collage.length < 4) collage = collage.concat(vis.filter(p => p.disponible && (p.imagenes || [])[0] && !collage.includes(p)).sort(T.ordenRelevancia)).slice(0, 4);
+    }
+    return `<div>
+        ${h.etiqueta ? `<span class="hero-etiqueta">${T.esc(h.etiqueta)}</span>` : ''}
+        <h1>${T.oro(h.titulo || n.eslogan || 'Bienvenido')}</h1>
+        <p>${T.esc(h.subtitulo || n.descripcion || '')}</p>
+        <div class="hero-acciones">
+          <a class="btn btn-acento" href="${T.ruta('catalogo.html?f=inmediata')}">Ver lo que hay para entregar ya</a>
+          <a class="btn btn-contorno" href="${T.ruta('catalogo.html')}">Todo el catálogo</a>
+        </div>
+      </div>
+      ${collage.length === 4 ? `<div class="hero-collage">${collage.map(p => `<a href="${T.esc(T.urlProducto(p))}"><img src="${T.esc(T.ruta(p.imagenes[0]))}" alt="${T.esc(p.nombre)}" loading="eager" width="200" height="200"></a>`).join('')}</div>` : h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${T.esc(T.ruta(h.imagen.replace(/\.png$/, '.webp')))}"><img src="${T.esc(T.ruta(h.imagen))}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
+  };
+  T.confianzaHTML = (config) => (config.confianza || []).map(c => `<div class="confianza-item"><span class="icono">${T.icono(c.icono, 'svg:escudo')}</span><div><strong>${T.esc(c.titulo)}</strong><span>${T.esc(T.resumen(c.texto || '', 90))}</span></div></div>`).join('');
+  T.textoOfertas = (catalogo) => {
+    let txt = 'Lo traemos del exterior en máximo 15 días. Cambian a diario.';
+    if (catalogo.ofertasActualizadas) { const f = new Date(catalogo.ofertasActualizadas + 'T12:00:00'); txt += ` Actualizado el ${isNaN(f) ? catalogo.ofertasActualizadas : f.toLocaleDateString('es-CO', { day: 'numeric', month: 'long' })}.`; }
+    return txt;
+  };
+
   /* ---------- Preguntas frecuentes (reutilizable) ---------- */
   T.faqs = () => (T.datos.config.preguntasFrecuentes || []).filter(q => q.p && q.r);
   /* Resumen corto de una política para la ficha (primeras frases hasta ~n caracteres; el texto completo está en politicas.html) */

@@ -244,13 +244,13 @@ function inyectar(archivo, bloques) {
 
 { // index.html
   const h = Object.assign({}, config.portada || {}, (temporada && temporada.portada) || {});
-  const hero = `<div>${h.etiqueta ? `<span class="hero-etiqueta">${esc(h.etiqueta)}</span>` : ''}<h1>${oro(h.titulo || n.eslogan || '')}</h1><p>${esc(h.subtitulo || n.descripcion || '')}</p><div class="hero-acciones"><a class="btn btn-acento" href="catalogo.html">Explorar todos los productos</a><a class="btn btn-contorno" href="catalogo.html?f=ofertas">Ver ofertas</a></div></div>${h.imagen ? `<div class="hero-imagen"><picture><source type="image/webp" srcset="${esc(h.imagen.replace(/\.png$/, '.webp'))}"><img src="${esc(h.imagen)}" alt="Productos de la tienda Nivytek" width="380" height="380" fetchpriority="high"></picture></div>` : ''}`;
-  const cats = categoriasConProductos.map(c => { const k = visibles.filter(p => p.categoria === c.id).length; return `<a class="tarjeta-categoria" href="catalogo.html?cat=${encodeURIComponent(c.id)}"><span class="icono">${T.icono(c.icono, 'svg:etiqueta')}</span><strong>${esc(c.nombre)}</strong><span>${k} producto${k === 1 ? '' : 's'}</span></a>`; }).join('');
-  const confianza = (config.confianza || []).map(x => `<div class="confianza-item"><span class="icono">${T.icono(x.icono, 'svg:escudo')}</span><div><strong>${esc(x.titulo)}</strong><span>${esc(x.texto)}</span></div></div>`).join('');
-  const pasos = (config.pasosCompra || []).map((p, i) => `<div class="paso"><span class="paso-num">${i + 1}</span><strong>${esc(p.titulo)}</strong><span>${esc(p.texto)}</span></div>`).join('');
+  const ocultos = (config.portada || {}).ocultarEnPortada || [];
+  const comprable = p => (p.disponible || p.recompra === true) && !ocultos.includes(p.id);
+  const stock = visibles.filter(p => comprable(p) && !T.esEncargo(p)).sort(T.ordenRelevancia).slice(0, 8);
+  const encargoL = visibles.filter(p => p.disponible && T.esEncargo(p)).sort(T.ordenRelevancia).slice(0, 4);
   const faqs = T.faqs(); const dest = faqs.filter(q => q.destacada);
-  const destacados = visibles.filter(p => p.destacado).slice(0, 8).map(T.tarjeta).join('');
-  inyectar('index.html', { hero, categorias: cats, destacados, confianza, pasos, faq: T.renderFaq((dest.length ? dest : faqs).slice(0, 5)) });
+  inyectar('index.html', { hero: T.heroHTML(h, n, visibles), categorias: T.railCategorias('', { todas: false }), destacados: stock.map(T.tarjeta).join(''), ofertas: encargoL.map(T.tarjeta).join(''), confianza: T.confianzaHTML(config), faq: T.renderFaq((dest.length ? dest : faqs).slice(0, 3)) });
+  if (encargoL.length) { let html = readFileSync(join(raiz, 'index.html'), 'utf8'); html = html.replace('<section class="seccion" id="sec-ofertas" hidden>', '<section class="seccion" id="sec-ofertas">').replace(/(<p id="ofertas-sub">)[^<]*/, `$1${esc(T.textoOfertas(catalogo))}`); escribir('index.html', html); }
 }
 { // catalogo.html
   const orden = visibles.slice().sort(T.ordenRelevancia);

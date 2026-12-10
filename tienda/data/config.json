@@ -32,7 +32,11 @@
     "titulo": "Descubre productos que hacen tu día más fácil",
     "subtitulo": "Tecnología, cuidado personal y productos seleccionados para ti. Explora, compara y pide directamente por WhatsApp.",
     "imagen": "img/portada-nivytek.png",
-    "etiqueta": "Envío gratis en Bogotá"
+    "etiqueta": "Envío gratis en Bogotá",
+    "ocultarEnPortada": [
+      "ya-botella-powcan"
+    ],
+    "notaOcultar": "Ids que no salen en la portada (sí en el catálogo). Carlos, 10/12/2026: «quítale el termo»."
   },
   "confianza": [
     {
@@ -188,7 +192,13 @@
       "etiqueta": "Llegó la temporada de regalar",
       "titulo": "Esta Navidad, regala algo que *sí van a usar.*",
       "subtitulo": "Tecnología, cuidado personal y detalles útiles. Escríbenos y te ayudamos a escoger.",
-      "collage": true
+      "collage": true,
+      "collageIds": [
+        "ya-dualsense-techno-red",
+        "control-xbox-forza-horizon-6",
+        "rastreadores-apple-buscar-x4",
+        "combo-noche-cerave"
+      ]
     },
     "regalos": {
       "titulo": "¿Para quién es *el regalo?*",

@@ -8,6 +8,8 @@
     };
     if (estado.f === 'nuevos') estado.nuevos = true;
     if (estado.f === 'ofertas') estado.ofertas = true;
+    const radioEntrega = () => { const r = T.$(`#f-entrega input[value="${['inmediata', 'encargo'].includes(estado.f) ? estado.f : ''}"]`); if (r) r.checked = true; };
+    radioEntrega();
 
     const cats = catalogo.categorias.filter(c => c.visible !== false && T.visibles().some(p => p.categoria === c.id));
     T.$('#f-categorias').innerHTML = `<label><input type="radio" name="cat" value="" ${!estado.cat ? 'checked' : ''}> Todas</label>` +
@@ -16,8 +18,9 @@
     const buscadores = T.$$('.buscador input'); buscadores.forEach(i => i.value = estado.q);
 
     const chips = () => {
-      const def = [['', 'Todo'], ['inmediata', 'Entrega inmediata'], ['destacados', 'Destacados'], ['populares', 'Populares'], ['nuevos', 'Novedades'], ['ofertas', 'Ofertas']].concat(T.visibles().some(T.esEncargo) ? [['encargo', 'Por encargo']] : []);
-      T.$('#chips').innerHTML = def.map(([k, t]) => `<a class="chip ${estado.f === k && !estado.cat ? 'activo' : ''}" href="catalogo.html${k ? '?f=' + k : ''}">${t}</a>`).join('');
+      /* Pocos chips (Carlos, 10/12/2026): Todo / Entrega inmediata / Por encargo / Ofertas. Destacados, populares y novedades siguen por URL y en los filtros. */
+      const def = [['', 'Todo'], ['inmediata', 'Entrega inmediata']].concat(T.visibles().some(T.esEncargo) ? [['encargo', 'Por encargo']] : []).concat([['ofertas', 'Ofertas']]);
+      T.$('#chips').innerHTML = def.map(([k, t]) => `<a class="chip ${estado.f === k ? 'activo' : ''}" href="catalogo.html${k ? '?f=' + k : ''}${estado.cat ? (k ? '&' : '?') + 'cat=' + encodeURIComponent(estado.cat) : ''}">${t}</a>`).join('');
       const cr = T.$('#cat-chips'); if (cr) cr.innerHTML = T.railCategorias(estado.cat, { marcarTodo: true });
     };
 
@@ -50,7 +53,8 @@
       if (estado.q) T.registrar('buscar', { q: estado.q.slice(0, 60) });
     };
 
-    T.$('#f-categorias').addEventListener('change', (e) => { estado.cat = e.target.value; estado.f = ''; aplicar(); });
+    T.$('#f-categorias').addEventListener('change', (e) => { estado.cat = e.target.value; if (!['inmediata', 'encargo'].includes(estado.f)) estado.f = ''; aplicar(); });
+    T.$('#f-entrega').addEventListener('change', (e) => { estado.f = e.target.value; aplicar(); });
     T.$('#f-min').addEventListener('input', (e) => { estado.min = e.target.value; aplicar(); });
     T.$('#f-max').addEventListener('input', (e) => { estado.max = e.target.value; aplicar(); });
     T.$('#f-nuevos').addEventListener('change', (e) => { estado.nuevos = e.target.checked; aplicar(); });
@@ -58,7 +62,13 @@
     T.$('#f-disponibles').addEventListener('change', (e) => { estado.disponibles = e.target.checked; aplicar(); });
     T.$('#orden').addEventListener('change', (e) => { estado.orden = e.target.value; aplicar(); });
     T.$('#f-limpiar').addEventListener('click', () => { location.href = 'catalogo.html'; });
-    T.$('#btn-filtros').addEventListener('click', () => T.$('#filtros').classList.toggle('abierto'));
+    /* Celular: los filtros abren como panel deslizable con capa oscura */
+    const abrirFiltros = (ab) => { T.$('#filtros').classList.toggle('abierto', ab); T.$('#capa-filtros').classList.toggle('abierta', ab); document.body.style.overflow = ab ? 'hidden' : ''; };
+    T.$('#btn-filtros').addEventListener('click', () => abrirFiltros(true));
+    T.$('#cerrar-filtros').addEventListener('click', () => abrirFiltros(false));
+    T.$('#capa-filtros').addEventListener('click', () => abrirFiltros(false));
+    T.$('#f-aplicar').addEventListener('click', () => abrirFiltros(false));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') abrirFiltros(false); });
     /* búsqueda en vivo sin recargar */
     T.$$('.buscador').forEach(f => f.addEventListener('submit', (e) => { e.preventDefault(); estado.q = f.querySelector('input').value.trim(); history.replaceState(null, '', 'catalogo.html' + (estado.q ? '?q=' + encodeURIComponent(estado.q) : '')); aplicar(); }));
     T.$$('.buscador input').forEach(i => i.addEventListener('input', () => { estado.q = i.value.trim(); aplicar(); }));
