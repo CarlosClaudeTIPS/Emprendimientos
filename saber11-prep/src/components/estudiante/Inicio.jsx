@@ -19,6 +19,7 @@ import { estadoLiberacion, grupoDe } from '../../lib/acceso'
 import { Unlock, Rocket, GraduationCap } from 'lucide-react'
 import RutaMejorar from './RutaMejorar'
 import { estadoCamino } from '../../lib/camino'
+import TarjetaInicio from '../../curso/TarjetaInicio'
 
 export default function Inicio({ usuario }) {
   const [datos, setDatos] = useState(null)
@@ -75,6 +76,7 @@ export default function Inicio({ usuario }) {
       </div>
 
       <AvisoCuestionario usuario={usuario} />
+      <TarjetaInicio usuario={usuario} />
       <TarjetaDiagnostico diagnostico={datos.diagnostico} usuario={usuario} />
       <RutaMejorar usuario={usuario} modo="hoy" />
 

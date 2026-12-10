@@ -54,6 +54,16 @@ Para reproducir la configuración en otro proyecto:
 4. Copiar `.env.example` a `.env.local` con `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` (clave *publishable*). En Vercel, las mismas dos variables.
 5. `api/estudiantes.js` es opcional (alternativa con clave secreta `SUPABASE_SERVICE_ROLE_KEY`, solo en servidor).
 
+### Mi curso (pestaña dentro de la app)
+
+La pestaña **Mi curso** (muro de tareas, calendario, puntos, calculadora de notas, herramientas de clase y panel del director de grupo) vive en `src/curso/` y usa el **mismo login**: el grupo del ICFES es el curso y cada estudiante del grupo es un estudiante del curso. Los datos van al esquema `curso` del mismo proyecto Supabase.
+
+1. Ejecutar `supabase/curso.sql` una vez en el SQL Editor (crea el esquema `curso`, sus tablas, funciones RPC y el bucket `apuntes`).
+2. Integrations → Data API → Settings → **Exposed schemas**: agregar `curso` y guardar.
+3. Notificaciones push (opcional): variables `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` (URL del sitio), `VITE_VAPID_PUBLIC_KEY`, `SUPABASE_SERVICE_ROLE_KEY` y `CRON_SECRET` en Vercel. `api/push.js` envía un aviso al publicar una tarea y dos resúmenes diarios (4 pm y 7 pm de Bogotá, crons en `vercel.json`).
+
+Regla de oro: ninguna nota de estudiantes se guarda en la base; las notas viven solo en el celular de cada uno.
+
 Sin estas variables la app queda en modo local: cada navegador guarda sus propios datos (haz respaldos desde Administración → Datos).
 
 ## Estructura

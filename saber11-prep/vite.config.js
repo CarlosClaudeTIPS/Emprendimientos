@@ -47,6 +47,7 @@ export default defineConfig({
         // tras la siembra y el PDF solo lo usa el docente al importar. Si se piden, se cachean.
         // El portal (/portal/: portada, Apoyo docente, Tienda) es estático y no es parte de la PWA.
         globIgnores: ['**/banco-*.js', '**/pdf*.js', '**/pdf*.mjs', 'portal/**'],
+        importScripts: ['push-sw.js'],   // notificaciones push de Mi curso
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/portal(\/|$)/, /^\/api\//],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,

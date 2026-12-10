@@ -13,6 +13,8 @@ import { db, getConfig } from './lib/db'
 import { useRuta } from './lib/nav'
 import Login from './components/Login'
 import Layout from './components/Layout'
+import MiCurso from './curso/MiCurso'
+import { ProveedorCurso } from './curso/lib/sesion.jsx'
 import Inicio from './components/estudiante/Inicio'
 import Practica from './components/estudiante/Practica'
 import SesionPrueba from './components/estudiante/SesionPrueba'
@@ -95,7 +97,7 @@ export default function App() {
   const uVista = previsualizando ? { ...u, rol: 'estudiante', previsualizacion: true, previsualizacion_real: modoVista === 'real' } : u
   // Primera vez: el estudiante ve su camino (Mi futuro → Mi carrera → Mi ruta → Admisión) antes del inicio.
   const vista = <ConBloqueo usuario={uVista} ruta={ruta} params={params}>{elegirVista(uVista.rol, ruta, params, uVista)}</ConBloqueo>
-  return <Layout usuario={u} rolVista={uVista.rol} ruta={ruta} vistaEstudiante={previsualizando} onVistaEstudiante={setVistaEstudiante} modoVista={modoVista} onModoVista={setModoVista}><BarraSiembra /><Suspense fallback={<p className="text-sm text-gray-400" role="status">Cargando…</p>}>{vista}</Suspense></Layout>
+  return <ProveedorCurso usuario={uVista}><Layout usuario={u} rolVista={uVista.rol} ruta={ruta} vistaEstudiante={previsualizando} onVistaEstudiante={setVistaEstudiante} modoVista={modoVista} onModoVista={setModoVista}><BarraSiembra /><Suspense fallback={<p className="text-sm text-gray-400" role="status">Cargando…</p>}>{vista}</Suspense></Layout></ProveedorCurso>
 }
 
 // Los pasos de Mi camino se abren en orden: si el estudiante entra a uno bloqueado, ve el camino con el aviso.
@@ -116,6 +118,7 @@ function ConBloqueo({ usuario, ruta, params, children }) {
 
 function elegirVista(rol, ruta, params, usuario) {
   // Rutas comunes
+  if (ruta === 'curso') return <MiCurso usuario={usuario} params={params} />
   if (ruta === 'biblioteca') return <Biblioteca usuario={usuario} params={params} />
   if (ruta === 'practica') return <Practica usuario={usuario} params={params} />
   if (ruta === 'sesion') return <SesionPrueba usuario={usuario} params={params} />

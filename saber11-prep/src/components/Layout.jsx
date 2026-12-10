@@ -1,4 +1,4 @@
-import { Home, BookOpen, GraduationCap, AlertCircle, BarChart3, Map, Users, Library, Printer, Settings, LogOut, Wifi, WifiOff, RefreshCw, Timer, LayoutGrid, Eye, EyeOff, History, UserCheck, Compass, FileBarChart, BookOpenCheck, Rocket } from 'lucide-react'
+import { Home, BookOpen, GraduationCap, AlertCircle, BarChart3, Map, Users, Library, Printer, Settings, LogOut, Wifi, WifiOff, RefreshCw, Timer, LayoutGrid, Eye, EyeOff, History, UserCheck, Compass, FileBarChart, BookOpenCheck, Rocket, School } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { salir, solicitudesPendientes } from '../lib/sesion'
 import { useSync, sincronizar } from '../lib/sync'
@@ -11,8 +11,8 @@ const MENU = {
     { ruta: 'inicio', nombre: 'Inicio', icono: Home },
     { ruta: 'camino', nombre: 'Mi camino', icono: Compass, agrupa: ['futuro', 'carreras', 'ruta'] },
     { ruta: 'practicar', nombre: 'Practicar', icono: LayoutGrid, agrupa: ['materias', 'materia', 'simulacros', 'refuerzo', 'admision', 'practica', 'sesion', 'biblioteca'] },
-    { ruta: 'avance', nombre: 'Mi avance', icono: BarChart3, agrupa: ['progreso', 'informe', 'historial', 'errores'] },
-    { ruta: 'guia', nombre: 'Guía', icono: BookOpenCheck },
+    { ruta: 'curso', nombre: 'Mi curso', icono: School },
+    { ruta: 'avance', nombre: 'Mi avance', icono: BarChart3, agrupa: ['progreso', 'informe', 'historial', 'errores', 'guia'] },
   ],
   docente: [
     { ruta: 'inicio', nombre: 'Grupos', icono: Users },
@@ -20,6 +20,7 @@ const MENU = {
     { ruta: 'banco', nombre: 'Banco', icono: BookOpen },
     { ruta: 'biblioteca', nombre: 'Biblioteca', icono: Library },
     { ruta: 'imprimir', nombre: 'Papel', icono: Printer },
+    { ruta: 'curso', nombre: 'Mi curso', icono: School },
   ],
   revisor: [
     { ruta: 'inicio', nombre: 'Grupos', icono: Users },
@@ -33,10 +34,11 @@ const MENU = {
     { ruta: 'materias', nombre: 'Materias', icono: LayoutGrid },
     { ruta: 'banco', nombre: 'Banco', icono: BookOpen },
     { ruta: 'biblioteca', nombre: 'Biblioteca', icono: Library },
+    { ruta: 'curso', nombre: 'Mi curso', icono: School },
   ],
 }
 const EXTRA_ESCRITORIO = {
-  estudiante: [],
+  estudiante: [{ ruta: 'guia', nombre: 'Guía Saber 11', icono: BookOpenCheck }],
   docente: [{ ruta: 'ruta', nombre: 'Programa', icono: Map }, { ruta: 'guia', nombre: 'Guía Saber 11', icono: BookOpenCheck }],
   admin: [{ ruta: 'ruta', nombre: 'Programa', icono: Map }, { ruta: 'guia', nombre: 'Guía Saber 11', icono: BookOpenCheck }],
   revisor: [{ ruta: 'ruta', nombre: 'Programa', icono: Map }, { ruta: 'guia', nombre: 'Guía Saber 11', icono: BookOpenCheck }],
