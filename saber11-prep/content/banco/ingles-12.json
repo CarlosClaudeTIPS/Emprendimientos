@@ -1,0 +1,733 @@
+[
+  {
+    "id": "ING-201",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I1",
+    "componente": "parte_4",
+    "afirmacion": "Reconoce las estructuras gramaticales adecuadas para completar un texto",
+    "evidencia": "Selecciona la forma gramatical que completa correctamente un texto",
+    "habilidad": "comprender",
+    "tema": "Gramática",
+    "subtema": "Comparativos, modales y condicionales",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Read the sentence and choose the word or phrase that completes it correctly.\n\n“If it ______ tomorrow, we will have the picnic indoors.”",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "rains",
+        "correcta": true,
+        "explicacion": "First conditional: the if-clause uses the present simple (“if it rains”) and the main clause uses “will” (“we will have”). It describes a real possibility in the future.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "will rain",
+        "correcta": false,
+        "explicacion": "In first conditional sentences “will” goes in the main clause, not after “if”. The if-clause needs the present simple.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Puso “will” en la cláusula con “if”."
+      },
+      {
+        "clave": "C",
+        "texto": "rained",
+        "correcta": false,
+        "explicacion": "“Rained” would form a second conditional (“if it rained, we would have...”), which talks about an unlikely or imaginary situation. The main clause here uses “will”, so the first conditional is needed.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Mezcló el segundo condicional con una cláusula principal en futuro."
+      },
+      {
+        "clave": "D",
+        "texto": "would rain",
+        "correcta": false,
+        "explicacion": "“Would” never appears in the if-clause of standard conditionals; it belongs in the main clause of the second conditional.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó “would” en la cláusula condicional."
+      }
+    ],
+    "explicacion": "First conditional structure: If + present simple, will + verb. “If it rains tomorrow, we will have the picnic indoors.”",
+    "que_identificar": "The verb form in the main clause (“will have”), which signals a first conditional.",
+    "que_revisar": "Comparatives and superlatives (-er/-est, more/most, as...as), modal verbs (can, must, should, might) and conditionals (zero, first, second).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 60,
+    "etiquetas": [
+      "first_conditional",
+      "grammar",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "comparativos_condicionales"
+  },
+  {
+    "id": "ING-202",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I1",
+    "componente": "parte_4",
+    "afirmacion": "Reconoce las estructuras gramaticales adecuadas para completar un texto",
+    "evidencia": "Selecciona la forma gramatical que completa correctamente un texto",
+    "habilidad": "comprender",
+    "tema": "Gramática",
+    "subtema": "Comparativos, modales y condicionales",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Read the sentence and choose the word or phrase that completes it correctly.\n\n“This is ______ book I have ever read; I couldn't stop reading it.”",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "the interestingest",
+        "correcta": false,
+        "explicacion": "Long adjectives (three or more syllables) do not take the -est ending; they use “the most”. “Interestingest” is not a word.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Aplicó -est a un adjetivo largo."
+      },
+      {
+        "clave": "B",
+        "texto": "more interesting than",
+        "correcta": false,
+        "explicacion": "“More ... than” is a comparative and needs a second element to compare with. The sentence compares the book with all the others (“ever read”), which requires a superlative.",
+        "tipo_error": "procedimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó comparativo donde se necesita superlativo."
+      },
+      {
+        "clave": "C",
+        "texto": "the most interesting",
+        "correcta": true,
+        "explicacion": "“Ever read” and “this is the ... book” call for a superlative. “Interesting” has three syllables, so the superlative is formed with “the most interesting”.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "as interesting as",
+        "correcta": false,
+        "explicacion": "“As ... as” expresses equality between two things. The context (“I have ever read”, “couldn't stop reading”) shows the book is the best of all, not equal to another.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No identificó el sentido superlativo del contexto."
+      }
+    ],
+    "explicacion": "Superlatives compare one item with a whole group: “the most interesting book I have ever read”. Short adjectives take -est (the biggest); long ones take “the most”.",
+    "que_identificar": "The phrase “I have ever read”, which marks a superlative context, and the length of the adjective.",
+    "que_revisar": "Comparatives and superlatives (-er/-est, more/most, as...as), modal verbs (can, must, should, might) and conditionals (zero, first, second).",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 60,
+    "etiquetas": [
+      "superlative",
+      "grammar",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "comparativos_condicionales"
+  },
+  {
+    "id": "ING-203",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_2",
+    "afirmacion": "Comprende el propósito y el significado de avisos y letreros de uso cotidiano",
+    "evidencia": "Identifica el lugar o la situación en la que aparece un aviso a partir de su contenido",
+    "habilidad": "comprender",
+    "tema": "Lectura",
+    "subtema": "Propósito y tipo de texto",
+    "dificultad": 1,
+    "contexto": "CAUTION\nWet floor. This area has just been cleaned. You may slip. Please walk carefully.",
+    "estimulo": null,
+    "enunciado": "Read the notice. What is its purpose?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "To invite people to clean the floor.",
+        "correcta": false,
+        "explicacion": "The notice does not ask anyone to clean; it informs that cleaning already happened and the floor is wet. Nobody is being invited to do anything.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió informar sobre la limpieza con pedir ayuda."
+      },
+      {
+        "clave": "B",
+        "texto": "To warn people about a danger.",
+        "correcta": true,
+        "explicacion": "The words “Caution”, “Wet floor” and “slip” tell people about a risk so they are careful. The purpose is to warn.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "To advertise a cleaning product.",
+        "correcta": false,
+        "explicacion": "There is no product name, price or benefit mentioned. Advertisements try to sell; this notice tries to prevent accidents.",
+        "tipo_error": "inferencia",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asoció “cleaning” con publicidad."
+      }
+    ],
+    "explicacion": "Notices with words like “Caution”, “Warning” or “Danger” have the purpose of warning. The imperative “Please walk carefully” supports that reading.",
+    "que_identificar": "Key words: “Caution”, “wet”, “slip”, “carefully”.",
+    "que_revisar": "Reading: identifying the purpose of a text (to inform, advertise, warn, invite, instruct) and its type (notice, advertisement, email, article) from layout and language.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 45,
+    "etiquetas": [
+      "notice",
+      "purpose",
+      "A1"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "proposito_texto_ing"
+  },
+  {
+    "id": "ING-204",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_5",
+    "afirmacion": "Comprende información específica e ideas principales en textos de mediana extensión sobre temas cotidianos",
+    "evidencia": "Identifica información explícita en un texto y la relaciona con la pregunta",
+    "habilidad": "comprender",
+    "tema": "Lectura",
+    "subtema": "Propósito y tipo de texto",
+    "dificultad": 2,
+    "contexto": "FitZone Gym — New Year, New You!\nJoin now and pay NO joining fee. Members get a free towel and one personal training session. Open every day from 5 a.m. to 11 p.m. Offer valid until March 31. Don't wait — your best year starts today!",
+    "estimulo": null,
+    "enunciado": "Read the text. What type of text is it and what is its main purpose?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "A news article whose purpose is to inform about sport in the city.",
+        "correcta": false,
+        "explicacion": "News articles report facts in a neutral tone and do not say “Join now!” or offer discounts. This text promotes one business.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió un anuncio con una noticia."
+      },
+      {
+        "clave": "B",
+        "texto": "A personal email whose purpose is to invite a friend to exercise.",
+        "correcta": false,
+        "explicacion": "There is no greeting to a specific person, no sender name and no personal tone. The text addresses the general public.",
+        "tipo_error": "inferencia",
+        "diagnostico": "probable",
+        "razon_frecuente": "Leyó la segunda persona como si fuera un mensaje personal."
+      },
+      {
+        "clave": "C",
+        "texto": "A set of instructions whose purpose is to explain how to use gym machines.",
+        "correcta": false,
+        "explicacion": "The text does not describe any machine or steps to follow. It describes an offer and asks people to join.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asumió instrucciones por tratarse de un gimnasio."
+      },
+      {
+        "clave": "D",
+        "texto": "An advertisement whose purpose is to persuade people to join a gym.",
+        "correcta": true,
+        "explicacion": "The text names a business (FitZone Gym), lists benefits (“no joining fee”, “free towel”), gives a deadline (“until March 31”) and uses imperatives (“Join now!”). These are typical features of advertising, which aims to persuade.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Advertisements combine a brand, benefits, offers with deadlines and imperative verbs to persuade readers to buy or join. Recognising these features reveals both the text type and its purpose.",
+    "que_identificar": "Imperatives (“Join now!”), offers and the deadline, which signal persuasion.",
+    "que_revisar": "Reading: identifying the purpose of a text (to inform, advertise, warn, invite, instruct) and its type (notice, advertisement, email, article) from layout and language.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 80,
+    "etiquetas": [
+      "advertisement",
+      "text_type",
+      "purpose",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "proposito_texto_ing"
+  },
+  {
+    "id": "ING-205",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_2",
+    "afirmacion": "Comprende el propósito y el significado de avisos y letreros de uso cotidiano",
+    "evidencia": "Identifica el lugar o la situación en la que aparece un aviso a partir de su contenido",
+    "habilidad": "comprender",
+    "tema": "Lectura",
+    "subtema": "Propósito y tipo de texto",
+    "dificultad": 1,
+    "contexto": "Please keep silence in this area.\nReturn your books to the front desk before you leave.\nPlease do not eat or drink here.",
+    "estimulo": null,
+    "enunciado": "Read the sign. Where would you most likely see it and why?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "In a library, because it asks people to be quiet and return books.",
+        "correcta": true,
+        "explicacion": "“Silence”, “return your books to the desk” and “do not eat” are rules typical of a library, where people read and borrow books.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "In a restaurant, because it talks about eating.",
+        "correcta": false,
+        "explicacion": "The sign forbids eating (“Please do not eat or drink”), which would not make sense in a restaurant. The books and the request for silence point to a library.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Se fijó en la palabra “eat” sin leer la negación."
+      },
+      {
+        "clave": "C",
+        "texto": "In a bookshop, because there are books.",
+        "correcta": false,
+        "explicacion": "In a bookshop people buy books; they do not “return them to the desk” after reading. Returning books is what you do in a library.",
+        "tipo_error": "inferencia",
+        "diagnostico": "probable",
+        "razon_frecuente": "No distinguió comprar libros de prestarlos."
+      }
+    ],
+    "explicacion": "Signs reveal their place through the actions they regulate. Keeping silence, returning borrowed books and not eating are rules of a library.",
+    "que_identificar": "The actions mentioned: silence, return books, no food.",
+    "que_revisar": "Reading: identifying the purpose of a text (to inform, advertise, warn, invite, instruct) and its type (notice, advertisement, email, article) from layout and language.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 45,
+    "etiquetas": [
+      "sign",
+      "place",
+      "A1"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "proposito_texto_ing"
+  },
+  {
+    "id": "ING-206",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_3",
+    "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
+    "evidencia": "Selecciona la respuesta adecuada a un enunciado en una conversación corta según la intención del hablante",
+    "habilidad": "comprender",
+    "tema": "Comunicación",
+    "subtema": "Funciones comunicativas",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Choose the best response.\n\nA: “Would you like something to drink?”\nB: ______",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "“Yes, I would like you.”",
+        "correcta": false,
+        "explicacion": "This response does not make sense as an answer to an offer and sounds like a confession of feelings. The speaker should say what drink they want.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Copió la estructura de la pregunta sin entender el sentido."
+      },
+      {
+        "clave": "B",
+        "texto": "“No, I don't drink water every day.”",
+        "correcta": false,
+        "explicacion": "The question is about now, not about habits. A polite refusal would be “No, thank you” or “Not right now, thanks”.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Respondió sobre un hábito en lugar de la oferta."
+      },
+      {
+        "clave": "C",
+        "texto": "“Yes, please. A glass of water would be great.”",
+        "correcta": true,
+        "explicacion": "“Would you like...?” is an offer. The natural way to accept an offer is “Yes, please” followed by what you want.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "“Would you like...?” makes an offer. Accept with “Yes, please” and refuse with “No, thank you”.",
+    "que_identificar": "That the question is an offer, not a request for information.",
+    "que_revisar": "Communicative functions in short exchanges: asking for and giving information, making requests, offering, suggesting, apologising, accepting and refusing.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 40,
+    "etiquetas": [
+      "offer",
+      "short_exchange",
+      "A1"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "funciones_comunicativas"
+  },
+  {
+    "id": "ING-207",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_3",
+    "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
+    "evidencia": "Selecciona la respuesta adecuada a un enunciado en una conversación corta según la intención del hablante",
+    "habilidad": "comprender",
+    "tema": "Comunicación",
+    "subtema": "Funciones comunicativas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Choose the best response.\n\nA: “I'm really sorry I'm late. The bus didn't come.”\nB: ______",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "“Yes, you are late. The bus is red.”",
+        "correcta": false,
+        "explicacion": "This confirms the obvious and adds an irrelevant detail. It does not respond to the apology, so the exchange sounds unnatural and rude.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No reconoció la función de disculpa."
+      },
+      {
+        "clave": "B",
+        "texto": "“Don't worry about it. We haven't started yet.”",
+        "correcta": true,
+        "explicacion": "Speaker A apologises. The appropriate function in reply is to accept the apology and reassure the other person: “Don't worry about it”.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "“Where is the bus station?”",
+        "correcta": false,
+        "explicacion": "Speaker B asks for information that has nothing to do with A's apology. The natural reaction to an apology is to accept it or comment on the problem.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Se enfocó en la palabra “bus” y no en la intención."
+      }
+    ],
+    "explicacion": "When someone apologises (“I'm sorry...”), typical replies accept the apology: “Don't worry”, “That's all right”, “No problem”.",
+    "que_identificar": "The function of the first turn (an apology) and which reply matches it.",
+    "que_revisar": "Communicative functions in short exchanges: asking for and giving information, making requests, offering, suggesting, apologising, accepting and refusing.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 45,
+    "etiquetas": [
+      "apology",
+      "short_exchange",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "funciones_comunicativas"
+  },
+  {
+    "id": "ING-208",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_3",
+    "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
+    "evidencia": "Selecciona la respuesta adecuada a un enunciado en una conversación corta según la intención del hablante",
+    "habilidad": "comprender",
+    "tema": "Comunicación",
+    "subtema": "Funciones comunicativas",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Choose the best response.\n\nA: “Why don't we go to the cinema this Saturday?”\nB: ______",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "“Because I have to study on Saturday.”",
+        "correcta": false,
+        "explicacion": "This treats “Why don't we...?” as a real question asking for a reason. As a suggestion, it expects acceptance or refusal, for example “Sorry, I can't, I have to study”.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Interpretó literalmente la pregunta con “why”."
+      },
+      {
+        "clave": "B",
+        "texto": "“The cinema opens at 3 p.m.”",
+        "correcta": false,
+        "explicacion": "This gives information nobody asked for and does not say whether B wants to go. It does not respond to the suggestion.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Respondió con un dato en lugar de aceptar o rechazar."
+      },
+      {
+        "clave": "C",
+        "texto": "“Good idea! Which film do you want to see?”",
+        "correcta": true,
+        "explicacion": "“Why don't we...?” is a suggestion, not a real question about reasons. The natural reply accepts or rejects the plan; here it accepts and continues the conversation.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "“Why don't we...?”, “Let's...” and “How about...?” make suggestions. Reply by accepting (“Good idea!”) or refusing politely (“I'd rather not...”).",
+    "que_identificar": "That the structure with “why don't we” expresses a suggestion.",
+    "que_revisar": "Communicative functions in short exchanges: asking for and giving information, making requests, offering, suggesting, apologising, accepting and refusing.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 45,
+    "etiquetas": [
+      "suggestion",
+      "short_exchange",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "funciones_comunicativas"
+  },
+  {
+    "id": "ING-209",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_3",
+    "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
+    "evidencia": "Selecciona la respuesta adecuada a un enunciado en una conversación corta según la intención del hablante",
+    "habilidad": "comprender",
+    "tema": "Comunicación",
+    "subtema": "Cortesía y registro",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "You are in a shop and need help from a salesperson you do not know. What is the most appropriate thing to say?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "“Excuse me, could you help me find a size medium, please?”",
+        "correcta": true,
+        "explicacion": "“Excuse me” gets attention politely, “could you” softens the request and “please” adds courtesy. This is the appropriate register with a stranger.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "“Hey, you! Give me a medium.”",
+        "correcta": false,
+        "explicacion": "“Hey, you!” and the bare imperative sound aggressive. With a stranger in a service situation this register is rude.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó un registro demasiado directo para un desconocido."
+      },
+      {
+        "clave": "C",
+        "texto": "“I want a medium now.”",
+        "correcta": false,
+        "explicacion": "The sentence is grammatical, but “I want ... now” without “please” or a softener sounds like an order, not a polite request.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "No usó fórmulas de cortesía."
+      }
+    ],
+    "explicacion": "Polite requests to strangers use “Excuse me”, modal verbs like “could” or “would” and “please”. Bare imperatives and “I want” sound demanding.",
+    "que_identificar": "The relationship between the speakers (customer and unknown salesperson), which requires a polite register.",
+    "que_revisar": "Politeness and register: formal vs. informal expressions, polite requests (Could you...? Would you mind...?), greetings and closings appropriate to the situation and the listener.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 45,
+    "etiquetas": [
+      "politeness",
+      "request",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cortesia_registro"
+  },
+  {
+    "id": "ING-210",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_3",
+    "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
+    "evidencia": "Selecciona la respuesta adecuada a un enunciado en una conversación corta según la intención del hablante",
+    "habilidad": "comprender",
+    "tema": "Comunicación",
+    "subtema": "Cortesía y registro",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Read the beginning of an email to a university admissions office. Which closing is appropriate?\n\n“Dear Admissions Office,\nI am writing to ask about the documents required for the application...”",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "“See ya! Dani”",
+        "correcta": false,
+        "explicacion": "“See ya” and a nickname are very informal and clash with a formal email to an institution.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Mezcló registro informal en un correo formal."
+      },
+      {
+        "clave": "B",
+        "texto": "“Love you lots, Dani xx”",
+        "correcta": false,
+        "explicacion": "Expressions of affection and kisses (“xx”) are for close friends or family, never for an institution.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó un cierre afectivo en un contexto institucional."
+      },
+      {
+        "clave": "C",
+        "texto": "“I look forward to hearing from you. Kind regards, Daniel Ruiz”",
+        "correcta": true,
+        "explicacion": "The email is formal (“Dear Admissions Office”, “I am writing to ask”). A formal closing with a full name matches that register.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "“Bye bye!!!”",
+        "correcta": false,
+        "explicacion": "Multiple exclamation marks and “bye bye” are too casual, and the message has no name, which is not acceptable in a formal email.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desconoce las fórmulas de cierre formales."
+      }
+    ],
+    "explicacion": "Formal emails open with “Dear...” and close with “Kind regards”, “Best regards” or “Yours sincerely” plus the full name. Informal closings belong to messages between friends.",
+    "que_identificar": "The formal opening and purpose of the email, which determine the closing.",
+    "que_revisar": "Politeness and register: formal vs. informal expressions, polite requests (Could you...? Would you mind...?), greetings and closings appropriate to the situation and the listener.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 60,
+    "etiquetas": [
+      "register",
+      "email",
+      "formal",
+      "A2"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cortesia_registro"
+  },
+  {
+    "id": "ING-211",
+    "prueba": "ingles",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES), prueba de Inglés",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "I2",
+    "componente": "parte_3",
+    "afirmacion": "Comprende intercambios comunicativos cortos en situaciones cotidianas",
+    "evidencia": "Selecciona la respuesta adecuada a un enunciado en una conversación corta según la intención del hablante",
+    "habilidad": "comprender",
+    "tema": "Comunicación",
+    "subtema": "Cortesía y registro",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Your best friend sends you a message: “Hey! Coming to the party tonight?” Which reply has the appropriate register?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "“Dear friend, I would be delighted to attend. Yours faithfully.”",
+        "correcta": false,
+        "explicacion": "This is extremely formal language used in official letters. With a best friend it sounds strange or ironic.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Usó registro formal con un amigo cercano."
+      },
+      {
+        "clave": "B",
+        "texto": "“Sure! What time does it start?”",
+        "correcta": true,
+        "explicacion": "Between close friends an informal, short reply is natural. “Sure!” and a direct question match the friend's casual tone.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "“I hereby confirm my attendance at the aforementioned event.”",
+        "correcta": false,
+        "explicacion": "“Hereby” and “aforementioned” belong to legal or bureaucratic documents, not to a chat with a friend.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió registro legal con conversación cotidiana."
+      }
+    ],
+    "explicacion": "Register depends on the relationship. Friends use casual greetings and short sentences; formal language is reserved for institutions and strangers.",
+    "que_identificar": "Who is speaking to whom, and the casual tone of the first message.",
+    "que_revisar": "Politeness and register: formal vs. informal expressions, polite requests (Could you...? Would you mind...?), greetings and closings appropriate to the situation and the listener.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 40,
+    "etiquetas": [
+      "register",
+      "informal",
+      "A1"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cortesia_registro"
+  }
+]

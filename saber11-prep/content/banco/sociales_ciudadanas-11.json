@@ -1,0 +1,648 @@
+[
+  {
+    "id": "SOC-181",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S1",
+    "componente": "historia_cultura",
+    "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales",
+    "evidencia": "Localiza en el tiempo y en el espacio eventos históricos y prácticas sociales",
+    "habilidad": "interpretar",
+    "tema": "Historia universal",
+    "subtema": "Guerras mundiales",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Al terminar la Primera Guerra Mundial (1918), el Tratado de Versalles impuso a Alemania la pérdida de territorios, la reducción de su ejército y el pago de fuertes indemnizaciones. ¿Qué relación suelen establecer los historiadores entre estas condiciones y la Segunda Guerra Mundial?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Las condiciones alimentaron el resentimiento y la crisis económica en Alemania, lo que favoreció el ascenso de movimientos nacionalistas que llevaron a la guerra en 1939.",
+        "correcta": true,
+        "explicacion": "La humillación nacional y las dificultades económicas asociadas al tratado fueron aprovechadas por el nazismo, que prometía revertirlas. Es una de las causas más citadas de la Segunda Guerra Mundial.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "Las condiciones garantizaron la paz durante décadas, y la Segunda Guerra Mundial tuvo causas sin relación con la primera.",
+        "correcta": false,
+        "explicacion": "Entre ambas guerras pasaron solo 21 años, y la mayoría de los análisis históricos vinculan directamente las consecuencias de Versalles con el clima que llevó a la segunda guerra.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desconoce la continuidad entre los dos conflictos."
+      },
+      {
+        "clave": "C",
+        "texto": "Las condiciones fortalecieron económicamente a Alemania, lo que le permitió rearmarse de inmediato.",
+        "correcta": false,
+        "explicacion": "El tratado buscó debilitar a Alemania, y la economía alemana atravesó hiperinflación y crisis en los años veinte y treinta. El rearme vino después, violando el tratado.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió el efecto económico del tratado."
+      },
+      {
+        "clave": "D",
+        "texto": "Las condiciones provocaron que Alemania se aliara con Francia y Reino Unido contra la Unión Soviética.",
+        "correcta": false,
+        "explicacion": "Alemania enfrentó a Francia y Reino Unido en la Segunda Guerra Mundial. En 1939 firmó un pacto de no agresión con la URSS, que luego rompió en 1941.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió las alianzas del conflicto."
+      }
+    ],
+    "explicacion": "El Tratado de Versalles es considerado una causa de fondo de la Segunda Guerra Mundial: sus condiciones generaron resentimiento y crisis que el nazismo explotó políticamente.",
+    "que_identificar": "La secuencia temporal (1918-1939) y la relación causa-consecuencia entre las condiciones de paz y el conflicto posterior.",
+    "que_revisar": "Guerras mundiales: causas, alianzas, consecuencias territoriales y políticas; Tratado de Versalles, Sociedad de Naciones, ONU.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "primera_guerra_mundial",
+      "versalles",
+      "causas"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "guerras_mundiales"
+  },
+  {
+    "id": "SOC-182",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S3",
+    "componente": "historia_cultura",
+    "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
+    "evidencia": "Establece relaciones que hay entre dimensiones presentes en una situación problemática",
+    "habilidad": "razonar",
+    "tema": "Historia universal",
+    "subtema": "Guerras mundiales",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Después de la Segunda Guerra Mundial se creó la Organización de las Naciones Unidas (1945), que reemplazó a la Sociedad de Naciones fundada tras la Primera Guerra. ¿Qué problema de la Sociedad de Naciones buscaba corregir la nueva organización?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Su excesivo poder militar, que había provocado nuevas guerras en Europa.",
+        "correcta": false,
+        "explicacion": "La Sociedad de Naciones no tenía fuerzas militares propias; su problema fue la debilidad, no el exceso de poder.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió la naturaleza del problema."
+      },
+      {
+        "clave": "B",
+        "texto": "Que solo admitía países de América y excluía a los europeos.",
+        "correcta": false,
+        "explicacion": "La Sociedad de Naciones tuvo sede en Ginebra y fue en gran medida europea; fue Estados Unidos el que no ingresó.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió la composición de la organización."
+      },
+      {
+        "clave": "C",
+        "texto": "Su incapacidad para impedir agresiones entre Estados, pues carecía de mecanismos efectivos y potencias como Estados Unidos no participaron.",
+        "correcta": true,
+        "explicacion": "La Sociedad de Naciones no logró detener las invasiones de los años treinta (Manchuria, Etiopía, etc.) y nunca contó con Estados Unidos. La ONU creó el Consejo de Seguridad con capacidad de autorizar sanciones y el uso de la fuerza.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "Que se dedicaba únicamente a asuntos económicos y no políticos.",
+        "correcta": false,
+        "explicacion": "Su objetivo central era mantener la paz y resolver disputas entre Estados; sí era una organización política.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desconoce el propósito de la Sociedad de Naciones."
+      }
+    ],
+    "explicacion": "La ONU se diseñó para superar la debilidad de la Sociedad de Naciones: participación de las grandes potencias (incluido Estados Unidos) y un Consejo de Seguridad con poder para imponer medidas.",
+    "que_identificar": "La relación entre el fracaso de una institución y el diseño de la que la reemplaza.",
+    "que_revisar": "Guerras mundiales: causas, alianzas, consecuencias territoriales y políticas; Tratado de Versalles, Sociedad de Naciones, ONU.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "onu",
+      "sociedad_de_naciones",
+      "posguerra"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "guerras_mundiales"
+  },
+  {
+    "id": "SOC-183",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S3",
+    "componente": "historia_cultura",
+    "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
+    "evidencia": "Establece relaciones que hay entre dimensiones presentes en una situación problemática",
+    "habilidad": "razonar",
+    "tema": "Historia universal",
+    "subtema": "Globalización y mundo actual",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Una empresa de ropa diseña sus prendas en Europa, las fabrica en Asia con algodón cultivado en África y las vende en América a través de internet. ¿Qué característica de la globalización ilustra mejor este caso?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "La desaparición de las fronteras políticas entre los países involucrados.",
+        "correcta": false,
+        "explicacion": "Las fronteras políticas siguen existiendo; lo que cambia es la facilidad para mover bienes, capital e información entre ellas.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió integración económica con eliminación de Estados."
+      },
+      {
+        "clave": "B",
+        "texto": "La fragmentación de la producción en cadenas globales que aprovechan las ventajas de distintos países.",
+        "correcta": true,
+        "explicacion": "Cada etapa (diseño, materia prima, manufactura, venta) ocurre donde resulta más conveniente para la empresa, algo posible por el abaratamiento del transporte y las comunicaciones. Es el rasgo típico de las cadenas globales de valor.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "El retorno a una economía de autoabastecimiento en cada región.",
+        "correcta": false,
+        "explicacion": "Es lo contrario: cada región depende de las demás para completar el producto. El autoabastecimiento sería producir todo localmente.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió el concepto."
+      },
+      {
+        "clave": "D",
+        "texto": "La igualdad de salarios y condiciones laborales en todos los países de la cadena.",
+        "correcta": false,
+        "explicacion": "Las cadenas globales suelen ubicarse donde los costos laborales son más bajos, lo que evidencia diferencias, no igualdad, en salarios y condiciones.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asumió una homogeneidad que el fenómeno no produce."
+      }
+    ],
+    "explicacion": "La globalización económica se caracteriza por cadenas de producción repartidas entre países, coordinadas por empresas transnacionales gracias a las tecnologías de transporte y comunicación.",
+    "que_identificar": "Que un solo producto pasa por varios continentes y qué permite esa organización.",
+    "que_revisar": "Globalización: integración económica, tecnológica y cultural; organismos multilaterales; efectos desiguales entre países y sectores.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "cadenas_globales",
+      "economia"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "globalizacion"
+  },
+  {
+    "id": "SOC-184",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S2",
+    "componente": "historia_cultura",
+    "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
+    "evidencia": "Evalúa posibilidades y limitaciones del uso de una fuente para apoyar argumentos o explicaciones",
+    "habilidad": "interpretar",
+    "tema": "Historia universal",
+    "subtema": "Globalización y mundo actual",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un líder de pequeños productores de maíz afirma: “Con los tratados de libre comercio llegan granos importados más baratos y nuestras cosechas no se venden; la globalización nos arruina”. Un empresario de exportación de flores afirma: “Gracias a esos tratados vendemos a más países y generamos empleo”. ¿Qué explica mejor la diferencia entre ambas posturas?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Uno de los dos miente, pues un mismo tratado no puede tener efectos positivos y negativos a la vez.",
+        "correcta": false,
+        "explicacion": "Un tratado afecta de manera distinta a cada sector; es perfectamente posible que beneficie a unos y perjudique a otros. Las dos afirmaciones pueden ser ciertas.",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Supuso que un fenómeno tiene un único efecto."
+      },
+      {
+        "clave": "B",
+        "texto": "El productor de maíz desconoce que los tratados prohíben importar alimentos.",
+        "correcta": false,
+        "explicacion": "Los tratados de libre comercio generalmente reducen aranceles y facilitan las importaciones, incluidas las agrícolas; de ahí la queja del productor.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desconoce qué hace un tratado de libre comercio."
+      },
+      {
+        "clave": "C",
+        "texto": "El empresario de flores habla de otro país, pues en Colombia no se exportan flores.",
+        "correcta": false,
+        "explicacion": "Colombia es uno de los mayores exportadores de flores del mundo. La postura del empresario corresponde a un sector real de la economía nacional.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desconoce un dato básico de la economía colombiana."
+      },
+      {
+        "clave": "D",
+        "texto": "Los efectos de la apertura comercial son desiguales: benefician a los sectores competitivos en el exterior y perjudican a los que compiten con importaciones más baratas.",
+        "correcta": true,
+        "explicacion": "Cada actor habla desde su posición en la economía. El exportador de flores gana acceso a mercados; el productor de maíz enfrenta competencia de granos subsidiados o más eficientes. Ambos describen efectos reales del mismo proceso.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Reconocer perspectivas implica entender que cada actor evalúa un proceso desde los efectos que recibe. La apertura comercial crea ganadores y perdedores según la competitividad de cada sector.",
+    "que_identificar": "Desde qué lugar económico habla cada actor y qué intereses defiende.",
+    "que_revisar": "Globalización: integración económica, tecnológica y cultural; organismos multilaterales; efectos desiguales entre países y sectores.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "tlc",
+      "perspectivas",
+      "agro"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "globalizacion"
+  },
+  {
+    "id": "SOC-185",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S1",
+    "componente": "espacio_territorio_ambiente",
+    "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales",
+    "evidencia": "Relaciona problemáticas o prácticas sociales con características del espacio geográfico",
+    "habilidad": "interpretar",
+    "tema": "Espacio, territorio y ambiente",
+    "subtema": "Territorio, región y fronteras",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "En Colombia, un mismo municipio puede pertenecer a un departamento, a una región natural (como la Andina) y a una región cultural (como la paisa). ¿Qué muestra esta situación sobre el concepto de región?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Que las regiones se delimitan con criterios distintos (políticos, físicos, culturales) y pueden superponerse en un mismo territorio.",
+        "correcta": true,
+        "explicacion": "El departamento es una división político-administrativa; la región natural se define por relieve y clima; la región cultural por costumbres e identidad. Son recortes del espacio con criterios diferentes que coinciden sobre el mismo lugar.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "Que las regiones naturales han reemplazado a los departamentos como unidades de gobierno.",
+        "correcta": false,
+        "explicacion": "Los departamentos siguen siendo las unidades de gobierno intermedio en Colombia; las regiones naturales no tienen autoridades propias.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió una clasificación geográfica con una división administrativa."
+      },
+      {
+        "clave": "C",
+        "texto": "Que la delimitación de las regiones culturales es la única válida porque la define la gente.",
+        "correcta": false,
+        "explicacion": "Ninguna delimitación es “la única válida”: cada una sirve para fines distintos (gobernar, estudiar el ambiente, comprender identidades).",
+        "tipo_error": "argumentacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Jerarquizó criterios que responden a propósitos distintos."
+      },
+      {
+        "clave": "D",
+        "texto": "Que el municipio está mal clasificado y debería pertenecer a una sola categoría.",
+        "correcta": false,
+        "explicacion": "No hay error: pertenecer simultáneamente a varias regiones es normal porque cada región responde a un criterio diferente.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Supuso que las clasificaciones deben ser excluyentes."
+      }
+    ],
+    "explicacion": "Región es un concepto flexible: el espacio puede dividirse según criterios físicos, administrativos, económicos o culturales, y esas divisiones se superponen.",
+    "que_identificar": "Los tres criterios de clasificación que aparecen en el enunciado y que no se excluyen entre sí.",
+    "que_revisar": "Territorio y región: división político-administrativa de Colombia, regiones naturales y culturales, fronteras y conflictos limítrofes, ordenamiento territorial.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 80,
+    "etiquetas": [
+      "region",
+      "division_administrativa",
+      "concepto"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "territorio_region"
+  },
+  {
+    "id": "SOC-186",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S3",
+    "componente": "espacio_territorio_ambiente",
+    "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
+    "evidencia": "Analiza los efectos en distintas dimensiones que tendría una posible intervención",
+    "habilidad": "razonar",
+    "tema": "Espacio, territorio y ambiente",
+    "subtema": "Territorio, región y fronteras",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "En una zona de frontera, los habitantes de ambos lados comparten mercados, servicios de salud y lazos familiares, mientras los gobiernos centrales controlan el paso con aduanas y requisitos migratorios. ¿Qué tensión ilustra esta situación?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "La tensión entre países ricos y pobres, pues las fronteras solo existen entre economías desiguales.",
+        "correcta": false,
+        "explicacion": "Las fronteras existen entre todo tipo de países, independientemente de su riqueza. El caso describe la vida cotidiana en la frontera, no desigualdad económica.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Introdujo una variable que el enunciado no plantea."
+      },
+      {
+        "clave": "B",
+        "texto": "La ausencia de Estado en la frontera, donde las comunidades viven sin ninguna regulación.",
+        "correcta": false,
+        "explicacion": "El enunciado menciona aduanas y requisitos migratorios, es decir, el Estado sí está presente y regula el paso.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Pasó por alto los controles mencionados."
+      },
+      {
+        "clave": "C",
+        "texto": "La tensión entre la frontera como límite del Estado y la frontera como espacio de vida compartido por las comunidades locales.",
+        "correcta": true,
+        "explicacion": "Para el Estado la frontera es una línea que separa soberanías y debe controlarse. Para quienes viven allí es un espacio de intercambio cotidiano. Ambas lógicas coexisten y chocan.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "D",
+        "texto": "El conflicto armado entre los dos países por la definición del límite.",
+        "correcta": false,
+        "explicacion": "No se menciona disputa por el trazado del límite ni enfrentamiento militar; la tensión es entre control estatal y dinámica social local.",
+        "tipo_error": "inferencia",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asumió un conflicto limítrofe que el texto no describe."
+      }
+    ],
+    "explicacion": "Las fronteras tienen una doble dimensión: jurídica (límite de soberanía) y social (espacio de relaciones). Las políticas de control deben considerar la vida de las comunidades fronterizas.",
+    "que_identificar": "Los dos actores (gobiernos centrales y habitantes) y la lógica distinta con que cada uno vive la frontera.",
+    "que_revisar": "Territorio y región: división político-administrativa de Colombia, regiones naturales y culturales, fronteras y conflictos limítrofes, ordenamiento territorial.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "frontera",
+      "territorio",
+      "comunidades"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "territorio_region"
+  },
+  {
+    "id": "SOC-187",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S1",
+    "componente": "etico_politico",
+    "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación",
+    "evidencia": "Conoce los mecanismos que los ciudadanos tienen a su disposición para participar activamente en la democracia",
+    "habilidad": "interpretar",
+    "tema": "Economía y sociedad",
+    "subtema": "Sistemas y modelos económicos",
+    "dificultad": 1,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "En un país, los precios de los alimentos, la ropa y la vivienda se fijan por la oferta y la demanda, y la mayoría de las empresas son privadas; sin embargo, el Estado presta educación y salud públicas y regula los servicios de energía. ¿Qué sistema económico describe mejor este caso?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Una economía planificada, porque el Estado decide qué servicios prestar.",
+        "correcta": false,
+        "explicacion": "En la economía planificada el Estado fija precios y producción de casi toda la economía. Aquí la mayoría de los precios y empresas son de mercado.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Generalizó la intervención estatal parcial a todo el sistema."
+      },
+      {
+        "clave": "B",
+        "texto": "Una economía mixta, que combina mercado con intervención estatal en ciertos sectores.",
+        "correcta": true,
+        "explicacion": "Predominan la propiedad privada y los precios de mercado, pero el Estado interviene en bienes considerados esenciales (educación, salud) y regula sectores estratégicos. Esa combinación define la economía mixta, la más común en el mundo actual.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "C",
+        "texto": "Un capitalismo de libre mercado puro, porque los precios los fija la oferta y la demanda.",
+        "correcta": false,
+        "explicacion": "En un mercado puro el Estado no prestaría educación ni salud ni regularía la energía. La presencia de esas intervenciones descarta la forma pura.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Ignoró la parte del enunciado que describe la intervención estatal."
+      },
+      {
+        "clave": "D",
+        "texto": "Una economía de subsistencia, porque se producen alimentos y ropa.",
+        "correcta": false,
+        "explicacion": "La economía de subsistencia se da cuando las familias producen para su propio consumo, sin mercados ni empresas. El enunciado describe una economía de mercado con Estado.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Asoció productos básicos con subsistencia."
+      }
+    ],
+    "explicacion": "Los sistemas económicos se distinguen por quién decide qué producir y cómo se asignan los recursos. Casi todos los países combinan mercado y Estado en distinta proporción: economías mixtas.",
+    "que_identificar": "Las dos partes del enunciado: lo que decide el mercado y lo que hace el Estado.",
+    "que_revisar": "Sistemas económicos: capitalismo de mercado, economía planificada, economías mixtas; papel del Estado, propiedad y mecanismos de asignación de recursos.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 80,
+    "etiquetas": [
+      "economia_mixta",
+      "modelos_economicos"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "sistemas_economicos"
+  },
+  {
+    "id": "SOC-188",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S3",
+    "componente": "etico_politico",
+    "afirmacion": "Evalúa usos sociales de las ciencias sociales",
+    "evidencia": "Analiza modelos conceptuales y sus usos en decisiones sociales",
+    "habilidad": "razonar",
+    "tema": "Economía y sociedad",
+    "subtema": "Sistemas y modelos económicos",
+    "dificultad": 2,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Un gobierno propone fijar por ley un precio máximo para la leche, por debajo del precio actual de mercado, para que más familias puedan comprarla. Un economista advierte que la medida podría producir escasez. ¿Cuál es el razonamiento del economista?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Con un precio más bajo, las familias comprarán menos leche porque desconfiarán de su calidad.",
+        "correcta": false,
+        "explicacion": "Normalmente un precio menor aumenta la cantidad demandada, no la reduce. El argumento del economista se centra en la oferta, no en la desconfianza.",
+        "tipo_error": "razonamiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Invirtió la relación entre precio y demanda."
+      },
+      {
+        "clave": "B",
+        "texto": "El Estado no tiene autoridad para fijar precios, así que la ley no se aplicaría.",
+        "correcta": false,
+        "explicacion": "En muchos países el Estado sí puede regular precios de bienes básicos. La advertencia del economista es sobre los efectos económicos, no sobre la legalidad.",
+        "tipo_error": "interpretacion",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desplazó el argumento a un plano jurídico."
+      },
+      {
+        "clave": "C",
+        "texto": "La leche se encarecerá porque la ley obliga a los productores a subir sus costos.",
+        "correcta": false,
+        "explicacion": "La ley fija un precio máximo, es decir, lo baja. No obliga a aumentar costos; el riesgo es que producir deje de ser rentable para algunos.",
+        "tipo_error": "comprension",
+        "diagnostico": "probable",
+        "razon_frecuente": "Entendió mal el sentido de la medida."
+      },
+      {
+        "clave": "D",
+        "texto": "Con un precio más bajo, algunos productores dejarán de producir o venderán en otros mercados mientras más consumidores querrán comprar, por lo que faltará leche.",
+        "correcta": true,
+        "explicacion": "Un precio máximo por debajo del de mercado reduce el incentivo a producir y aumenta la cantidad demandada. La brecha entre lo ofrecido y lo demandado es la escasez.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      }
+    ],
+    "explicacion": "Los controles de precios muestran la tensión entre objetivos sociales y funcionamiento del mercado: un precio máximo puede hacer el bien más accesible en teoría, pero reducir la oferta disponible en la práctica.",
+    "que_identificar": "Cómo reaccionan productores y consumidores ante un precio fijado por debajo del de mercado.",
+    "que_revisar": "Sistemas económicos: capitalismo de mercado, economía planificada, economías mixtas; papel del Estado, propiedad y mecanismos de asignación de recursos.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 90,
+    "etiquetas": [
+      "control_precios",
+      "oferta_demanda",
+      "politica_economica"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "sistemas_economicos"
+  },
+  {
+    "id": "SOC-189",
+    "prueba": "sociales_ciudadanas",
+    "origen": "estilo",
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
+    "competencia": "S3",
+    "componente": "etico_politico",
+    "afirmacion": "Evalúa usos sociales de las ciencias sociales",
+    "evidencia": "Analiza modelos conceptuales y sus usos en decisiones sociales",
+    "habilidad": "razonar",
+    "tema": "Economía y sociedad",
+    "subtema": "Sistemas y modelos económicos",
+    "dificultad": 3,
+    "contexto": null,
+    "estimulo": null,
+    "enunciado": "Durante la Guerra Fría, Estados Unidos defendía la economía de mercado y la Unión Soviética la planificación central. Un historiador afirma que “la rivalidad no era solo militar, sino una disputa sobre cómo organizar la economía y la sociedad”. ¿Qué apoya mejor esa afirmación?",
+    "opciones": [
+      {
+        "clave": "A",
+        "texto": "Cada bloque promovía su modelo en otros países mediante ayuda económica, alianzas y propaganda, presentándolo como el camino hacia el bienestar.",
+        "correcta": true,
+        "explicacion": "Programas como el Plan Marshall o la ayuda soviética a países aliados buscaban difundir un modelo económico y político. La competencia por demostrar qué sistema funcionaba mejor fue central en el conflicto.",
+        "tipo_error": null,
+        "diagnostico": null,
+        "razon_frecuente": null
+      },
+      {
+        "clave": "B",
+        "texto": "Ambos bloques tenían el mismo sistema económico y solo competían por armas nucleares.",
+        "correcta": false,
+        "explicacion": "Los sistemas eran opuestos: propiedad privada y mercado frente a propiedad estatal y planificación. La diferencia económica era parte esencial de la rivalidad.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Desconoce la diferencia entre los modelos."
+      },
+      {
+        "clave": "C",
+        "texto": "La Unión Soviética adoptó el libre mercado para competir con Estados Unidos.",
+        "correcta": false,
+        "explicacion": "La URSS mantuvo la planificación central hasta su disolución en 1991; las reformas de mercado llegaron al final y no fueron una estrategia de la Guerra Fría.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Confundió la cronología de las reformas soviéticas."
+      },
+      {
+        "clave": "D",
+        "texto": "Los dos países firmaron acuerdos para unificar sus economías y evitar la guerra.",
+        "correcta": false,
+        "explicacion": "Nunca hubo integración económica entre los bloques; por el contrario, existieron restricciones comerciales y bloqueos mutuos.",
+        "tipo_error": "conocimiento",
+        "diagnostico": "probable",
+        "razon_frecuente": "Inventó una cooperación que no existió."
+      }
+    ],
+    "explicacion": "La Guerra Fría fue también una competencia entre sistemas económicos. Cada potencia buscaba que otros países adoptaran su modelo, lo que convierte la disputa en ideológica y económica, no solo militar.",
+    "que_identificar": "Qué evidencia histórica muestra que la competencia era por modelos de sociedad y no solo por poder militar.",
+    "que_revisar": "Sistemas económicos: capitalismo de mercado, economía planificada, economías mixtas; papel del Estado, propiedad y mecanismos de asignación de recursos.",
+    "refuerzo_ids": [],
+    "recurso_ids": [],
+    "tiempo_sugerido_seg": 110,
+    "etiquetas": [
+      "guerra_fria",
+      "capitalismo",
+      "planificacion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "sistemas_economicos"
+  }
+]

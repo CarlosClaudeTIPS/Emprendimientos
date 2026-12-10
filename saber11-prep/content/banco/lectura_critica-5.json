@@ -76,9 +76,11 @@
       "novela",
       "literatura_colombiana",
       "siglo_xx",
-      "vocabulario_epoca"
+      "vocabulario_epoca",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-066",
@@ -157,9 +159,11 @@
       "novela",
       "literatura_colombiana",
       "siglo_xx",
-      "conectores"
+      "conectores",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-067",
@@ -238,9 +242,11 @@
       "novela",
       "literatura_colombiana",
       "siglo_xx",
-      "voces"
+      "voces",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-068",
@@ -319,9 +325,11 @@
       "novela",
       "literatura_colombiana",
       "siglo_xx",
-      "estrategias_discursivas"
+      "estrategias_discursivas",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-069",
@@ -400,9 +408,11 @@
       "poesia",
       "modernismo",
       "siglo_xx",
-      "vocabulario_epoca"
+      "vocabulario_epoca",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-070",
@@ -481,9 +491,11 @@
       "poesia",
       "modernismo",
       "siglo_xx",
-      "relaciones_entre_enunciados"
+      "relaciones_entre_enunciados",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-071",
@@ -562,9 +574,11 @@
       "poesia",
       "modernismo",
       "siglo_xx",
-      "estructura"
+      "estructura",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-072",
@@ -643,9 +657,11 @@
       "poesia",
       "modernismo",
       "siglo_xx",
-      "intertextualidad"
+      "intertextualidad",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-073",
@@ -725,9 +741,11 @@
       "humor",
       "literatura_colombiana",
       "siglo_xix",
-      "vocabulario_epoca"
+      "vocabulario_epoca",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "referencias"
   },
   {
     "id": "LC-074",
@@ -807,9 +825,11 @@
       "humor",
       "literatura_colombiana",
       "siglo_xix",
-      "relaciones_entre_enunciados"
+      "relaciones_entre_enunciados",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-075",
@@ -890,9 +910,11 @@
       "literatura_colombiana",
       "siglo_xix",
       "voces",
-      "ironia"
+      "ironia",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-076",
@@ -972,9 +994,11 @@
       "humor",
       "literatura_colombiana",
       "siglo_xix",
-      "ironia"
+      "ironia",
+      "tema:lirico"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-077",
@@ -1053,9 +1077,11 @@
       "cuento",
       "ironia",
       "siglo_xix",
-      "informacion_explicita"
+      "informacion_explicita",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-078",
@@ -1134,9 +1160,11 @@
       "cuento",
       "ironia",
       "siglo_xix",
-      "vocabulario_epoca"
+      "vocabulario_epoca",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-079",
@@ -1216,9 +1244,10 @@
       "ironia",
       "siglo_xix",
       "voces",
-      "ironia"
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-080",
@@ -1298,9 +1327,10 @@
       "ironia",
       "siglo_xix",
       "estrategias_discursivas",
-      "ironia"
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-081",
@@ -1378,9 +1408,11 @@
       "argumentativo",
       "articulo_costumbres",
       "siglo_xix",
-      "vocabulario_epoca"
+      "vocabulario_epoca",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "vocabulario_contexto"
   },
   {
     "id": "LC-082",
@@ -1458,9 +1490,11 @@
       "argumentativo",
       "articulo_costumbres",
       "siglo_xix",
-      "tesis"
+      "tesis",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "idea_principal"
   },
   {
     "id": "LC-083",
@@ -1538,9 +1572,11 @@
       "argumentativo",
       "articulo_costumbres",
       "siglo_xix",
-      "estructura_argumentativa"
+      "estructura_argumentativa",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-084",
@@ -1619,8 +1655,10 @@
       "argumentativo",
       "articulo_costumbres",
       "siglo_xix",
-      "validez_argumentos"
+      "validez_argumentos",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   }
 ]

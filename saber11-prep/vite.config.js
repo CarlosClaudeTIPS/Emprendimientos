@@ -19,10 +19,12 @@ const archivosBanco = readdirSync(carpetaBanco).filter(f => f.endsWith('.json'))
 // Conteo de preguntas por prueba (para la portada), calculado aquí para no cargar el banco al entrar.
 const conteoBanco = {}
 for (const f of archivosBanco) { const j = JSON.parse(readFileSync(resolve(carpetaBanco, f), 'utf8')); for (const p of (Array.isArray(j) ? j : j.preguntas ?? [])) if ((p.estado ?? 'aprobada') === 'aprobada') conteoBanco[p.prueba] = (conteoBanco[p.prueba] ?? 0) + 1 }
+const carpetaFichas = resolve(__dirname, 'content/fichas')
+const versionFichas = createHash('sha1').update(readdirSync(carpetaFichas).filter(f => f.endsWith('.json')).sort().map(f => f + readFileSync(resolve(carpetaFichas, f))).join('\n')).digest('hex').slice(0, 12)
 const versionBanco = createHash('sha1').update(readdirSync(carpetaBanco).filter(f => f.endsWith('.json')).sort().map(f => f + readFileSync(resolve(carpetaBanco, f))).join('\n')).digest('hex').slice(0, 12)
 
 export default defineConfig({
-  define: { __BANCO_VERSION__: JSON.stringify(versionBanco), __BANCO_CONTEO__: JSON.stringify(conteoBanco) },
+  define: { __BANCO_VERSION__: JSON.stringify(versionBanco), __BANCO_CONTEO__: JSON.stringify(conteoBanco), __FICHAS_VERSION__: JSON.stringify(versionFichas) },
   plugins: [
     react(),
     VitePWA({
@@ -49,7 +51,7 @@ export default defineConfig({
         globIgnores: ['**/banco-*.js', '**/pdf*.js', '**/pdf*.mjs', 'portal/**'],
         importScripts: ['push-sw.js'],   // notificaciones push de Mi curso
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/portal(\/|$)/, /^\/api\//],
+        navigateFallbackDenylist: [/^\/portal(\/|$)/, /^\/api\//, /privacidad\.html$/],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         runtimeCaching: [{ urlPattern: ({ url }) => /\/assets\/(banco-|pdf)/.test(url.pathname), handler: 'CacheFirst', options: { cacheName: 'trozos-bajo-demanda', expiration: { maxEntries: 40, maxAgeSeconds: 60 * 24 * 3600 } } }],
       },
@@ -63,6 +65,10 @@ export default defineConfig({
           if (id.includes('/content/banco/')) return 'banco-' + id.split('/').pop().replace(/\.json$/, '').replace(/[^a-z0-9_-]/gi, '')
           if (id.includes('/content/guia/')) return 'guia-datos'
           if (id.includes('/content/futuro/')) return 'futuro-datos'
+          // Librerías aparte: cambian poco, así que el navegador las conserva en caché entre versiones de la app.
+          if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return 'react'
+          if (id.includes('node_modules/@supabase/')) return 'supabase'
+          if (id.includes('node_modules/dexie/')) return 'dexie'
         },
       },
     },

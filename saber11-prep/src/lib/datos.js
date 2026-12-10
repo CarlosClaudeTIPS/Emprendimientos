@@ -4,6 +4,7 @@ import { crearUsuario, claveDePin } from './sesion'
 import { examenDeIntento } from './examenes-config'
 import { supabase, NUBE_DISPONIBLE } from './supabase'
 import { sincronizar } from './sync'
+import { subtemaPorId } from './temas'
 
 // ─── Capa de datos: intentos, grupos, asignaciones, recursos ────────────────
 // Todo se escribe primero en IndexedDB y se encola para sincronizar (sync.js).
@@ -14,7 +15,9 @@ export async function registrarIntento({ estudiante_id, pregunta, clave, tiempo_
   const intento = {
     uid: uuid(), estudiante_id, pregunta_id: pregunta.id, prueba: pregunta.prueba,
     competencia: pregunta.competencia, componente: pregunta.componente ?? null, habilidad: pregunta.habilidad,
-    dificultad: pregunta.dificultad, opcion: clave ?? null, correcta: ev.esCorrecta,
+    dificultad: pregunta.dificultad, opcion: (pregunta.opciones.find(o => o.clave === clave)?.clave_original ?? clave) ?? null, correcta: ev.esCorrecta,
+    orden_opciones: pregunta.orden_opciones ?? null, // orden en que vio las opciones (null = orden original)
+    subtema_id: pregunta.subtema_id ?? null, tema_id: subtemaPorId(pregunta.subtema_id)?.tema_id ?? null,
     tiempo_seg, lento: ev.lento, tipo_error: ev.tipoError, diagnostico: ev.diagnostico,
     razon: razon ? { id: razon.id, texto: razon.texto, tipo_error: razon.tipo_error } : null,
     modo, sesion_id, refuerzo_de, vio_explicacion: false, fecha: ahora(), sincronizado: 0,

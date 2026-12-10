@@ -107,7 +107,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-102",
@@ -221,7 +222,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "revoluciones"
   },
   {
     "id": "SOC-103",
@@ -298,7 +300,8 @@
       "perspectivas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-104",
@@ -406,7 +409,8 @@
       "barras",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-105",
@@ -482,7 +486,8 @@
       "control_constitucional",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ramas_poder"
   },
   {
     "id": "SOC-106",
@@ -558,7 +563,8 @@
       "viajeros",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "independencia_siglo_xix"
   },
   {
     "id": "SOC-107",
@@ -676,7 +682,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mercado_estado"
   },
   {
     "id": "SOC-108",
@@ -752,7 +759,8 @@
       "ordenamiento_territorial",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mapas_escalas"
   },
   {
     "id": "SOC-109",
@@ -829,7 +837,8 @@
       "opinion",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-110",
@@ -945,7 +954,8 @@
       "lineas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-111",
@@ -1021,7 +1031,8 @@
       "conflicto_armado",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-112",
@@ -1098,7 +1109,8 @@
       "siglo_xvi",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-113",
@@ -1174,7 +1186,8 @@
       "constitucion_1991",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-114",
@@ -1287,7 +1300,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-115",
@@ -1364,7 +1378,8 @@
       "siglo_xx_colombia",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-116",
@@ -1440,7 +1455,8 @@
       "colegio",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-117",
@@ -1566,7 +1582,8 @@
       "barras",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-118",
@@ -1642,7 +1659,8 @@
       "perspectivas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "convivencia_conflicto"
   },
   {
     "id": "SOC-119",
@@ -1719,7 +1737,8 @@
       "descolonizacion",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conquista_colonia"
   },
   {
     "id": "SOC-120",
@@ -1832,6 +1851,7 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ramas_poder"
   }
 ]

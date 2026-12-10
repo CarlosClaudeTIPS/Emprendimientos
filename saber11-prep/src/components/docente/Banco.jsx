@@ -4,6 +4,9 @@ import { puedeEditar } from '../../lib/roles'
 import { listarPreguntas, guardarPregunta } from '../../lib/banco'
 import { db } from '../../lib/db'
 import { taxonomia, nombrePrueba, nombreCompetencia, competenciasDe } from '../../lib/taxonomia'
+import { TEMAS, temasDe, subtemaPorId, nombreSubtema, nombreTema } from '../../lib/temas'
+import Fichas from './Fichas'
+import { ir } from '../../lib/nav'
 import { LISTA_EXAMENES } from '../../lib/examenes-config'
 import PreguntaVista from '../PreguntaVista'
 import { Titulo, Badge, Vacio } from '../ui'
@@ -13,9 +16,9 @@ import { FileText } from 'lucide-react'
 // ─── Banco de preguntas (CMS interno) ────────────────────────────────────────
 // Ver, filtrar, editar (JSON), duplicar, archivar, aprobar, importar y exportar.
 
-export default function Banco({ usuario }) {
+export default function Banco({ usuario, params = {} }) {
   const [lista, setLista] = useState([])
-  const [f, setF] = useState({ prueba: '', competencia: '', habilidad: '', estado: 'todas', buscar: '' })
+  const [f, setF] = useState({ prueba: '', competencia: '', habilidad: '', estado: 'todas', buscar: '', clasificacion: '', tema_id: '', subtema_id: '' })
   const [abierta, setAbierta] = useState(null)
   const [edicion, setEdicion] = useState(null) // texto JSON
   const [error, setError] = useState('')
@@ -80,9 +83,16 @@ export default function Banco({ usuario }) {
     setAbierta(plantilla.id); setEdicion(JSON.stringify(plantilla, null, 2)); setError('')
   }
 
+  if (params.ver === 'fichas') return (
+    <div className="space-y-4">
+      <Titulo sub="Glosario por tema y subtema" accion={<button className="btn-secondary !py-1.5 text-xs" onClick={() => ir('banco')}>Preguntas</button>}>Fichas</Titulo>
+      <Fichas usuario={usuario} params={params} />
+    </div>
+  )
   return (
     <div className="space-y-4">
       <Titulo sub={`${lista.length} preguntas`} accion={<div className="flex gap-1 flex-wrap justify-end">
+        <button className="btn-ghost !px-2 text-xs" onClick={() => ir('banco', { ver: 'fichas' })}>Fichas</button>
         <button className="btn-ghost !px-2" title={vista === 'corrida' ? 'Ver como tarjetas' : 'Ver todas seguidas (1, 2, 3…)'} aria-label={vista === 'corrida' ? 'Ver como tarjetas' : 'Ver todas seguidas'} onClick={() => cambiarVista(vista === 'corrida' ? 'tarjetas' : 'corrida')}>{vista === 'corrida' ? <LayoutList size={16} /> : <List size={16} />}</button>
         <button className="btn-ghost !px-2" title="Exportar" aria-label="Exportar banco" onClick={exportar}><Download size={16} /></button>
         {editable && <label className="btn-ghost !px-2 cursor-pointer" title="Importar JSON"><Upload size={16} /><input type="file" accept=".json" className="hidden" onChange={e => e.target.files[0] && importar(e.target.files[0])} /></label>}
@@ -96,7 +106,19 @@ export default function Banco({ usuario }) {
         <select className="input" value={f.habilidad} onChange={e => setF({ ...f, habilidad: e.target.value })}><option value="">Toda habilidad</option>{tax.habilidades.map(h => <option key={h.id} value={h.id}>{h.nombre}</option>)}</select>
         <select className="input" value={f.estado} onChange={e => setF({ ...f, estado: e.target.value })}><option value="todas">Todos los estados</option>{['aprobada', 'pendiente', 'borrador', 'archivada'].map(e => <option key={e} value={e}>{e}</option>)}</select>
       </div>
+      <div className="grid grid-cols-2 gap-2">
+        <select className="input" value={f.clasificacion} onChange={e => setF({ ...f, clasificacion: e.target.value })}>
+          <option value="">Clasificación por temas: todas</option>
+          <option value="sin_clasificar">Sin clasificar (sin subtema)</option>
+          <option value="por_revisar">Por revisar (asignación automática)</option>
+        </select>
+        <select className="input" value={f.subtema_id ? `s:${f.subtema_id}` : f.tema_id ? `t:${f.tema_id}` : ''} onChange={e => { const v = e.target.value; setF({ ...f, tema_id: v.startsWith('t:') ? v.slice(2) : '', subtema_id: v.startsWith('s:') ? v.slice(2) : '' }) }}>
+          <option value="">Todos los temas</option>
+          {(f.prueba ? temasDe(f.prueba) : TEMAS).map(t => <optgroup key={t.id} label={`${nombrePrueba(t.prueba)} · ${t.nombre}`}><option value={`t:${t.id}`}>{t.nombre} (todo el tema)</option>{t.subtemas.map(s => <option key={s.id} value={`s:${s.id}`}>— {s.nombre}</option>)}</optgroup>)}
+        </select>
+      </div>
       <input className="input" placeholder="Buscar por id, enunciado, tema…" value={f.buscar} onChange={e => setF({ ...f, buscar: e.target.value })} />
+      <ResumenClasificacion onIr={(c) => setF({ ...f, clasificacion: c, estado: 'todas' })} />
 
       {importando && <ImportarPreguntas usuario={usuario} onCerrar={() => setImportando(false)} onGuardado={() => { setF({ ...f, estado: 'pendiente' }); cargar() }} />}
 
@@ -172,7 +194,13 @@ export default function Banco({ usuario }) {
               </div>
               <p className="text-sm text-gray-200 line-clamp-2">{p.enunciado}</p>
               <p className="text-xs text-gray-500">{p.tema}{p.subtema ? ` · ${p.subtema}` : ''}</p>
+              {!p.examen && <p className="text-xs mt-0.5">{p.subtema_id
+                ? <span className="text-brand-blue">{nombreTema(subtemaPorId(p.subtema_id)?.tema_id)} › {nombreSubtema(p.subtema_id)}{(p.etiquetas ?? []).includes('clasificacion_revisar') ? <span className="text-amber-700"> · por revisar</span> : null}</span>
+                : <span className="text-brand-red font-medium">Sin clasificar por tema</span>}</p>}
             </button>
+            {editable && !p.examen && (abierta === p.id || !p.subtema_id || (p.etiquetas ?? []).includes('clasificacion_revisar')) && edicion == null && (
+              <AsignarSubtema pregunta={p} onGuardado={cargar} />
+            )}
             {abierta === p.id && edicion == null && (
               <div className="mt-3 border-t border-dark-700 pt-3 space-y-3">
                 <PreguntaVista pregunta={p} elegida={null} modo="revisar" mostrarMeta={false} />
@@ -223,6 +251,55 @@ function ConteoExamenes({ onIr }) {
           ))}
         </div>
       ))}
+    </div>
+  )
+}
+
+
+// Asignar o confirmar el subtema de una pregunta (área → tema → subtema) sin abrir el JSON.
+function AsignarSubtema({ pregunta, onGuardado }) {
+  const actual = subtemaPorId(pregunta.subtema_id)
+  const [temaId, setTemaId] = useState(actual?.tema_id ?? '')
+  const [subtemaId, setSubtemaId] = useState(pregunta.subtema_id ?? '')
+  const [guardando, setGuardando] = useState(false)
+  const temas = temasDe(pregunta.prueba)
+  const porRevisar = (pregunta.etiquetas ?? []).includes('clasificacion_revisar')
+  const guardar = async (id) => {
+    setGuardando(true)
+    const etiquetas = (pregunta.etiquetas ?? []).filter(e => e !== 'clasificacion_revisar')
+    await guardarPregunta({ ...pregunta, subtema_id: id, etiquetas })
+    setGuardando(false); onGuardado?.()
+  }
+  return (
+    <div className="mt-2 flex flex-wrap items-center gap-2 text-xs">
+      <span className="text-gray-400">{porRevisar ? 'Confirma el tema:' : 'Tema:'}</span>
+      <select className="input !w-auto !py-1 text-xs" value={temaId} onChange={e => { setTemaId(e.target.value); setSubtemaId('') }}>
+        <option value="">Tema…</option>{temas.map(t => <option key={t.id} value={t.id}>{t.nombre}</option>)}
+      </select>
+      <select className="input !w-auto !py-1 text-xs" value={subtemaId} disabled={!temaId} onChange={e => setSubtemaId(e.target.value)}>
+        <option value="">Subtema…</option>{(temas.find(t => t.id === temaId)?.subtemas ?? []).map(s => <option key={s.id} value={s.id}>{s.nombre}</option>)}
+      </select>
+      <button className="btn-primary !py-1 text-xs" disabled={!subtemaId || guardando || (subtemaId === pregunta.subtema_id && !porRevisar)} onClick={() => guardar(subtemaId)}>
+        {porRevisar && subtemaId === pregunta.subtema_id ? 'Confirmar' : 'Guardar'}
+      </button>
+    </div>
+  )
+}
+
+// Cuántas preguntas del Saber 11 están sin clasificar o por revisar; atajo a verlas.
+function ResumenClasificacion({ onIr }) {
+  const [n, setN] = useState(null)
+  useEffect(() => { (async () => {
+    const todas = await listarPreguntas({ estado: 'todas' })
+    setN({ sin: todas.filter(p => !p.subtema_id).length, revisar: todas.filter(p => (p.etiquetas ?? []).includes('clasificacion_revisar')).length, total: todas.length })
+  })() }, [])
+  if (!n || (n.sin === 0 && n.revisar === 0)) return null
+  return (
+    <div className="card !py-2.5 text-sm flex flex-wrap items-center gap-2">
+      <span className="text-gray-300">Clasificación por temas:</span>
+      {n.sin > 0 && <button className="badge border border-red-300 text-red-700 bg-red-50 px-2" onClick={() => onIr('sin_clasificar')}>{n.sin} sin clasificar</button>}
+      {n.revisar > 0 && <button className="badge border border-amber-300 text-amber-800 bg-amber-50 px-2" onClick={() => onIr('por_revisar')}>{n.revisar} por revisar</button>}
+      <span className="text-xs text-gray-500">de {n.total}. Las que no tienen subtema siguen saliendo en simulacros, pero no en la práctica por tema.</span>
     </div>
   )
 }

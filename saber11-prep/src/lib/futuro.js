@@ -66,6 +66,9 @@ export function perfilIntereses(respuestas = {}) {
   const plano = conDatos.length >= 6 && (max - (conDatos.at(-1)?.puntaje ?? 0)) < 15
   return { areas, destacadas, plano, respondidos, total, completo: respondidos >= total, suficiente: respondidos >= 18 }
 }
+// El cuestionario cuenta como terminado si se marcó así o si todos los ítems tienen respuesta
+// (la bandera `terminado` no se guardaba en versiones anteriores y dejaba la práctica cerrada).
+export const cuestionarioTerminado = (futuro) => Boolean(futuro?.intereses?.terminado) || perfilIntereses(futuro?.intereses?.respuestas ?? {}).completo
 
 // Ocupaciones sugeridas por áreas destacadas (primera pesa 3, segunda 2, tercera 1; el área principal de la ocupación pesa 1,5×).
 // "panorama": ocupaciones que comparten solo un área secundaria, para no cerrar opciones.

@@ -1,0 +1,828 @@
+{
+ "_nota": "Fichas del glosario de Sociales y Ciudadanas (una por tema y una por subtema, ids de content/temas.json). En borrador: el docente las revisa y publica desde el panel. Los datos históricos y constitucionales deben verificarse antes de publicar.",
+ "fichas": [
+  {
+   "id": "historia_colombia",
+   "nivel": "tema",
+   "que_es": "Los grandes procesos del pasado colombiano: pueblos originarios y conquista, la sociedad colonial, la Independencia y el siglo XIX, el siglo XX (Violencia, Frente Nacional, apertura) y el conflicto armado con sus procesos de paz.",
+   "para_que": "En el Saber 11 no se pregunta por fechas sueltas sino por causas, consecuencias, actores y fuentes: «¿qué explica…?», «¿qué cambio produjo…?», «¿qué permite afirmar esta fuente?».",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir el orden de los procesos (por ejemplo, Frente Nacional antes de La Violencia)."
+    },
+    {
+     "texto": "Explicar un hecho con una sola causa cuando el texto presenta varias."
+    },
+    {
+     "texto": "Tomar una fuente (carta, caricatura, testimonio) como verdad total sin considerar quién la produjo y para qué."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "conquista_colonia",
+   "nivel": "subtema",
+   "que_es": "Antes de 1500 el territorio estaba poblado por sociedades diversas (muiscas, taironas, zenúes, entre otras). La conquista española impuso un nuevo orden: encomienda, mita, evangelización, mestizaje y esclavización de africanos. La sociedad colonial estaba organizada por castas y el poder dependía de la Corona.",
+   "para_que": "Preguntas sobre la organización social colonial, el impacto de la conquista en los pueblos originarios, la economía (minería, haciendas) y las fuentes de la época.",
+   "formulas": [
+    "Encomienda: indígenas asignados a un español que recibía su tributo y trabajo a cambio de «protección» y evangelización.",
+    "Sociedad de castas: blancos peninsulares y criollos arriba; mestizos, indígenas y africanos esclavizados abajo. El lugar de nacimiento y el color definían derechos.",
+    "Economía colonial: oro y plata para la Corona, haciendas, trabajo forzado; comercio controlado por España (monopolio).",
+    "Las fuentes coloniales (crónicas, actas) reflejan la mirada de quien las escribió, casi siempre española."
+   ],
+   "ejemplo": {
+    "enunciado": "Un cronista español de 1540 describe a un pueblo indígena como «gente sin ley ni rey». ¿Cómo debe leerse esa afirmación?",
+    "pasos": [
+     "Quién escribe: un español de la conquista, con las categorías de su cultura.",
+     "Para qué: justificar el dominio y la evangelización.",
+     "La frase dice más sobre la mirada del cronista que sobre la organización real del pueblo, que sí tenía autoridades y normas."
+    ],
+    "respuesta": "Como una visión del conquistador que desconoce la organización indígena y sirve para justificar la conquista"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Tomar las crónicas como descripciones neutrales.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Creer que las castas eran solo una diferencia económica y no legal.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "independencia_siglo_xix",
+   "nivel": "subtema",
+   "que_es": "La Independencia (1810-1819) se explica por las ideas ilustradas, el malestar de los criollos con el monopolio y los cargos, y la crisis de la monarquía española. Después vinieron la Gran Colombia y su disolución, las guerras civiles entre liberales y conservadores, las constituciones (1863 federal, 1886 centralista) y la separación de Panamá (1903).",
+   "para_que": "Preguntas sobre las causas de la Independencia, el papel de criollos y sectores populares, el conflicto federalismo-centralismo y las consecuencias de las guerras civiles.",
+   "formulas": [
+    "Causas internas: criollos excluidos de los altos cargos, impuestos y monopolio comercial. Causas externas: Ilustración, independencia de Estados Unidos, Revolución francesa, invasión de Napoleón a España (1808).",
+    "La Independencia fue liderada por criollos; la mayoría de la población (indígenas, esclavizados, campesinos) no obtuvo de inmediato derechos iguales.",
+    "Siglo XIX: disputa entre federalismo (poder en los estados) y centralismo (poder en Bogotá); liberales y conservadores se enfrentaron en varias guerras civiles.",
+    "Constitución de 1886: centralista, confesional (Iglesia católica), larga vigencia hasta 1991."
+   ],
+   "ejemplo": {
+    "enunciado": "¿Por qué la invasión de Napoleón a España en 1808 ayudó a desatar la Independencia?",
+    "pasos": [
+     "Sin rey legítimo, se formaron juntas de gobierno en España y luego en América.",
+     "Los criollos usaron el argumento de gobernarse «en nombre del rey» para tomar el poder local.",
+     "Fue el detonante que activó causas internas que ya existían."
+    ],
+    "respuesta": "Porque dejó a la monarquía sin autoridad y abrió espacio a las juntas de gobierno criollas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Reducir la Independencia a la acción de un héroe.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Creer que la Independencia igualó de inmediato a toda la población.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "siglo_xx",
+   "nivel": "subtema",
+   "que_es": "Colombia pasó de ser rural a urbana. Hitos: hegemonía conservadora y masacre de las bananeras (1928), República Liberal y Ley de Tierras (1936), el Bogotazo (1948) y La Violencia, dictadura de Rojas Pinilla (1953-57), Frente Nacional (1958-74), surgimiento de guerrillas y narcotráfico, Constitución de 1991 y apertura económica.",
+   "para_que": "Preguntas sobre causas y consecuencias de La Violencia, qué fue el Frente Nacional y sus efectos, cambios económicos (café, industria, apertura) y el uso de fuentes del periodo.",
+   "formulas": [
+    "La Violencia (aprox. 1948-1958): enfrentamiento entre liberales y conservadores, con cientos de miles de muertos y desplazamiento campesino.",
+    "Frente Nacional: acuerdo entre liberales y conservadores para alternarse la presidencia y repartirse cargos; frenó la violencia bipartidista pero excluyó a otras fuerzas, lo que alimentó nuevos conflictos.",
+    "Economía: del café a la industrialización por sustitución de importaciones (mitad del siglo) y luego a la apertura económica (años 90).",
+    "Urbanización acelerada: migración del campo a la ciudad por violencia y búsqueda de empleo."
+   ],
+   "ejemplo": {
+    "enunciado": "¿Por qué se dice que el Frente Nacional redujo una violencia pero contribuyó a otra?",
+    "pasos": [
+     "Redujo la violencia entre liberales y conservadores al repartir el poder.",
+     "Al excluir a cualquier otra fuerza política de ese reparto, cerró la vía legal a la oposición.",
+     "Esa exclusión es una de las causas que explican la aparición de guerrillas en los años 60."
+    ],
+    "respuesta": "Porque pacificó a los dos partidos pero excluyó a los demás, y esa exclusión alimentó el surgimiento de las guerrillas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir el Frente Nacional con un gobierno militar.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Explicar La Violencia solo por el asesinato de Gaitán, sin el conflicto previo por la tierra y el poder.",
+     "tipo_error": "razonamiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "conflicto_y_paz",
+   "nivel": "subtema",
+   "que_es": "El conflicto armado colombiano involucra guerrillas (FARC, ELN, M-19 y otras), paramilitares, narcotráfico y el Estado, con las víctimas civiles en el centro: desplazamiento, masacres, desapariciones. Procesos de paz: M-19 (1990), AUC (2005), Acuerdo con las FARC (2016) con la Jurisdicción Especial para la Paz, la Comisión de la Verdad y la Unidad de Búsqueda.",
+   "para_que": "Preguntas sobre causas del conflicto (tierra, exclusión política, narcotráfico), actores y víctimas, los componentes del Acuerdo de 2016 y el valor de la memoria y los testimonios.",
+   "formulas": [
+    "Causas estructurales: concentración de la tierra, débil presencia del Estado en regiones, exclusión política; el narcotráfico lo financió y lo prolongó.",
+    "Víctimas: más de 9 millones registradas; el desplazamiento forzado es el hecho más frecuente.",
+    "Acuerdo de 2016: reforma rural, participación política, fin del conflicto, drogas ilícitas, víctimas (justicia, verdad, reparación, no repetición) e implementación.",
+    "Justicia transicional: busca verdad y reparación con sanciones distintas a la cárcel ordinaria, a cambio de verdad plena."
+   ],
+   "ejemplo": {
+    "enunciado": "Un testimonio de una campesina desplazada en 2002 cuenta cómo tuvo que abandonar su finca. ¿Para qué sirve ese testimonio como fuente y qué no permite concluir?",
+    "pasos": [
+     "Sirve para conocer la experiencia de las víctimas, lo que las cifras no muestran.",
+     "Es una fuente primaria, pero de un solo caso y desde una perspectiva.",
+     "No permite concluir cifras nacionales ni atribuir responsabilidad general a un actor sin otras fuentes."
+    ],
+    "respuesta": "Muestra la vivencia del desplazamiento desde la víctima; no basta para generalizar ni para establecer responsabilidades"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Reducir el conflicto a un solo actor o una sola causa.",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Confundir justicia transicional con impunidad total.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "historia_universal",
+   "nivel": "tema",
+   "que_es": "Procesos que cambiaron el mundo moderno: las revoluciones (industrial, francesa, independencias americanas), las dos guerras mundiales y el periodo entre ellas, la Guerra Fría y la descolonización, y la globalización actual.",
+   "para_que": "Preguntas sobre causas y consecuencias, comparación entre procesos, relación con América Latina y lectura de fuentes (discursos, carteles, mapas).",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Memorizar fechas sin entender qué cambió."
+    },
+    {
+     "texto": "Ver cada proceso aislado: la Revolución industrial, el imperialismo y las guerras mundiales están conectados."
+    },
+    {
+     "texto": "Juzgar el pasado sin su contexto."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "revoluciones",
+   "nivel": "subtema",
+   "que_es": "La Revolución industrial (desde 1760 en Inglaterra) cambió la producción con máquinas y fábricas, creó la clase obrera y las ciudades industriales. La Revolución francesa (1789) acabó con el absolutismo y proclamó derechos del ciudadano. Las independencias americanas (Estados Unidos 1776, Haití 1804, Hispanoamérica 1810-1825) crearon nuevas repúblicas.",
+   "para_que": "Preguntas sobre causas (económicas, sociales, ideológicas), consecuencias (nuevas clases sociales, derechos, repúblicas) e influencias entre revoluciones.",
+   "formulas": [
+    "Revolución industrial: energía del vapor, fábricas, ferrocarril; crecimiento urbano, trabajo infantil, surgimiento del movimiento obrero.",
+    "Revolución francesa: crisis fiscal, desigualdad de los tres estados, ideas ilustradas → Declaración de los Derechos del Hombre y del Ciudadano (1789), fin de la monarquía absoluta.",
+    "Ilustración: razón, libertad, igualdad ante la ley, soberanía del pueblo, separación de poderes (Montesquieu), contrato social (Rousseau).",
+    "Las independencias americanas tomaron ideas de la Ilustración y de las revoluciones de Estados Unidos y Francia; Haití fue la primera revolución de esclavizados triunfante."
+   ],
+   "ejemplo": {
+    "enunciado": "¿Qué relación hay entre la Ilustración y la Revolución francesa?",
+    "pasos": [
+     "La Ilustración difundió ideas: soberanía del pueblo, igualdad ante la ley, crítica al absolutismo.",
+     "Esas ideas dieron fundamento a quienes se oponían a los privilegios de nobleza y clero.",
+     "Fueron una causa ideológica, junto con la crisis económica y la desigualdad social."
+    ],
+    "respuesta": "La Ilustración aportó las ideas que justificaron la revolución, junto con causas económicas y sociales"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Atribuir una revolución a una sola causa.",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Confundir las consecuencias inmediatas con las de largo plazo (los derechos proclamados tardaron en aplicarse).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "guerras_mundiales",
+   "nivel": "subtema",
+   "que_es": "Primera Guerra Mundial (1914-1918): rivalidad imperialista, nacionalismos, alianzas y carrera armamentista; terminó con el Tratado de Versalles y la caída de imperios. Entreguerras: crisis de 1929, ascenso de fascismo y nazismo. Segunda Guerra Mundial (1939-1945): expansionismo nazi, Holocausto, bombas atómicas; terminó con la creación de la ONU y un mundo dividido en dos bloques.",
+   "para_que": "Preguntas sobre causas encadenadas, el papel de la crisis económica en el ascenso de los totalitarismos, consecuencias (ONU, derechos humanos, Guerra Fría) y análisis de propaganda y fuentes.",
+   "formulas": [
+    "Causas de 1914: imperialismo (competencia por colonias), nacionalismo, sistema de alianzas, militarismo; detonante: asesinato en Sarajevo.",
+    "Versalles impuso a Alemania culpa y reparaciones: resentimiento aprovechado por el nazismo.",
+    "Crisis de 1929: desempleo masivo, que facilitó el ascenso de regímenes autoritarios que prometían orden.",
+    "Consecuencias de 1945: ONU (1945), Declaración Universal de Derechos Humanos (1948), división de Alemania, inicio de la Guerra Fría."
+   ],
+   "ejemplo": {
+    "enunciado": "Un cartel alemán de 1933 muestra a un trabajador desempleado y el lema «Pan y trabajo». ¿Qué explica el éxito de ese mensaje?",
+    "pasos": [
+     "Contexto: crisis de 1929, millones de desempleados en Alemania.",
+     "El cartel promete lo que más faltaba.",
+     "La propaganda aprovecha la desesperación económica para ganar apoyo."
+    ],
+    "respuesta": "Que la crisis económica había dejado a millones sin empleo y el mensaje prometía resolverlo"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir las causas de la Primera y la Segunda Guerra.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Leer un cartel de propaganda como si fuera información objetiva.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "guerra_fria",
+   "nivel": "subtema",
+   "que_es": "Entre 1947 y 1991 Estados Unidos (capitalismo) y la Unión Soviética (comunismo) compitieron sin enfrentarse directamente: carrera armamentista y espacial, guerras en terceros países (Corea, Vietnam, Afganistán), muro de Berlín, crisis de los misiles en Cuba (1962). Al mismo tiempo, las colonias de Asia y África se independizaron (descolonización). En América Latina: Revolución cubana (1959), dictaduras militares, guerrillas y la Alianza para el Progreso.",
+   "para_que": "Preguntas sobre la lógica de bloques, por qué se llama «fría», efectos en América Latina y Colombia (doctrina de seguridad nacional, guerrillas) y la descolonización.",
+   "formulas": [
+    "«Fría»: no hubo guerra directa entre las dos potencias, pero sí conflictos en otros países, espionaje y amenaza nuclear.",
+    "Bloques: OTAN frente a Pacto de Varsovia; «Tercer Mundo» para los países no alineados.",
+    "Descolonización: India (1947), Argelia (1962), la mayoría de África en los años 60; fronteras trazadas por las potencias dejaron conflictos.",
+    "América Latina: la Revolución cubana inspiró guerrillas; Estados Unidos apoyó gobiernos y dictaduras anticomunistas."
+   ],
+   "ejemplo": {
+    "enunciado": "¿Por qué la Revolución cubana de 1959 influyó en la política de Estados Unidos hacia América Latina?",
+    "pasos": [
+     "Cuba se alineó con la Unión Soviética a 150 km de Estados Unidos.",
+     "Estados Unidos temió que otras revoluciones siguieran el ejemplo.",
+     "Respondió con ayuda económica (Alianza para el Progreso) y apoyo a gobiernos y militares anticomunistas."
+    ],
+    "respuesta": "Porque mostró que el comunismo podía llegar al continente, y Estados Unidos buscó evitarlo con ayuda y apoyo a gobiernos anticomunistas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que la Guerra Fría no tuvo muertos por ser «fría».",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Explicar los conflictos latinoamericanos solo por la Guerra Fría, sin causas internas.",
+     "tipo_error": "razonamiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "globalizacion",
+   "nivel": "subtema",
+   "que_es": "Desde los años 90 la economía, la información y la cultura se integran a escala mundial: comercio libre, empresas multinacionales, internet, migraciones. Trae crecimiento y acceso a tecnología, pero también desigualdad entre países y dentro de ellos, pérdida de empleos industriales, homogeneización cultural y problemas ambientales globales.",
+   "para_que": "Preguntas que piden evaluar ventajas y desventajas, identificar quién gana y quién pierde con una medida (tratado, apertura), y relacionar fenómenos locales con causas globales.",
+   "formulas": [
+    "Globalización económica: tratados de libre comercio, cadenas de producción repartidas por países, movimientos de capital.",
+    "Tecnología: internet y redes conectan, pero también concentran poder en pocas empresas y abren brechas digitales.",
+    "Migraciones: por trabajo, violencia o clima; generan remesas y también tensiones.",
+    "Organismos: ONU, OMC, FMI, Banco Mundial; acuerdos ambientales como el de París."
+   ],
+   "ejemplo": {
+    "enunciado": "Tras un tratado de libre comercio bajan los precios de los electrodomésticos importados, pero cierran dos fábricas nacionales de neveras. ¿Quién gana y quién pierde?",
+    "pasos": [
+     "Ganan los consumidores que compran más barato.",
+     "Pierden los trabajadores y dueños de las fábricas que no compiten con los precios importados.",
+     "Una misma medida tiene efectos distintos según el actor."
+    ],
+    "respuesta": "Ganan los consumidores; pierden los productores nacionales y sus empleados"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Juzgar la globalización como totalmente buena o mala sin distinguir actores.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir globalización con un solo aspecto (solo comercio o solo internet).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "geografia",
+   "nivel": "tema",
+   "que_es": "El espacio como construcción social: regiones y fronteras de Colombia, población y ciudades, migración y desplazamiento, recursos naturales, conflictos ambientales y gestión del riesgo, y la lectura de mapas y planos.",
+   "para_que": "Preguntas con mapas temáticos, tablas de población, casos de conflictos por el uso del suelo o el agua y situaciones de riesgo (inundaciones, deslizamientos).",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Leer un mapa sin mirar la leyenda ni la escala."
+    },
+    {
+     "texto": "Confundir crecimiento de población con migración."
+    },
+    {
+     "texto": "Pensar que un desastre es solo «natural» y olvidar la parte humana (dónde y cómo se construye)."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "territorio_region",
+   "nivel": "subtema",
+   "que_es": "Colombia se organiza en regiones naturales (Andina, Caribe, Pacífica, Orinoquía, Amazonía, Insular) con climas, actividades y culturas distintas. El territorio es también político (departamentos, municipios, resguardos indígenas, territorios colectivos afro) y tiene fronteras terrestres y marítimas en disputa o integración.",
+   "para_que": "Preguntas sobre qué región corresponde a una descripción, conflictos por el uso del suelo (minería, ganadería, conservación), relaciones centro-periferia y fronteras.",
+   "formulas": [
+    "Regiones naturales: Andina (montañosa, más poblada), Caribe (llanuras, puertos), Pacífica (lluvia, biodiversidad, población afro), Orinoquía (llanos, ganadería, petróleo), Amazonía (selva, pueblos indígenas), Insular (San Andrés).",
+    "Uso del suelo: conflicto cuando la vocación (lo que el suelo soporta) no coincide con el uso (ganadería en suelos agrícolas, cultivos en páramos).",
+    "Centro-periferia: las regiones apartadas tienen menos servicios y presencia del Estado.",
+    "Fronteras: Venezuela, Brasil, Perú, Ecuador, Panamá; fronteras marítimas con Nicaragua (fallo de La Haya 2012)."
+   ],
+   "ejemplo": {
+    "enunciado": "Un municipio del Caribe con suelos aptos para agricultura dedica el 80 % de su tierra a ganadería extensiva. ¿Qué problema geográfico muestra el caso?",
+    "pasos": [
+     "Vocación del suelo: agricultura. Uso real: ganadería.",
+     "Hay conflicto de uso: se subutiliza un suelo fértil y se concentra la tierra en pocas manos.",
+     "Consecuencias: menos alimentos, menos empleo rural, degradación del suelo."
+    ],
+    "respuesta": "Un conflicto entre la vocación agrícola del suelo y su uso ganadero"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir regiones naturales con departamentos.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Ver el territorio solo como espacio físico, sin su organización social y política.",
+     "tipo_error": "razonamiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "poblacion_migracion",
+   "nivel": "subtema",
+   "que_es": "Colombia pasó de ser 70 % rural (1938) a más de 75 % urbana. Las ciudades crecen por natalidad y, sobre todo, por migración del campo: búsqueda de empleo, violencia y desplazamiento forzado. Hay también migración internacional (colombianos en el exterior, llegada de población venezolana). Los datos se leen en pirámides de población, tasas y censos.",
+   "para_que": "Preguntas con tablas y pirámides: interpretar la estructura por edades, explicar el crecimiento de una ciudad, causas y efectos de la migración y el desplazamiento.",
+   "formulas": [
+    "Pirámide ancha en la base: población joven y alta natalidad; estrecha en la base: envejecimiento.",
+    "Crecimiento de una ciudad = natalidad − mortalidad + migración neta.",
+    "Desplazamiento forzado: migración interna causada por violencia; el migrante económico se mueve por trabajo.",
+    "Urbanización rápida sin planeación produce barrios informales, déficit de servicios y riesgo."
+   ],
+   "ejemplo": {
+    "enunciado": "Una pirámide de población de 1964 tiene base muy ancha y la de 2018 tiene base angosta y centro ancho. ¿Qué cambió?",
+    "pasos": [
+     "1964: muchos niños, alta natalidad.",
+     "2018: menos nacimientos, más adultos; la población envejece.",
+     "Causas: menor fecundidad, urbanización, educación, acceso a salud."
+    ],
+    "respuesta": "La natalidad bajó y la población envejeció: transición demográfica"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Leer una pirámide como si fuera una gráfica de crecimiento en el tiempo.",
+     "tipo_error": "lectura_grafico"
+    },
+    {
+     "texto": "Confundir desplazamiento forzado con migración voluntaria.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ambiente_recursos",
+   "nivel": "subtema",
+   "que_es": "Los recursos naturales (agua, suelo, bosques, minerales, petróleo) sostienen la economía y generan conflictos entre actores con intereses distintos (empresas, comunidades, Estado). La gestión del riesgo estudia amenazas (lluvias, sismos, volcanes) y vulnerabilidad (dónde y cómo vive la gente) para prevenir desastres.",
+   "para_que": "Preguntas sobre conflictos ambientales (minería en páramos, represas, deforestación), quién gana y quién pierde, y por qué un fenómeno natural se vuelve desastre.",
+   "formulas": [
+    "Riesgo = amenaza × vulnerabilidad: una lluvia fuerte es desastre solo si hay casas en la ladera o en la ronda del río.",
+    "Conflicto ambiental: actores con intereses distintos sobre el mismo recurso (agua para minería o para acueducto).",
+    "Recursos renovables (agua, bosque) se agotan si se usan más rápido de lo que se recuperan; no renovables (petróleo, carbón) se acaban.",
+    "Páramos: producen agua para ciudades; su protección frente a minería y cultivos es un conflicto frecuente."
+   ],
+   "ejemplo": {
+    "enunciado": "Un barrio construido en la ronda de un río se inunda cada año. El alcalde dice que es «un desastre natural». ¿Qué parte del problema omite?",
+    "pasos": [
+     "La amenaza (crecientes del río) es natural.",
+     "La vulnerabilidad (casas en la ronda) es una decisión humana.",
+     "El desastre resulta de ambas: la ubicación del barrio es parte del problema."
+    ],
+    "respuesta": "Que el riesgo también viene de haber construido en la ronda del río: la vulnerabilidad es humana"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Explicar un desastre solo por el fenómeno natural.",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Asumir que una medida ambiental beneficia o perjudica a todos por igual.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "mapas_escalas",
+   "nivel": "subtema",
+   "que_es": "Leer mapas temáticos (población, clima, conflicto, producción), planos y croquis: título, leyenda, símbolos, escala, orientación y coordenadas. Comparar mapas de distintas fechas para ver cambios.",
+   "para_que": "Preguntas con mapas: ubicar, comparar regiones, calcular distancias con la escala, concluir a partir de la leyenda.",
+   "formulas": [
+    "Leyenda: dice qué significa cada color o símbolo; léela antes de concluir.",
+    "Escala 1:100.000 → 1 cm del mapa son 100.000 cm = 1 km reales.",
+    "Coordenadas: latitud (norte-sur, paralelos) y longitud (este-oeste, meridianos). Colombia está entre 4° S y 12° N aproximadamente.",
+    "Dos mapas del mismo lugar en fechas distintas permiten ver cambios (deforestación, crecimiento urbano)."
+   ],
+   "ejemplo": {
+    "enunciado": "En un mapa a escala 1:500.000, dos municipios están a 6 cm. ¿Qué distancia real los separa?",
+    "pasos": [
+     "1 cm = 500.000 cm = 5 km.",
+     "6 cm × 5 km = 30 km."
+    ],
+    "respuesta": "30 kilómetros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Concluir sin revisar la leyenda (un color más oscuro no siempre significa «más»).",
+     "tipo_error": "lectura_grafico"
+    },
+    {
+     "texto": "Confundir latitud con longitud.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "estado_constitucion",
+   "nivel": "tema",
+   "que_es": "Cómo se organiza el poder en Colombia según la Constitución de 1991: principios del Estado social de derecho, derechos fundamentales y mecanismos para defenderlos y participar, ramas del poder y organismos de control, y la organización territorial.",
+   "para_que": "Es el bloque más preguntado de Sociales y Ciudadanas: casos en los que hay que decidir qué derecho está en juego, qué mecanismo usar, a qué entidad acudir o qué principio se cumple o se viola.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir la tutela (derechos fundamentales de una persona) con la acción popular (derechos colectivos)."
+    },
+    {
+     "texto": "Atribuir a una rama funciones de otra (el Congreso no juzga; los jueces no hacen leyes)."
+    },
+    {
+     "texto": "Creer que los derechos son absolutos y no pueden limitarse para proteger otros."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "constitucion_1991",
+   "nivel": "subtema",
+   "que_es": "La Constitución de 1991 define a Colombia como Estado social de derecho, democrático, participativo y pluralista, descentralizado y con autonomía de sus entidades territoriales. Reconoce la diversidad étnica y cultural, separa Iglesia y Estado y consagra derechos fundamentales, sociales y colectivos.",
+   "para_que": "Preguntas sobre qué principio aplica a un caso, qué significa «Estado social de derecho» y qué cambió frente a la de 1886.",
+   "formulas": [
+    "Estado social de derecho: el Estado no solo respeta la ley, sino que debe garantizar condiciones de vida digna (salud, educación, mínimo vital).",
+    "Pluralismo: reconoce distintas culturas, religiones y opiniones; Colombia es laica.",
+    "Derechos fundamentales (vida, igualdad, libertad de expresión, debido proceso…), sociales (salud, educación, trabajo) y colectivos (ambiente sano, espacio público).",
+    "Fue elaborada por una Asamblea Constituyente elegida por voto, con participación de partidos, movimientos y exguerrilla del M-19."
+   ],
+   "ejemplo": {
+    "enunciado": "Una comunidad indígena pide que sus hijos reciban educación en su lengua. ¿Qué principio constitucional respalda la petición?",
+    "pasos": [
+     "La Constitución reconoce la diversidad étnica y cultural de la nación.",
+     "Las lenguas de los grupos étnicos son oficiales en sus territorios y la educación debe respetar su identidad.",
+     "Principio: pluralismo y diversidad cultural."
+    ],
+    "respuesta": "El reconocimiento de la diversidad étnica y cultural (pluralismo)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir «Estado de derecho» (solo cumplir la ley) con «Estado social de derecho».",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Creer que Colombia tiene religión oficial.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "derechos_mecanismos",
+   "nivel": "subtema",
+   "que_es": "Para defender derechos y participar hay herramientas constitucionales: acción de tutela (derechos fundamentales, respuesta en 10 días), acción popular (derechos colectivos), acción de cumplimiento, derecho de petición, habeas corpus (libertad), y mecanismos de participación: voto, plebiscito, referendo, consulta popular, cabildo abierto, iniciativa legislativa, revocatoria del mandato, veedurías.",
+   "para_que": "Casos: «¿Qué mecanismo debe usar la persona?», «¿Qué derecho se vulnera?», «¿Qué permite la revocatoria?».",
+   "formulas": [
+    "Tutela: cuando un derecho fundamental de una persona está en riesgo y no hay otro medio rápido; la puede presentar cualquiera sin abogado.",
+    "Acción popular: derechos colectivos (ambiente, espacio público, salubridad).",
+    "Derecho de petición: pedir información o una respuesta a una entidad; deben contestar en 15 días hábiles.",
+    "Referendo: aprobar o rechazar una norma; plebiscito: apoyar o rechazar una decisión del presidente; consulta popular: pregunta sobre un asunto; revocatoria: retirar a alcalde o gobernador; cabildo abierto: reunión pública con el concejo."
+   ],
+   "ejemplo": {
+    "enunciado": "A Juan le niegan un medicamento que necesita para una enfermedad grave. ¿Qué mecanismo le conviene?",
+    "pasos": [
+     "Derecho en juego: salud conectada con la vida (fundamental).",
+     "Necesita respuesta rápida; la tutela se resuelve en 10 días.",
+     "No es un derecho colectivo (acción popular) ni solo una solicitud de información (petición)."
+    ],
+    "respuesta": "La acción de tutela, porque está en riesgo un derecho fundamental y necesita decisión rápida"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar la tutela para un derecho colectivo o la acción popular para uno individual.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir referendo con plebiscito y consulta popular.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ramas_poder",
+   "nivel": "subtema",
+   "que_es": "El poder público se divide en tres ramas: legislativa (Congreso: Senado y Cámara; hace las leyes y controla al gobierno), ejecutiva (presidente, ministros, gobernadores, alcaldes; ejecuta las leyes y administra) y judicial (jueces y altas cortes; resuelve conflictos y juzga). Además hay organismos de control (Procuraduría, Contraloría, Defensoría del Pueblo) y la organización electoral (Registraduría, Consejo Nacional Electoral).",
+   "para_que": "Preguntas tipo caso: a qué rama o entidad corresponde una función, qué pasa cuando una rama invade a otra, para qué sirve la separación de poderes.",
+   "formulas": [
+    "Separación de poderes: evita que una sola persona o grupo concentre el poder; cada rama controla a las otras (pesos y contrapesos).",
+    "Altas cortes: Corte Constitucional (guarda la Constitución, revisa tutelas), Corte Suprema (casos penales y civiles), Consejo de Estado (asuntos del Estado).",
+    "Procuraduría: vigila la conducta de los funcionarios; Contraloría: vigila el uso de los recursos públicos; Defensoría: protege los derechos humanos.",
+    "Fiscalía: investiga delitos y acusa; pertenece a la rama judicial."
+   ],
+   "ejemplo": {
+    "enunciado": "Un ciudadano denuncia que un alcalde gastó dinero del municipio en una obra inexistente. ¿Qué entidad vigila el uso de esos recursos?",
+    "pasos": [
+     "Se trata de recursos públicos, no de conducta disciplinaria ni de un delito todavía.",
+     "La Contraloría vigila la gestión fiscal.",
+     "La Fiscalía investigaría si hay delito; la Procuraduría, la falta disciplinaria."
+    ],
+    "respuesta": "La Contraloría (control fiscal); la Fiscalía si hay delito"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Atribuir al presidente la facultad de hacer leyes por sí solo.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir Procuraduría (disciplina) con Contraloría (dinero público).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "organizacion_territorial",
+   "nivel": "subtema",
+   "que_es": "Colombia es una república unitaria y descentralizada: el poder central (nación) y las entidades territoriales (departamentos, distritos, municipios, territorios indígenas) tienen competencias propias. Los municipios eligen alcalde y concejo; los departamentos, gobernador y asamblea. Reciben transferencias de la nación (Sistema General de Participaciones) y regalías por la explotación de recursos.",
+   "para_que": "Preguntas sobre qué nivel decide sobre un servicio (acueducto, colegios, vías), qué es descentralización y cómo se financian los municipios.",
+   "formulas": [
+    "Unitaria: una sola Constitución y leyes nacionales. Descentralizada: municipios y departamentos administran recursos y servicios con autonomía.",
+    "Municipio: servicios públicos locales, ordenamiento del territorio (POT), educación y salud con recursos transferidos.",
+    "Departamento: coordina municipios, vías secundarias, apoyo en educación y salud.",
+    "Regalías: pago por explotar recursos no renovables; se reparten entre territorios para inversión."
+   ],
+   "ejemplo": {
+    "enunciado": "Un barrio pide pavimentar su calle. ¿A qué autoridad le corresponde la decisión y con qué recursos?",
+    "pasos": [
+     "Las vías urbanas son competencia del municipio.",
+     "La decisión la toma la alcaldía con el concejo, dentro del plan de desarrollo y el presupuesto municipal.",
+     "Los recursos pueden ser propios (impuesto predial) o transferencias."
+    ],
+    "respuesta": "A la alcaldía y el concejo municipal, con recursos propios o transferidos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que el presidente decide las obras de cada municipio.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir «unitaria» con «centralizada».",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "economia_sociedad",
+   "nivel": "tema",
+   "que_es": "Cómo se producen y reparten los bienes: los sistemas económicos, el funcionamiento del mercado y el papel del Estado (impuestos, presupuesto, regulación), y los problemas de desigualdad, pobreza, empleo e informalidad.",
+   "para_que": "Preguntas con gráficas y tablas (precios, desempleo, ingresos), casos sobre impuestos o subsidios y debates sobre el papel del Estado.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir pobreza (no alcanzar un mínimo) con desigualdad (diferencia entre ricos y pobres)."
+    },
+    {
+     "texto": "Creer que un impuesto o un subsidio afecta a todos por igual."
+    },
+    {
+     "texto": "Leer una gráfica económica sin mirar si muestra valores o porcentajes."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sistemas_economicos",
+   "nivel": "subtema",
+   "que_es": "Un sistema económico responde qué producir, cómo y para quién. Capitalismo: propiedad privada, mercado y ganancia. Socialismo: propiedad colectiva y planificación estatal. Economía mixta: mercado con intervención del Estado (regulación, servicios públicos, redistribución); la mayoría de los países, Colombia incluida, son mixtos.",
+   "para_que": "Preguntas que piden identificar el sistema a partir de una descripción, comparar ventajas y desventajas y reconocer el papel del Estado en cada uno.",
+   "formulas": [
+    "Capitalismo: precios por oferta y demanda, competencia, desigualdad; eficiente para producir, débil para repartir.",
+    "Socialismo: el Estado decide la producción; busca igualdad, pero tiene problemas de incentivos y escasez.",
+    "Economía mixta: el mercado asigna, el Estado corrige fallas (monopolios, contaminación) y redistribuye con impuestos y gasto social.",
+    "Economía solidaria: cooperativas y asociaciones, propiedad y decisiones compartidas."
+   ],
+   "ejemplo": {
+    "enunciado": "En un país el Estado es dueño de la salud y la educación, cobra impuestos progresivos y regula los precios de los servicios públicos, pero la mayoría de las empresas son privadas. ¿Qué sistema es?",
+    "pasos": [
+     "Hay propiedad privada y mercado (rasgo capitalista).",
+     "Hay intervención fuerte del Estado en servicios y redistribución.",
+     "La combinación es una economía mixta."
+    ],
+    "respuesta": "Economía mixta"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que un país es socialista solo porque tiene salud pública.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Comparar sistemas con juicios ideológicos en vez de con criterios (eficiencia, equidad, libertad).",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "mercado_estado",
+   "nivel": "subtema",
+   "que_es": "En un mercado, el precio sube cuando la demanda crece o la oferta baja, y baja en el caso contrario. El Estado interviene con impuestos (IVA, renta, predial), subsidios, salario mínimo, regulación y gasto público; su presupuesto se financia con impuestos y deuda. Inflación: subida general de precios.",
+   "para_que": "Preguntas con tablas de precios y cantidades, efectos de un impuesto o un subsidio, lectura de un presupuesto, inflación y poder adquisitivo.",
+   "formulas": [
+    "Demanda ↑ (más compradores) → precio ↑; oferta ↑ (más producto) → precio ↓.",
+    "Impuesto directo (renta): según el ingreso, progresivo. Indirecto (IVA): igual para todos, pesa más a quien menos tiene (regresivo).",
+    "Subsidio: el Estado paga parte del costo; beneficia a quien lo recibe y lo paga el presupuesto (todos los contribuyentes).",
+    "Inflación: con los mismos pesos se compra menos; perjudica sobre todo a quien tiene ingresos fijos."
+   ],
+   "ejemplo": {
+    "enunciado": "Una helada daña la mitad de la cosecha de papa. ¿Qué pasa con el precio y a quién afecta más?",
+    "pasos": [
+     "Menos cosecha = menos oferta con la misma demanda.",
+     "El precio sube.",
+     "Afecta más a las familias de bajos ingresos, que gastan mayor parte de su dinero en alimentos."
+    ],
+    "respuesta": "El precio sube; afecta más a los hogares de menores ingresos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que el IVA es justo porque todos pagan el mismo porcentaje.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir inflación con un aumento de precio de un solo producto.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "desigualdad_trabajo",
+   "nivel": "subtema",
+   "que_es": "Pobreza: no alcanzar un ingreso mínimo (pobreza monetaria) o carecer de varios bienes básicos (multidimensional). Desigualdad: diferencia de ingresos entre grupos; se mide con el índice de Gini (0 igualdad total, 1 desigualdad total). Trabajo: formal (contrato, seguridad social) e informal (sin ellos; cerca de la mitad de los ocupados en Colombia); desempleo: quien busca y no encuentra.",
+   "para_que": "Preguntas con tablas de ingresos, Gini, tasas de desempleo e informalidad; causas y efectos de la desigualdad; políticas (educación, impuestos, subsidios).",
+   "formulas": [
+    "Puede bajar la pobreza y subir la desigualdad a la vez: todos mejoran, pero los ricos mucho más.",
+    "Tasa de desempleo = desocupados / población económicamente activa; quien no busca trabajo no cuenta.",
+    "Informalidad: sin pensión ni salud contributiva; ingresos inestables.",
+    "Movilidad social: posibilidad de que los hijos tengan mejor posición que sus padres; depende mucho de la educación."
+   ],
+   "ejemplo": {
+    "enunciado": "Entre 2010 y 2020 la pobreza de un país bajó del 40 % al 30 %, pero el Gini subió de 0,50 a 0,55. ¿Qué pasó?",
+    "pasos": [
+     "Menos personas por debajo del mínimo: la pobreza bajó.",
+     "Gini mayor: la distancia entre ricos y pobres creció.",
+     "Todos mejoraron, pero los de arriba mucho más que los de abajo."
+    ],
+    "respuesta": "Bajó la pobreza pero aumentó la desigualdad"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar pobreza y desigualdad como sinónimos.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Contar como desempleado a quien no busca trabajo.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ciudadania",
+   "nivel": "tema",
+   "que_es": "Competencias ciudadanas: reconocer que un hecho se ve distinto desde cada actor (multiperspectividad), entender un problema social como un sistema de causas, actores y consecuencias (pensamiento sistémico), y resolver conflictos respetando derechos y normas (convivencia).",
+   "para_que": "Son transversales en la prueba: casos escolares, barriales o nacionales donde hay que identificar perspectivas, consecuencias y la salida más acorde con la Constitución.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Tomar partido por un actor en vez de analizar todas las posturas."
+    },
+    {
+     "texto": "Proponer soluciones que violan derechos (censura, castigo colectivo)."
+    },
+    {
+     "texto": "Quedarse en la causa más visible y no en las de fondo."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "multiperspectividad",
+   "nivel": "subtema",
+   "que_es": "Un mismo hecho tiene interpretaciones distintas según quién lo vive: sus intereses, su posición social, su información. Analizar un conflicto exige reconstruir qué piensa y qué quiere cada actor, y distinguir hechos de opiniones.",
+   "para_que": "Preguntas tipo «¿Cuál de las siguientes afirmaciones corresponde a la perspectiva de X?», «¿Qué interés defiende cada actor?», análisis de fuentes con distintas versiones.",
+   "formulas": [
+    "Identifica a cada actor y pregúntate: ¿qué gana, qué pierde, qué teme?",
+    "Una perspectiva no es falsa por ser parcial; todas lo son. Compararlas acerca a la comprensión completa.",
+    "Distingue hecho (verificable) de opinión (valoración) en lo que dice cada uno.",
+    "Una fuente histórica también tiene perspectiva: quién la hizo y para qué."
+   ],
+   "ejemplo": {
+    "enunciado": "Vecinos protestan contra un bar por el ruido; el dueño dice que da empleo a diez personas; la alcaldía debe decidir. ¿Cuál es el interés de cada actor?",
+    "pasos": [
+     "Vecinos: descanso y tranquilidad (derecho al ambiente sano).",
+     "Dueño: su negocio y los empleos (derecho al trabajo).",
+     "Alcaldía: cumplir la norma y equilibrar derechos."
+    ],
+    "respuesta": "Vecinos: tranquilidad; dueño: trabajo e ingresos; alcaldía: aplicar la norma conciliando ambos"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Decidir quién tiene la razón antes de reconstruir las perspectivas.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir la opinión de un actor con un hecho comprobado.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "pensamiento_sistemico",
+   "nivel": "subtema",
+   "que_es": "Los problemas sociales tienen varias causas conectadas (económicas, políticas, culturales, ambientales), varios actores y consecuencias en cadena. Analizarlos como sistema permite ver qué cambiaría si se interviene en una parte y qué efectos no deseados puede tener una medida.",
+   "para_que": "Preguntas como «¿Cuál es la causa de fondo…?», «¿Qué consecuencia no prevista tendría la medida…?», «¿Qué dimensión del problema no considera la propuesta?».",
+   "formulas": [
+    "Separa causas inmediatas (lo que lo desencadena) de causas estructurales (lo que lo hace posible).",
+    "Dimensiones: económica, política, social, cultural, ambiental; un buen análisis toca varias.",
+    "Toda medida tiene efectos directos y efectos secundarios; pregúntate quién más se ve afectado.",
+    "Una solución que ataca solo el síntoma deja intacta la causa."
+   ],
+   "ejemplo": {
+    "enunciado": "Para reducir la deserción escolar, un municipio propone multar a los padres de los estudiantes que falten. ¿Qué dimensión del problema no considera?",
+    "pasos": [
+     "Causas de la deserción: trabajo infantil, distancia al colegio, costos, violencia, embarazo adolescente.",
+     "La multa castiga el síntoma (la ausencia) sin atacar las causas.",
+     "Efecto no previsto: familias pobres con menos dinero, más presión para que el joven trabaje."
+    ],
+    "respuesta": "La dimensión económica y social: la deserción tiene causas que la multa no resuelve y puede empeorar"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Explicar un problema con una sola causa.",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Evaluar una medida solo por su intención y no por sus efectos.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "convivencia_conflicto",
+   "nivel": "subtema",
+   "que_es": "Los conflictos son normales; lo que importa es cómo se resuelven. Mecanismos pacíficos: diálogo, negociación, mediación (un tercero ayuda), conciliación, arbitraje; en el colegio, el manual de convivencia y el comité de convivencia. Las normas y sanciones deben respetar el debido proceso y los derechos de todos, incluidas las minorías.",
+   "para_que": "Casos escolares y comunitarios: «¿Cuál respuesta respeta los derechos de todos?», «¿Qué mecanismo conviene?», «¿Qué principio se viola?».",
+   "formulas": [
+    "Debido proceso: ser escuchado, conocer la acusación, poder defenderse, sanción proporcional y prevista en la norma.",
+    "Mediación: un tercero neutral facilita el acuerdo; no decide.",
+    "La mayoría no puede quitar derechos a una minoría: la democracia incluye límites.",
+    "Castigo colectivo, humillación o exclusión violan derechos aunque «funcionen»."
+   ],
+   "ejemplo": {
+    "enunciado": "En un salón desaparece un celular. El profesor decide dejar a todo el curso sin recreo hasta que aparezca. ¿Qué principio viola?",
+    "pasos": [
+     "Sanciona a todos por un hecho que no cometieron.",
+     "No hay investigación ni posibilidad de defensa.",
+     "Es castigo colectivo y viola el debido proceso."
+    ],
+    "respuesta": "El debido proceso: castiga colectivamente sin investigar ni permitir la defensa"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir la salida más rápida aunque viole derechos.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir mediación (ayuda a acordar) con arbitraje (decide).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}

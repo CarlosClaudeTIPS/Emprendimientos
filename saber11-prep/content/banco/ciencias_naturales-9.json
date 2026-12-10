@@ -3,7 +3,11 @@
     "id": "CIE-141",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -16,11 +20,27 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Frecuencia cardíaca y volumen por latido en tres situaciones",
-      "columnas": ["Situación","Frecuencia cardíaca (latidos/min)","Volumen por latido (mL)"],
+      "columnas": [
+        "Situación",
+        "Frecuencia cardíaca (latidos/min)",
+        "Volumen por latido (mL)"
+      ],
       "filas": [
-        ["Reposo sentado",70,70],
-        ["Caminata rápida",100,85],
-        ["Carrera intensa",150,100]
+        [
+          "Reposo sentado",
+          70,
+          70
+        ],
+        [
+          "Caminata rápida",
+          100,
+          85
+        ],
+        [
+          "Carrera intensa",
+          150,
+          100
+        ]
       ],
       "nota": "Datos estimados para una persona joven y sana."
     },
@@ -66,17 +86,31 @@
     "explicacion": "LEER: la tabla da la frecuencia cardíaca y el volumen por latido en reposo (70 latidos/min, 70 mL), caminata (100, 85 mL) y carrera (150, 100 mL). COMPRENDER: se pide el cambio del gasto cardíaco, definido en el contexto como frecuencia × volumen por latido. INTERPRETAR: ambos factores crecen con el ejercicio. REPRESENTAR: reposo = 70 × 70 = 4 900 mL/min ≈ 4,9 L/min; carrera = 150 × 100 = 15 000 mL/min = 15 L/min. RAZONAR: 15 / 4,9 ≈ 3, de modo que el gasto se triplica; el aumento proviene de un corazón más rápido y de latidos más llenos. RESOLVER: la respuesta es la opción que indica el paso de 4,9 a 15 L/min por el aumento de los dos factores. VERIFICAR: la opción de 70 a 150 L/min confunde frecuencia con gasto; la de 10,5 L/min usa el volumen del reposo; la de 7 L/min supone que el volumen por latido disminuye, lo que contradice la tabla.",
     "que_identificar": "Que el gasto cardíaco se calcula con las dos columnas de la tabla y que ambas aumentan con el ejercicio.",
     "que_revisar": "Sistema circulatorio; frecuencia cardíaca; volumen sistólico; gasto cardíaco; respuesta del cuerpo al ejercicio.",
-    "refuerzo_ids": ["CIE-001","CIE-048"],
+    "refuerzo_ids": [
+      "CIE-001",
+      "CIE-048"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["sistema circulatorio","gasto cardiaco","ejercicio","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "sistema circulatorio",
+      "gasto cardiaco",
+      "ejercicio",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-142",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "biologia",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -89,11 +123,35 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Altitud, oxígeno en el aire y glóbulos rojos de los habitantes",
-      "columnas": ["Municipio","Altitud (m)","Presión de O₂ en el aire (kPa)","Glóbulos rojos (millones/µL)","Hemoglobina (g/dL)"],
+      "columnas": [
+        "Municipio",
+        "Altitud (m)",
+        "Presión de O₂ en el aire (kPa)",
+        "Glóbulos rojos (millones/µL)",
+        "Hemoglobina (g/dL)"
+      ],
       "filas": [
-        ["Cartagena",0,21.2,4.8,14.2],
-        ["Bogotá",2600,15.7,5.4,15.9],
-        ["Vetas (Santander)",3300,14.3,5.8,17.0]
+        [
+          "Cartagena",
+          0,
+          21.2,
+          4.8,
+          14.2
+        ],
+        [
+          "Bogotá",
+          2600,
+          15.7,
+          5.4,
+          15.9
+        ],
+        [
+          "Vetas (Santander)",
+          3300,
+          14.3,
+          5.8,
+          17
+        ]
       ],
       "nota": "Promedios de personas adultas sin enfermedad conocida."
     },
@@ -139,17 +197,32 @@
     "explicacion": "LEER: la tabla muestra que al subir de 0 a 3 300 m la presión de O₂ baja de 21,2 a 14,3 kPa, mientras los glóbulos rojos suben de 4,8 a 5,8 millones/µL y la hemoglobina de 14,2 a 17,0 g/dL. COMPRENDER: se pide explicar por qué más altura implica más glóbulos rojos. INTERPRETAR: menos presión de oxígeno significa que cada respiración carga menos O₂ en la sangre. REPRESENTAR: menos O₂ → el riñón libera eritropoyetina → la médula ósea produce más glóbulos rojos → más hemoglobina → más capacidad de transportar O₂. RAZONAR: es un mecanismo de compensación: el cuerpo aumenta los transportadores para captar el oxígeno escaso. RESOLVER: la respuesta es la opción que describe la cadena menor oxígeno, eritropoyetina, más glóbulos rojos. VERIFICAR: la opción del frío no usa el dato de oxígeno; la del gen fijo niega la aclimatación; la que habla de más oxígeno en la altura contradice la tabla.",
     "que_identificar": "La relación inversa entre la presión de oxígeno del aire y la cantidad de glóbulos rojos en las tres filas de la tabla.",
     "que_revisar": "Transporte de oxígeno por la hemoglobina; eritropoyetina; homeostasis; aclimatación a la altura.",
-    "refuerzo_ids": ["CIE-048","CIE-122"],
+    "refuerzo_ids": [
+      "CIE-048",
+      "CIE-122"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["sistema respiratorio","hemoglobina","altitud","homeostasis","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "sistema respiratorio",
+      "hemoglobina",
+      "altitud",
+      "homeostasis",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "homeostasis_sistemas"
   },
   {
     "id": "CIE-143",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -162,12 +235,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Agua absorbida por la rama en una hora según la condición",
-      "columnas": ["Rama","Condición","Agua absorbida (mL/h)"],
+      "columnas": [
+        "Rama",
+        "Condición",
+        "Agua absorbida (mL/h)"
+      ],
       "filas": [
-        ["1","Aire quieto, luz del día (control)",2.0],
-        ["2","Ventilador suave, luz del día",4.1],
-        ["3","Cubierta con bolsa plástica transparente, luz del día",0.6],
-        ["4","Aire quieto, en un armario oscuro",0.8]
+        [
+          "1",
+          "Aire quieto, luz del día (control)",
+          2
+        ],
+        [
+          "2",
+          "Ventilador suave, luz del día",
+          4.1
+        ],
+        [
+          "3",
+          "Cubierta con bolsa plástica transparente, luz del día",
+          0.6
+        ],
+        [
+          "4",
+          "Aire quieto, en un armario oscuro",
+          0.8
+        ]
       ],
       "nota": "El agua absorbida se toma como medida de la que la rama pierde por las hojas."
     },
@@ -213,17 +306,32 @@
     "explicacion": "LEER: cuatro ramas iguales absorbieron 2,0 (control), 4,1 (ventilador), 0,6 (bolsa transparente) y 0,8 mL/h (oscuridad). COMPRENDER: se pide la conclusión que los datos respaldan sobre los factores que afectan la transpiración. INTERPRETAR: cada rama cambia un solo factor respecto al control, así que la diferencia se atribuye a ese factor. REPRESENTAR: viento → 4,1 > 2,0 (aumenta); aire húmedo encerrado → 0,6 < 2,0 (disminuye); oscuridad → 0,8 < 2,0 (disminuye). RAZONAR: el viento retira el vapor que rodea la hoja y acelera la pérdida; la bolsa satura el aire de humedad y frena la evaporación; sin luz los estomas tienden a cerrarse. RESOLVER: la respuesta es la opción que reúne estos tres efectos. VERIFICAR: la opción de la luz como único factor ignora las diferencias entre ramas iluminadas; la de la bolsa olvida que era transparente; la del ventilador propone un mecanismo que no ocurre.",
     "que_identificar": "Que cada rama difiere del control en una sola condición, y la dirección del cambio en cada caso.",
     "que_revisar": "Transpiración vegetal; estomas; factores que afectan la evaporación; diseño experimental con control.",
-    "refuerzo_ids": ["CIE-103","CIE-025"],
+    "refuerzo_ids": [
+      "CIE-103",
+      "CIE-025"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["plantas","transpiracion","estomas","indagacion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "plantas",
+      "transpiracion",
+      "estomas",
+      "indagacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reproduccion_desarrollo"
   },
   {
     "id": "CIE-144",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "biologia",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -276,17 +384,29 @@
     "explicacion": "LEER: la clave tiene tres pasos con dos alternativas cada uno; el animal tiene cuerpo segmentado, un par de patas por segmento, más de 30 patas y sin alas. COMPRENDER: se pide aplicar la clave en orden y nombrar el paso decisivo. INTERPRETAR: en el paso 1 la pregunta es el número de patas; con más de 30 se elige 1b (ocho o más) y se pasa al 3. REPRESENTAR: 1b → 3; en 3, 'ocho patas y cuerpo en dos partes' (3a) no coincide; 'más de ocho patas y muchos segmentos' (3b) sí coincide. RAZONAR: una clave dicotómica se recorre paso a paso; no se puede saltar al paso 2 porque ese camino es solo para animales de seis patas. RESOLVER: la respuesta es la opción que clasifica al animal como miriápodo por los pasos 1b y 3b. VERIFICAR: las opciones de insecto usan el paso 2, al que no se llega; la de arácnido ignora que 3a exige exactamente ocho patas.",
     "que_identificar": "El número de patas como criterio del paso 1 y la descripción del cuerpo en el paso 3.",
     "que_revisar": "Clasificación de los seres vivos; claves dicotómicas; características de insectos, arácnidos y miriápodos.",
-    "refuerzo_ids": ["CIE-013"],
+    "refuerzo_ids": [
+      "CIE-013"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["taxonomia","clave dicotomica","artropodos","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "taxonomia",
+      "clave dicotomica",
+      "artropodos",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "evolucion"
   },
   {
     "id": "CIE-145",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -299,13 +419,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Pez león y juveniles de peces nativos en un arrecife (2019-2023)",
-      "columnas": ["Año","Pez león (individuos/ha)","Juveniles nativos (individuos/100 m²)"],
+      "columnas": [
+        "Año",
+        "Pez león (individuos/ha)",
+        "Juveniles nativos (individuos/100 m²)"
+      ],
       "filas": [
-        ["2019",2,60],
-        ["2020",8,55],
-        ["2021",20,41],
-        ["2022",38,28],
-        ["2023",55,17]
+        [
+          "2019",
+          2,
+          60
+        ],
+        [
+          "2020",
+          8,
+          55
+        ],
+        [
+          "2021",
+          20,
+          41
+        ],
+        [
+          "2022",
+          38,
+          28
+        ],
+        [
+          "2023",
+          55,
+          17
+        ]
       ],
       "nota": "Durante esos años la temperatura del agua subió 0,8 °C y aumentó la pesca en la zona."
     },
@@ -351,17 +495,32 @@
     "explicacion": "LEER: en cinco años el pez león pasó de 2 a 55 individuos/ha y los juveniles nativos bajaron de 60 a 17 por 100 m²; la nota añade que la temperatura subió 0,8 °C y aumentó la pesca. COMPRENDER: se pide evaluar qué tan respaldada queda la hipótesis. INTERPRETAR: la tendencia opuesta de las dos columnas es coherente con ella. REPRESENTAR: pez león ↑ y juveniles ↓, pero también temperatura ↑ y pesca ↑. RAZONAR: tres factores cambiaron a la vez, así que la caída no puede atribuirse solo al pez león; para aislar su efecto hace falta un arrecife comparable sin pez león. RESOLVER: la respuesta es la opción que reconoce la coherencia con la hipótesis pero señala las variables confundidas y la necesidad de un control. VERIFICAR: demostrarla confunde correlación con causa; refutarla descarta al pez león sin pruebas; invalidar todo ignora la tendencia.",
     "que_identificar": "La tendencia opuesta de las dos columnas y la nota con las otras variables que cambiaron en el periodo.",
     "que_revisar": "Especies invasoras; correlación y causalidad; variables confundidas; grupo de control en estudios de campo.",
-    "refuerzo_ids": ["CIE-138","CIE-046"],
+    "refuerzo_ids": [
+      "CIE-138",
+      "CIE-046"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["ecosistemas","especies invasoras","pez leon","indagacion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ecosistemas",
+      "especies invasoras",
+      "pez leon",
+      "indagacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-146",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "biologia",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -374,9 +533,33 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Frailejones contados en diez cuadrantes de 1 m²",
-      "columnas": ["Cuadrante","1","2","3","4","5","6","7","8","9","10"],
+      "columnas": [
+        "Cuadrante",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
       "filas": [
-        ["Frailejones",3,5,4,6,2,4,5,3,4,4]
+        [
+          "Frailejones",
+          3,
+          5,
+          4,
+          6,
+          2,
+          4,
+          5,
+          3,
+          4,
+          4
+        ]
       ],
       "nota": "Los cuadrantes se ubicaron al azar dentro de los 500 m² del sector."
     },
@@ -422,17 +605,32 @@
     "explicacion": "LEER: diez cuadrantes de 1 m² con 3, 5, 4, 6, 2, 4, 5, 3, 4 y 4 frailejones; el sector mide 500 m². COMPRENDER: se pide estimar la población total y reconocer el supuesto del método. INTERPRETAR: los cuadrantes son una muestra al azar; la densidad de la muestra se extrapola al área total. REPRESENTAR: suma = 40 frailejones en 10 m² → densidad = 40 / 10 = 4 frailejones/m²; población ≈ 4 × 500 = 2 000. RAZONAR: la extrapolación solo es válida si los cuadrantes representan el sector, es decir, si las plantas están repartidas de manera parecida en toda el área. RESOLVER: la respuesta es la opción de 2 000 frailejones con el supuesto de representatividad. VERIFICAR: 40 es solo el conteo de la muestra; 20 000 multiplica sin dividir por los 10 m²; 200 usa un área de 50 m² en vez de 500 m².",
     "que_identificar": "El área total (500 m²), el área muestreada (10 m²) y el conteo total de la muestra (40).",
     "que_revisar": "Muestreo por cuadrantes; densidad poblacional; extrapolación y representatividad de una muestra.",
-    "refuerzo_ids": ["CIE-121","CIE-009"],
+    "refuerzo_ids": [
+      "CIE-121",
+      "CIE-009"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["ecologia","muestreo","densidad poblacional","paramo","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ecologia",
+      "muestreo",
+      "densidad poblacional",
+      "paramo",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ecologia"
   },
   {
     "id": "CIE-147",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -485,17 +683,30 @@
     "explicacion": "LEER: rueda de 10 m de radio, una vuelta cada 40 s, velocímetro fijo cerca de 1,6 m/s. COMPRENDER: se pide describir el movimiento en términos de velocidad, aceleración y fuerza. INTERPRETAR: la rapidez es constante, pero la trayectoria es circular, así que la dirección de la velocidad cambia. REPRESENTAR: v = 2πr / T = 2π·10 / 40 ≈ 1,57 m/s; a = v² / r ≈ 0,25 m/s² hacia el centro. RAZONAR: la velocidad es un vector; cambiar su dirección exige aceleración, y toda aceleración requiere una fuerza neta, aquí dirigida al centro (la ejercen la estructura y el asiento). RESOLVER: la respuesta es la opción con rapidez constante, velocidad cambiante y aceleración hacia el centro. VERIFICAR: las opciones sin aceleración o con velocidad constante confunden rapidez con velocidad; la de la fuerza hacia afuera describe una sensación, no la fuerza neta.",
     "que_identificar": "Que la rapidez se mantiene pero la trayectoria es circular, por lo que la dirección de la velocidad cambia.",
     "que_revisar": "Movimiento circular uniforme; velocidad como vector; aceleración centrípeta; fuerza neta en trayectorias curvas.",
-    "refuerzo_ids": ["CIE-061","CIE-029"],
+    "refuerzo_ids": [
+      "CIE-061",
+      "CIE-029"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["movimiento circular","aceleracion centripeta","velocidad","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "movimiento circular",
+      "aceleracion centripeta",
+      "velocidad",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "cinematica"
   },
   {
     "id": "CIE-148",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -508,12 +719,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Presión atmosférica y punto de ebullición del agua según la altitud",
-      "columnas": ["Lugar","Altitud (m)","Presión atmosférica (kPa)","Punto de ebullición del agua (°C)"],
+      "columnas": [
+        "Lugar",
+        "Altitud (m)",
+        "Presión atmosférica (kPa)",
+        "Punto de ebullición del agua (°C)"
+      ],
       "filas": [
-        ["Cartagena",0,101,100],
-        ["Medellín",1500,85,95],
-        ["Bogotá",2600,75,92],
-        ["Nevado del Ruiz (refugio)",4500,58,85]
+        [
+          "Cartagena",
+          0,
+          101,
+          100
+        ],
+        [
+          "Medellín",
+          1500,
+          85,
+          95
+        ],
+        [
+          "Bogotá",
+          2600,
+          75,
+          92
+        ],
+        [
+          "Nevado del Ruiz (refugio)",
+          4500,
+          58,
+          85
+        ]
       ],
       "nota": "Valores aproximados en un día típico."
     },
@@ -559,17 +795,31 @@
     "explicacion": "LEER: al aumentar la altitud baja la presión (101 → 75 kPa entre Cartagena y Bogotá) y baja el punto de ebullición (100 → 92 °C). COMPRENDER: se pide explicar por qué la cocción es más lenta en Bogotá aunque el agua hierva. INTERPRETAR: el agua hierve cuando la presión de su vapor iguala la del aire; con menos presión hierve a menor temperatura. REPRESENTAR: Cartagena: agua hirviendo a 100 °C; Bogotá: a 92 °C; el agua que hierve no sube más de temperatura. RAZONAR: los fríjoles se ablandan por efecto de la temperatura; a 92 °C el proceso es más lento, así que se necesita más tiempo (o una olla a presión). RESOLVER: la respuesta es la opción que relaciona menor presión, ebullición a 92 °C y cocción más lenta. VERIFICAR: la opción de los 92 °C 'más calientes' lee mal la tabla; la olla seca y la llama débil no explican por qué el agua hirviendo cocina más despacio.",
     "que_identificar": "La relación entre la columna de presión y la columna de punto de ebullición, y el dato de 92 °C en Bogotá.",
     "que_revisar": "Presión atmosférica y altitud; punto de ebullición y presión; ollas a presión; cambios de estado.",
-    "refuerzo_ids": ["CIE-111","CIE-130"],
+    "refuerzo_ids": [
+      "CIE-111",
+      "CIE-130"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["presion atmosferica","ebullicion","altitud","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "presion atmosferica",
+      "ebullicion",
+      "altitud",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fluidos_presion"
   },
   {
     "id": "CIE-149",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "fisica",
     "afirmacion": "Observa y relaciona patrones en los datos para evaluar las predicciones",
@@ -582,14 +832,35 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Estiramiento de un resorte según la masa colgada",
-      "columnas": ["Masa colgada (g)","Estiramiento (cm)"],
+      "columnas": [
+        "Masa colgada (g)",
+        "Estiramiento (cm)"
+      ],
       "filas": [
-        [100,2.0],
-        [200,4.0],
-        [300,6.1],
-        [400,7.9],
-        [500,10.0],
-        [800,19.5]
+        [
+          100,
+          2
+        ],
+        [
+          200,
+          4
+        ],
+        [
+          300,
+          6.1
+        ],
+        [
+          400,
+          7.9
+        ],
+        [
+          500,
+          10
+        ],
+        [
+          800,
+          19.5
+        ]
       ],
       "nota": "Al retirar la masa de 800 g el resorte quedó 2 cm más largo que al comienzo."
     },
@@ -635,17 +906,32 @@
     "explicacion": "LEER: estiramientos de 2,0; 4,0; 6,1; 7,9; 10,0 y 19,5 cm para 100, 200, 300, 400, 500 y 800 g; tras 800 g el resorte quedó deformado. COMPRENDER: se pide evaluar la predicción de proporcionalidad. INTERPRETAR: en una proporción directa la razón estiramiento/masa es constante. REPRESENTAR: 2,0/100 = 10,0/500 = 0,020 cm/g; 6,1/300 y 7,9/400 ≈ 0,020; 19,5/800 ≈ 0,024. RAZONAR: hasta 500 g la razón es constante dentro del error de medición (ley de Hooke); con 800 g el estiramiento supera los 16 cm esperados y el resorte no recupera su longitud: se superó el límite elástico. RESOLVER: la respuesta es la opción que acepta la predicción hasta 500 g y la rechaza para 800 g. VERIFICAR: negar todo exagera errores de 0,1 cm; aceptar todo ignora los 19,5 cm; limitarla a 200 g malinterpreta la proporcionalidad.",
     "que_identificar": "La razón constante entre estiramiento y masa en las cinco primeras filas y su ruptura en la fila de 800 g.",
     "que_revisar": "Ley de Hooke; proporcionalidad directa; límite elástico; error de medición.",
-    "refuerzo_ids": ["CIE-010","CIE-061"],
+    "refuerzo_ids": [
+      "CIE-010",
+      "CIE-061"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["ley de hooke","resortes","proporcionalidad","indagacion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ley de hooke",
+      "resortes",
+      "proporcionalidad",
+      "indagacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "fuerzas_newton"
   },
   {
     "id": "CIE-150",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "fisica",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -658,14 +944,42 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Regiones del espectro electromagnético",
-      "columnas": ["Región","Longitud de onda aproximada","Uso cotidiano"],
+      "columnas": [
+        "Región",
+        "Longitud de onda aproximada",
+        "Uso cotidiano"
+      ],
       "filas": [
-        ["Ondas de radio","1 m a varios km","Emisoras de radio"],
-        ["Microondas","1 mm a 30 cm","Horno microondas, wifi"],
-        ["Infrarrojo","700 nm a 1 mm","Control remoto del televisor"],
-        ["Luz visible","400 nm a 700 nm","Iluminación"],
-        ["Ultravioleta","10 nm a 400 nm","Lámparas para desinfectar"],
-        ["Rayos X","0,01 nm a 10 nm","Radiografías"]
+        [
+          "Ondas de radio",
+          "1 m a varios km",
+          "Emisoras de radio"
+        ],
+        [
+          "Microondas",
+          "1 mm a 30 cm",
+          "Horno microondas, wifi"
+        ],
+        [
+          "Infrarrojo",
+          "700 nm a 1 mm",
+          "Control remoto del televisor"
+        ],
+        [
+          "Luz visible",
+          "400 nm a 700 nm",
+          "Iluminación"
+        ],
+        [
+          "Ultravioleta",
+          "10 nm a 400 nm",
+          "Lámparas para desinfectar"
+        ],
+        [
+          "Rayos X",
+          "0,01 nm a 10 nm",
+          "Radiografías"
+        ]
       ],
       "nota": "1 nm = 0,000001 mm."
     },
@@ -711,17 +1025,31 @@
     "explicacion": "LEER: la tabla ordena seis regiones del espectro por longitud de onda, desde kilómetros (radio) hasta 0,01 nm (rayos X); el contexto dice que todas viajan igual de rápido y que la energía por paquete crece con la frecuencia. COMPRENDER: se pide identificar la radiación de mayor energía y justificarlo. INTERPRETAR: rapidez = frecuencia × longitud de onda; con rapidez fija, menor longitud de onda implica mayor frecuencia. REPRESENTAR: radio (λ grande, f pequeña, poca energía) … rayos X (λ mínima, f máxima, mucha energía). RAZONAR: la fila con menor longitud de onda es la de rayos X, así que es la de mayor frecuencia y energía. RESOLVER: la respuesta es la opción de los rayos X por su menor longitud de onda. VERIFICAR: la opción de la radio invierte la relación; la de las microondas y la de la luz visible se basan en el uso o en la visibilidad, no en la longitud de onda.",
     "que_identificar": "La relación inversa entre longitud de onda y frecuencia dada en el contexto y la fila con menor longitud de onda.",
     "que_revisar": "Ondas electromagnéticas; relación v = λ·f; energía y frecuencia; regiones del espectro.",
-    "refuerzo_ids": ["CIE-068","CIE-030"],
+    "refuerzo_ids": [
+      "CIE-068",
+      "CIE-030"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["ondas","espectro electromagnetico","frecuencia","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "ondas",
+      "espectro electromagnetico",
+      "frecuencia",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "energia_trabajo"
   },
   {
     "id": "CIE-151",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "fisica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -774,17 +1102,30 @@
     "explicacion": "LEER: rieles de acero de 25 m; el acero se alarga 0,000012 de su longitud por cada °C; la temperatura sube de 20 a 50 °C. COMPRENDER: se pide explicar la función del espacio entre rieles. INTERPRETAR: al subir la temperatura el riel se dilata; si no tiene adónde crecer, empuja al vecino. REPRESENTAR: ΔL = L × α × ΔT = 25 m × 0,000012 × 30 = 0,009 m = 9 mm por riel. RAZONAR: 9 mm parece poco, pero el acero es muy rígido y, sin junta, el esfuerzo acumulado en cientos de rieles puede deformar la vía; la separación da espacio para la dilatación. RESOLVER: la respuesta es la opción que calcula unos 9 mm y explica el riesgo de pandeo. VERIFICAR: la opción de 9 cm tiene un error de unidades; la de la contracción invierte el fenómeno; la de la vibración niega el efecto de la temperatura, que el cálculo muestra real.",
     "que_identificar": "El coeficiente de dilatación, la longitud del riel y el cambio de temperatura necesarios para estimar el alargamiento.",
     "que_revisar": "Dilatación térmica lineal; coeficiente de dilatación; conversión de unidades; aplicaciones en construcción.",
-    "refuerzo_ids": ["CIE-002","CIE-031"],
+    "refuerzo_ids": [
+      "CIE-002",
+      "CIE-031"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["dilatacion termica","calor","rieles","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "dilatacion termica",
+      "calor",
+      "rieles",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "calor_termodinamica"
   },
   {
     "id": "CIE-152",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -797,13 +1138,31 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Propiedades de los componentes y temperatura del vapor durante la destilación",
-      "columnas": ["Dato","Valor"],
+      "columnas": [
+        "Dato",
+        "Valor"
+      ],
       "filas": [
-        ["Punto de ebullición del etanol","78 °C"],
-        ["Punto de ebullición del agua","100 °C"],
-        ["Temperatura del vapor, minutos 4 a 14","se mantiene cerca de 78 °C"],
-        ["Temperatura del vapor, minutos 16 a 20","sube rápidamente hasta 100 °C"],
-        ["Temperatura del vapor, minutos 20 a 30","se mantiene cerca de 100 °C"]
+        [
+          "Punto de ebullición del etanol",
+          "78 °C"
+        ],
+        [
+          "Punto de ebullición del agua",
+          "100 °C"
+        ],
+        [
+          "Temperatura del vapor, minutos 4 a 14",
+          "se mantiene cerca de 78 °C"
+        ],
+        [
+          "Temperatura del vapor, minutos 16 a 20",
+          "sube rápidamente hasta 100 °C"
+        ],
+        [
+          "Temperatura del vapor, minutos 20 a 30",
+          "se mantiene cerca de 100 °C"
+        ]
       ],
       "nota": "Presión cercana a la del nivel del mar."
     },
@@ -849,17 +1208,31 @@
     "explicacion": "LEER: la mezcla es agua (hierve a 100 °C) y etanol (78 °C); el vapor se mantiene en 78 °C entre los minutos 4 y 14, sube a 100 °C hacia el minuto 20 y allí se estabiliza. COMPRENDER: se pide identificar qué se recoge en la primera meseta y justificarlo. INTERPRETAR: en una destilación cada componente sale cuando el vapor alcanza su punto de ebullición; una meseta indica que sale una sustancia casi pura. REPRESENTAR: 78 °C → etanol; 100 °C → agua. RAZONAR: el líquido de menor punto de ebullición se evapora primero, su vapor se condensa en el tubo frío y se recoge; cuando se agota, la temperatura sube hasta la del siguiente componente. RESOLVER: la respuesta es la opción que indica etanol por su menor punto de ebullición. VERIFICAR: las opciones de agua ignoran que el vapor está a 78 °C; la de la mezcla igual no explica las dos mesetas de temperatura.",
     "que_identificar": "La coincidencia entre la temperatura del vapor en la primera meseta (78 °C) y el punto de ebullición del etanol.",
     "que_revisar": "Separación de mezclas; destilación simple; punto de ebullición; curva de temperatura durante la destilación.",
-    "refuerzo_ids": ["CIE-003","CIE-023"],
+    "refuerzo_ids": [
+      "CIE-003",
+      "CIE-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["mezclas","destilacion","punto de ebullicion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "mezclas",
+      "destilacion",
+      "punto de ebullicion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "materia_mezclas"
   },
   {
     "id": "CIE-153",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "quimica",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -872,13 +1245,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Estado de los clavos después de siete días",
-      "columnas": ["Tubo","Condición","Óxido observado"],
+      "columnas": [
+        "Tubo",
+        "Condición",
+        "Óxido observado"
+      ],
       "filas": [
-        ["1","Clavo seco, en aire","Ninguno"],
-        ["2","Clavo en agua destilada abierta al aire","Poco"],
-        ["3","Clavo en agua con sal abierta al aire","Abundante"],
-        ["4","Clavo en agua hervida (sin aire disuelto) y cubierta con aceite","Ninguno"],
-        ["5","Clavo sumergido en aceite","Ninguno"]
+        [
+          "1",
+          "Clavo seco, en aire",
+          "Ninguno"
+        ],
+        [
+          "2",
+          "Clavo en agua destilada abierta al aire",
+          "Poco"
+        ],
+        [
+          "3",
+          "Clavo en agua con sal abierta al aire",
+          "Abundante"
+        ],
+        [
+          "4",
+          "Clavo en agua hervida (sin aire disuelto) y cubierta con aceite",
+          "Ninguno"
+        ],
+        [
+          "5",
+          "Clavo sumergido en aceite",
+          "Ninguno"
+        ]
       ],
       "nota": "El agua hervida pierde el oxígeno disuelto; la capa de aceite impide que entre aire."
     },
@@ -924,17 +1321,32 @@
     "explicacion": "LEER: sin óxido en aire seco (1), en agua sin oxígeno con aceite (4) y en aceite (5); poco óxido en agua destilada (2) y abundante en agua con sal (3); la ecuación es 4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃. COMPRENDER: se pide concluir qué condiciones se requieren. INTERPRETAR: cada tubo controla la presencia de agua y de oxígeno. REPRESENTAR: tubo 1: O₂ sin H₂O → nada; tubo 4: H₂O sin O₂ → nada; tubos 2 y 3: ambos → óxido, más con sal. RAZONAR: el óxido aparece solo cuando están presentes agua y oxígeno, los reactivos de la ecuación; la sal no es reactivo, pero hace al agua más conductora y acelera la corrosión. RESOLVER: la respuesta es la opción que exige agua y oxígeno juntos y señala la sal como acelerador. VERIFICAR: la sal como única condición ignora el tubo 2; el aceite reactivo contradice la nota; el agua sola ignora el tubo 4.",
     "que_identificar": "Qué tubos tienen agua, cuáles tienen oxígeno y en cuáles apareció óxido, comparados con los reactivos de la ecuación.",
     "que_revisar": "Reacciones de óxido-reducción; corrosión del hierro; reactivos necesarios; control de variables en un experimento.",
-    "refuerzo_ids": ["CIE-011","CIE-084"],
+    "refuerzo_ids": [
+      "CIE-011",
+      "CIE-084"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["oxidacion","corrosion","hierro","indagacion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "oxidacion",
+      "corrosion",
+      "hierro",
+      "indagacion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "reacciones_estequiometria"
   },
   {
     "id": "CIE-154",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -947,12 +1359,37 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Masa molar y punto de ebullición de algunos compuestos",
-      "columnas": ["Compuesto","Fórmula","Masa molar (g/mol)","Punto de ebullición (°C)"],
+      "columnas": [
+        "Compuesto",
+        "Fórmula",
+        "Masa molar (g/mol)",
+        "Punto de ebullición (°C)"
+      ],
       "filas": [
-        ["Etano","CH₃–CH₃",30,-89],
-        ["Metanol","CH₃–OH",32,65],
-        ["Propano","CH₃–CH₂–CH₃",44,-42],
-        ["Etanol","CH₃–CH₂–OH",46,78]
+        [
+          "Etano",
+          "CH₃–CH₃",
+          30,
+          -89
+        ],
+        [
+          "Metanol",
+          "CH₃–OH",
+          32,
+          65
+        ],
+        [
+          "Propano",
+          "CH₃–CH₂–CH₃",
+          44,
+          -42
+        ],
+        [
+          "Etanol",
+          "CH₃–CH₂–OH",
+          46,
+          78
+        ]
       ],
       "nota": "Valores a presión del nivel del mar."
     },
@@ -998,17 +1435,32 @@
     "explicacion": "LEER: etano (30 g/mol) hierve a –89 °C y metanol (32) a 65 °C; propano (44) a –42 °C y etanol (46) a 78 °C. COMPRENDER: se pide explicar puntos de ebullición tan distintos con masas parecidas. INTERPRETAR: lo que diferencia a cada pareja es el grupo –OH. REPRESENTAR: hidrocarburos (solo fuerzas de dispersión) → ebullición bajo cero; alcoholes (–OH, puentes de hidrógeno) → ebullición alta. RAZONAR: hervir es separar las moléculas unas de otras; cuanto más fuertes sean las atracciones entre ellas, más temperatura se necesita, y los puentes de hidrógeno son mucho más fuertes que las fuerzas de dispersión. RESOLVER: la respuesta es la opción que explica el fenómeno por los puentes de hidrógeno del grupo –OH. VERIFICAR: la masa no sirve porque el propano, más pesado, hierve bajo cero; romper enlaces o una reacción interna son cambios químicos, no un cambio de estado.",
     "que_identificar": "Que las parejas de la tabla tienen masas casi iguales y difieren solo por la presencia del grupo –OH.",
     "que_revisar": "Fuerzas intermoleculares; puentes de hidrógeno; fuerzas de dispersión; polaridad; punto de ebullición.",
-    "refuerzo_ids": ["CIE-082","CIE-094"],
+    "refuerzo_ids": [
+      "CIE-082",
+      "CIE-094"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["fuerzas intermoleculares","puentes de hidrogeno","punto de ebullicion","alcoholes","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "fuerzas intermoleculares",
+      "puentes de hidrogeno",
+      "punto de ebullicion",
+      "alcoholes",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "enlace"
   },
   {
     "id": "CIE-155",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "quimica",
     "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico",
@@ -1061,17 +1513,30 @@
     "explicacion": "LEER: dos montajes con la misma reacción; el abierto pasa de 150,0 a 149,2 g y el cerrado (con globo) se mantiene en 150,0 g; la ecuación produce CO₂ gaseoso. COMPRENDER: se pide explicar la diferencia de masa final. INTERPRETAR: el único producto que puede abandonar un vaso abierto es el gas CO₂. REPRESENTAR: abierto: reactivos (150,0 g) → productos en el vaso (149,2 g) + CO₂ en el aire (0,8 g); cerrado: reactivos (150,0 g) → productos + CO₂ en el globo (150,0 g). RAZONAR: la ley de conservación de la masa se cumple si se cuenta todo el sistema; la balanza del vaso abierto no 've' el gas que escapó, por eso parece perder masa. RESOLVER: la respuesta es la opción que atribuye los 0,8 g al CO₂ que escapó y explica la conservación en la botella cerrada. VERIFICAR: la materia no se destruye; los gases sí tienen masa; la balanza no estaba mal, porque la pérdida coincide con el gas que salió.",
     "que_identificar": "Que la reacción produce un gas y que solo el montaje abierto permite que ese gas escape.",
     "que_revisar": "Ley de conservación de la masa; sistemas abiertos y cerrados; productos gaseosos; lectura de ecuaciones químicas.",
-    "refuerzo_ids": ["CIE-084","CIE-112"],
+    "refuerzo_ids": [
+      "CIE-084",
+      "CIE-112"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["conservacion de la masa","reacciones quimicas","sistema cerrado","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "conservacion de la masa",
+      "reacciones quimicas",
+      "sistema cerrado",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "gases"
   },
   {
     "id": "CIE-156",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "quimica",
     "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, en patrones y en conceptos propios del conocimiento científico",
@@ -1089,7 +1554,24 @@
       "series": [
         {
           "nombre": "Temperatura de ebullición",
-          "valores": [["0",100.0],["30",100.5],["60",101.0],["100",101.8]]
+          "valores": [
+            [
+              "0",
+              100
+            ],
+            [
+              "30",
+              100.5
+            ],
+            [
+              "60",
+              101
+            ],
+            [
+              "100",
+              101.8
+            ]
+          ]
         }
       ]
     },
@@ -1135,17 +1617,31 @@
     "explicacion": "LEER: la gráfica muestra que el agua hierve a 100,0 °C sin sal y a 100,5; 101,0 y 101,8 °C con 30, 60 y 100 g de sal por litro. COMPRENDER: se pide juzgar la creencia de que la sal hace hervir el agua más rápido. INTERPRETAR: la sal disuelta eleva el punto de ebullición de forma pequeña pero sistemática. REPRESENTAR: sin sal, meta 100 °C; con 100 g/L, meta 101,8 °C; la misma estufa entrega calor al mismo ritmo. RAZONAR: si la temperatura que hay que alcanzar es mayor, el agua salada tarda igual o un poco más en hervir; la creencia confunde 'hervir más caliente' con 'hervir antes'. RESOLVER: la respuesta es la opción que indica que la sal eleva el punto de ebullición y por eso no acelera la ebullición. VERIFICAR: confirmar la creencia invierte la lógica del tiempo; decir que la gráfica no sirve ignora el efecto de la sal; hablar de 98 °C lee la gráfica al revés.",
     "que_identificar": "La tendencia creciente de las barras y su magnitud (menos de 2 °C) frente a la pregunta de rapidez.",
     "que_revisar": "Propiedades coligativas; elevación del punto de ebullición; soluciones; relación entre calor, temperatura y tiempo.",
-    "refuerzo_ids": ["CIE-033","CIE-111"],
+    "refuerzo_ids": [
+      "CIE-033",
+      "CIE-111"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["soluciones","punto de ebullicion","propiedades coligativas","barras","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "soluciones",
+      "punto de ebullicion",
+      "propiedades coligativas",
+      "barras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "soluciones"
   },
   {
     "id": "CIE-157",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Identifica las características de algunos fenómenos de la naturaleza basándose en el análisis de información y conceptos propios del conocimiento científico",
@@ -1158,13 +1654,31 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Niveles de sonido típicos",
-      "columnas": ["Fuente","Nivel (dB)"],
+      "columnas": [
+        "Fuente",
+        "Nivel (dB)"
+      ],
       "filas": [
-        ["Biblioteca silenciosa",40],
-        ["Conversación normal",60],
-        ["Tráfico pesado a 5 m",85],
-        ["Pito de bus a 5 m",100],
-        ["Concierto junto a los parlantes",110]
+        [
+          "Biblioteca silenciosa",
+          40
+        ],
+        [
+          "Conversación normal",
+          60
+        ],
+        [
+          "Tráfico pesado a 5 m",
+          85
+        ],
+        [
+          "Pito de bus a 5 m",
+          100
+        ],
+        [
+          "Concierto junto a los parlantes",
+          110
+        ]
       ],
       "nota": "Valores aproximados."
     },
@@ -1210,17 +1724,32 @@
     "explicacion": "LEER: la tabla da niveles de 40 a 110 dB; el contexto explica que cada 10 dB multiplican la intensidad por 10 y que 8 horas a 85 dB o más es riesgoso; el vendedor pasa 8 horas junto a tráfico pesado (85 dB). COMPRENDER: se pide juzgar su situación y aplicar correctamente la escala. INTERPRETAR: 85 dB por 8 horas coincide con el umbral de la norma. REPRESENTAR: +10 dB → ×10; +20 dB → ×100; +15 dB → ×10 × 10^0,5 ≈ ×30. RAZONAR: el vendedor está en el límite de riesgo; las comparaciones de intensidad deben hacerse con la regla de los 10 dB, no con restas ni dobles. RESOLVER: la respuesta es la opción que ubica al vendedor en el límite y aplica bien la escala (10 veces por 10 dB, unas 30 veces por 15 dB). VERIFICAR: las opciones que niegan el riesgo contradicen el umbral de 85 dB o la idea de exposición prolongada; la del 'doble de 40 dB' usa una regla inexistente y una escala lineal.",
     "que_identificar": "El umbral de la norma (85 dB, 8 horas), el nivel del tráfico (85 dB) y la regla de los 10 dB.",
     "que_revisar": "Sonido e intensidad; escala de decibeles (logarítmica); salud auditiva; contaminación sonora.",
-    "refuerzo_ids": ["CIE-030","CIE-117"],
+    "refuerzo_ids": [
+      "CIE-030",
+      "CIE-117"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts","ruido","decibeles","salud","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "ruido",
+      "decibeles",
+      "salud",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-158",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C2",
     "componente": "cts",
     "afirmacion": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades",
@@ -1238,7 +1767,32 @@
       "series": [
         {
           "nombre": "Índice UV",
-          "valores": [["7:00",1],["9:00",4],["11:00",9],["13:00",11],["15:00",6],["17:00",2]]
+          "valores": [
+            [
+              "7:00",
+              1
+            ],
+            [
+              "9:00",
+              4
+            ],
+            [
+              "11:00",
+              9
+            ],
+            [
+              "13:00",
+              11
+            ],
+            [
+              "15:00",
+              6
+            ],
+            [
+              "17:00",
+              2
+            ]
+          ]
         }
       ]
     },
@@ -1284,17 +1838,32 @@
     "explicacion": "LEER: el índice UV pasa de 1 a las 7:00 a 11 a las 13:00 y baja a 2 a las 17:00; de 8 en adelante es muy alto. COMPRENDER: se pide explicar la forma de la gráfica. INTERPRETAR: lo que cambia durante el día es la altura del Sol sobre el horizonte. REPRESENTAR: Sol bajo → rayos inclinados → recorrido largo por la atmósfera y energía repartida en más área; Sol alto → recorrido corto y energía concentrada. RAZONAR: la atmósfera, sobre todo el ozono, absorbe parte del UV; cuanto más aire atraviesan los rayos, más se atenúan, y un haz inclinado ilumina más superficie con la misma energía; por eso el máximo coincide con el Sol más alto. RESOLVER: la respuesta es la opción que explica el máximo por la verticalidad del Sol y el menor espesor de atmósfera. VERIFICAR: la temperatura del aire, la distancia al Sol y una 'apertura' del ozono no son mecanismos reales del ciclo diario.",
     "que_identificar": "La forma de la gráfica, con máximo al mediodía solar, y su relación con la altura del Sol.",
     "que_revisar": "Radiación ultravioleta; capa de ozono; ángulo de incidencia de la luz; protección solar y salud de la piel.",
-    "refuerzo_ids": ["CIE-070","CIE-117"],
+    "refuerzo_ids": [
+      "CIE-070",
+      "CIE-117"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts","radiacion ultravioleta","indice uv","salud","barras","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "radiacion ultravioleta",
+      "indice uv",
+      "salud",
+      "barras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-159",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C3",
     "componente": "cts",
     "afirmacion": "Deriva conclusiones para algunos fenómenos de la naturaleza basándose en conocimientos científicos y en la evidencia de su propia investigación y de la de otros",
@@ -1307,12 +1876,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Tiempo de reacción y distancia recorrida antes de frenar a 60 km/h",
-      "columnas": ["Alcohol en sangre (g/L)","Tiempo de reacción promedio (s)","Distancia recorrida antes de frenar (m)"],
+      "columnas": [
+        "Alcohol en sangre (g/L)",
+        "Tiempo de reacción promedio (s)",
+        "Distancia recorrida antes de frenar (m)"
+      ],
       "filas": [
-        [0.0,0.75,12.5],
-        [0.2,0.85,14.2],
-        [0.5,1.05,17.5],
-        [0.8,1.30,21.7]
+        [
+          0,
+          0.75,
+          12.5
+        ],
+        [
+          0.2,
+          0.85,
+          14.2
+        ],
+        [
+          0.5,
+          1.05,
+          17.5
+        ],
+        [
+          0.8,
+          1.3,
+          21.7
+        ]
       ],
       "nota": "La distancia se calcula como rapidez × tiempo de reacción; no incluye la distancia de frenado."
     },
@@ -1358,17 +1947,32 @@
     "explicacion": "LEER: a 0; 0,2; 0,5 y 0,8 g/L los tiempos de reacción son 0,75; 0,85; 1,05 y 1,30 s, y las distancias antes de frenar 12,5; 14,2; 17,5 y 21,7 m; la nota aclara que la distancia es rapidez × tiempo de reacción. COMPRENDER: se pide la conclusión que los datos respaldan. INTERPRETAR: cada aumento de alcohol alarga el tiempo de reacción, y por tanto la distancia recorrida antes de frenar. REPRESENTAR: 16,7 m/s × 0,75 s = 12,5 m; 16,7 × 1,30 = 21,7 m; diferencia ≈ 9,2 m. RAZONAR: el efecto es progresivo desde 0,2 g/L y se traduce en metros adicionales sin frenar, lo que eleva el riesgo de colisión. RESOLVER: la respuesta es la opción que describe el aumento progresivo y los cerca de 9 m extra con 0,8 g/L. VERIFICAR: la opción de 'solo desde 0,5' ignora el cambio ya visible en 0,2; la de los frenos contradice la nota; la que invalida el estudio no evalúa la tendencia.",
     "que_identificar": "El aumento sostenido del tiempo de reacción y la nota que define la distancia como rapidez × tiempo de reacción.",
     "que_revisar": "Tiempo de reacción; movimiento uniforme (d = v·t); efectos del alcohol en el sistema nervioso; seguridad vial.",
-    "refuerzo_ids": ["CIE-074","CIE-026"],
+    "refuerzo_ids": [
+      "CIE-074",
+      "CIE-026"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["cts","seguridad vial","alcohol","tiempo de reaccion","tabla","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "seguridad vial",
+      "alcohol",
+      "tiempo de reaccion",
+      "tabla",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "salud_tecnologia"
   },
   {
     "id": "CIE-160",
     "prueba": "ciencias_naturales",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la Guía de orientación Saber 11 2026-2 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "C1",
     "componente": "cts",
     "afirmacion": "Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud, así como las posibilidades de desarrollo para las comunidades",
@@ -1421,10 +2025,20 @@
     "explicacion": "LEER: según la cartelera, el celular contiene plomo, cadmio, cobre, oro y litio; en el relleno la humedad y los ácidos disuelven los metales hacia el agua subterránea; el plomo y el cadmio se acumulan y dañan nervios y riñones; la planta autorizada recupera los metales útiles y confina los tóxicos. COMPRENDER: se pide la razón científica más sólida para reciclar. INTERPRETAR: el argumento central es el riesgo de los metales pesados. REPRESENTAR: relleno → metales disueltos → agua contaminada → acumulación en el cuerpo → daño; planta → metales confinados o recuperados. RAZONAR: el espacio y el dinero son secundarios; la explosión del litio no aparece en la cartelera. RESOLVER: la respuesta es la opción que describe la ruta del plomo y el cadmio al agua y al cuerpo y su confinamiento en la planta. VERIFICAR: las opciones del espacio y del dinero no usan el riesgo descrito; la del litio añade información inexistente.",
     "que_identificar": "La cadena de puntos de la cartelera que va de los metales tóxicos del celular al daño en la salud.",
     "que_revisar": "Metales pesados y toxicidad; lixiviación en rellenos sanitarios; bioacumulación; gestión de residuos electrónicos.",
-    "refuerzo_ids": ["CIE-118","CIE-098"],
+    "refuerzo_ids": [
+      "CIE-118",
+      "CIE-098"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cts","residuos electronicos","metales pesados","reciclaje","afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cts",
+      "residuos electronicos",
+      "metales pesados",
+      "reciclaje",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_sostenibilidad"
   }
 ]

@@ -42,6 +42,7 @@ const TABLAS = {
   preguntas: { destino: 'preguntas', clave: 'id' },
   sesiones_docente: { destino: 'sesiones_docente', clave: 'id' },
   clases: { destino: 'clases', clave: 'id' },
+  fichas: { destino: 'fichas', clave: 'id' },
 }
 
 export async function sincronizar() {
@@ -58,7 +59,13 @@ export async function sincronizar() {
       if (!destino) { await db.cola.delete(item.id); continue }
       try {
         const fila = aFilaNube(item.tabla, item.datos)
-        const { error } = await supabase.from(destino.destino).upsert(fila, { onConflict: destino.clave })
+        let { error } = await supabase.from(destino.destino).upsert(fila, { onConflict: destino.clave })
+        if (error && /column .* does not exist|schema cache/i.test(error.message)) {
+          // La nube aún no tiene la migración 011 (subtema_id, tema_id, orden_opciones): se sube sin esas columnas
+          // para no perder el intento; el detalle por tema se recalcula desde la pregunta al descargar.
+          const { subtema_id, tema_id, orden_opciones, ...sinTemas } = fila
+          ;({ error } = await supabase.from(destino.destino).upsert(sinTemas, { onConflict: destino.clave }))
+        }
         if (error) {
           // Si la fila ya existe en la nube y la regla de seguridad no deja modificarla (por ejemplo, un
           // intento de otro estudiante reenviado desde la cuenta del docente), ya está subida: se descarta.
@@ -90,9 +97,10 @@ async function existeEnNube(destino, fila) {
 // Campos que no van a la nube o que cambian de forma.
 function aFilaNube(tabla, d) {
   const { sincronizado, semilla, ...resto } = d
-  if (tabla === 'usuarios') { const { pin_hash, demo, ruta_config, futuro, grupo_solicitado, ...u } = resto; return u } // ruta_config y futuro viajan por sus funciones (migraciones 005 y 006)
+  if (tabla === 'usuarios') { const { pin_hash, demo, ruta_config, futuro, grupo_solicitado, acudiente_nombre, autorizacion_acudiente, ...u } = resto; return u } // acudiente: se guarda en el insert del registro (migración 010) // ruta_config y futuro viajan por sus funciones (migraciones 005 y 006)
   if (tabla === 'preguntas') { const { editada_local, fecha_carga, fecha_edicion, ...p } = resto; return { ...p, actualizado: fecha_edicion ?? ahora() } }
   if (tabla === 'recursos') { const { editado_local, ...r } = resto; return r }
+  if (tabla === 'fichas') { const { editada_local, ...f } = resto; return f }
   if (tabla === 'sesiones') { const { con_pausas, ...s } = resto; return s } // la marca «con pausas» ya va dentro de config.pausas
   return resto
 }
@@ -130,6 +138,9 @@ export async function descargarDeNube(usuario) {
     }
     const { data: recursos } = await supabase.from('recursos').select('*')
     if (recursos) await db.recursos.bulkPut(recursos.map(r => ({ ...r, sincronizado: 1 })))
+    // Fichas del glosario editadas por el docente (mandan sobre la semilla). Si la tabla aún no existe en la nube (migración 011), se ignora.
+    const { data: fichas } = await supabase.from('fichas').select('*')
+    if (fichas) await db.fichas.bulkPut(fichas.map(f => ({ ...f, editada_local: true, sincronizado: 1 })))
   } catch (e) {
     set({ error: e.message })
   } finally {

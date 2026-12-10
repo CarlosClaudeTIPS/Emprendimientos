@@ -69,9 +69,11 @@
     "etiquetas": [
       "texto:LC-T30",
       "expositivo",
-      "historia"
+      "historia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-102",
@@ -143,9 +145,11 @@
     "etiquetas": [
       "texto:LC-T30",
       "expositivo",
-      "historia"
+      "historia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-103",
@@ -217,9 +221,11 @@
     "etiquetas": [
       "texto:LC-T30",
       "expositivo",
-      "historia"
+      "historia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "proposito_tono"
   },
   {
     "id": "LC-104",
@@ -291,9 +297,11 @@
     "etiquetas": [
       "texto:LC-T30",
       "expositivo",
-      "historia"
+      "historia",
+      "tema:expositivo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-105",
@@ -365,9 +373,11 @@
     "etiquetas": [
       "texto:LC-T31",
       "literario",
-      "fabula"
+      "fabula",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-106",
@@ -439,9 +449,11 @@
     "etiquetas": [
       "texto:LC-T31",
       "literario",
-      "fabula"
+      "fabula",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "figuras_retoricas"
   },
   {
     "id": "LC-107",
@@ -513,9 +525,11 @@
     "etiquetas": [
       "texto:LC-T31",
       "literario",
-      "fabula"
+      "fabula",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-108",
@@ -587,9 +601,11 @@
     "etiquetas": [
       "texto:LC-T31",
       "literario",
-      "fabula"
+      "fabula",
+      "tema:narrativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "intencion_contexto"
   },
   {
     "id": "LC-109",
@@ -703,9 +719,11 @@
       "texto:LC-T32",
       "discontinuo",
       "factura",
-      "tabla"
+      "tabla",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-110",
@@ -819,9 +837,11 @@
       "texto:LC-T32",
       "discontinuo",
       "factura",
-      "tabla"
+      "tabla",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-111",
@@ -935,9 +955,11 @@
       "texto:LC-T32",
       "discontinuo",
       "factura",
-      "tabla"
+      "tabla",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "secuencia_causa"
   },
   {
     "id": "LC-112",
@@ -1051,9 +1073,11 @@
       "texto:LC-T32",
       "discontinuo",
       "factura",
-      "tabla"
+      "tabla",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-113",
@@ -1125,9 +1149,11 @@
     "etiquetas": [
       "texto:LC-T33",
       "argumentativo",
-      "editorial"
+      "editorial",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-114",
@@ -1199,9 +1225,11 @@
     "etiquetas": [
       "texto:LC-T33",
       "argumentativo",
-      "editorial"
+      "editorial",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-115",
@@ -1273,9 +1301,11 @@
     "etiquetas": [
       "texto:LC-T33",
       "argumentativo",
-      "editorial"
+      "editorial",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "estructura_argumentativa"
   },
   {
     "id": "LC-116",
@@ -1347,9 +1377,11 @@
     "etiquetas": [
       "texto:LC-T33",
       "argumentativo",
-      "editorial"
+      "editorial",
+      "tema:argumentativo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   },
   {
     "id": "LC-117",
@@ -1479,9 +1511,11 @@
       "texto:LC-T34",
       "discontinuo",
       "infografia",
-      "barras"
+      "barras",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "localizar_informacion"
   },
   {
     "id": "LC-118",
@@ -1611,9 +1645,11 @@
       "texto:LC-T34",
       "discontinuo",
       "infografia",
-      "barras"
+      "barras",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "inferencias"
   },
   {
     "id": "LC-119",
@@ -1743,9 +1779,11 @@
       "texto:LC-T34",
       "discontinuo",
       "infografia",
-      "barras"
+      "barras",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "cohesion_coherencia"
   },
   {
     "id": "LC-120",
@@ -1875,8 +1913,10 @@
       "texto:LC-T34",
       "discontinuo",
       "infografia",
-      "barras"
+      "barras",
+      "tema:discontinuo"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "validez_argumentos"
   }
 ]

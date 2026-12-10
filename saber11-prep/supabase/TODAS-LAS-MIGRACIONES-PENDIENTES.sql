@@ -1,4 +1,4 @@
--- ═══ TODAS LAS MIGRACIONES PENDIENTES EN UN SOLO ARCHIVO (004 a 009) ═══
+-- ═══ TODAS LAS MIGRACIONES PENDIENTES EN UN SOLO ARCHIVO (004 a 011) ═══
 -- Pegar completo en Supabase → SQL Editor → New query → Run. Se puede ejecutar varias veces:
 -- cada política se borra antes de crearse y las columnas/funciones usan 'if not exists' / 'or replace'.
 -- Generado desde los archivos migracion-00X.sql; si cambian, regenerar.
@@ -120,3 +120,37 @@ language sql stable security definer set search_path = public as $$
 $$;
 grant execute on function grupos_abiertos() to anon, authenticated;
 
+-- ───────────────── migracion-010-acudiente.sql ─────────────────
+-- ─── Migración 010: autorización del padre, madre o acudiente (Ley 1581 de 2012) ───
+-- Ejecutar una vez en el SQL Editor de Supabase. Se puede volver a ejecutar sin daño.
+-- El registro de estudiantes (casi siempre menores de edad) guarda quién autoriza y cuándo.
+alter table perfiles add column if not exists acudiente_nombre text;
+alter table perfiles add column if not exists autorizacion_acudiente timestamptz;
+comment on column perfiles.acudiente_nombre is 'Nombre del padre, madre o acudiente que autorizó el registro (Ley 1581).';
+comment on column perfiles.autorizacion_acudiente is 'Fecha y hora en que se marcó la autorización en el formulario de registro.';
+-- La política de inserción del propio perfil (migración 002) no cambia: el estudiante solo crea
+-- su fila como pendiente y sin grupo; estas dos columnas viajan en ese mismo insert.
+-- Migración 011: temas y subtemas (práctica por tema), fichas de glosario.
+-- La taxonomía (content/temas.json) se siembra desde la app; aquí solo las columnas y la tabla de fichas.
+-- Ejecutar en Supabase → SQL Editor. Es idempotente.
+
+alter table preguntas add column if not exists subtema_id text;           -- null = sin clasificar
+create index if not exists preguntas_subtema on preguntas (subtema_id);
+
+alter table intentos add column if not exists subtema_id text, add column if not exists tema_id text,
+  add column if not exists orden_opciones text[];                          -- orden en que el estudiante vio las opciones (barajado)
+create index if not exists intentos_estudiante_subtema on intentos (estudiante_id, subtema_id);
+
+create table if not exists fichas (                                        -- glosario: una ficha por tema y por subtema
+  id text primary key,                                                     -- igual al id del tema o del subtema
+  nivel text not null check (nivel in ('tema','subtema')),
+  que_es text, para_que text,
+  formulas jsonb default '[]', ejemplo jsonb, errores_comunes jsonb default '[]',
+  estado text not null default 'borrador' check (estado in ('borrador','publicada')),
+  editada_por uuid, actualizado timestamptz default now()
+);
+alter table fichas enable row level security;
+drop policy if exists fichas_leer on fichas;
+create policy fichas_leer on fichas for select using (auth.role() = 'authenticated');
+drop policy if exists fichas_escribir on fichas;
+create policy fichas_escribir on fichas for all using (rol_actual() in ('docente','admin')) with check (rol_actual() in ('docente','admin'));

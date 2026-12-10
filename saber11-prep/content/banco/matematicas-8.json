@@ -94,7 +94,8 @@
       "tablas",
       "potencias"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "notacion_cientifica"
   },
   {
     "id": "MAT-122",
@@ -169,7 +170,8 @@
       "predial",
       "formulas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "perimetro_area_volumen"
   },
   {
     "id": "MAT-123",
@@ -275,7 +277,8 @@
       "argumentacion",
       "salud"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "muestreo_inferencia"
   },
   {
     "id": "MAT-124",
@@ -351,7 +354,8 @@
       "transporte",
       "fracciones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "razones_proporciones"
   },
   {
     "id": "MAT-125",
@@ -426,7 +430,8 @@
       "coordenadas",
       "transporte"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "geometria_analitica"
   },
   {
     "id": "MAT-126",
@@ -530,7 +535,8 @@
       "probabilidad_condicional",
       "fracciones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "probabilidad"
   },
   {
     "id": "MAT-127",
@@ -606,7 +612,8 @@
       "procedimiento",
       "compras"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-128",
@@ -730,7 +737,8 @@
       "comparacion",
       "deportes"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tablas_graficas"
   },
   {
     "id": "MAT-129",
@@ -806,7 +814,8 @@
       "unidades",
       "construccion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "unidades_escalas"
   },
   {
     "id": "MAT-130",
@@ -882,7 +891,8 @@
       "argumentacion",
       "finanzas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tendencia_central"
   },
   {
     "id": "MAT-131",
@@ -1006,7 +1016,8 @@
       "mareas",
       "funciones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "variacion_y_cambio"
   },
   {
     "id": "MAT-132",
@@ -1082,7 +1093,8 @@
       "fracciones",
       "pintura"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "razones_proporciones"
   },
   {
     "id": "MAT-133",
@@ -1157,7 +1169,8 @@
       "argumentacion",
       "construccion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   },
   {
     "id": "MAT-134",
@@ -1262,7 +1275,8 @@
       "posicion",
       "salud"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "dispersion"
   },
   {
     "id": "MAT-135",
@@ -1337,7 +1351,8 @@
       "punto_equilibrio",
       "emprendimiento"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "finanzas_basicas"
   },
   {
     "id": "MAT-136",
@@ -1412,7 +1427,8 @@
       "diagonales",
       "cometa"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "perimetro_area_volumen"
   },
   {
     "id": "MAT-137",
@@ -1516,7 +1532,8 @@
       "encuestas",
       "argumentacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-138",
@@ -1592,7 +1609,8 @@
       "ecuaciones",
       "conectividad"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "circunferencia"
   },
   {
     "id": "MAT-139",
@@ -1668,7 +1686,8 @@
       "venn",
       "clubes"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conteo"
   },
   {
     "id": "MAT-140",
@@ -1744,6 +1763,7 @@
       "lineal",
       "argumentacion"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   }
 ]

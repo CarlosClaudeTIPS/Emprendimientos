@@ -3,7 +3,11 @@
     "id": "SOC-082",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "etico_politico",
     "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación",
@@ -56,17 +60,30 @@
     "explicacion": "LEER: el contexto define el principio de distinción y narra cuatro hechos. COMPRENDER: se pregunta cuál de ellos va directamente contra ese principio. INTERPRETAR: el principio exige no usar bienes civiles con fines militares ni poner en peligro a la población civil. REPRESENTAR: se clasifica cada hecho: operación militar (A), consecuencia sufrida por civiles (C), mecanismo de protección (D), uso militar de un bien civil (B). RAZONAR: solo B convierte un bien civil en objetivo potencial. RESOLVER: la respuesta es B. VERIFICAR: la escuela aparece en la lista de bienes civiles del contexto, lo que confirma la elección.",
     "que_identificar": "La definición de principio de distinción (civiles y bienes civiles frente a objetivos militares) y cuál actor usa un bien civil con fines militares.",
     "que_revisar": "DIH básico: principios de distinción, proporcionalidad y precaución; diferencia entre DIH y derechos humanos.",
-    "refuerzo_ids": ["SOC-085", "SOC-093"],
+    "refuerzo_ids": [
+      "SOC-085",
+      "SOC-093"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["dih", "derechos_humanos", "conflicto_armado", "convivencia"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "dih",
+      "derechos_humanos",
+      "conflicto_armado",
+      "convivencia"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conflicto_y_paz"
   },
   {
     "id": "SOC-083",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "etico_politico",
     "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación",
@@ -119,17 +136,31 @@
     "explicacion": "LEER: el artículo 13 tiene dos partes: igualdad ante la ley y deber de promover igualdad real con medidas para grupos discriminados. COMPRENDER: se pide la justificación constitucional de reservar cargos. INTERPRETAR: la segunda parte del artículo habilita tratos diferenciados para corregir desventajas (igualdad material). REPRESENTAR: igualdad formal (mismo trato) frente a igualdad material (trato que corrige desventajas). RAZONAR: A ignora el fundamento jurídico, B se queda con la igualdad formal, C exagera el alcance. RESOLVER: D. VERIFICAR: la medida es limitada (5 de 50) y mantiene los requisitos, coherente con una acción afirmativa razonable.",
     "que_identificar": "La segunda frase del artículo 13 (igualdad real y efectiva y medidas a favor de grupos discriminados) y las características de la medida (reserva parcial, mismos requisitos).",
     "que_revisar": "Estado Social de Derecho; igualdad formal frente a igualdad material; acciones afirmativas y sus límites.",
-    "refuerzo_ids": ["SOC-095", "SOC-030"],
+    "refuerzo_ids": [
+      "SOC-095",
+      "SOC-030"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["igualdad", "acciones_afirmativas", "discapacidad", "estado_social_de_derecho", "constitucion"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "igualdad",
+      "acciones_afirmativas",
+      "discapacidad",
+      "estado_social_de_derecho",
+      "constitucion"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-084",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "etico_politico",
     "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación",
@@ -182,17 +213,31 @@
     "explicacion": "LEER: el contexto da los criterios de los tipos I, II y III y describe un caso. COMPRENDER: se pide la actuación que corresponde según la ruta. INTERPRETAR: burlas durante dos meses, casi a diario, por un grupo de mensajería = ciberacoso repetido; la inasistencia muestra afectación. REPRESENTAR: se contrastan los datos con cada tipo: no es esporádico (no tipo I), no se describe un delito (no tipo III). RAZONAR: la repetición y el daño sin incapacidad encajan en el tipo II. RESOLVER: A. VERIFICAR: D queda descartada porque la ley menciona el ciberacoso, que por definición ocurre en medios digitales.",
     "que_identificar": "Los criterios de cada tipo de situación y los datos del caso: repetición (dos meses), medio digital y afectación de Yeison.",
     "que_revisar": "Ley 1620 de 2013: comité escolar de convivencia, Ruta de Atención Integral y protocolos por tipo de situación; discriminación por origen regional.",
-    "refuerzo_ids": ["SOC-087", "SOC-032"],
+    "refuerzo_ids": [
+      "SOC-087",
+      "SOC-032"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["convivencia_escolar", "ley_1620", "ciberacoso", "discriminacion", "diversidad"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "convivencia_escolar",
+      "ley_1620",
+      "ciberacoso",
+      "discriminacion",
+      "diversidad"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "convivencia_conflicto"
   },
   {
     "id": "SOC-085",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "historia_cultura",
     "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales",
@@ -205,8 +250,40 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Algunos hitos de la protección de las personas",
-      "columnas": ["Año", "Hecho"],
-      "filas": [["1864", "Primer Convenio de Ginebra: protección de los soldados heridos en campaña"], ["1948", "La Asamblea General de la ONU adopta la Declaración Universal de Derechos Humanos, tras la Segunda Guerra Mundial"], ["1949", "Se adoptan los cuatro Convenios de Ginebra, base del DIH actual"], ["1977", "Protocolos adicionales; el Protocolo II trata los conflictos armados no internacionales"], ["1989", "La ONU adopta la Convención sobre los Derechos del Niño"], ["1991", "Se promulga la Constitución Política de Colombia"], ["1995", "Colombia se adhiere al Protocolo II adicional a los Convenios de Ginebra"]],
+      "columnas": [
+        "Año",
+        "Hecho"
+      ],
+      "filas": [
+        [
+          "1864",
+          "Primer Convenio de Ginebra: protección de los soldados heridos en campaña"
+        ],
+        [
+          "1948",
+          "La Asamblea General de la ONU adopta la Declaración Universal de Derechos Humanos, tras la Segunda Guerra Mundial"
+        ],
+        [
+          "1949",
+          "Se adoptan los cuatro Convenios de Ginebra, base del DIH actual"
+        ],
+        [
+          "1977",
+          "Protocolos adicionales; el Protocolo II trata los conflictos armados no internacionales"
+        ],
+        [
+          "1989",
+          "La ONU adopta la Convención sobre los Derechos del Niño"
+        ],
+        [
+          "1991",
+          "Se promulga la Constitución Política de Colombia"
+        ],
+        [
+          "1995",
+          "Colombia se adhiere al Protocolo II adicional a los Convenios de Ginebra"
+        ]
+      ],
       "nota": "Cronología simplificada con fines escolares."
     },
     "enunciado": "¿Cuál afirmación es coherente con la cronología?",
@@ -251,17 +328,31 @@
     "explicacion": "LEER: la tabla ordena siete hechos por año. COMPRENDER: se pide la afirmación coherente con ese orden. INTERPRETAR: hay que distinguir la creación de un instrumento (1977) de la adhesión de Colombia (1995), y el primer Convenio (1864) de los cuatro Convenios (1949). REPRESENTAR: se ubica 1991 en la línea: antes están 1864, 1948, 1949, 1977 y 1989; después, 1995. RAZONAR: A falla en la guerra, B y D invierten el orden. RESOLVER: C. VERIFICAR: 1948 y 1989 son menores que 1991.",
     "que_identificar": "Los años de la Declaración (1948), la Convención (1989), la Constitución (1991), los Convenios (1949) y la adhesión al Protocolo II (1995).",
     "que_revisar": "Ubicación temporal de los instrumentos de derechos humanos y DIH; diferencia entre adoptar un tratado y adherirse a él.",
-    "refuerzo_ids": ["SOC-082", "SOC-003"],
+    "refuerzo_ids": [
+      "SOC-082",
+      "SOC-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["derechos_humanos", "dih", "cronologia", "constitucion_1991", "tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "derechos_humanos",
+      "dih",
+      "cronologia",
+      "constitucion_1991",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "constitucion_1991"
   },
   {
     "id": "SOC-086",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S1",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales",
@@ -314,17 +405,30 @@
     "explicacion": "LEER: el contexto da la extensión (27 km²), la llegada de productos por mar o aire, el relleno casi lleno, el costo de sacar la basura y los arrecifes. COMPRENDER: se pide una característica del espacio que agrave el problema frente a un municipio continental con igual población. INTERPRETAR: los datos remiten a tamaño, aislamiento y entorno marino. REPRESENTAR: problema (residuos) ↔ rasgo del espacio (isla pequeña, rodeada de mar). RAZONAR: A no se apoya en datos, C contradice el enunciado, D es falsa. RESOLVER: B. VERIFICAR: la campaña de consumo responsable tiene sentido justamente porque reducir residuos en origen es clave cuando no hay espacio para disponerlos.",
     "que_identificar": "Los rasgos físicos de la isla (extensión pequeña, aislamiento, entorno marino) y cómo se conectan con la disposición de residuos.",
     "que_revisar": "Región insular de Colombia; relación entre problemas ambientales y características del espacio; consumo responsable (reducir, reutilizar, reciclar).",
-    "refuerzo_ids": ["SOC-097", "SOC-063"],
+    "refuerzo_ids": [
+      "SOC-097",
+      "SOC-063"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["consumo_responsable", "residuos", "region_insular", "ambiente"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "consumo_responsable",
+      "residuos",
+      "region_insular",
+      "ambiente"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-087",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "etico_politico",
     "afirmacion": "Comprende perspectivas de distintos actores y grupos sociales",
@@ -377,17 +481,30 @@
     "explicacion": "LEER: tres actores opinan sobre cómo distribuir un recurso insuficiente. COMPRENDER: se pide la diferencia entre la madre y el personero. INTERPRETAR: la madre usa el criterio de necesidad; el personero, el de igualdad y el efecto emocional de ser señalado. REPRESENTAR: madre → equidad/prioridad; personero → igualdad/no estigmatización; nutricionista → suficiencia nutricional. RAZONAR: A inventa un desacuerdo sobre hechos, B atribuye mal las posiciones, C opina en vez de comparar. RESOLVER: D. VERIFICAR: la opción A se puede sustentar con una frase de cada actor.",
     "que_identificar": "El criterio de justicia que usa cada actor: necesidad (madre), igualdad de trato (personero) y suficiencia (nutricionista).",
     "que_revisar": "Comparar perspectivas sin tomar partido; diferencia entre igualdad y equidad en la distribución de recursos.",
-    "refuerzo_ids": ["SOC-083", "SOC-090"],
+    "refuerzo_ids": [
+      "SOC-083",
+      "SOC-090"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["dilemas_eticos", "equidad", "convivencia_escolar", "perspectivas"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "dilemas_eticos",
+      "equidad",
+      "convivencia_escolar",
+      "perspectivas"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-088",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "etico_politico",
     "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
@@ -440,17 +557,31 @@
     "explicacion": "LEER: la cadena relaciona la llegada de extranjeros con más robos y pide no arrendarles ni darles trabajo, sin fuentes. COMPRENDER: se pregunta por el prejuicio. INTERPRETAR: un prejuicio es un juicio negativo previo sobre un grupo; aquí se asocia la nacionalidad con la delincuencia. REPRESENTAR: premisa sin datos → culpa colectiva → exclusión. RAZONAR: B señala una afirmación sin fuente pero no el prejuicio; C confunde intención y contenido; D generaliza sobre las redes. RESOLVER: A. VERIFICAR: la frase “todos sabemos de dónde vienen los ladrones” confirma la generalización por origen.",
     "que_identificar": "La frase que asocia nacionalidad con delito y la ausencia de fuentes; la propuesta de exclusión.",
     "que_revisar": "Prejuicio, estereotipo y discriminación; señales de desinformación (urgencia, ausencia de fuentes, llamados a compartir).",
-    "refuerzo_ids": ["SOC-089", "SOC-072"],
+    "refuerzo_ids": [
+      "SOC-089",
+      "SOC-072"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["desinformacion", "discriminacion", "migracion", "prejuicios", "medios"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "desinformacion",
+      "discriminacion",
+      "migracion",
+      "prejuicios",
+      "medios"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-089",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "etico_politico",
     "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
@@ -466,8 +597,40 @@
       "eje_x": "Respuesta",
       "eje_y": "Porcentaje de encuestados",
       "series": [
-        { "nombre": "Encuesta en redes de la emisora (1.200 votos)", "valores": [["Rechaza", 78], ["Apoya", 22], ["No sabe", 0]] },
-        { "nombre": "Encuesta aleatoria de la universidad (600 adultos)", "valores": [["Rechaza", 45], ["Apoya", 41], ["No sabe", 14]] }
+        {
+          "nombre": "Encuesta en redes de la emisora (1.200 votos)",
+          "valores": [
+            [
+              "Rechaza",
+              78
+            ],
+            [
+              "Apoya",
+              22
+            ],
+            [
+              "No sabe",
+              0
+            ]
+          ]
+        },
+        {
+          "nombre": "Encuesta aleatoria de la universidad (600 adultos)",
+          "valores": [
+            [
+              "Rechaza",
+              45
+            ],
+            [
+              "Apoya",
+              41
+            ],
+            [
+              "No sabe",
+              14
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál es la principal limitación de la encuesta de la emisora para sostener el titular?",
@@ -512,17 +675,31 @@
     "explicacion": "LEER: la emisora generaliza a todo el municipio un resultado de 1.200 votos voluntarios; la universidad encuestó a 600 personas al azar. COMPRENDER: se pide la principal limitación de la primera fuente para sostener el titular. INTERPRETAR: la gráfica muestra 78 % frente a 45 % de rechazo: los métodos producen resultados muy distintos. REPRESENTAR: selección voluntaria (sesgo) frente a selección aleatoria (representativa). RAZONAR: A se contradice con la encuesta de 600 personas; B descalifica sin evidencia; D lee mal la gráfica. RESOLVER: C. VERIFICAR: si el tamaño fuera la clave, la encuesta de la universidad sería peor; como es más representativa, la limitación está en la autoselección.",
     "que_identificar": "Cómo se eligieron los participantes de cada encuesta y los porcentajes de rechazo en ambas series.",
     "que_revisar": "Representatividad de una muestra; sesgo de autoselección; uso de encuestas en medios y formación de la opinión pública.",
-    "refuerzo_ids": ["SOC-088", "SOC-037"],
+    "refuerzo_ids": [
+      "SOC-088",
+      "SOC-037"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["opinion_publica", "medios", "encuestas", "fuentes", "barras"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "opinion_publica",
+      "medios",
+      "encuestas",
+      "fuentes",
+      "barras"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-090",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende perspectivas de distintos actores y grupos sociales",
@@ -575,17 +752,31 @@
     "explicacion": "LEER: cuatro actores con intereses distintos: sustento (mineros), seguridad jurídica (empresa), agua limpia (campesinos), legalidad, ambiente e ingresos (Estado). COMPRENDER: se busca la propuesta que responda a todos. INTERPRETAR: los campesinos no rechazan la minería, solo el mercurio; el Estado tiene tres objetivos. REPRESENTAR: se revisa, propuesta por propuesta, qué actor queda sin respuesta. RAZONAR: A deja fuera a los mineros; C, a mineros y empresa, y además malinterpreta a los campesinos; D deja fuera a campesinos, empresa y Estado. RESOLVER: B. VERIFICAR: B incluye un elemento para cada actor: área cedida, operación legal, eliminación del mercurio y monitoreo participativo.",
     "que_identificar": "El interés central de cada actor y, en especial, el matiz de los campesinos (no se oponen a la minería, sino al mercurio).",
     "que_revisar": "Análisis de actores en conflictos socioambientales; relación entre intereses y propuestas de solución; formalización minera.",
-    "refuerzo_ids": ["SOC-069", "SOC-040"],
+    "refuerzo_ids": [
+      "SOC-069",
+      "SOC-040"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["mineria", "conflictos_socioambientales", "actores", "agua", "perspectivas"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "mineria",
+      "conflictos_socioambientales",
+      "actores",
+      "agua",
+      "perspectivas"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-091",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende perspectivas de distintos actores y grupos sociales",
@@ -638,17 +829,31 @@
     "explicacion": "LEER: el gobernador describe la laguna como casa de los espíritus del agua; el operador, como paisaje hermoso y fuente de empleo. COMPRENDER: se pide qué explica la diferencia. INTERPRETAR: cada uno parte de una manera de entender la naturaleza (cosmovisión). REPRESENTAR: cabildo → territorio sagrado, equilibrio; operador → recurso, ingresos. RAZONAR: A y B suponen algo no dicho; C contradice el texto. RESOLVER: D. VERIFICAR: D se sustenta con palabras de ambos actores (“espíritus del agua”, “ingresos y empleo”).",
     "que_identificar": "Las expresiones que revelan la visión de cada actor sobre la laguna.",
     "que_revisar": "Cosmovisión, diversidad cultural y territorio; cómo las creencias y los roles sociales influyen en las posiciones.",
-    "refuerzo_ids": ["SOC-043", "SOC-024"],
+    "refuerzo_ids": [
+      "SOC-043",
+      "SOC-024"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["cosmovision", "pueblos_indigenas", "turismo", "diversidad", "territorio"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "cosmovision",
+      "pueblos_indigenas",
+      "turismo",
+      "diversidad",
+      "territorio"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-092",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "historia_cultura",
     "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
@@ -701,17 +906,30 @@
     "explicacion": "LEER: el acta es de marzo de 2018 y habla de excombatientes en reincorporación, un espacio territorial, proyectos productivos y víctimas. COMPRENDER: se pide el contexto histórico y político del documento. INTERPRETAR: estos elementos son propios del periodo posterior al Acuerdo de Paz de 2016. REPRESENTAR: se ubican las opciones en una línea de tiempo: 1958-1974, 1990-1991, 2003-2006, 2016 en adelante. RAZONAR: solo el periodo posterior a 2016 contiene 2018 y la figura de los espacios territoriales. RESOLVER: A. VERIFICAR: la petición de cumplir “lo acordado sobre vías y proyectos productivos” encaja con los compromisos de implementación del Acuerdo.",
     "que_identificar": "La fecha del acta y los términos clave: reincorporación, espacio territorial, proyectos productivos, víctimas.",
     "que_revisar": "Procesos de paz en Colombia y sus periodos; contextualización de fuentes primarias por fecha y vocabulario.",
-    "refuerzo_ids": ["SOC-093", "SOC-073"],
+    "refuerzo_ids": [
+      "SOC-093",
+      "SOC-073"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["memoria_historica", "reconciliacion", "acuerdo_de_paz", "fuentes_primarias"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "memoria_historica",
+      "reconciliacion",
+      "acuerdo_de_paz",
+      "fuentes_primarias"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conflicto_y_paz"
   },
   {
     "id": "SOC-093",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "historia_cultura",
     "afirmacion": "Comprende perspectivas de distintos actores y grupos sociales",
@@ -764,17 +982,31 @@
     "explicacion": "LEER: tres voces sobre un proyecto restaurativo. COMPRENDER: se pide una comparación adecuada (semejanzas y diferencias). INTERPRETAR: lideresa → acepta con condición de verdad; excombatiente → dispuesto a reparar y contar, pide seguridad; joven → prioriza el futuro y la no repetición. REPRESENTAR: tabla mental actor / acepta el proyecto / prioridad. RAZONAR: A y B distorsionan lo dicho; D generaliza con estereotipos. RESOLVER: C. VERIFICAR: cada parte de C se apoya en una frase textual (“no nos cuentan”, “garantías”, “que no se repita”).",
     "que_identificar": "El punto en común de las tres voces y la prioridad de cada una (verdad, seguridad, no repetición).",
     "que_revisar": "Memoria histórica, justicia restaurativa y derechos de las víctimas (verdad, justicia, reparación y garantías de no repetición).",
-    "refuerzo_ids": ["SOC-092", "SOC-008"],
+    "refuerzo_ids": [
+      "SOC-092",
+      "SOC-008"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["memoria_historica", "reconciliacion", "victimas", "perspectivas", "derechos_humanos"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "memoria_historica",
+      "reconciliacion",
+      "victimas",
+      "perspectivas",
+      "derechos_humanos"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "conflicto_y_paz"
   },
   {
     "id": "SOC-094",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S2",
     "componente": "historia_cultura",
     "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos",
@@ -827,17 +1059,31 @@
     "explicacion": "LEER: la columna se opone al ingreso de las mujeres a la universidad. COMPRENDER: se pide el prejuicio que la sustenta. INTERPRETAR: el autor atribuye a la “naturaleza” femenina menor capacidad racional y una misión doméstica. REPRESENTAR: premisa (las mujeres son menos racionales y su lugar es el hogar) → conclusión (no deben ir a la universidad). RAZONAR: A y C distorsionan el alcance del argumento; D confunde contexto con justificación. RESOLVER: B. VERIFICAR: sin esa premisa, el argumento del columnista no se sostiene; por eso es el prejuicio que lo sustenta.",
     "que_identificar": "Las frases que atribuyen a la naturaleza femenina rasgos y roles (sensibilidad, “corazón y no razón”, hogar).",
     "que_revisar": "Prejuicios y estereotipos de género; historia del acceso de las mujeres a la educación y a la ciudadanía en Colombia.",
-    "refuerzo_ids": ["SOC-035", "SOC-054"],
+    "refuerzo_ids": [
+      "SOC-035",
+      "SOC-054"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["genero", "igualdad", "educacion_mujeres", "prejuicios", "historia_colombia"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "genero",
+      "igualdad",
+      "educacion_mujeres",
+      "prejuicios",
+      "historia_colombia"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-095",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "etico_politico",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -850,8 +1096,33 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Aspirantes, admitidos y deserción según origen del estudiante",
-      "columnas": ["Indicador", "Municipios urbanos", "Municipios rurales"],
-      "filas": [["Porcentaje del total de aspirantes", "70 %", "30 %"], ["Porcentaje del total de admitidos", "88 %", "12 %"], ["Deserción en el primer año", "15 %", "32 %"], ["Principal causa de deserción declarada", "Bajo rendimiento académico", "Costos de vivienda y transporte en la ciudad"]],
+      "columnas": [
+        "Indicador",
+        "Municipios urbanos",
+        "Municipios rurales"
+      ],
+      "filas": [
+        [
+          "Porcentaje del total de aspirantes",
+          "70 %",
+          "30 %"
+        ],
+        [
+          "Porcentaje del total de admitidos",
+          "88 %",
+          "12 %"
+        ],
+        [
+          "Deserción en el primer año",
+          "15 %",
+          "32 %"
+        ],
+        [
+          "Principal causa de deserción declarada",
+          "Bajo rendimiento académico",
+          "Costos de vivienda y transporte en la ciudad"
+        ]
+      ],
       "nota": "Datos ilustrativos."
     },
     "enunciado": "De acuerdo con la tabla, ¿cuál análisis considera los efectos de la propuesta en distintas dimensiones?",
@@ -896,17 +1167,31 @@
     "explicacion": "LEER: los rurales son el 30 % de los aspirantes pero el 12 % de los admitidos; su deserción es 32 % y se debe a costos. COMPRENDER: se pide un análisis de efectos en varias dimensiones. INTERPRETAR: la reserva actúa sobre el ingreso (educativa/social), pero la permanencia depende de lo económico. REPRESENTAR: intervención → más acceso → riesgo de deserción por costos → necesidad de apoyos. RAZONAR: A lee mal la tabla, B confunde acceso con permanencia, C opina. RESOLVER: D. VERIFICAR: D usa las cuatro filas de la tabla.",
     "que_identificar": "La brecha entre aspirantes y admitidos rurales y la causa económica de su deserción.",
     "que_revisar": "Acciones afirmativas; efectos de una política en distintas dimensiones (educativa, social, económica); acceso frente a permanencia.",
-    "refuerzo_ids": ["SOC-083", "SOC-079"],
+    "refuerzo_ids": [
+      "SOC-083",
+      "SOC-079"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["acciones_afirmativas", "educacion", "ruralidad", "multidimensional", "tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "acciones_afirmativas",
+      "educacion",
+      "ruralidad",
+      "multidimensional",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-096",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "etico_politico",
     "afirmacion": "Evalúa usos sociales de las ciencias sociales",
@@ -919,8 +1204,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Resultados de la votación del consejo estudiantil (30 representantes)",
-      "columnas": ["Opción", "Votos como primera preferencia", "Segunda preferencia de esos mismos votantes"],
-      "filas": [["Cancha", 12, "Biblioteca: 9 · Huerta: 3"], ["Biblioteca", 10, "Cancha: 4 · Huerta: 6"], ["Huerta", 8, "Biblioteca: 7 · Cancha: 1"]],
+      "columnas": [
+        "Opción",
+        "Votos como primera preferencia",
+        "Segunda preferencia de esos mismos votantes"
+      ],
+      "filas": [
+        [
+          "Cancha",
+          12,
+          "Biblioteca: 9 · Huerta: 3"
+        ],
+        [
+          "Biblioteca",
+          10,
+          "Cancha: 4 · Huerta: 6"
+        ],
+        [
+          "Huerta",
+          8,
+          "Biblioteca: 7 · Cancha: 1"
+        ]
+      ],
       "nota": "Segunda vuelta: se elimina la opción con menos votos y sus votos pasan a la segunda preferencia de cada votante."
     },
     "enunciado": "¿Cuál análisis sobre el uso de las reglas de decisión en este caso es correcto?",
@@ -965,17 +1270,31 @@
     "explicacion": "LEER: la tabla da primeras y segundas preferencias; la nota explica la segunda vuelta. COMPRENDER: se pide evaluar la afirmación y el uso de las reglas. INTERPRETAR: pluralidad = más votos, aunque no sea mayoría; mayoría absoluta = más de 15. REPRESENTAR: segunda vuelta: se elimina la huerta (8) y se reparten 7 a biblioteca y 1 a cancha. RAZONAR: cancha 13, biblioteca 17: el ganador cambia según la regla. RESOLVER: A. VERIFICAR: 13 + 17 = 30 votos, todos contados.",
     "que_identificar": "Los votos de primera preferencia, la segunda preferencia de quienes votaron por la huerta y el total de 30 representantes.",
     "que_revisar": "Reglas de decisión colectiva (pluralidad, mayoría absoluta, segunda vuelta, consenso) y su efecto en los resultados.",
-    "refuerzo_ids": ["SOC-042", "SOC-039"],
+    "refuerzo_ids": [
+      "SOC-042",
+      "SOC-039"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["deliberacion", "decisiones_colectivas", "gobierno_escolar", "sistemas_de_votacion", "tabla"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "deliberacion",
+      "decisiones_colectivas",
+      "gobierno_escolar",
+      "sistemas_de_votacion",
+      "tabla"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "convivencia_conflicto"
   },
   {
     "id": "SOC-097",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "etico_politico",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -1028,17 +1347,30 @@
     "explicacion": "LEER: 14 prendas al año, 7 usos por prenda, precios de $15.000 frente a $45.000, pagos bajos en talleres y ropa en rellenos. COMPRENDER: se pide relacionar dimensiones. INTERPRETAR: precio (económica), residuos (ambiental), condiciones de trabajo (social). REPRESENTAR: precio bajo → más compras y menos usos → más residuos; precio bajo ← salarios bajos. RAZONAR: A y D dejan dimensiones por fuera; B generaliza. RESOLVER: C. VERIFICAR: cada eslabón de C tiene un dato que lo respalda en el contexto.",
     "que_identificar": "Los datos de precio, cantidad de compras, usos por prenda, condiciones laborales y destino de la ropa.",
     "que_revisar": "Consumo responsable y cadenas de producción; relaciones entre dimensiones económica, social y ambiental.",
-    "refuerzo_ids": ["SOC-086", "SOC-065"],
+    "refuerzo_ids": [
+      "SOC-086",
+      "SOC-065"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["consumo_responsable", "moda_rapida", "multidimensional", "trabajo"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "consumo_responsable",
+      "moda_rapida",
+      "multidimensional",
+      "trabajo"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-098",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -1054,8 +1386,32 @@
       "eje_x": "Zona",
       "eje_y": "Horas por semana (promedio)",
       "series": [
-        { "nombre": "Mujeres", "valores": [["Urbana", 30], ["Rural", 40]] },
-        { "nombre": "Hombres", "valores": [["Urbana", 12], ["Rural", 13]] }
+        {
+          "nombre": "Mujeres",
+          "valores": [
+            [
+              "Urbana",
+              30
+            ],
+            [
+              "Rural",
+              40
+            ]
+          ]
+        },
+        {
+          "nombre": "Hombres",
+          "valores": [
+            [
+              "Urbana",
+              12
+            ],
+            [
+              "Rural",
+              13
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál explicación relaciona adecuadamente las dimensiones presentes en los datos?",
@@ -1100,17 +1456,31 @@
     "explicacion": "LEER: mujeres 30 (urbana) y 40 (rural) horas; hombres 12 y 13. COMPRENDER: se pide una explicación que relacione dimensiones. INTERPRETAR: la brecha por sexo existe en ambas zonas (≈18 y 27 horas) y el aumento rural recae casi todo en las mujeres (+10 frente a +1). REPRESENTAR: dimensión cultural (roles de género) + dimensión territorial (falta de acueducto y servicios) → carga de cuidado. RAZONAR: A ignora la brecha urbana y el dato de los hombres; C habla de algo no medido; D usa un estereotipo. RESOLVER: B. VERIFICAR: B explica tanto la brecha en ambas zonas como su aumento en la zona rural.",
     "que_identificar": "Las cuatro barras, la brecha entre mujeres y hombres en cada zona y cuánto cambia cada grupo de la zona urbana a la rural.",
     "que_revisar": "Igualdad de género y economía del cuidado; relaciones entre dimensiones cultural, económica y territorial.",
-    "refuerzo_ids": ["SOC-094", "SOC-022"],
+    "refuerzo_ids": [
+      "SOC-094",
+      "SOC-022"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["genero", "economia_del_cuidado", "ruralidad", "multidimensional", "barras"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "genero",
+      "economia_del_cuidado",
+      "ruralidad",
+      "multidimensional",
+      "barras"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-099",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "espacio_territorio_ambiente",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -1163,17 +1533,30 @@
     "explicacion": "LEER: 200 vendedores, quejas de peatones y comerciantes, traslado a 2 km, clientes que pasan por la plaza. COMPRENDER: se pide un análisis de efectos en varias dimensiones. INTERPRETAR: la ubicación es clave para los ingresos de los vendedores, porque dependen del flujo de peatones. REPRESENTAR: traslado → plaza libre (+ urbana) → menos clientes (− económica) → posible retorno y conflicto (social/política). RAZONAR: B generaliza, C opina desde una sola dimensión, D ignora actores. RESOLVER: A. VERIFICAR: A usa la información que dan los propios vendedores sobre sus clientes.",
     "que_identificar": "Los actores afectados y el dato clave: los clientes de los vendedores son personas que cruzan la plaza.",
     "que_revisar": "Espacio público, economía informal y derecho al trabajo; análisis de efectos de una intervención urbana en varias dimensiones.",
-    "refuerzo_ids": ["SOC-022", "SOC-095"],
+    "refuerzo_ids": [
+      "SOC-022",
+      "SOC-095"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["espacio_publico", "informalidad", "ciudad", "multidimensional"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "espacio_publico",
+      "informalidad",
+      "ciudad",
+      "multidimensional"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-100",
     "prueba": "sociales_ciudadanas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "S3",
     "componente": "historia_cultura",
     "afirmacion": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas",
@@ -1226,10 +1609,19 @@
     "explicacion": "LEER: población rural dispersa, analfabetismo, clases por radio con cartillas y auxiliares, contenidos de salud y agricultura. COMPRENDER: se pide relacionar dimensiones. INTERPRETAR: la radio llega donde no llega la escuela; los contenidos apuntan a la educación y a la producción. REPRESENTAR: barrera geográfica → medio de comunicación → alfabetización y mejora productiva. RAZONAR: A y C suponen lo que el texto no dice; B contradice el propósito descrito. RESOLVER: D. VERIFICAR: D recoge los tres problemas del primer párrafo y la respuesta que dio la iniciativa.",
     "que_identificar": "El problema de partida (población dispersa y analfabetismo) y los contenidos de las clases radiales.",
     "que_revisar": "Historia de los medios de comunicación en Colombia; relaciones entre dimensiones tecnológica, geográfica, educativa y económica.",
-    "refuerzo_ids": ["SOC-089", "SOC-002"],
+    "refuerzo_ids": [
+      "SOC-089",
+      "SOC-002"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["medios", "educacion_rural", "historia_colombia", "multidimensional"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "medios",
+      "educacion_rural",
+      "historia_colombia",
+      "multidimensional"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   }
 ]

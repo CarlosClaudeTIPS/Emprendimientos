@@ -64,7 +64,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "definiciones"
   },
   {
     "id": "ING-142",
@@ -131,7 +132,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "definiciones"
   },
   {
     "id": "ING-143",
@@ -198,7 +200,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-144",
@@ -265,7 +268,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "avisos_letreros"
   },
   {
     "id": "ING-145",
@@ -332,7 +336,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conversaciones"
   },
   {
     "id": "ING-146",
@@ -399,7 +404,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conversaciones"
   },
   {
     "id": "ING-147",
@@ -467,7 +473,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-148",
@@ -535,7 +542,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "tiempos_verbales"
   },
   {
     "id": "ING-149",
@@ -602,7 +610,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "preposiciones_articulos"
   },
   {
     "id": "ING-150",
@@ -679,7 +688,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-151",
@@ -756,7 +766,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-152",
@@ -833,7 +844,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-153",
@@ -910,7 +922,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_literal_ing"
   },
   {
     "id": "ING-154",
@@ -987,7 +1000,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-155",
@@ -1064,7 +1078,8 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-156",
@@ -1141,7 +1156,8 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-157",
@@ -1218,7 +1234,8 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lectura_inferencial_ing"
   },
   {
     "id": "ING-158",
@@ -1286,7 +1303,8 @@
       "A2",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-159",
@@ -1354,7 +1372,8 @@
       "A1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   },
   {
     "id": "ING-160",
@@ -1421,6 +1440,7 @@
       "B1",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "lexico_en_contexto"
   }
 ]

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { BookOpenCheck, ExternalLink, MapPin, Search, ChevronRight, ArrowLeft, Printer } from 'lucide-react'
+import { BookOpenCheck, ExternalLink, MapPin, Search, ChevronRight, ArrowLeft, Printer, GraduationCap } from 'lucide-react'
 import { Titulo, Badge, Md, Vacio } from './ui'
 import { FORMACION, fuentePorId } from '../lib/futuro'
 import { AREAS as AREAS_CARRERAS, carreraPorId } from '../lib/carreras'
@@ -16,14 +16,16 @@ async function cargarDatos() {
   const entradas = await Promise.all(Object.entries(archivos).map(async ([k, f]) => [k, await f()]))
   const general = entradas.find(([k]) => k.endsWith('/general.json'))?.[1] ?? null
   const trabajo = entradas.find(([k]) => k.endsWith('/carreras-trabajo.json'))?.[1] ?? null
+  const programas = entradas.find(([k]) => k.endsWith('/programas-snies.json'))?.[1] ?? null
   DATOS = {
     TRABAJO: trabajo,
+    PROGRAMAS: programas, // { _fuente, _generado, programas: { [universidad]: { [carrera]: [programa] } } } generado por scripts/generar-programas.mjs
     SECCIONES: Array.isArray(general) ? general : (general?.secciones ?? []),
     UNIVERSIDADES: entradas.filter(([k]) => k.includes('/universidades-')).flatMap(([, v]) => (Array.isArray(v) ? v : v?.universidades ?? [])),
   }
   return DATOS
 }
-let SECCIONES = [], UNIVERSIDADES = [], TRABAJO = null
+let SECCIONES = [], UNIVERSIDADES = [], TRABAJO = null, PROGRAMAS = null
 
 const USO = {
   requisito: { nombre: 'Solo requisito', tono: 'gris', texto: 'Exige haber presentado el Saber 11, sin puntaje mínimo publicado.' },
@@ -37,15 +39,15 @@ const sinTildes = (t) => String(t ?? '').normalize('NFD').replace(/[̀-ͯ]/g, ''
 export default function Guia({ params }) {
   const [cargado, setCargado] = useState(Boolean(DATOS))
   const [errorCarga, setErrorCarga] = useState(null)
-  useEffect(() => { cargarDatos().then(d => { SECCIONES = d.SECCIONES; UNIVERSIDADES = d.UNIVERSIDADES; TRABAJO = d.TRABAJO; setCargado(true) }).catch(e => setErrorCarga(e.message)) }, [])
-  if (DATOS) { SECCIONES = DATOS.SECCIONES; UNIVERSIDADES = DATOS.UNIVERSIDADES; TRABAJO = DATOS.TRABAJO }
+  useEffect(() => { cargarDatos().then(d => { SECCIONES = d.SECCIONES; UNIVERSIDADES = d.UNIVERSIDADES; TRABAJO = d.TRABAJO; PROGRAMAS = d.PROGRAMAS; setCargado(true) }).catch(e => setErrorCarga(e.message)) }, [])
+  if (DATOS) { SECCIONES = DATOS.SECCIONES; UNIVERSIDADES = DATOS.UNIVERSIDADES; TRABAJO = DATOS.TRABAJO; PROGRAMAS = DATOS.PROGRAMAS }
   return !cargado
     ? (errorCarga ? <div className="card" role="alert"><p className="text-sm">No se pudo cargar la guía ({errorCarga}).</p><button className="btn-secondary mt-2" onClick={() => { setErrorCarga(null); cargarDatos().then(() => setCargado(true)).catch(e => setErrorCarga(e.message)) }}>Reintentar</button></div> : <div className="space-y-3" role="status"><Titulo sub="Cargando la guía…">Guía del ICFES</Titulo><div className="card h-24 animate-pulse" /><div className="card h-40 animate-pulse" /></div>)
     : <GuiaCargada params={params} />
 }
 
 function GuiaCargada({ params }) {
-  const [pestana, setPestana] = useState(params.seccion ?? (SECCIONES[0]?.id ?? 'universidades'))
+  const [pestana, setPestana] = useState(params.seccion ?? (params.carrera ? 'carreras' : (SECCIONES[0]?.id ?? 'universidades')))
   const [ciudad, setCiudad] = useState('')
   const [uso, setUso] = useState('')
   const [busqueda, setBusqueda] = useState('')
@@ -58,7 +60,7 @@ function GuiaCargada({ params }) {
     (!busqueda || sinTildes(`${u.nombre} ${u.sigla ?? ''} ${u.ciudad} ${u.departamento ?? ''}`).includes(sinTildes(busqueda)))
   ).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es')), [ciudad, uso, busqueda])
 
-  if (abierta) return <DetalleUniversidad u={abierta} volver={() => setAbierta(null)} />
+  if (abierta) return <DetalleUniversidad u={abierta.universidad ?? abierta} carreraDestacada={abierta.carrera} volver={() => setAbierta(null)} />
 
   const pestanas = [...SECCIONES.map(s => [s.id, s.titulo]), ['universidades', 'Universidades por ciudad'], ['saber11', '¿Qué piden del Saber 11?'], ['estudiar', '¿Qué puedes estudiar?'], ['carreras', 'Carreras y trabajo']]
   const seccion = SECCIONES.find(s => s.id === pestana)
@@ -73,7 +75,7 @@ function GuiaCargada({ params }) {
       </div>
 
       {pestana === 'estudiar' && <QuePuedesEstudiar />}
-      {pestana === 'carreras' && <CarrerasYTrabajo />}
+      {pestana === 'carreras' && <CarrerasYTrabajo inicial={params.carrera} abrirUniversidad={setAbierta} />}
       {!['universidades', 'saber11', 'estudiar', 'carreras'].includes(pestana) && (
         !seccion ? <Vacio>Esta sección aún no tiene contenido.</Vacio> : (
           <div className="card space-y-3">
@@ -129,7 +131,7 @@ function GuiaCargada({ params }) {
   )
 }
 
-function DetalleUniversidad({ u, volver }) {
+function DetalleUniversidad({ u, volver, carreraDestacada }) {
   const us = USO[u.uso_saber11] ?? { nombre: u.uso_saber11, tono: 'gris', texto: '' }
   const minimos = u.puntaje_minimo && typeof u.puntaje_minimo === 'object' ? Object.entries(u.puntaje_minimo) : []
   const nombreMin = { global: 'Global', lectura_critica: 'Lectura Crítica', matematicas: 'Matemáticas', sociales_ciudadanas: 'Sociales', ciencias_naturales: 'Ciencias', ingles: 'Inglés' }
@@ -176,6 +178,7 @@ function DetalleUniversidad({ u, volver }) {
         <div className="card"><p className="font-medium mb-1">Becas y admisión especial</p><ul className="list-disc pl-5 text-sm text-gray-300 space-y-0.5">{u.becas_programas.map((b, i) => <li key={i}>{b}</li>)}</ul></div>
       )}
       {u.notas && <div className="card"><p className="text-xs text-gray-500">Notas</p><Md texto={u.notas} className="text-sm text-gray-300" /></div>}
+      <ProgramasDeUniversidad u={u} destacada={carreraDestacada} />
       <div className="card">
         <div className="flex flex-wrap gap-2">
           {u.admisiones_url && <a href={u.admisiones_url} target="_blank" rel="noreferrer" className="btn-primary !py-2 text-sm"><ExternalLink size={14} /> Admisiones</a>}
@@ -263,25 +266,27 @@ function QuePuedesEstudiar() {
 
 // ─── Carreras y trabajo: a qué se dedica cada carrera, empleabilidad y salario de enganche (OLE) ─
 const pesos = (n) => n == null ? '—' : `$${Math.round(n).toLocaleString('es-CO')}`
-function CarrerasYTrabajo() {
+function CarrerasYTrabajo({ inicial = null, abrirUniversidad }) {
   const [busqueda, setBusqueda] = useState('')
-  const [abierta, setAbierta] = useState(null)
-  if (!TRABAJO?.carreras) return <Vacio>La información de carreras y trabajo aún no está disponible. Mientras tanto, consulta el Observatorio Laboral para la Educación: ole.mineducacion.gov.co.</Vacio>
-  const g = TRABAJO.general ?? {}
+  const [abierta, setAbierta] = useState(() => (inicial && carreraPorId(inicial) ? inicial : null))
+  const g = TRABAJO?.general ?? {}
   const q = sinTildes(busqueda)
-  const areas = AREAS_CARRERAS.map(a => ({ ...a, carreras: a.carreras.filter(c => !q || sinTildes(c.nombre).includes(q)) })).filter(a => a.carreras.length)
-  const d = abierta ? TRABAJO.carreras[abierta] : null
+  const areas = AREAS_CARRERAS.map(a => ({ ...a, carreras: a.carreras.filter(c => !q || sinTildes(c.nombre).includes(q) || sinTildes(a.nombre).includes(q)) })).filter(a => a.carreras.length)
   const c = abierta ? carreraPorId(abierta) : null
-  if (d && c) return (
+  // Si la carrera aún no tiene ficha laboral se muestra igual (con la nota de pendiente), para que
+  // «Dónde estudiarla» funcione para todas las carreras del catálogo.
+  const d = c ? (TRABAJO?.carreras?.[abierta] ?? { pendiente: 'La información laboral de esta carrera (empleabilidad y salario del OLE) aún no está cargada.' }) : null
+  if (c) return (
     <div className="space-y-3">
       <button className="text-sm text-brand-blue flex items-center gap-1" onClick={() => setAbierta(null)}><ArrowLeft size={16} /> Todas las carreras</button>
       <div className="card space-y-3">
         <p className="text-lg font-bold text-brand-navy">{c.nombre}</p>
+        <p className="text-xs text-gray-400">{c.area_nombre}</p>
         {d.que_hace && <p className="text-sm text-gray-200">{d.que_hace}</p>}
         {d.campos?.length > 0 && <div><p className="text-xs uppercase tracking-wide text-gray-400 mb-1">A qué te puedes dedicar</p><div className="flex flex-wrap gap-1.5">{d.campos.map(x => <Badge key={x}>{x}</Badge>)}</div></div>}
         <div className="grid grid-cols-2 gap-2">
-          <div className="rounded-xl bg-dark-900 p-3"><p className="text-xs text-gray-400">Graduados con empleo formal como empleados, al año de graduarse</p><p className="text-2xl font-bold text-brand-navy">{d.empleabilidad ? `${d.empleabilidad.valor_pct} %` : 'Por confirmar'}</p>{d.empleabilidad && <p className="text-[11px] text-gray-500">Graduados {d.empleabilidad.graduados_2022 ? `de ${d.empleabilidad.graduados_2022.toLocaleString('es-CO')} ` : ''}en 2022 que cotizaban como dependientes en {d.empleabilidad.anio}{d.empleabilidad.nivel === 'nbc' ? ` · área «${d.empleabilidad.nbc}»` : ''}. No cuenta independientes.</p>}{d.empleabilidad?.tasa_cotizantes_informe_ole?.[0] && <p className="text-[11px] text-brand-blue mt-1">Tasa oficial OLE {d.empleabilidad.tasa_cotizantes_informe_ole[0].anio} (con independientes): {d.empleabilidad.tasa_cotizantes_informe_ole[0].valor_pct} %</p>}</div>
-          <div className="rounded-xl bg-dark-900 p-3"><p className="text-xs text-gray-400">Salario típico al empezar (recién graduados)</p><p className="text-lg font-bold text-brand-navy leading-tight">{d.salario_enganche ? (d.salario_enganche.valor_cop_max ? <>{pesos(d.salario_enganche.valor_cop)}<span className="text-gray-400 font-normal text-sm"> a </span>{pesos(d.salario_enganche.valor_cop_max)}</> : pesos(d.salario_enganche.valor_cop)) : 'Por confirmar'}</p>{d.salario_enganche && <p className="text-[11px] text-gray-500">{d.salario_enganche.rango_smmlv ? `${d.salario_enganche.rango_smmlv} de ${d.salario_enganche.anio}` : d.salario_enganche.anio}: rango donde está la mitad de los graduados (mediana), en pesos de {d.salario_enganche.anio}.{g.salario_minimo?.valor_cop ? ` Mínimo ${g.salario_minimo.anio}: ${pesos(g.salario_minimo.valor_cop)}.` : ''}</p>}</div>
+          <div className="rounded-xl bg-dark-900 p-3"><p className="text-xs text-gray-400">Graduados con empleo formal como empleados, al año de graduarse</p><p className={`font-bold text-brand-navy ${d.empleabilidad ? 'text-2xl' : 'text-sm text-gray-400'}`}>{d.empleabilidad ? `${d.empleabilidad.valor_pct} %` : 'Por confirmar'}</p>{d.empleabilidad && <p className="text-[11px] text-gray-500">Graduados {d.empleabilidad.graduados_2022 ? `de ${d.empleabilidad.graduados_2022.toLocaleString('es-CO')} ` : ''}en 2022 que cotizaban como dependientes en {d.empleabilidad.anio}{d.empleabilidad.nivel === 'nbc' ? ` · área «${d.empleabilidad.nbc}»` : ''}. No cuenta independientes.</p>}{d.empleabilidad?.tasa_cotizantes_informe_ole?.[0] && <p className="text-[11px] text-brand-blue mt-1">Tasa oficial OLE {d.empleabilidad.tasa_cotizantes_informe_ole[0].anio} (con independientes): {d.empleabilidad.tasa_cotizantes_informe_ole[0].valor_pct} %</p>}</div>
+          <div className="rounded-xl bg-dark-900 p-3"><p className="text-xs text-gray-400">Salario típico al empezar (recién graduados)</p><p className={`font-bold text-brand-navy leading-tight ${d.salario_enganche ? 'text-lg' : 'text-sm text-gray-400'}`}>{d.salario_enganche ? (d.salario_enganche.valor_cop_max ? <>{pesos(d.salario_enganche.valor_cop)}<span className="text-gray-400 font-normal text-sm"> a </span>{pesos(d.salario_enganche.valor_cop_max)}</> : pesos(d.salario_enganche.valor_cop)) : 'Por confirmar'}</p>{d.salario_enganche && <p className="text-[11px] text-gray-500">{d.salario_enganche.rango_smmlv ? `${d.salario_enganche.rango_smmlv} de ${d.salario_enganche.anio}` : d.salario_enganche.anio}: rango donde está la mitad de los graduados (mediana), en pesos de {d.salario_enganche.anio}.{g.salario_minimo?.valor_cop ? ` Mínimo ${g.salario_minimo.anio}: ${pesos(g.salario_minimo.valor_cop)}.` : ''}</p>}</div>
         </div>
         {d.salario_enganche?.distribucion_pct && (
           <div><p className="text-xs uppercase tracking-wide text-gray-400 mb-1">Cuánto ganan los recién graduados (% de graduados en cada rango)</p>
@@ -292,9 +297,11 @@ function CarrerasYTrabajo() {
         {d.pendiente && <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2">Por confirmar: {d.pendiente}</p>}
         {d.fuentes?.length > 0 && <p className="text-[11px] text-gray-500">Fuentes: {[...new Map(d.fuentes.map(u => [new URL(u).hostname.replace('www.', ''), u])).entries()].map(([h, u]) => <a key={h} className="underline" href={u} target="_blank" rel="noopener">{h}</a>).reduce((a, b) => [a, ' · ', b])}{TRABAJO.verificado ? ` · verificado ${TRABAJO.verificado}` : ''}</p>}
       </div>
+      <DondeEstudiar carrera={c} abrirUniversidad={abrirUniversidad} />
       {g.como_leer && <div className="card text-xs text-gray-400 space-y-1"><p className="font-medium text-gray-300">Cómo leer estos datos</p>{(Array.isArray(g.como_leer) ? g.como_leer : [g.como_leer]).map((t, i) => <p key={i}>{t}</p>)}</div>}
     </div>
   )
+  if (!TRABAJO?.carreras) return <Vacio>La información de carreras y trabajo aún no está disponible. Mientras tanto, consulta el Observatorio Laboral para la Educación: ole.mineducacion.gov.co.</Vacio>
   return (
     <div className="space-y-3">
       <p className="text-sm text-gray-400">Para cada carrera: a qué se dedica, en qué puede trabajar, qué porcentaje de graduados consigue empleo formal como empleados y cuánto ganan al empezar, calculado con las bases oficiales del Observatorio Laboral para la Educación (OLE) y el SNIES. Son promedios nacionales: sirven para comparar carreras, no para predecir tu caso.</p>
@@ -314,6 +321,108 @@ function CarrerasYTrabajo() {
         </div>
       ))}
       {g.fuentes_para_consultar?.length > 0 && <div className="card text-xs text-gray-400"><p className="font-medium text-gray-300 mb-1">Consulta por tu cuenta</p>{g.fuentes_para_consultar.map((f, i) => <p key={i}><a className="underline text-brand-blue" href={f.url} target="_blank" rel="noopener">{f.nombre}</a>{f.que_ofrece ? ` · ${f.que_ofrece}` : ''}</p>)}</div>}
+    </div>
+  )
+}
+
+// ─── Dónde estudiar una carrera: universidades de la guía que la ofrecen (SNIES) ─
+// Toca una universidad para ver su proceso de admisión completo (DetalleUniversidad).
+const NIVEL_PROGRAMA = { universitaria: { nombre: 'Universitaria', tono: 'azul' }, tecnologica: { nombre: 'Tecnológica', tono: 'verde' }, tecnica: { nombre: 'Técnica profesional', tono: 'gris' } }
+const programasDe = (universidadId, carreraId) => PROGRAMAS?.programas?.[universidadId]?.[carreraId] ?? []
+const periodosTexto = (p) => p.periodos ? `${p.periodos} ${/trimestr/i.test(p.periodicidad ?? '') ? 'trimestres' : /mensual/i.test(p.periodicidad ?? '') ? 'meses' : /anual/i.test(p.periodicidad ?? '') ? 'años' : 'semestres'}` : null
+
+function Programa({ p }) {
+  const n = NIVEL_PROGRAMA[p.nivel] ?? { nombre: p.nivel, tono: 'gris' }
+  return (
+    <li className="text-sm flex flex-wrap items-center gap-x-2 gap-y-1">
+      <span className="text-gray-200">{p.titulo}</span>
+      <Badge tono={n.tono}>{n.nombre}</Badge>
+      {p.acreditado && <Badge tono="ambar">Acreditación de alta calidad</Badge>}
+      <span className="text-xs text-gray-500">{[p.ciudad, p.modalidad, periodosTexto(p)].filter(Boolean).join(' · ')}</span>
+    </li>
+  )
+}
+
+function DondeEstudiar({ carrera, abrirUniversidad }) {
+  const [ciudad, setCiudad] = useState('')
+  const [nivel, setNivel] = useState('')
+  const filas = useMemo(() => UNIVERSIDADES
+    .map(u => ({ u, programas: programasDe(u.id, carrera.id) }))
+    .filter(f => f.programas.length)
+    .sort((a, b) => a.u.ciudad.localeCompare(b.u.ciudad, 'es') || a.u.nombre.localeCompare(b.u.nombre, 'es')), [carrera.id])
+  const ciudades = useMemo(() => [...new Set(filas.flatMap(f => f.programas.map(p => p.ciudad)).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')), [filas])
+  const visibles = filas
+    .map(f => ({ ...f, programas: f.programas.filter(p => (!ciudad || p.ciudad === ciudad) && (!nivel || p.nivel === nivel)) }))
+    .filter(f => f.programas.length)
+  if (!PROGRAMAS?.programas) return null
+  return (
+    <div className="card space-y-3">
+      <div>
+        <p className="font-semibold text-brand-navy flex items-center gap-2"><GraduationCap size={18} className="text-brand-blue" /> Dónde estudiarla</p>
+        <p className="text-xs text-gray-400 mt-0.5">
+          {filas.length === 0
+            ? 'Ninguna de las instituciones de esta guía ofrece un programa de pregrado con este título según el SNIES. Busca en otras instituciones en el buscador oficial del SNIES.'
+            : `${filas.length} ${filas.length === 1 ? 'institución de esta guía la ofrece' : 'instituciones de esta guía la ofrecen'}. Toca una para ver, paso a paso, cómo entrar.`}
+        </p>
+      </div>
+      {filas.length > 0 && (
+        <div className="grid grid-cols-2 gap-2">
+          <select className="input !py-2 text-sm" value={ciudad} onChange={e => setCiudad(e.target.value)} aria-label="Ciudad">
+            <option value="">Todas las ciudades</option>
+            {ciudades.map(c => <option key={c} value={c}>{c}</option>)}
+          </select>
+          <select className="input !py-2 text-sm" value={nivel} onChange={e => setNivel(e.target.value)} aria-label="Nivel de formación">
+            <option value="">Cualquier nivel</option>
+            {Object.entries(NIVEL_PROGRAMA).map(([k, v]) => <option key={k} value={k}>{v.nombre}</option>)}
+          </select>
+        </div>
+      )}
+      {filas.length > 0 && visibles.length === 0 && <p className="text-sm text-gray-400">Ninguna con esos filtros.</p>}
+      <ul className="space-y-2">
+        {visibles.map(({ u, programas }) => { const us = USO[u.uso_saber11] ?? { nombre: u.uso_saber11, tono: 'gris' }; return (
+          <li key={u.id} className="rounded-xl border border-dark-700 bg-dark-900 p-3 space-y-2">
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <p className="font-semibold text-brand-navy leading-tight">{u.nombre}{u.sigla ? <span className="text-gray-400 font-normal"> · {u.sigla}</span> : null}</p>
+                <p className="text-xs text-gray-400 flex items-center gap-1 mt-0.5"><MapPin size={12} /> {u.ciudad}{u.departamento ? `, ${u.departamento}` : ''} · {u.tipo}</p>
+              </div>
+              <span className="shrink-0 whitespace-nowrap"><Badge tono={us.tono}>{us.nombre}</Badge></span>
+            </div>
+            <ul className="space-y-1">{programas.map((p, i) => <Programa key={i} p={p} />)}</ul>
+            <button className="btn-primary !py-2 text-sm w-full sm:w-auto" onClick={() => { abrirUniversidad?.({ universidad: u, carrera: carrera.id }); window.scrollTo(0, 0) }}>
+              Cómo entrar a esta universidad <ChevronRight size={16} />
+            </button>
+          </li>) })}
+      </ul>
+      <p className="text-[11px] text-gray-500">
+        Fuente: SNIES (Ministerio de Educación, datos abiertos), programas de pregrado activos, consulta del {PROGRAMAS._generado ?? 's. f.'}. El cruce entre título y carrera es aproximado y la oferta cambia cada semestre: confirma el programa en la página de admisiones de la institución.
+        {' '}<a className="underline text-brand-blue" href="https://snies.mineducacion.gov.co/consultasnies/programa" target="_blank" rel="noreferrer">Buscar más programas en el SNIES</a>
+      </p>
+    </div>
+  )
+}
+
+// En la ficha de una universidad: qué carreras del catálogo ofrece, con la carrera desde la que se llegó resaltada.
+function ProgramasDeUniversidad({ u, destacada }) {
+  const [verTodas, setVerTodas] = useState(false)
+  const porCarrera = PROGRAMAS?.programas?.[u.id]
+  if (!porCarrera) return null
+  const carreras = Object.keys(porCarrera).map(carreraPorId).filter(Boolean).sort((a, b) => (a.id === destacada ? -1 : b.id === destacada ? 1 : a.nombre.localeCompare(b.nombre, 'es')))
+  if (!carreras.length) return null
+  const lista = verTodas || !destacada ? carreras : carreras.filter(c => c.id === destacada)
+  return (
+    <div className="card space-y-2">
+      <p className="font-medium flex items-center gap-2"><GraduationCap size={18} className="text-brand-blue" /> {destacada ? 'La carrera que buscas aquí' : `Carreras de la guía que ofrece (${carreras.length})`}</p>
+      {lista.map(c => (
+        <div key={c.id} className={`rounded-xl p-3 ${c.id === destacada ? 'bg-sky-50 border border-sky-200' : 'bg-dark-900 border border-dark-700'}`}>
+          <p className="font-semibold text-brand-navy text-sm">{c.nombre}</p>
+          <ul className="mt-1 space-y-1">{porCarrera[c.id].map((p, i) => <Programa key={i} p={p} />)}</ul>
+        </div>
+      ))}
+      {destacada && carreras.length > 1 && (
+        <button className="text-sm text-brand-blue" onClick={() => setVerTodas(v => !v)}>{verTodas ? 'Ver solo la carrera que buscas' : `Ver las otras ${carreras.length - 1} carreras de la guía que ofrece`}</button>
+      )}
+      <p className="text-[11px] text-gray-500">Según el SNIES ({PROGRAMAS._generado ?? 's. f.'}), programas de pregrado activos. Confirma la oferta vigente en admisiones.</p>
     </div>
   )
 }

@@ -3,7 +3,11 @@
     "id": "MAT-029",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M2",
     "componente": "algebra_calculo",
     "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
@@ -19,7 +23,31 @@
       "eje_x": "Mes en que se paga la deuda",
       "eje_y": "Deuda total (pesos)",
       "series": [
-        { "nombre": "Deuda total", "valores": [["0", 2000000], ["1", 2040000], ["2", 2080000], ["3", 2120000], ["4", 2160000]] }
+        {
+          "nombre": "Deuda total",
+          "valores": [
+            [
+              "0",
+              2000000
+            ],
+            [
+              "1",
+              2040000
+            ],
+            [
+              "2",
+              2080000
+            ],
+            [
+              "3",
+              2120000
+            ],
+            [
+              "4",
+              2160000
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "Otra empleada pide prestados $5 000 000 con las mismas condiciones y paga toda la deuda a los 6 meses. ¿Cuánto dinero debe pagar en total?",
@@ -64,17 +92,32 @@
     "explicacion": "LEER: el gráfico muestra la deuda de un préstamo de $2 000 000: 2 000 000, 2 040 000, 2 080 000, 2 120 000 y 2 160 000 en los meses 0 a 4; el contexto dice que el interés es simple. COMPRENDER: se pregunta el TOTAL a pagar (capital más intereses) por un préstamo de $5 000 000 a 6 meses con las mismas condiciones. INTERPRETAR: la deuda sube siempre $40 000 por mes (línea recta), así que la tasa es 40 000 ÷ 2 000 000 = 2 % mensual sobre el capital. REPRESENTAR: total = capital + capital × tasa × meses = 5 000 000 + 5 000 000 × 0,02 × 6. RAZONAR: el interés mensual debe escalar con el capital: para 5 000 000 es $100 000, no $40 000; y como es simple, no se acumula sobre intereses. RESOLVER: intereses = 100 000 × 6 = 600 000; total = 5 600 000. VERIFICAR: 600 000 ÷ 5 000 000 = 0,12 = 6 meses × 2 %, coherente con el gráfico; además, con 2 000 000 la misma fórmula da 2 000 000 + 2 000 000 × 0,02 × 4 = 2 160 000, que coincide con el mes 4 del gráfico.",
     "que_identificar": "Que el aumento constante de $40 000 por mes en el gráfico corresponde al 2 % del capital de $2 000 000, y que la pregunta pide el total, no solo los intereses.",
     "que_revisar": "Interés simple: I = C × i × t; diferencia entre interés simple (crecimiento lineal) e interés compuesto (crecimiento exponencial); porcentaje de una cantidad.",
-    "refuerzo_ids": ["MAT-018", "MAT-030"],
+    "refuerzo_ids": [
+      "MAT-018",
+      "MAT-030"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 150,
-    "etiquetas": ["graficos", "lineas", "porcentajes", "interes_simple", "prestamo", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "graficos",
+      "lineas",
+      "porcentajes",
+      "interes_simple",
+      "prestamo",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "finanzas_basicas"
   },
   {
     "id": "MAT-030",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M3",
     "componente": "algebra_calculo",
     "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
@@ -127,17 +170,31 @@
     "explicacion": "LEER: el precio con IVA es $952 000; el IVA es 19 % y se calcula sobre el precio sin IVA; el vendedor restó el 19 % de 952 000. COMPRENDER: se pide juzgar si ese procedimiento da el precio sin IVA. INTERPRETAR: 'IVA incluido' significa que 952 000 = precio base + 19 % del precio base, es decir, el 119 % de la base. REPRESENTAR: 1,19 × P = 952 000. RAZONAR: el vendedor tomó el 19 % del 119 %, no del 100 %, así que su IVA (180 880) es mayor que el real; la operación correcta es dividir entre 1,19. RESOLVER: P = 952 000 ÷ 1,19 = 800 000; IVA = 152 000. VERIFICAR: 800 000 × 1,19 = 952 000 ✓; en cambio 771 120 × 1,19 = 917 633 ≠ 952 000, lo que confirma que el procedimiento del vendedor no es válido.",
     "que_identificar": "Que el 19 % se aplica sobre el precio sin IVA (la base) y que $952 000 ya corresponde al 119 % de esa base.",
     "que_revisar": "Porcentajes sobre una base: pasar de la base al total (× 1,19) y del total a la base (÷ 1,19); por qué restar un porcentaje no deshace haberlo sumado.",
-    "refuerzo_ids": ["MAT-010", "MAT-029"],
+    "refuerzo_ids": [
+      "MAT-010",
+      "MAT-029"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["porcentajes", "iva", "argumentacion", "comercio", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "porcentajes",
+      "iva",
+      "argumentacion",
+      "comercio",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-031",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M1",
     "componente": "geometria",
     "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
@@ -190,17 +247,32 @@
     "explicacion": "LEER: 72 km/h, límite de 20 m/s, 2 000 galones, 1 galón ≈ 3,8 L, 1 km = 1 000 m, 1 h = 3 600 s. COMPRENDER: hay que expresar la velocidad en m/s para compararla con el límite y la carga en litros. INTERPRETAR: km/h → m/s exige cambiar dos unidades a la vez (km a m y h a s); galones → litros exige multiplicar porque el galón es la unidad mayor. REPRESENTAR: v = 72 × 1 000 m ÷ 3 600 s; carga = 2 000 × 3,8 L. RAZONAR: 72 000 ÷ 3 600 = 20; 2 000 × 3,8 = 7 600. RESOLVER: 20 m/s (igual al límite) y 7 600 L. VERIFICAR: 20 m/s × 3,6 = 72 km/h ✓; 7 600 ÷ 3,8 = 2 000 galones ✓; ambos valores son razonables para un camión.",
     "que_identificar": "Que la velocidad y la carga vienen en unidades distintas a las pedidas, cuáles son los factores de conversión dados y en qué dirección se aplican.",
     "que_revisar": "Conversión de unidades por factores: km/h ↔ m/s (dividir o multiplicar por 3,6) y galones ↔ litros; decidir si se multiplica o se divide según qué unidad es mayor.",
-    "refuerzo_ids": ["MAT-011", "MAT-022"],
+    "refuerzo_ids": [
+      "MAT-011",
+      "MAT-022"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["unidades", "conversion", "velocidad", "capacidad", "transporte", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "unidades",
+      "conversion",
+      "velocidad",
+      "capacidad",
+      "transporte",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "unidades_escalas"
   },
   {
     "id": "MAT-032",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M2",
     "componente": "algebra_calculo",
     "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
@@ -253,17 +325,31 @@
     "explicacion": "LEER: la receta rinde 8 arepas con 2 tazas de harina y 2½ tazas de agua; se necesitan 20 arepas con el mismo sabor. COMPRENDER: se pide la harina y el agua para 20 arepas, conservando las proporciones. INTERPRETAR: 'mismo sabor y textura' significa que la razón entre ingredientes se mantiene; es una proporcionalidad directa. REPRESENTAR: factor = 20 ÷ 8 = 2,5; cada ingrediente × 2,5. RAZONAR: no basta duplicar (16 arepas) ni sumar cantidades fijas; todo se escala por el mismo factor. RESOLVER: harina = 2 × 2,5 = 5 tazas; agua = 2,5 × 2,5 = 6,25 = 6¼ tazas. VERIFICAR: la razón agua/harina en la receta es 2,5 ÷ 2 = 1,25 y en la respuesta 6,25 ÷ 5 = 1,25 ✓; 5 tazas de harina rinden 5 ÷ 2 × 8 = 20 arepas ✓.",
     "que_identificar": "El factor de escala 20 ÷ 8 = 2,5 y que ese factor se aplica a cada ingrediente, incluida la fracción 2½.",
     "que_revisar": "Proporcionalidad directa y razón; multiplicar fracciones y números mixtos; diferencia entre razonar aditiva y multiplicativamente.",
-    "refuerzo_ids": ["MAT-017", "MAT-003"],
+    "refuerzo_ids": [
+      "MAT-017",
+      "MAT-003"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["proporcionalidad", "razon", "fracciones", "receta", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "proporcionalidad",
+      "razon",
+      "fracciones",
+      "receta",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "unidades_escalas"
   },
   {
     "id": "MAT-033",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M1",
     "componente": "algebra_calculo",
     "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
@@ -276,8 +362,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Altura del balón según el tiempo",
-      "columnas": ["Tiempo (s)", "Altura (m)"],
-      "filas": [["0,0", "1,0"], ["0,5", "4,75"], ["1,0", "6,0"], ["1,5", "4,75"], ["2,0", "1,0"]],
+      "columnas": [
+        "Tiempo (s)",
+        "Altura (m)"
+      ],
+      "filas": [
+        [
+          "0,0",
+          "1,0"
+        ],
+        [
+          "0,5",
+          "4,75"
+        ],
+        [
+          "1,0",
+          "6,0"
+        ],
+        [
+          "1,5",
+          "4,75"
+        ],
+        [
+          "2,0",
+          "1,0"
+        ]
+      ],
       "nota": "La altura se mide desde el suelo. El balón se patea desde 1,0 m de altura."
     },
     "enunciado": "¿Cuál de las siguientes afirmaciones describe correctamente el movimiento del balón según la tabla?",
@@ -322,17 +432,31 @@
     "explicacion": "LEER: la tabla da la altura en cinco instantes: 1,0; 4,75; 6,0; 4,75 y 1,0 m para 0; 0,5; 1,0; 1,5 y 2,0 s. COMPRENDER: se pide la afirmación que describe correctamente el movimiento (cuándo sube, cuánto alcanza, cuándo baja). INTERPRETAR: la altura crece hasta 1,0 s y luego decrece de forma simétrica; el mayor valor es 6,0 m. REPRESENTAR: si se graficaran los puntos se vería una parábola abierta hacia abajo con vértice en (1,0 s; 6,0 m). RAZONAR: A confunde el tiempo total con el de subida, C lee la columna equivocada y D supone un cambio constante que las diferencias (3,75 m y luego 1,25 m) desmienten. RESOLVER: la respuesta es B. VERIFICAR: las alturas a 0,5 s y 1,5 s son iguales (4,75 m), lo que confirma que el máximo está justo en medio, a 1,0 s.",
     "que_identificar": "En qué columna está la altura, cuál es su mayor valor y en qué fila (instante) aparece; que después de ese instante los valores decrecen.",
     "que_revisar": "Lectura de tablas de dos variables; máximo de una función y vértice de la parábola; diferencia entre variación constante (lineal) y variable (cuadrática).",
-    "refuerzo_ids": ["MAT-019", "MAT-015"],
+    "refuerzo_ids": [
+      "MAT-019",
+      "MAT-015"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["tablas", "funcion_cuadratica", "maximo", "deporte", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "tablas",
+      "funcion_cuadratica",
+      "maximo",
+      "deporte",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "funcion_cuadratica"
   },
   {
     "id": "MAT-034",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M2",
     "componente": "geometria",
     "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
@@ -345,8 +469,28 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Alturas y sombras medidas a la misma hora",
-      "columnas": ["Objeto", "Altura (m)", "Longitud de la sombra (m)"],
-      "filas": [["Estudiante", "1,60", "2,00"], ["Poste de luz", "4,80", "6,00"], ["Árbol", "?", "9,00"]],
+      "columnas": [
+        "Objeto",
+        "Altura (m)",
+        "Longitud de la sombra (m)"
+      ],
+      "filas": [
+        [
+          "Estudiante",
+          "1,60",
+          "2,00"
+        ],
+        [
+          "Poste de luz",
+          "4,80",
+          "6,00"
+        ],
+        [
+          "Árbol",
+          "?",
+          "9,00"
+        ]
+      ],
       "nota": "Todas las medidas se tomaron con el mismo metro y en el mismo momento."
     },
     "enunciado": "¿Cuál es la altura del árbol?",
@@ -391,17 +535,32 @@
     "explicacion": "LEER: a la misma hora, un estudiante de 1,60 m proyecta una sombra de 2,00 m; un poste de 4,80 m, una de 6,00 m; el árbol, una de 9,00 m. COMPRENDER: se pide la altura del árbol. INTERPRETAR: como los rayos del sol son paralelos, los triángulos objeto-sombra son semejantes y la razón altura/sombra es constante (teorema de Tales). REPRESENTAR: 1,60/2,00 = 4,80/6,00 = h/9,00. RAZONAR: la razón vale 0,8 en las dos filas conocidas, lo que confirma la semejanza; la altura del árbol es 0,8 veces su sombra. RESOLVER: h = 0,8 × 9,00 = 7,2 m. VERIFICAR: 7,2 ÷ 9,0 = 0,8, igual que en las otras filas ✓; además 7,2 m es menor que la sombra (9 m), como ocurre con los demás objetos ✓.",
     "que_identificar": "Que las dos filas completas de la tabla dan la misma razón altura/sombra (0,8) y que esa razón se aplica a la sombra del árbol.",
     "que_revisar": "Semejanza de triángulos y teorema de Tales; planteamiento y despeje de una proporción; verificación del orden de magnitud del resultado.",
-    "refuerzo_ids": ["MAT-020", "MAT-023"],
+    "refuerzo_ids": [
+      "MAT-020",
+      "MAT-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["tablas", "semejanza", "tales", "proporcion", "sombras", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "tablas",
+      "semejanza",
+      "tales",
+      "proporcion",
+      "sombras",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "semejanza_congruencia"
   },
   {
     "id": "MAT-035",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M3",
     "componente": "geometria",
     "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
@@ -454,17 +613,32 @@
     "explicacion": "LEER: baldosas cuadradas, hexagonales y pentagonales regulares; se exige cubrir sin huecos ni superposiciones; el vendedor afirma que hexágonos y pentágonos sirven porque tienen lados iguales; se da la fórmula de la suma de ángulos interiores. COMPRENDER: se pide juzgar la validez de la afirmación con un argumento matemático. INTERPRETAR: para que un solo polígono regular cubra el plano, los ángulos que se juntan en cada vértice deben sumar exactamente 360°, es decir, 360° debe ser múltiplo del ángulo interior. REPRESENTAR: ángulo interior = (n − 2) × 180° ÷ n; hexágono: 120°; pentágono: 108°. RAZONAR: 360 ÷ 120 = 3 (entero: encajan tres hexágonos); 360 ÷ 108 = 3,33… (no entero: tres dejan 36° de hueco, cuatro se superponen). Los lados iguales no bastan. RESOLVER: la afirmación solo vale para los hexágonos; la respuesta es A. VERIFICAR: con cuadrados 360 ÷ 90 = 4 y con triángulos equiláteros 360 ÷ 60 = 6, los otros dos polígonos regulares que sí cubren el plano, lo que confirma el criterio usado.",
     "que_identificar": "La condición 'sin huecos ni superposiciones', la fórmula de los ángulos interiores y que el argumento del vendedor se apoya solo en los lados, no en los ángulos.",
     "que_revisar": "Ángulo interior de un polígono regular; suma de ángulos alrededor de un punto (360°); teselaciones regulares (solo triángulo, cuadrado y hexágono).",
-    "refuerzo_ids": ["MAT-014", "MAT-023"],
+    "refuerzo_ids": [
+      "MAT-014",
+      "MAT-023"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["angulos", "poligonos_regulares", "teselaciones", "baldosas", "argumentacion", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "angulos",
+      "poligonos_regulares",
+      "teselaciones",
+      "baldosas",
+      "argumentacion",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "angulos_paralelas"
   },
   {
     "id": "MAT-036",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M2",
     "componente": "geometria",
     "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
@@ -517,17 +691,31 @@
     "explicacion": "LEER: pista circular de radio 50 m; el ángulo central entre A y B es 144°; la atleta va por el camino más corto sobre la pista; π ≈ 3,14. COMPRENDER: se pide la longitud del arco AB, es decir, una distancia sobre la circunferencia. INTERPRETAR: la vuelta completa (360°) mide 2πr; un arco de 144° es la fracción 144/360 de esa vuelta. REPRESENTAR: L = (144/360) × 2 × 3,14 × 50. RAZONAR: 2 × 3,14 × 50 = 314 m; 144/360 = 0,4; el arco mide 0,4 de 314. RESOLVER: L = 125,6 m. VERIFICAR: 125,6 es menos de la mitad de la pista (157 m), como corresponde a un ángulo menor que 180° ✓; el arco restante mide 314 − 125,6 = 188,4 m, que es la fracción 216/360 = 0,6 ✓.",
     "que_identificar": "Que 50 m es el radio (no el diámetro), que 144° es el ángulo central del arco pedido y que se busca una longitud, no un área.",
     "que_revisar": "Longitud de la circunferencia (2πr); longitud de arco como fracción (ángulo/360°) de la circunferencia; diferencia entre longitud y área.",
-    "refuerzo_ids": ["MAT-021", "MAT-012"],
+    "refuerzo_ids": [
+      "MAT-021",
+      "MAT-012"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["circunferencia", "arco", "angulo_central", "deporte", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "circunferencia",
+      "arco",
+      "angulo_central",
+      "deporte",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "circunferencia"
   },
   {
     "id": "MAT-037",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M1",
     "componente": "estadistica",
     "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
@@ -540,8 +728,32 @@
     "estimulo": {
       "tipo": "tabla",
       "titulo": "Actividad principal en el tiempo libre (200 estudiantes)",
-      "columnas": ["Actividad", "Porcentaje de estudiantes"],
-      "filas": [["Redes sociales", "35 %"], ["Deporte", "25 %"], ["Videojuegos", "20 %"], ["Lectura", "15 %"], ["Otras", "5 %"]],
+      "columnas": [
+        "Actividad",
+        "Porcentaje de estudiantes"
+      ],
+      "filas": [
+        [
+          "Redes sociales",
+          "35 %"
+        ],
+        [
+          "Deporte",
+          "25 %"
+        ],
+        [
+          "Videojuegos",
+          "20 %"
+        ],
+        [
+          "Lectura",
+          "15 %"
+        ],
+        [
+          "Otras",
+          "5 %"
+        ]
+      ],
       "nota": "Cada estudiante eligió una sola actividad."
     },
     "enunciado": "¿Cuántos estudiantes eligieron Deporte y qué ángulo debe tener el sector correspondiente en el gráfico circular?",
@@ -586,17 +798,31 @@
     "explicacion": "LEER: 200 estudiantes encuestados; Deporte tiene el 25 %; se quiere un gráfico circular. COMPRENDER: se piden dos cosas: cuántos estudiantes son el 25 % y cuántos grados ocupa ese sector. INTERPRETAR: el porcentaje es una fracción del total de personas y también del círculo completo (360°). REPRESENTAR: estudiantes = 0,25 × 200; ángulo = 0,25 × 360°. RAZONAR: 25 % es la cuarta parte, así que serán la cuarta parte de 200 y la cuarta parte de la vuelta. RESOLVER: 50 estudiantes y 90°. VERIFICAR: los porcentajes suman 100 % (35 + 25 + 20 + 15 + 5) y los ángulos de todos los sectores sumarían 126° + 90° + 72° + 54° + 18° = 360° ✓.",
     "que_identificar": "El total de encuestados (200), la fila de Deporte (25 %) y que un gráfico circular reparte 360° en proporción a los porcentajes.",
     "que_revisar": "Porcentaje de una cantidad; construcción de un gráfico circular (porcentaje × 360°); lectura de la fila correcta de una tabla.",
-    "refuerzo_ids": ["MAT-002", "MAT-001"],
+    "refuerzo_ids": [
+      "MAT-002",
+      "MAT-001"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 90,
-    "etiquetas": ["tablas", "porcentajes", "grafico_circular", "encuesta_escolar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "tablas",
+      "porcentajes",
+      "grafico_circular",
+      "encuesta_escolar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "porcentajes"
   },
   {
     "id": "MAT-038",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M1",
     "componente": "estadistica",
     "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos",
@@ -612,8 +838,56 @@
       "eje_x": "Estudiante",
       "eje_y": "Nota (1,0 a 5,0)",
       "series": [
-        { "nombre": "Grupo A", "valores": [["E1", 2.8], ["E2", 2.9], ["E3", 3.0], ["E4", 3.1], ["E5", 3.2]] },
-        { "nombre": "Grupo B", "valores": [["E1", 1.0], ["E2", 2.0], ["E3", 3.0], ["E4", 4.0], ["E5", 5.0]] }
+        {
+          "nombre": "Grupo A",
+          "valores": [
+            [
+              "E1",
+              2.8
+            ],
+            [
+              "E2",
+              2.9
+            ],
+            [
+              "E3",
+              3
+            ],
+            [
+              "E4",
+              3.1
+            ],
+            [
+              "E5",
+              3.2
+            ]
+          ]
+        },
+        {
+          "nombre": "Grupo B",
+          "valores": [
+            [
+              "E1",
+              1
+            ],
+            [
+              "E2",
+              2
+            ],
+            [
+              "E3",
+              3
+            ],
+            [
+              "E4",
+              4
+            ],
+            [
+              "E5",
+              5
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Cuál de las siguientes afirmaciones es correcta al comparar los dos grupos?",
@@ -658,17 +932,33 @@
     "explicacion": "LEER: el gráfico muestra cinco notas por grupo: A = 2,8; 2,9; 3,0; 3,1; 3,2 y B = 1,0; 2,0; 3,0; 4,0; 5,0. COMPRENDER: se pide la afirmación correcta al COMPARAR los grupos, lo que incluye promedio y variabilidad. INTERPRETAR: las barras del grupo A tienen casi la misma altura; las del B van desde muy bajas hasta muy altas. REPRESENTAR: suma A = 15,0; suma B = 15,0; media = 15 ÷ 5 = 3,0 en ambos; rango A = 3,2 − 2,8 = 0,4; rango B = 5,0 − 1,0 = 4,0. RAZONAR: A y B juzgan el promedio por un solo valor extremo; D iguala 'mismo promedio' con 'mismo desempeño'; la comparación completa exige mencionar la dispersión. RESOLVER: la respuesta es C. VERIFICAR: las desviaciones respecto a 3,0 en el grupo A (−0,2; −0,1; 0; 0,1; 0,2) son mucho menores que en el B (−2; −1; 0; 1; 2), lo que confirma que B es más disperso con la misma media.",
     "que_identificar": "Que las cinco notas de cada grupo suman lo mismo (15,0) y que lo que cambia es qué tan lejos del promedio están las notas.",
     "que_revisar": "Media aritmética; dispersión de los datos (rango y desviaciones respecto a la media); por qué la media sola no describe un conjunto de datos.",
-    "refuerzo_ids": ["MAT-004", "MAT-028"],
+    "refuerzo_ids": [
+      "MAT-004",
+      "MAT-028"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["graficos", "barras", "barras_agrupadas", "promedio", "dispersion", "notas", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "graficos",
+      "barras",
+      "barras_agrupadas",
+      "promedio",
+      "dispersion",
+      "notas",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "dispersion"
   },
   {
     "id": "MAT-039",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M2",
     "componente": "estadistica",
     "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas",
@@ -721,17 +1011,32 @@
     "explicacion": "LEER: dado de 6 caras equiprobables, dos lanzamientos, se gana con al menos un 6. COMPRENDER: se pide P(al menos un 6 en dos lanzamientos); 'al menos uno' incluye uno o dos seises. INTERPRETAR: el espacio muestral tiene 6 × 6 = 36 pares ordenados igualmente probables. REPRESENTAR: casos favorables = {6 en el 1.º} ∪ {6 en el 2.º}; o bien, complemento = 'ningún 6'. RAZONAR: |{6 en el 1.º}| = 6, |{6 en el 2.º}| = 6, intersección = {6-6} = 1, así que favorables = 6 + 6 − 1 = 11; alternativamente, ningún 6 tiene 5 × 5 = 25 casos. RESOLVER: P = 11/36 (o 1 − 25/36 = 11/36). VERIFICAR: 11 + 25 = 36, los casos con y sin 6 completan el espacio muestral ✓; 11/36 ≈ 0,31, mayor que 1/6 (un solo lanzamiento) y menor que 2/6, como debe ser.",
     "que_identificar": "Que 'al menos un 6' incluye tres tipos de resultados (solo en el primero, solo en el segundo, en ambos) y que el espacio muestral tiene 36 casos.",
     "que_revisar": "Espacio muestral de dos lanzamientos (tabla 6 × 6); unión de eventos no excluyentes; probabilidad del complemento para 'al menos uno'.",
-    "refuerzo_ids": ["MAT-005", "MAT-025"],
+    "refuerzo_ids": [
+      "MAT-005",
+      "MAT-025"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 180,
-    "etiquetas": ["probabilidad", "eventos_compuestos", "complemento", "dado", "feria_escolar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "probabilidad",
+      "eventos_compuestos",
+      "complemento",
+      "dado",
+      "feria_escolar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "probabilidad"
   },
   {
     "id": "MAT-040",
     "prueba": "matematicas",
     "origen": "estilo",
-    "fuente": { "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)", "url": null, "anio": 2026 },
+    "fuente": {
+      "nombre": "Elaboración propia siguiendo la estructura de la Guía de orientación Saber 11 (ICFES)",
+      "url": null,
+      "anio": 2026
+    },
     "competencia": "M3",
     "componente": "estadistica",
     "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas",
@@ -747,7 +1052,27 @@
       "eje_x": "Actividad",
       "eje_y": "Número de estudiantes",
       "series": [
-        { "nombre": "Estudiantes", "valores": [["Deportes", 42], ["Música", 8], ["Teatro", 6], ["Ciencia", 4]] }
+        {
+          "nombre": "Estudiantes",
+          "valores": [
+            [
+              "Deportes",
+              42
+            ],
+            [
+              "Música",
+              8
+            ],
+            [
+              "Teatro",
+              6
+            ],
+            [
+              "Ciencia",
+              4
+            ]
+          ]
+        }
       ]
     },
     "enunciado": "¿Es válido el titular del periódico?",
@@ -792,10 +1117,22 @@
     "explicacion": "LEER: colegio de 1 200 estudiantes; 60 encuestados a la salida del gimnasio después de entrenar; 42 eligieron deportes; el titular generaliza a todo el colegio. COMPRENDER: se pide evaluar si la afirmación sobre 'los estudiantes del colegio' está sustentada. INTERPRETAR: el gráfico describe a los 60 encuestados; la pregunta clave es si esos 60 representan a los 1 200. REPRESENTAR: muestra = quienes salen del gimnasio (grupo con interés deportivo) frente a población = todo el colegio. RAZONAR: 42 ÷ 60 = 70 % es correcto para la muestra; pero el lugar de selección hace que la muestra esté sesgada hacia el deporte, así que el porcentaje no puede extenderse a la población; el tamaño (60) no es el problema, y el cálculo tampoco. RESOLVER: el titular no es válido por el sesgo de selección; la respuesta es D. VERIFICAR: si la misma encuesta se hiciera a la salida de la sala de música, probablemente 'ganaría' la música, lo que muestra que el resultado depende del lugar de muestreo y no refleja a todo el colegio.",
     "que_identificar": "Dónde y cuándo se tomó la muestra (salida del gimnasio, tras entrenar) y que el titular habla de todo el colegio, no de los encuestados.",
     "que_revisar": "Población y muestra; muestra aleatoria frente a muestra sesgada; cuándo un porcentaje de la muestra puede generalizarse a la población.",
-    "refuerzo_ids": ["MAT-002", "MAT-038"],
+    "refuerzo_ids": [
+      "MAT-002",
+      "MAT-038"
+    ],
     "recurso_ids": [],
     "tiempo_sugerido_seg": 120,
-    "etiquetas": ["graficos", "barras", "muestra", "sesgo", "argumentacion", "encuesta_escolar", "afirmacion_por_verificar"],
-    "estado": "aprobada"
+    "etiquetas": [
+      "graficos",
+      "barras",
+      "muestra",
+      "sesgo",
+      "argumentacion",
+      "encuesta_escolar",
+      "afirmacion_por_verificar"
+    ],
+    "estado": "aprobada",
+    "subtema_id": "muestreo_inferencia"
   }
 ]

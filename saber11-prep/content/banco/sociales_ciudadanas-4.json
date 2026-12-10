@@ -72,7 +72,8 @@
       "fuente_descrita",
       "historia_colombia"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conquista_colonia"
   },
   {
     "id": "SOC-045",
@@ -147,7 +148,8 @@
       "critica_de_fuentes",
       "bartolome_de_las_casas"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-046",
@@ -261,7 +263,8 @@
       "tabla",
       "siglo_xix"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "independencia_siglo_xix"
   },
   {
     "id": "SOC-047",
@@ -338,7 +341,8 @@
       "siglo_xix",
       "ideologias"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "constitucion_1991"
   },
   {
     "id": "SOC-048",
@@ -414,7 +418,8 @@
       "siglo_xx",
       "dimensiones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "independencia_siglo_xix"
   },
   {
     "id": "SOC-049",
@@ -490,7 +495,8 @@
       "siglo_xx",
       "tierra"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-050",
@@ -567,7 +573,8 @@
       "siglo_xx",
       "fuente_descrita"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-051",
@@ -643,7 +650,8 @@
       "siglo_xx",
       "dimensiones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-052",
@@ -718,7 +726,8 @@
       "recursos_naturales",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "revoluciones"
   },
   {
     "id": "SOC-053",
@@ -794,7 +803,8 @@
       "narino",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "revoluciones"
   },
   {
     "id": "SOC-054",
@@ -870,7 +880,8 @@
       "fuente_primaria",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "revoluciones"
   },
   {
     "id": "SOC-055",
@@ -980,7 +991,8 @@
       "alianzas",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerras_mundiales"
   },
   {
     "id": "SOC-056",
@@ -1056,7 +1068,8 @@
       "multicausalidad",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "siglo_xx"
   },
   {
     "id": "SOC-057",
@@ -1131,7 +1144,8 @@
       "fuente_primaria",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   },
   {
     "id": "SOC-058",
@@ -1273,7 +1287,8 @@
       "asia",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "independencia_siglo_xix"
   },
   {
     "id": "SOC-059",
@@ -1349,7 +1364,8 @@
       "intervencion",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   },
   {
     "id": "SOC-060",
@@ -1424,7 +1440,8 @@
       "perspectivas",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   },
   {
     "id": "SOC-061",
@@ -1501,7 +1518,8 @@
       "dimensiones",
       "historia_mundial"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "guerra_fria"
   },
   {
     "id": "SOC-062",
@@ -1578,6 +1596,7 @@
       "territorio",
       "dimensiones"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conquista_colonia"
   }
 ]

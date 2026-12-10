@@ -1,0 +1,714 @@
+{
+ "_nota": "Fichas del glosario de Lectura Crítica (una por tema y una por subtema, ids de content/temas.json). En borrador: el docente las revisa y publica desde el panel.",
+ "fichas": [
+  {
+   "id": "comprension_literal",
+   "nivel": "tema",
+   "que_es": "Entender lo que el texto dice de manera explícita: ubicar datos, saber qué significa una palabra en ese contexto y a qué se refieren los pronombres y expresiones.",
+   "para_que": "Es la base de la prueba de Lectura Crítica (competencia 1). Casi siempre la respuesta está escrita en el texto; el reto es encontrarla sin agregarle nada.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Responder con lo que uno cree o sabe en vez de con lo que dice el texto."
+    },
+    {
+     "texto": "Elegir una opción que repite palabras del texto pero cambia el sentido."
+    },
+    {
+     "texto": "Quedarse con el primer significado de una palabra sin mirar el contexto."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "localizar_informacion",
+   "nivel": "subtema",
+   "que_es": "Encontrar un dato, un hecho o una afirmación que está dicha en el texto, aunque esté con otras palabras en la pregunta.",
+   "para_que": "Preguntas que empiezan por «Según el texto…», «De acuerdo con la tabla…». Son las más directas, pero hay distractores que mezclan datos de distintas partes.",
+   "formulas": [
+    "Subraya en la pregunta qué se busca (quién, qué, cuándo, cuánto, por qué).",
+    "Vuelve al texto y ubica el párrafo donde está ese dato; no respondas de memoria.",
+    "Compara cada opción con el texto palabra por palabra: una opción correcta puede parafrasear, pero no cambia el sentido.",
+    "Desconfía de opciones que juntan dos datos verdaderos en una relación que el texto no dice."
+   ],
+   "ejemplo": {
+    "enunciado": "Texto: «La biblioteca abre de lunes a viernes de 8 a. m. a 6 p. m. Los sábados atiende solo en la mañana, hasta el mediodía». Pregunta: según el texto, ¿cuándo cierra la biblioteca los sábados?",
+    "pasos": [
+     "Se busca el dato del sábado.",
+     "El texto dice que los sábados atiende «solo en la mañana, hasta el mediodía».",
+     "«Hasta el mediodía» equivale a cerrar a las 12 m."
+    ],
+    "respuesta": "Cierra al mediodía"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir «a las 6 p. m.» porque es el horario que más se repite en el texto.",
+     "tipo_error": "lectura_tabla"
+    },
+    {
+     "texto": "Responder con un dato que no está en el texto sino en la experiencia propia.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "vocabulario_contexto",
+   "nivel": "subtema",
+   "que_es": "Determinar qué significa una palabra o expresión en el lugar exacto donde aparece. Una misma palabra cambia de sentido según el texto («banco», «operación», «manifestación»).",
+   "para_que": "Preguntas como «En el segundo párrafo, la palabra X puede reemplazarse por…» o «la expresión Y significa…».",
+   "formulas": [
+    "Lee la oración completa donde está la palabra y la anterior y la siguiente.",
+    "Reemplaza mentalmente la palabra por cada opción: la correcta mantiene el sentido de la oración.",
+    "Si la palabra está entre comillas o en sentido figurado, busca qué quiere decir en ese contexto, no en el diccionario.",
+    "Descarta sinónimos que sirven en otros contextos pero no en ese."
+   ],
+   "ejemplo": {
+    "enunciado": "«El proyecto tuvo una acogida tibia entre los vecinos: pocos asistieron y nadie preguntó». ¿Qué significa «tibia» en el texto?",
+    "pasos": [
+     "Se lee la oración completa: pocos asistieron, nadie preguntó.",
+     "«Tibia» aquí no habla de temperatura sino de poco entusiasmo.",
+     "La opción que mantiene el sentido es «poco entusiasta» o «indiferente»."
+    ],
+    "respuesta": "Indiferente, con poco entusiasmo"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir el significado más común de la palabra sin revisar el contexto.",
+     "tipo_error": "vocabulario"
+    },
+    {
+     "texto": "Elegir un sinónimo que cambia la oración (por ejemplo «cálida»).",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "referencias",
+   "nivel": "subtema",
+   "que_es": "Saber a qué se refiere un pronombre («él», «esto», «lo cual»), un adverbio («allí», «entonces») o una expresión («dicho fenómeno») dentro del texto.",
+   "para_que": "Preguntas como «En la frase X, la palabra “esto” se refiere a…». Evalúan si el lector sigue el hilo del texto.",
+   "formulas": [
+    "Ubica la palabra y lee hacia atrás: el referente suele estar en la oración anterior o al comienzo de la misma.",
+    "Reemplaza el pronombre por el candidato y comprueba que la oración siga teniendo sentido y concordancia (género y número).",
+    "«Esto», «lo anterior», «dicha situación» suelen referirse a una idea completa, no a una sola palabra."
+   ],
+   "ejemplo": {
+    "enunciado": "«Los agricultores sembraron papa en las laderas. Esto aceleró la erosión del suelo». ¿A qué se refiere «esto»?",
+    "pasos": [
+     "Se lee la oración anterior.",
+     "«Esto» resume una acción completa: sembrar papa en las laderas.",
+     "Reemplazo: «Sembrar papa en las laderas aceleró la erosión» tiene sentido."
+    ],
+    "respuesta": "A que los agricultores sembraran papa en las laderas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Tomar como referente el sustantivo más cercano («las laderas») sin comprobar el sentido.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Ignorar la concordancia de género y número.",
+     "tipo_error": "descuido"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "comprension_inferencial",
+   "nivel": "tema",
+   "que_es": "Entender lo que el texto no dice con todas las letras pero sí da a entender: la idea principal, las conclusiones que se desprenden, el propósito y el tono del autor, y el orden y las causas de los hechos.",
+   "para_que": "Es la competencia 2 de Lectura Crítica y la que más preguntas trae. Exige leer entre líneas sin inventar.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir una inferencia válida (apoyada en el texto) con una suposición propia."
+    },
+    {
+     "texto": "Tomar un detalle o un ejemplo como la idea principal."
+    },
+    {
+     "texto": "Elegir la opción más general o más «bonita» en vez de la que el texto respalda."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "idea_principal",
+   "nivel": "subtema",
+   "que_es": "Identificar de qué trata el texto o un párrafo y cuál es la afirmación central que todo lo demás desarrolla. El resumen correcto recoge esa idea sin agregar ni quitar.",
+   "para_que": "Preguntas sobre el tema, el título adecuado, la idea global, el mejor resumen.",
+   "formulas": [
+    "Pregúntate: ¿de qué habla el texto? (tema) y ¿qué dice sobre eso? (idea principal).",
+    "La idea principal suele estar al comienzo o al final, y los demás párrafos la explican o ejemplifican.",
+    "Un buen título o resumen cubre todo el texto, no un solo párrafo.",
+    "Descarta opciones demasiado generales (sirven para cualquier texto) o demasiado específicas (un detalle)."
+   ],
+   "ejemplo": {
+    "enunciado": "Un texto describe tres medidas que tomó un municipio para reducir las basuras, los resultados de cada una y termina diciendo que la más efectiva fue la educación en los colegios. ¿Cuál es la idea principal?",
+    "pasos": [
+     "El tema son las medidas contra las basuras.",
+     "Lo que el texto afirma sobre el tema es que, de las tres, la educación en colegios fue la más efectiva.",
+     "Una opción que solo describa una medida es un detalle, no la idea principal."
+    ],
+    "respuesta": "Que entre las medidas del municipio, la educación en los colegios fue la más efectiva para reducir las basuras"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir un detalle llamativo como si fuera la idea central.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Elegir el tema («las basuras») en vez de lo que el texto afirma sobre él.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "inferencias",
+   "nivel": "subtema",
+   "que_es": "Deducir información que el texto no dice explícitamente pero que se desprende de lo que dice: lo que siente un personaje, lo que pasará, lo que implica un dato.",
+   "para_que": "Preguntas como «Se puede inferir que…», «El texto permite concluir que…», «A partir de los indicios… puede afirmarse que…».",
+   "formulas": [
+    "Una inferencia válida se apoya en pistas concretas del texto; debes poder señalarlas.",
+    "Si para sostener una opción necesitas información que no está en el texto, no es una inferencia: es una suposición.",
+    "Descarta las opciones que contradicen algún dato del texto, aunque suenen razonables.",
+    "Entre dos opciones posibles, elige la que exige menos supuestos."
+   ],
+   "ejemplo": {
+    "enunciado": "«Cuando el profesor devolvió los exámenes, Laura guardó el suyo sin mirarlo y salió del salón antes de que sonara el timbre». ¿Qué se puede inferir?",
+    "pasos": [
+     "Pistas: guarda el examen sin mirarlo y sale antes de tiempo.",
+     "Esas acciones sugieren que Laura esperaba un mal resultado o no quería enfrentarlo.",
+     "No se puede inferir la nota exacta ni que haya discutido con el profesor: el texto no da esas pistas."
+    ],
+    "respuesta": "Que Laura temía o esperaba un mal resultado"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Afirmar más de lo que el texto permite (por ejemplo, que «perdió el examen»).",
+     "tipo_error": "inferencia"
+    },
+    {
+     "texto": "Elegir una opción que contradice un dato explícito.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "proposito_tono",
+   "nivel": "subtema",
+   "que_es": "Reconocer para qué escribe el autor (informar, convencer, entretener, criticar, advertir), desde qué punto de vista habla y con qué tono (irónico, serio, nostálgico, indignado).",
+   "para_que": "Preguntas como «El propósito del autor es…», «El tono del texto es…», «Con la expresión X el narrador busca…».",
+   "formulas": [
+    "El propósito se deduce del tipo de texto y de las marcas: datos y definiciones informan; adjetivos valorativos y llamados al lector buscan convencer.",
+    "El tono se nota en la elección de palabras: exageraciones, diminutivos, preguntas retóricas, ironía (decir lo contrario de lo que se piensa).",
+    "Distingue al autor del narrador o del personaje: lo que dice un personaje no es necesariamente la opinión del autor.",
+    "Pregúntate a quién se dirige el texto y qué quiere que haga o piense el lector."
+   ],
+   "ejemplo": {
+    "enunciado": "Una columna termina así: «Y claro, el nuevo puente tardó solo cinco años y tres alcaldes: todo un récord de eficiencia». ¿Qué tono tiene la frase?",
+    "pasos": [
+     "«Solo cinco años y tres alcaldes» es una exageración que resalta la demora.",
+     "Llamarlo «récord de eficiencia» dice lo contrario de lo que el autor piensa.",
+     "Decir lo contrario de lo que se piensa para criticar es ironía."
+    ],
+    "respuesta": "Tono irónico, que critica la demora de la obra"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Tomar la ironía al pie de la letra («el autor elogia la obra»).",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Atribuir al autor lo que dice un personaje.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "secuencia_causa",
+   "nivel": "subtema",
+   "que_es": "Ordenar los hechos de un texto (lo que pasó antes y después, aunque no esté contado en orden) y reconocer relaciones de causa y consecuencia que el texto plantea.",
+   "para_que": "Preguntas como «¿Por qué…?», «¿Qué consecuencia tuvo…?», «¿Cuál de los siguientes esquemas representa el proceso…?».",
+   "formulas": [
+    "Marca los conectores de causa (porque, debido a, ya que) y de consecuencia (por eso, entonces, como resultado).",
+    "En narraciones, el orden del relato no siempre es el orden de los hechos: reconstruye la línea de tiempo.",
+    "Que dos cosas pasen juntas no significa que una cause la otra; el texto debe establecer la relación.",
+    "Para esquemas o diagramas, verifica cada flecha con el texto."
+   ],
+   "ejemplo": {
+    "enunciado": "«La sequía redujo la cosecha de papa. Como había menos papa, el precio subió, y muchas familias reemplazaron la papa por arroz». ¿Cuál es la causa de que las familias compraran más arroz?",
+    "pasos": [
+     "Cadena: sequía → menos cosecha → precio alto → cambio a arroz.",
+     "La causa inmediata del cambio es el precio alto de la papa.",
+     "La sequía es la causa de fondo, pero el texto conecta el cambio con el precio."
+    ],
+    "respuesta": "La subida del precio de la papa (causada a su vez por la sequía)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Invertir causa y consecuencia.",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Tomar como causa un hecho que solo ocurre al mismo tiempo.",
+     "tipo_error": "razonamiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lectura_evaluativa",
+   "nivel": "tema",
+   "que_es": "Tomar distancia del texto para evaluarlo: reconocer su tesis y sus argumentos, juzgar si los argumentos sostienen la conclusión, relacionar el texto con su contexto y su intención, y comparar textos entre sí.",
+   "para_que": "Es la competencia 3 de Lectura Crítica. Suele usar columnas de opinión, ensayos, cartas y caricaturas, y pregunta por la validez de lo dicho más que por el contenido.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir estar de acuerdo con el autor con que su argumento sea válido."
+    },
+    {
+     "texto": "Tomar un ejemplo o una cita como la tesis."
+    },
+    {
+     "texto": "Evaluar el texto con lo que uno opina del tema en lugar de con lo que el texto dice."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "estructura_argumentativa",
+   "nivel": "subtema",
+   "que_es": "Reconocer en un texto la tesis (lo que el autor defiende), los argumentos (razones, datos, ejemplos, citas de autoridad) y la conclusión, y la función que cumple cada parte.",
+   "para_que": "Preguntas como «¿Cuál es la tesis del autor?», «El ejemplo de X sirve para…», «La función del tercer párrafo es…».",
+   "formulas": [
+    "La tesis es una afirmación discutible que el autor defiende; suele aparecer al comienzo o al final y se reformula en la conclusión.",
+    "Los argumentos responden a «¿por qué el autor afirma eso?».",
+    "Un ejemplo, un dato o una cita no son la tesis: la apoyan.",
+    "Un contraargumento («se dirá que…», «algunos piensan que…») presenta la postura contraria para refutarla."
+   ],
+   "ejemplo": {
+    "enunciado": "Una columna afirma que el colegio debería tener recreos más largos, cuenta que en Finlandia los estudiantes descansan 15 minutos por cada hora de clase y cita a una pediatra sobre la atención. ¿Cuál es la tesis y qué función cumple el caso de Finlandia?",
+    "pasos": [
+     "La afirmación discutible que se defiende: los recreos deberían ser más largos.",
+     "El caso de Finlandia responde a «¿por qué?»: es un argumento por ejemplo.",
+     "La cita de la pediatra es un argumento de autoridad."
+    ],
+    "respuesta": "Tesis: los recreos deberían ser más largos. Finlandia es un ejemplo que apoya la tesis"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir el ejemplo o la cita como tesis.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Tomar el contraargumento como la postura del autor.",
+     "tipo_error": "interpretacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "validez_argumentos",
+   "nivel": "subtema",
+   "que_es": "Juzgar si un argumento realmente sostiene lo que concluye: si las premisas son pertinentes, si la generalización está justificada, si hay una falacia (ataque a la persona, falsa causa, generalización apresurada, falso dilema, apelación a la popularidad).",
+   "para_que": "Preguntas como «¿Cuál de los siguientes enunciados debilita el argumento?», «El razonamiento del autor es débil porque…», «¿Qué supuesto hay detrás de…?».",
+   "formulas": [
+    "Pregunta: si las premisas son ciertas, ¿se sigue necesariamente la conclusión?",
+    "Generalización apresurada: concluir sobre todos a partir de pocos casos.",
+    "Falsa causa: «después de esto, luego a causa de esto».",
+    "Ataque a la persona: descalificar a quien habla en lugar de su idea.",
+    "Falso dilema: presentar solo dos opciones cuando hay más.",
+    "Un enunciado debilita un argumento cuando ataca una premisa o muestra una explicación alternativa."
+   ],
+   "ejemplo": {
+    "enunciado": "«Mi vecino dejó de tomar café y a la semana le bajó la presión; por lo tanto, el café sube la presión». ¿Qué falla tiene el argumento?",
+    "pasos": [
+     "Se concluye una regla general («el café sube la presión») a partir de un solo caso.",
+     "Además, que la presión bajara después no prueba que la causa fuera el café: pudo ser otra cosa.",
+     "Hay generalización apresurada y falsa causa."
+    ],
+    "respuesta": "Generaliza a partir de un solo caso y supone una causa sin descartar otras"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Aceptar un argumento porque uno está de acuerdo con la conclusión.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir un dato cierto con un argumento pertinente.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "intencion_contexto",
+   "nivel": "subtema",
+   "que_es": "Relacionar el texto con la situación en que se produjo: quién lo escribe, para quién, en qué época y lugar, con qué intención, desde qué ideología. Reconocer qué revela el texto sobre su contexto y qué sentido tiene allí.",
+   "para_que": "Preguntas con «nota de contexto», sobre textos antiguos, caricaturas y discursos: «Teniendo en cuenta el contexto, la expresión X sugiere…», «El texto refleja una visión…».",
+   "formulas": [
+    "Lee la nota de contexto (fecha, autor, situación) antes del texto: cambia el sentido de muchas expresiones.",
+    "Pregunta quién habla, a quién, para qué y en qué circunstancias.",
+    "Las palabras cargadas (adjetivos, ironías, exageraciones) revelan la postura del autor frente a lo que cuenta.",
+    "Un texto de otra época refleja ideas de su tiempo; no lo juzgues con las ideas de hoy, pero sí reconócelas."
+   ],
+   "ejemplo": {
+    "enunciado": "Nota: carta de un colono escrita en 1890 para convencer a familias de Antioquia de mudarse al Quindío. El texto dice: «Aquí la tierra es tan fértil que basta botar la semilla». ¿Cómo se interpreta la frase en su contexto?",
+    "pasos": [
+     "Quién y para qué: un colono que quiere atraer familias.",
+     "La exageración («basta botar la semilla») sirve para persuadir.",
+     "No es una descripción objetiva de la tierra sino un recurso de convencimiento."
+    ],
+    "respuesta": "Como una exageración destinada a convencer a las familias de migrar, no como un dato real"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Leer el texto sin la nota de contexto y tomar las exageraciones al pie de la letra.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Atribuir al autor intenciones que el contexto no respalda.",
+     "tipo_error": "inferencia"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "intertextualidad",
+   "nivel": "subtema",
+   "que_es": "Comparar dos textos (o dos voces dentro de un texto) sobre un mismo asunto: en qué coinciden, en qué se oponen, cómo uno responde o complementa al otro, y qué posición ocupa cada uno.",
+   "para_que": "Preguntas con «Texto 1» y «Texto 2»: «Los autores coinciden en…», «El Texto 2, frente al Texto 1…», «Un argumento del Texto 1 que el Texto 2 rebatiría es…».",
+   "formulas": [
+    "Resume en una frase la tesis de cada texto antes de compararlos.",
+    "Haz una tabla mental: tema, postura, argumentos, tono de cada uno.",
+    "«Coinciden» exige que ambos afirmen lo mismo; una sola coincidencia parcial no basta.",
+    "Que dos textos hablen del mismo tema no significa que estén de acuerdo."
+   ],
+   "ejemplo": {
+    "enunciado": "Texto 1: una rectora defiende el uniforme porque reduce las diferencias económicas entre estudiantes. Texto 2: un estudiante dice que el uniforme es costoso y que las diferencias se notan igual en los zapatos y el celular. ¿En qué coinciden?",
+    "pasos": [
+     "Tesis 1: el uniforme es bueno porque iguala. Tesis 2: el uniforme no iguala y cuesta.",
+     "Ambos parten de que las diferencias económicas entre estudiantes existen y son un problema.",
+     "Difieren en si el uniforme resuelve ese problema."
+    ],
+    "respuesta": "En que las diferencias económicas entre estudiantes son un problema; difieren en si el uniforme las reduce"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Decir que coinciden porque hablan del mismo tema.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Atribuir a un texto una idea que solo aparece en el otro.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "tipos_de_texto",
+   "nivel": "tema",
+   "que_es": "Cada tipo de texto se lee distinto: en una narración importan narrador, personajes y tiempo; en un poema, las imágenes y el yo lírico; en un texto expositivo, la organización de la información; en uno argumentativo, tesis y argumentos; en los discontinuos (tabla, infografía, caricatura), la relación entre palabras e imagen.",
+   "para_que": "En el Saber 11 aparecen todos. Saber qué tipo de texto es ayuda a anticipar qué preguntarán. Este tema clasifica las preguntas por el texto que traen; la habilidad evaluada es la de los temas anteriores.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Leer un poema como si fuera información literal."
+    },
+    {
+     "texto": "Ignorar la imagen o la tabla de un texto discontinuo y leer solo el texto."
+    },
+    {
+     "texto": "Confundir narrador con autor."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "narrativo",
+   "nivel": "subtema",
+   "que_es": "Textos que cuentan una historia: cuento, novela, crónica, fábula, relato. Elementos: narrador (quién cuenta y desde dónde), personajes, tiempo, espacio, trama y final.",
+   "para_que": "Fragmentos literarios con preguntas sobre el narrador, lo que sienten o hacen los personajes, el sentido de una frase, el orden de los hechos.",
+   "formulas": [
+    "Narrador en primera persona (yo) participa en la historia; en tercera persona cuenta desde afuera; omnisciente sabe lo que piensan todos.",
+    "Lo que un personaje dice revela su carácter y su punto de vista, no necesariamente la verdad.",
+    "El final suele dar sentido a los detalles del comienzo: relee el inicio después de terminar.",
+    "En la crónica se cuenta un hecho real con recursos literarios."
+   ],
+   "ejemplo": {
+    "enunciado": "«Mi abuela nunca aprendió a leer, pero a mí no me faltó un cuento cada noche: se los inventaba». ¿Quién narra y qué revela la frase sobre la abuela?",
+    "pasos": [
+     "«Mi abuela», «a mí»: narrador en primera persona, nieto o nieta.",
+     "La frase contrasta no saber leer con contar cuentos cada noche.",
+     "Revela ingenio y dedicación de la abuela."
+    ],
+    "respuesta": "Narra el nieto o la nieta en primera persona; la abuela era ingeniosa y dedicada"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir al narrador con el autor del texto.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Tomar el orden del relato como el orden en que pasaron los hechos.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lirico",
+   "nivel": "subtema",
+   "que_es": "Poemas y canciones: hablan desde un yo lírico, usan versos y estrofas, imágenes (metáforas, comparaciones), ritmo y repeticiones. Expresan emociones y visiones más que hechos.",
+   "para_que": "Preguntas sobre el sentido de un verso, la función de una repetición, la emoción que expresa el poema, la relación entre estrofas.",
+   "formulas": [
+    "El yo lírico es la voz del poema, no el poeta como persona.",
+    "Las imágenes no se leen al pie de la letra: pregúntate qué sugieren.",
+    "Las repeticiones y el ritmo enfatizan una idea o una emoción.",
+    "Busca el giro: muchos poemas cambian de tono o de sentido en la última estrofa."
+   ],
+   "ejemplo": {
+    "enunciado": "«Mi corazón es una casa / con las ventanas cerradas». ¿Qué expresa la imagen?",
+    "pasos": [
+     "No se lee literalmente: el corazón no es una casa.",
+     "Ventanas cerradas sugiere encierro, falta de apertura a los demás.",
+     "Expresa aislamiento emocional o tristeza."
+    ],
+    "respuesta": "Que el yo lírico se siente cerrado a los demás, aislado"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Leer las imágenes de forma literal.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Atribuir al poeta como persona lo que dice el yo lírico.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "expositivo",
+   "nivel": "subtema",
+   "que_es": "Textos que informan y explican: artículos de divulgación, textos escolares, enciclopedias, noticias. Se organizan por definición, clasificación, comparación, causa-efecto, problema-solución, con ejemplos y datos.",
+   "para_que": "Preguntas sobre la idea principal, la función de un párrafo o un ejemplo, la relación entre datos, el significado de términos técnicos.",
+   "formulas": [
+    "Identifica la organización: ¿define, compara, explica causas, propone soluciones?",
+    "La idea principal de cada párrafo suele estar en su primera oración.",
+    "Los ejemplos y cifras apoyan una idea; no son la idea.",
+    "Distingue hecho (verificable) de opinión (valoración), aunque el texto sea informativo."
+   ],
+   "ejemplo": {
+    "enunciado": "Un artículo explica que los murciélagos polinizan plantas de las que dependen cultivos como el banano, y luego describe cómo la pérdida de cuevas reduce sus poblaciones. ¿Cómo está organizado el texto?",
+    "pasos": [
+     "Primera parte: importancia (causa-beneficio).",
+     "Segunda parte: problema (pérdida de cuevas → menos murciélagos).",
+     "Organización problema y consecuencias, con ejemplos de cultivos."
+    ],
+    "respuesta": "Primero expone la función de los murciélagos y luego plantea un problema y sus consecuencias"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir un ejemplo con la idea principal del párrafo.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Tomar una opinión del autor como un hecho demostrado.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "argumentativo",
+   "nivel": "subtema",
+   "que_es": "Textos que defienden una postura: columna de opinión, editorial, ensayo, carta abierta, discurso. Tienen tesis, argumentos, a veces contraargumentos, y conclusión.",
+   "para_que": "Preguntas de la competencia 3: tesis, función de un argumento, validez, intención, posición del autor.",
+   "formulas": [
+    "Localiza la tesis (lo que se defiende) y los conectores argumentativos (porque, por lo tanto, sin embargo, en consecuencia).",
+    "Los contraargumentos («se dirá que…») preparan una refutación; no son la postura del autor.",
+    "El editorial expresa la postura del medio; la columna, la de su autor.",
+    "Un buen argumentativo anticipa objeciones y responde a ellas."
+   ],
+   "ejemplo": {
+    "enunciado": "Un editorial dice: «Algunos sostienen que prohibir el celular en clase es anticuado. Sin embargo, los datos de atención muestran lo contrario. Por eso el colegio debe aplicar la norma». ¿Qué función cumple la primera oración?",
+    "pasos": [
+     "«Algunos sostienen» presenta una postura ajena.",
+     "«Sin embargo» la refuta enseguida.",
+     "Es un contraargumento que el autor rebate."
+    ],
+    "respuesta": "Presenta la objeción que el autor va a refutar"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Tomar «algunos sostienen que…» como la tesis del autor.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Creer que el texto solo informa porque trae datos.",
+     "tipo_error": "comprension"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "discontinuo",
+   "nivel": "subtema",
+   "que_es": "Textos que no se leen de corrido: tablas, gráficas, infografías, afiches, caricaturas, etiquetas, facturas, manuales, reglamentos, cómics. Combinan texto, números e imagen y se leen por partes.",
+   "para_que": "Muy frecuentes en el Saber 11. Preguntan por datos puntuales, por la relación entre partes (nota al pie, leyenda, imagen y texto) y por la intención (afiche, caricatura).",
+   "formulas": [
+    "Lee primero título, fuente, leyenda y notas al pie: cambian la interpretación de los datos.",
+    "En tablas, ubica fila y columna antes de leer el número; revisa las unidades.",
+    "En caricaturas, la crítica está en la relación entre imagen y texto, y en la exageración.",
+    "En reglamentos y manuales, aplica la regla exacta al caso que plantea la pregunta (edad, plazo, condición)."
+   ],
+   "ejemplo": {
+    "enunciado": "Una etiqueta dice «Sin azúcar añadida» y la tabla nutricional muestra 12 g de azúcar por porción. ¿Cómo se explica?",
+    "pasos": [
+     "«Sin azúcar añadida» habla del proceso: no se agregó azúcar.",
+     "La tabla mide el azúcar total, que puede venir de la fruta.",
+     "Las dos informaciones no se contradicen: se refieren a cosas distintas."
+    ],
+    "respuesta": "El azúcar que registra la tabla es la propia del alimento, no añadida"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Leer solo el texto y no mirar la tabla o la imagen.",
+     "tipo_error": "lectura_grafico"
+    },
+    {
+     "texto": "Tomar un valor sin revisar la unidad o la nota al pie.",
+     "tipo_error": "lectura_tabla"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lengua",
+   "nivel": "tema",
+   "que_es": "Cómo está construido el texto: qué hacen los conectores y los signos de puntuación, cómo se enlazan y ordenan las ideas (cohesión y coherencia), y qué efectos produce el lenguaje figurado.",
+   "para_que": "Preguntas sobre la función de un conector, la razón de unas comillas o paréntesis, el orden de los párrafos y el sentido de metáforas, ironías e hipérboles.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Reemplazar un conector sin notar que cambia la relación entre ideas."
+    },
+    {
+     "texto": "Leer las figuras retóricas de forma literal."
+    },
+    {
+     "texto": "Reordenar párrafos sin seguir las pistas de los conectores."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "conectores_puntuacion",
+   "nivel": "subtema",
+   "que_es": "Los conectores enlazan ideas y marcan la relación entre ellas (causa, consecuencia, oposición, adición, ejemplo). Los signos de puntuación organizan el sentido: la coma, el punto y coma, los dos puntos, los paréntesis, las comillas, los signos de interrogación y exclamación.",
+   "para_que": "Preguntas como «El conector “sin embargo” indica…», «Las comillas en la palabra X se usan para…», «¿Qué conector puede reemplazar a…?».",
+   "formulas": [
+    "Causa: porque, ya que, debido a. Consecuencia: por lo tanto, así que, en consecuencia. Oposición: pero, sin embargo, aunque, no obstante. Adición: además, también. Ejemplo: por ejemplo, como.",
+    "Dos puntos anuncian una explicación o una lista; el punto y coma separa partes de una misma idea.",
+    "Comillas: cita textual, palabra en sentido irónico o distinto del habitual, título.",
+    "Paréntesis y rayas: aclaración que se puede quitar sin romper la oración."
+   ],
+   "ejemplo": {
+    "enunciado": "«El equipo entrenó todo el año; sin embargo, perdió la final». ¿Qué relación marca «sin embargo» y qué pasaría si se cambia por «por eso»?",
+    "pasos": [
+     "«Sin embargo» marca oposición: a pesar de entrenar, perdió.",
+     "«Por eso» marcaría consecuencia: perdió a causa de entrenar, lo que no tiene sentido.",
+     "El conector cambia la relación entre las ideas."
+    ],
+    "respuesta": "Marca oposición; con «por eso» la oración diría que entrenar causó la derrota"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Elegir un conector que suena bien pero cambia la relación lógica.",
+     "tipo_error": "comprension"
+    },
+    {
+     "texto": "Pasar por alto comillas que indican ironía.",
+     "tipo_error": "interpretacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "cohesion_coherencia",
+   "nivel": "subtema",
+   "que_es": "Coherencia: las ideas del texto tienen sentido juntas y siguen un orden (introducción, desarrollo, conclusión; problema y solución). Cohesión: los recursos que las enlazan (conectores, pronombres, repeticiones, sinónimos).",
+   "para_que": "Preguntas sobre el orden correcto de oraciones o párrafos, la función de un párrafo dentro del texto, qué oración sobra o qué esquema representa la estructura.",
+   "formulas": [
+    "Para ordenar: busca la oración que presenta el tema (no empieza con pronombre ni conector) y sigue las pistas: «esto», «además», «en conclusión».",
+    "Cada párrafo cumple una función: presentar, explicar, ejemplificar, contrastar, concluir.",
+    "Una oración «sobra» cuando cambia de tema o repite sin aportar.",
+    "Un esquema correcto respeta el orden y las relaciones del texto, no solo sus partes."
+   ],
+   "ejemplo": {
+    "enunciado": "Ordena: (1) «Por eso muchas familias las siembran en el patio». (2) «Las plantas aromáticas requieren poco espacio y poca agua». (3) «Además, sirven para cocinar y para remedios caseros».",
+    "pasos": [
+     "La oración que presenta el tema sin conectores es la 2.",
+     "«Además» (3) agrega una ventaja a la anterior.",
+     "«Por eso» (1) concluye a partir de las ventajas."
+    ],
+    "respuesta": "2, 3, 1"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Empezar por una oración que comienza con «por eso» o «esto».",
+     "tipo_error": "razonamiento"
+    },
+    {
+     "texto": "Ordenar por el tema que parece más importante en vez de por las pistas del texto.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "figuras_retoricas",
+   "nivel": "subtema",
+   "que_es": "Usos del lenguaje que dicen algo de manera indirecta o intensificada: metáfora (identificar dos cosas), comparación o símil (con «como»), hipérbole (exageración), ironía (decir lo contrario), personificación (dar rasgos humanos), antítesis (oponer ideas).",
+   "para_que": "Preguntas sobre el sentido de una expresión figurada en poemas, relatos, columnas y publicidad: «La expresión X sugiere…», «El recurso que usa el autor es…».",
+   "formulas": [
+    "Si una expresión no puede ser literal, busca qué rasgo comparte con lo que nombra: esa es la clave de la metáfora.",
+    "La ironía se detecta por el contraste entre lo que se dice y la situación.",
+    "La hipérbole intensifica; pregúntate qué quiere resaltar.",
+    "Un mismo recurso puede servir para embellecer, criticar o hacer reír: mira el contexto."
+   ],
+   "ejemplo": {
+    "enunciado": "«La ciudad despertó con el grito de los vendedores». ¿Qué recurso hay y qué sugiere?",
+    "pasos": [
+     "Una ciudad no despierta: se le atribuye una acción humana (personificación).",
+     "El «grito de los vendedores» marca el inicio del día.",
+     "Sugiere que la actividad de los vendedores es lo que da vida a la ciudad por la mañana."
+    ],
+    "respuesta": "Personificación: la ciudad cobra vida con la actividad de los vendedores"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Leer la expresión al pie de la letra.",
+     "tipo_error": "interpretacion"
+    },
+    {
+     "texto": "Reconocer la figura pero no su sentido en el texto.",
+     "tipo_error": "interpretacion"
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}

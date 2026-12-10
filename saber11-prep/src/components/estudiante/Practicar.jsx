@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Timer, GraduationCap, Library, Lock, ChevronRight, BarChart3, Play, Map } from 'lucide-react'
+import { Timer, GraduationCap, Library, Lock, ChevronRight, BarChart3, Play, Map, ListTree } from 'lucide-react'
 import { ir } from '../../lib/nav'
 import { Titulo } from '../ui'
 import { estadoCamino } from '../../lib/camino'
@@ -28,6 +28,7 @@ export default function Practicar({ usuario }) {
         <ChevronRight size={18} className="text-gray-500 shrink-0" />
       </button>
       <div className="space-y-2">
+        <Tarjeta icono={ListTree} titulo="Por tema" sub="Porcentajes, factorización, Pitágoras… elige los temas y arma tu ronda" onClick={() => ir('temas')} />
         <Tarjeta icono={Timer} titulo="Pruebas" sub="Diagnóstica, mini-pruebas y simulacros cronometrados por sesión" onClick={() => ir('simulacros')} />
         <Tarjeta icono={BarChart3} titulo="Refuerzo" sub="Lo que está flojo, explicado desde cero y con práctica guiada" onClick={() => ir('refuerzo')} />
         <Tarjeta icono={GraduationCap} titulo="Exámenes de admisión" sub="Universidad Nacional, Universidad de Antioquia y otras con prueba propia" onClick={() => ir('admision')} bloqueado={camino != null && !admisionLista} nota="Se desbloquea al terminar Mi ruta, en Mi camino." />

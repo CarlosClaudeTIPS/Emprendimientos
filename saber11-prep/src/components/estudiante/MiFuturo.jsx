@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Compass, Search, Scale, Target, Rocket, ChevronRight, ArrowLeft, Bookmark, BookmarkCheck, ExternalLink, Plus, Trash2, Users, Printer, AlertTriangle, CheckCircle2 } from 'lucide-react'
 import { Titulo, Badge, Barra, Vacio, Md } from '../ui'
 import { ir } from '../../lib/nav'
-import { MATERIAS } from '../Login'
+import { MATERIAS } from '../../lib/materias'
 import { nombrePrueba } from '../../lib/taxonomia'
 import { leerFuturo, guardarFuturo, FUTURO_VACIO, CUESTIONARIO, AREAS, perfilIntereses, sugerirOcupaciones, conflictosDeValores, valoresPrioritarios, resumenHabilidades, OCUPACIONES, ocupacionPorId, carrerasDeOcupacion, pruebasQuePesan, FORMACION, FUENTES, fuentePorId, OPORTUNIDADES, CRITERIOS, compararOpciones, PREGUNTAS_COMPARACION, DIMENSIONES, PUNTO_PARTIDA, VISION, ESTADOS_META, metaNueva, planAccion, PREGUNTAS_CAMBIO, ACTIVIDADES, REFLEXION_ACTIVIDAD, CONVERSACION, siguientePaso } from '../../lib/futuro'
 import { uuid, ahora } from '../../lib/db'
@@ -120,7 +120,7 @@ function Cuestionario({ f, actualizar, perfil, alTerminar }) {
         <p className="text-xs text-gray-500 mt-2">Marca cuánto te gustaría hacer cada actividad. No hay respuestas buenas ni malas y no es un examen: puedes parar y seguir después. Toma como referencia seis grandes áreas de interés (modelo RIASEC), pero no es una prueba psicométrica validada: el resultado es orientativo.</p>
       </div>
       {!pendientes.length || !bloque.length ? (
-        <div className="card text-center"><p className="font-medium">Terminaste el cuestionario.</p><button className="btn-primary mt-3" onClick={alTerminar}>Ver mi resultado</button></div>
+        <div className="card text-center"><p className="font-medium">Terminaste el cuestionario.</p><button className="btn-primary mt-3" onClick={() => { if (!f.intereses.terminado) actualizar(prev => ({ ...prev, intereses: { ...prev.intereses, terminado: true } })); alTerminar() }}>Ver mi resultado</button></div>
       ) : bloque.map(it => (
         <div key={it.id} className="card !p-3">
           <p className="text-sm font-medium">{it.texto}</p>

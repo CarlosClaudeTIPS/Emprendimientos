@@ -4,13 +4,14 @@ import { salir, solicitudesPendientes } from '../lib/sesion'
 import { useSync, sincronizar } from '../lib/sync'
 import { NUBE_DISPONIBLE } from '../lib/supabase'
 import { ir } from '../lib/nav'
+import { mostrarPortada } from '../lib/portada'
 import { esRevisor } from '../lib/roles'
 
 const MENU = {
   estudiante: [
     { ruta: 'inicio', nombre: 'Inicio', icono: Home },
     { ruta: 'camino', nombre: 'Mi camino', icono: Compass, agrupa: ['futuro', 'carreras', 'ruta'] },
-    { ruta: 'practicar', nombre: 'Practicar', icono: LayoutGrid, agrupa: ['materias', 'materia', 'simulacros', 'refuerzo', 'admision', 'practica', 'sesion', 'biblioteca'] },
+    { ruta: 'practicar', nombre: 'Practicar', icono: LayoutGrid, agrupa: ['materias', 'materia', 'temas', 'ficha', 'simulacros', 'refuerzo', 'admision', 'practica', 'sesion', 'biblioteca'] },
     { ruta: 'curso', nombre: 'Mi curso', icono: School },
     { ruta: 'avance', nombre: 'Mi avance', icono: BarChart3, agrupa: ['progreso', 'informe', 'historial', 'errores', 'guia'] },
   ],
@@ -51,14 +52,16 @@ export default function Layout({ usuario, rolVista, ruta, children, vistaEstudia
   const activo = (it) => ruta === it.ruta || (ruta === 'materia' && it.ruta === 'materias') || (it.agrupa ?? []).includes(ruta)
   const puedePrevisualizar = usuario.rol === 'admin' || usuario.rol === 'docente'
   // El logo siempre lleva al inicio del rol que se está viendo.
-  const irInicio = () => { ir('inicio', rol === 'docente' ? { vista: 'docente' } : {}); window.scrollTo({ top: 0 }) }
+  // El logo lleva a la portada pública (la misma que ve quien no ha entrado), aunque haya sesión.
+  // Desde allí, «Volver a mi panel» (#/entrar) regresa a la app sin cerrar sesión.
+  const irInicio = () => { mostrarPortada(true, { conSesion: true }); window.scrollTo(0, 0) }
   const enInicio = ruta === 'inicio' || ruta === '' || ruta == null
 
   return (
     <div className="min-h-screen md:flex">
       {/* Barra lateral (escritorio) */}
       <aside className="no-print hidden md:flex md:flex-col w-60 shrink-0 border-r border-dark-700 bg-dark-800 p-4">
-        <button onClick={irInicio} className="flex items-center gap-2 px-2 py-2 mb-4 rounded-xl hover:bg-dark-900 text-left" title="Ir al inicio" aria-label="Ir al inicio">
+        <button onClick={irInicio} className="flex items-center gap-2 px-2 py-2 mb-4 rounded-xl hover:bg-dark-900 text-left" title="Ver la portada de Nivytek · Saber 11" aria-label="Ver la portada de Nivytek · Saber 11">
           <img src="/icono.svg" alt="" className="w-9 h-9" />
           <span className="text-xl font-bold text-brand-navy">Nivytek<span className="text-brand-blue"> · Saber 11</span></span>
         </button>
@@ -105,7 +108,7 @@ export default function Layout({ usuario, rolVista, ruta, children, vistaEstudia
         )}
         {/* Barra superior (móvil) */}
         <header className="no-print md:hidden sticky top-0 z-20 bg-dark-800/95 backdrop-blur border-b border-dark-700 px-4 py-2.5 flex items-center justify-between">
-          <button onClick={irInicio} className="flex items-center gap-2" title="Ir al inicio" aria-label="Ir al inicio">
+          <button onClick={irInicio} className="flex items-center gap-2" title="Ver la portada de Nivytek · Saber 11" aria-label="Ver la portada de Nivytek · Saber 11">
             <img src="/icono.svg" alt="" className="w-7 h-7" />
             <span className="font-bold text-brand-navy">Nivytek<span className="text-brand-blue"> · Saber 11</span></span>
           </button>
@@ -119,7 +122,7 @@ export default function Layout({ usuario, rolVista, ruta, children, vistaEstudia
         </header>
 
         {puedePrevisualizar && !vistaEstudiante && <AvisoSolicitudes ruta={ruta} esAdmin={usuario.rol === 'admin'} />}
-        <main className="flex-1 p-4 md:p-8 pb-24 md:pb-8 max-w-5xl w-full mx-auto">{children}</main>
+        <main className="flex-1 p-4 md:p-8 pb-24 md:pb-8 max-w-5xl w-full mx-auto">{children}{rolVista === 'estudiante' && ruta !== 'sesion' && <LlamadoWhatsApp />}</main>
 
         {/* Navegación inferior (móvil) */}
         <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-20 bg-dark-800 border-t border-dark-700 flex shadow-[0_-4px_12px_rgba(15,23,42,0.06)]" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
@@ -176,5 +179,20 @@ function EstadoSync({ compacto = false }) {
       </button>
       {!compacto && conError && <p className="text-[10px] text-brand-red mt-1 break-words">{s.error}</p>}
     </div>
+  )
+}
+
+// Llamado visible a WhatsApp también con sesión iniciada: quien ya usa la app puede
+// recomendar Nivytek a estudiantes de otros colegios (externos). No se muestra dentro de
+// una prueba para no distraer. El texto no habla de precios ni de «gratis».
+function LlamadoWhatsApp() {
+  return (
+    <aside className="no-print mt-10 rounded-2xl border border-dark-700 bg-dark-800 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-3" aria-label="Escribir por WhatsApp">
+      <div className="flex-1">
+        <p className="font-semibold text-brand-navy">¿Conoces a alguien de otro colegio que quiera prepararse para el Saber 11 o un examen de admisión?</p>
+        <p className="text-sm text-gray-400 mt-1">Cualquier estudiante de 10.º u 11.º puede unirse a Nivytek. Pásale este contacto o escríbenos tú.</p>
+      </div>
+      <a className="btn !px-5 !py-3 bg-[#0F7A3E] hover:bg-[#0C6433] text-[#ffffff] shrink-0" href="https://wa.me/573043134833?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20preparaci%C3%B3n%20Saber%2011%20de%20Nivytek%20para%20un%20estudiante%20de%20otro%20colegio." target="_blank" rel="noopener" onClick={() => { try { window.nivytekEvento?.('Contact', { content_name: 'app_estudiante' }) } catch {} }}>Escribir por WhatsApp</a>
+    </aside>
   )
 }

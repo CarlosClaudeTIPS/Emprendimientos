@@ -1,6 +1,7 @@
 import { db, uuid, ahora, encolar } from './db'
 import { elegirPreguntas, obtenerPregunta, listarPreguntas, mezclar, grupoTexto } from './banco'
 import { estructuraExamen } from './ciclo'
+import { presentar, semillaDe, letraDe } from './presentar'
 import { registrarIntento, preguntasVistas } from './datos'
 import { resumen } from './analitica'
 import { repartoPorTiempo, describirTiempo } from './tiempo'
@@ -176,8 +177,9 @@ export async function terminarSesion(id, { agotado = false } = {}) {
   for (const pid of s.pregunta_ids) {
     const pregunta = await obtenerPregunta(pid)
     if (!pregunta) continue
+    const vista = presentar(pregunta, { semilla: semillaDe(`${s.id}:${pid}`) }) // mismo orden que vio en pantalla
     const { intento } = await registrarIntento({
-      estudiante_id: s.estudiante_id, pregunta, clave: s.respuestas[pid] ?? null,
+      estudiante_id: s.estudiante_id, pregunta: vista, clave: letraDe(vista, s.respuestas[pid] ?? null),
       tiempo_seg: Math.round(s.tiempos[pid] ?? 0), modo: s.tipo, sesion_id: s.id,
     })
     intentos.push(intento)

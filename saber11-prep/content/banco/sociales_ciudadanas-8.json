@@ -73,7 +73,8 @@
       "siglo_xx_colombia",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-122",
@@ -186,7 +187,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mapas_escalas"
   },
   {
     "id": "SOC-123",
@@ -262,7 +264,8 @@
       "politica_publica",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mercado_estado"
   },
   {
     "id": "SOC-124",
@@ -338,7 +341,8 @@
       "constitucion_1991",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ramas_poder"
   },
   {
     "id": "SOC-125",
@@ -414,7 +418,8 @@
       "perspectivas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conquista_colonia"
   },
   {
     "id": "SOC-126",
@@ -556,7 +561,8 @@
       "lineas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-127",
@@ -674,7 +680,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "independencia_siglo_xix"
   },
   {
     "id": "SOC-128",
@@ -751,7 +758,8 @@
       "vivienda",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "multiperspectividad"
   },
   {
     "id": "SOC-129",
@@ -827,7 +835,8 @@
       "economia",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mercado_estado"
   },
   {
     "id": "SOC-130",
@@ -934,7 +943,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-131",
@@ -1011,7 +1021,8 @@
       "diversidad",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ramas_poder"
   },
   {
     "id": "SOC-132",
@@ -1089,7 +1100,8 @@
       "revisar_docente",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "mapas_escalas"
   },
   {
     "id": "SOC-133",
@@ -1166,7 +1178,8 @@
       "fuentes",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conflicto_y_paz"
   },
   {
     "id": "SOC-134",
@@ -1242,7 +1255,8 @@
       "participacion",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   },
   {
     "id": "SOC-135",
@@ -1318,7 +1332,8 @@
       "constitucion_1991",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "constitucion_1991"
   },
   {
     "id": "SOC-136",
@@ -1423,7 +1438,8 @@
       "barras",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "ambiente_recursos"
   },
   {
     "id": "SOC-137",
@@ -1525,7 +1541,8 @@
       "tabla",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "poblacion_migracion"
   },
   {
     "id": "SOC-138",
@@ -1602,7 +1619,8 @@
       "caribe",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "conflicto_y_paz"
   },
   {
     "id": "SOC-139",
@@ -1736,7 +1754,8 @@
       "lineas",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "desigualdad_trabajo"
   },
   {
     "id": "SOC-140",
@@ -1812,6 +1831,7 @@
       "regimen_subsidiado",
       "afirmacion_por_verificar"
     ],
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "subtema_id": "derechos_mecanismos"
   }
 ]

@@ -1,5 +1,6 @@
 import { db, ahora, encolar } from './db'
 import { examenDePregunta } from './examenes-config'
+import { subtemasDeTema } from './temas'
 
 // ─── Banco de preguntas ──────────────────────────────────────────────────────
 // Los archivos content/banco/*.json se empaquetan con la app y se cargan en
@@ -89,6 +90,11 @@ export async function listarPreguntas(f = {}) {
   if (f.componente) lista = lista.filter(p => p.componente === f.componente)
   if (f.dificultad) lista = lista.filter(p => p.dificultad === Number(f.dificultad))
   if (f.tema) lista = lista.filter(p => p.tema === f.tema)
+  // Temas (lib/temas.js): subtema o tema por id; `sin_clasificar` = sin subtema_id; `por_revisar` = asignación automática por confirmar.
+  if (f.subtema_id) lista = lista.filter(p => p.subtema_id === f.subtema_id || (p.etiquetas ?? []).includes(`tema:${f.subtema_id}`))
+  if (f.tema_id) { const ids = new Set(subtemasDeTema(f.tema_id)); lista = lista.filter(p => ids.has(p.subtema_id)) }
+  if (f.clasificacion === 'sin_clasificar') lista = lista.filter(p => !p.subtema_id && !p.examen)
+  if (f.clasificacion === 'por_revisar') lista = lista.filter(p => (p.etiquetas ?? []).includes('clasificacion_revisar'))
   if (f.tipo_error) lista = lista.filter(p => p.opciones.some(o => o.tipo_error === f.tipo_error))
   if (f.excluirIds?.length) { const ex = new Set(f.excluirIds); lista = lista.filter(p => !ex.has(p.id)) }
   if (f.buscar) {

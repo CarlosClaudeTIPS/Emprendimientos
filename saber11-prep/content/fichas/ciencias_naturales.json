@@ -1,0 +1,850 @@
+{
+ "_nota": "Fichas del glosario de Ciencias Naturales (una por tema y una por subtema, ids de content/temas.json). En borrador: el docente las revisa y publica desde el panel.",
+ "fichas": [
+  {
+   "id": "biologia",
+   "nivel": "tema",
+   "que_es": "Los seres vivos desde la célula hasta los ecosistemas: cómo obtienen energía, cómo heredan rasgos, cómo evolucionan, cómo se relacionan entre sí y con el ambiente, cómo mantienen su equilibrio interno y cómo se reproducen.",
+   "para_que": "En el Saber 11 casi siempre viene con una situación (experimento, gráfica, caso) y pide explicar, predecir o evaluar una conclusión. Competencias: explicación de fenómenos y uso del conocimiento.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir respiración celular con respirar (intercambio de gases)."
+    },
+    {
+     "texto": "Creer que los organismos evolucionan «porque quieren» o «porque lo necesitan»."
+    },
+    {
+     "texto": "Leer una cadena trófica al revés (las flechas van de quien es comido a quien come)."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "celula",
+   "nivel": "subtema",
+   "que_es": "La célula es la unidad de los seres vivos. Procariota (sin núcleo: bacterias) y eucariota (con núcleo: animales, plantas, hongos). Organelos: membrana (controla qué entra y sale), núcleo (ADN), mitocondria (respiración celular, energía), cloroplasto (fotosíntesis, solo plantas y algas), ribosomas (proteínas).",
+   "para_que": "Preguntas sobre qué estructura explica una función, transporte por la membrana (ósmosis, difusión), y la relación fotosíntesis-respiración.",
+   "formulas": [
+    "Fotosíntesis: CO₂ + H₂O + luz → glucosa + O₂ (en cloroplastos).",
+    "Respiración celular: glucosa + O₂ → CO₂ + H₂O + energía (ATP) (en mitocondrias). La hacen plantas y animales.",
+    "Ósmosis: el agua pasa por la membrana hacia donde hay más soluto; una célula en agua salada pierde agua y se encoge.",
+    "Difusión: las sustancias van de donde hay más a donde hay menos, sin gasto de energía."
+   ],
+   "ejemplo": {
+    "enunciado": "Se ponen células de cebolla en agua con mucha sal y al microscopio se ven encogidas. ¿Qué pasó?",
+    "pasos": [
+     "Afuera hay más sal (soluto) que adentro.",
+     "El agua sale de la célula por ósmosis hacia donde hay más soluto.",
+     "La célula pierde agua y se encoge."
+    ],
+    "respuesta": "Perdieron agua por ósmosis hacia la solución salada"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que las plantas solo hacen fotosíntesis y no respiran.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Invertir la dirección de la ósmosis.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "genetica",
+   "nivel": "subtema",
+   "que_es": "Los rasgos se heredan en genes, segmentos de ADN que están en los cromosomas. Cada individuo tiene dos alelos de cada gen (uno de cada progenitor). Alelo dominante (A) se expresa con una copia; recesivo (a) solo con dos. Genotipo: combinación de alelos; fenotipo: rasgo visible. Los cruces se predicen con el cuadro de Punnett.",
+   "para_que": "Preguntas con cruces (probabilidad de un rasgo), árboles genealógicos, mutaciones y relación ADN → proteína → rasgo.",
+   "formulas": [
+    "Aa × Aa → 1 AA : 2 Aa : 1 aa → 3/4 con rasgo dominante, 1/4 recesivo.",
+    "Aa × aa → 1/2 Aa : 1/2 aa.",
+    "Heterocigoto (Aa) es portador de un rasgo recesivo sin mostrarlo.",
+    "ADN → ARN → proteína; una mutación cambia la secuencia y puede cambiar la proteína.",
+    "Rasgos ligados al sexo (X): los hombres (XY) los expresan con un solo alelo."
+   ],
+   "ejemplo": {
+    "enunciado": "Dos padres de ojos cafés (dominante) tienen un hijo de ojos azules (recesivo). ¿Cuál es el genotipo de los padres y qué probabilidad tenía el hijo?",
+    "pasos": [
+     "Para tener un hijo aa, cada padre debió dar un alelo a: ambos son Aa.",
+     "Cuadro: Aa × Aa → AA, Aa, Aa, aa.",
+     "Probabilidad de aa: 1 de 4."
+    ],
+    "respuesta": "Ambos padres son Aa; probabilidad de ojos azules 1/4 (25 %)"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que un rasgo dominante es el más frecuente en la población.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Sumar probabilidades de cruces independientes en vez de multiplicarlas.",
+     "tipo_error": "calculo"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "evolucion",
+   "nivel": "subtema",
+   "que_es": "Las especies cambian con el tiempo. Selección natural (Darwin): en una población hay variación heredable; los individuos con rasgos más favorables en ese ambiente sobreviven y se reproducen más, y esos rasgos se vuelven más frecuentes. Evidencias: fósiles, anatomía comparada, ADN. Clasificación: dominio, reino, filo, clase, orden, familia, género, especie.",
+   "para_que": "Preguntas con casos (resistencia a antibióticos, polillas, picos de pinzones) que piden explicar el cambio con selección natural y evaluar explicaciones incorrectas.",
+   "formulas": [
+    "Requisitos de la selección natural: variación, herencia, más descendencia de los mejor adaptados.",
+    "La variación existe antes de la presión del ambiente; el ambiente no «crea» el rasgo ni el organismo lo busca.",
+    "Adaptación: rasgo que aumenta la supervivencia o reproducción en un ambiente; puede dejar de serlo si el ambiente cambia.",
+    "Especie: individuos que pueden reproducirse entre sí y dejar descendencia fértil."
+   ],
+   "ejemplo": {
+    "enunciado": "Tras años de usar el mismo antibiótico, en un hospital la mayoría de las bacterias ya no muere con él. ¿Cómo se explica?",
+    "pasos": [
+     "Al inicio, por variación, unas pocas bacterias resistían el antibiótico.",
+     "El antibiótico mató a las sensibles; las resistentes sobrevivieron y se reprodujeron.",
+     "Con el tiempo, la resistencia se volvió mayoritaria: selección natural."
+    ],
+    "respuesta": "Las bacterias resistentes ya existían en pequeña cantidad; el antibiótico seleccionó a favor de ellas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Decir que las bacterias «se acostumbraron» o «aprendieron» a resistir.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Creer que la evolución tiene un propósito o dirección hacia la perfección.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ecologia",
+   "nivel": "subtema",
+   "que_es": "Un ecosistema son los seres vivos (comunidad) y su ambiente físico. La energía entra por los productores (plantas), pasa a consumidores y descomponedores, y en cada nivel se pierde cerca del 90 % como calor. La materia circula (ciclos del agua, carbono, nitrógeno). Relaciones: competencia, depredación, parasitismo, mutualismo, comensalismo. Poblaciones: crecen hasta la capacidad de carga.",
+   "para_que": "Preguntas con redes tróficas, gráficas de poblaciones, efectos de retirar o introducir una especie, ciclos biogeoquímicos.",
+   "formulas": [
+    "Flechas de una cadena trófica: de quien es comido hacia quien come (energía).",
+    "Pirámide de energía: cada nivel tiene cerca del 10 % del anterior; por eso hay pocos depredadores grandes.",
+    "Si desaparece un depredador, sus presas crecen y agotan su alimento; luego caen.",
+    "Ciclo del carbono: fotosíntesis lo fija, respiración y combustión lo liberan como CO₂."
+   ],
+   "ejemplo": {
+    "enunciado": "En una isla se cazaron todos los zorros. Al cabo de tres años los conejos eran muchos más, pero el pasto casi desapareció y los conejos empezaron a morir de hambre. Explica la cadena.",
+    "pasos": [
+     "Sin depredador, la población de conejos creció sin control.",
+     "Más conejos consumieron más pasto del que se regeneraba.",
+     "Sin alimento, la población de conejos superó la capacidad de carga y cayó."
+    ],
+    "respuesta": "Quitar al depredador disparó a los conejos, que agotaron el pasto y luego disminuyeron por falta de alimento"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Leer las flechas de la red trófica al revés.",
+     "tipo_error": "lectura_grafico"
+    },
+    {
+     "texto": "Creer que la energía se recicla como la materia.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "homeostasis_sistemas",
+   "nivel": "subtema",
+   "que_es": "Homeostasis: el organismo mantiene estables temperatura, glucosa, agua y pH mediante retroalimentación negativa (si algo sube, se activa lo que lo baja). Sistemas: digestivo (nutrientes), respiratorio (O₂ y CO₂), circulatorio (transporte), excretor (desechos, agua), nervioso y endocrino (coordinación), inmune (defensa).",
+   "para_que": "Preguntas con casos clínicos sencillos (fiebre, sudor, insulina, deshidratación) y relación entre sistemas.",
+   "formulas": [
+    "Retroalimentación negativa: calor → sudor y vasodilatación → baja la temperatura; frío → temblor → sube.",
+    "Glucosa alta → insulina → la glucosa entra a las células; baja → glucagón → el hígado libera glucosa.",
+    "Sistema nervioso: respuesta rápida por impulsos; endocrino: respuesta lenta y duradera por hormonas.",
+    "Los sistemas trabajan juntos: el circulatorio lleva O₂ del respiratorio y nutrientes del digestivo a cada célula."
+   ],
+   "ejemplo": {
+    "enunciado": "Después de correr, una persona suda y tiene la cara roja. ¿Qué mecanismo actúa y para qué?",
+    "pasos": [
+     "El ejercicio sube la temperatura corporal.",
+     "El cuerpo responde con sudor (evapora y enfría) y vasodilatación (cara roja: más sangre cerca de la piel pierde calor).",
+     "Es retroalimentación negativa para volver a 37 °C."
+    ],
+    "respuesta": "Homeostasis de la temperatura: sudor y vasodilatación disipan calor"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir retroalimentación negativa con algo «malo».",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Atribuir a un solo sistema funciones que exigen varios.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "reproduccion_desarrollo",
+   "nivel": "subtema",
+   "que_es": "Reproducción asexual: un solo progenitor, descendientes idénticos (bacterias, esquejes, estrellas de mar). Sexual: dos gametos (meiosis reduce a la mitad los cromosomas), descendientes variados. Ciclos de vida: metamorfosis en insectos y anfibios, alternancia en plantas. En humanos: ciclo menstrual, fecundación, desarrollo embrionario, métodos de planificación.",
+   "para_que": "Preguntas que comparan ventajas de cada tipo de reproducción, meiosis y variabilidad, ciclos de vida y salud reproductiva.",
+   "formulas": [
+    "Asexual: rápida, no necesita pareja, pero sin variación (vulnerable a cambios del ambiente).",
+    "Sexual: variación genética que favorece la adaptación; más lenta y costosa.",
+    "Mitosis: crecimiento y reparación, células idénticas (46 cromosomas). Meiosis: gametos con 23.",
+    "Fecundación: óvulo + espermatozoide → cigoto (46); el sexo lo define el espermatozoide (X o Y)."
+   ],
+   "ejemplo": {
+    "enunciado": "Un agricultor reproduce sus plátanos por esquejes (asexual). Una plaga nueva ataca y todas las plantas mueren. ¿Por qué la pérdida fue total?",
+    "pasos": [
+     "Por esquejes, todas las plantas son genéticamente idénticas.",
+     "Si una es vulnerable a la plaga, todas lo son.",
+     "La reproducción sexual habría dado variación y algunas podrían resistir."
+    ],
+    "respuesta": "Porque las plantas eran clones sin variación genética; ninguna tenía resistencia"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que la reproducción sexual siempre es «mejor».",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Confundir mitosis con meiosis.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "quimica",
+   "nivel": "tema",
+   "que_es": "La materia y sus transformaciones: estados y mezclas, estructura del átomo y tabla periódica, enlaces, reacciones y cantidades (estequiometría), soluciones, gases y ácidos-bases.",
+   "para_que": "Preguntas con tablas de datos, procedimientos de laboratorio y situaciones cotidianas (cocina, combustibles, limpieza). Suelen exigir usar una regla cuantitativa (proporciones, concentración) o explicar una propiedad por la estructura.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Confundir mezcla con compuesto y cambio físico con químico."
+    },
+    {
+     "texto": "Olvidar que una ecuación balanceada indica proporciones en moles, no en gramos."
+    },
+    {
+     "texto": "Pensar que pH 7 es «sin ácido» en vez de neutro."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "materia_mezclas",
+   "nivel": "subtema",
+   "que_es": "La materia tiene masa y volumen y existe en estados sólido, líquido y gaseoso (cambios: fusión, evaporación, condensación, solidificación, sublimación). Sustancia pura: elemento o compuesto. Mezcla: homogénea (solución, no se distinguen partes) o heterogénea. Se separan por propiedades: filtración, decantación, evaporación, destilación, magnetismo, cromatografía.",
+   "para_que": "Preguntas sobre qué método separa una mezcla dada, cambio físico frente a químico, propiedades (densidad, punto de ebullición) y lectura de tablas.",
+   "formulas": [
+    "Filtración: sólido insoluble en líquido. Decantación: líquidos inmiscibles o sólido que sedimenta. Evaporación: recuperar el sólido disuelto. Destilación: líquidos con distinto punto de ebullición.",
+    "Cambio físico: no cambia la sustancia (hielo que se derrite, sal que se disuelve). Químico: aparece una sustancia nueva (oxidación, combustión, cocción).",
+    "Densidad = masa / volumen; lo menos denso flota.",
+    "En un cambio de estado la temperatura se mantiene constante mientras dura el cambio."
+   ],
+   "ejemplo": {
+    "enunciado": "Se tiene una mezcla de arena, sal y agua. ¿Cómo separar los tres componentes?",
+    "pasos": [
+     "La arena no se disuelve: se filtra.",
+     "La sal está disuelta en el agua: se evapora el agua y queda la sal.",
+     "Si se quiere recuperar el agua también, se destila en vez de evaporar."
+    ],
+    "respuesta": "Filtrar la arena y luego evaporar (o destilar) para separar sal y agua"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar filtración para separar un sólido disuelto.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Llamar cambio químico a disolver sal en agua.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "atomo_tabla",
+   "nivel": "subtema",
+   "que_es": "El átomo tiene núcleo (protones +, neutrones) y electrones (−) alrededor. Número atómico Z = protones; masa ≈ protones + neutrones. Isótopos: mismo Z, distinto número de neutrones. Ion: átomo con carga por ganar o perder electrones. La tabla periódica ordena por Z: los grupos (columnas) tienen propiedades parecidas por sus electrones de valencia; los periodos (filas) son los niveles de energía.",
+   "para_que": "Preguntas que piden ubicar un elemento, predecir su comportamiento por el grupo, calcular partículas y explicar propiedades (metales, no metales, gases nobles).",
+   "formulas": [
+    "Grupo 1 (alcalinos): 1 electrón de valencia, muy reactivos, forman iones +1. Grupo 17 (halógenos): 7, forman −1. Grupo 18 (gases nobles): capa llena, inertes.",
+    "Metales (izquierda): ceden electrones, conducen; no metales (derecha): ganan electrones.",
+    "Electrones de valencia = número del grupo (para los grupos 1-2 y 13-18, restando 10).",
+    "Neutrones = masa − Z."
+   ],
+   "ejemplo": {
+    "enunciado": "El sodio (Z = 11, masa 23) y el potasio (Z = 19) están en el grupo 1. ¿Cuántos neutrones tiene el sodio y por qué reacciona parecido al potasio?",
+    "pasos": [
+     "Neutrones: 23 − 11 = 12.",
+     "Ambos tienen un electrón de valencia que ceden fácilmente.",
+     "Mismo grupo = mismas propiedades químicas."
+    ],
+    "respuesta": "12 neutrones; reaccionan parecido porque los dos tienen un electrón de valencia"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir número atómico con masa atómica.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Creer que los elementos del mismo periodo se parecen más que los del mismo grupo.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "enlace",
+   "nivel": "subtema",
+   "que_es": "Los átomos se unen para completar su capa de valencia. Enlace iónico: un metal cede electrones a un no metal; forma cristales sólidos, altos puntos de fusión, conducen disueltos (NaCl). Covalente: no metales comparten electrones; moléculas, puntos de fusión bajos, no conducen (H₂O, CO₂). Metálico: electrones libres; conducen y son maleables. Polaridad explica la solubilidad: lo semejante disuelve lo semejante.",
+   "para_que": "Preguntas que relacionan el tipo de enlace con propiedades observadas (conduce, se disuelve, funde) o piden predecir el enlace entre dos elementos.",
+   "formulas": [
+    "Metal + no metal → iónico. No metal + no metal → covalente.",
+    "Iónico: sólido, alto punto de fusión, conduce fundido o en agua. Covalente: gas o líquido o sólido blando, no conduce.",
+    "Agua es polar: disuelve sales y sustancias polares; aceite es no polar: no se mezcla con agua.",
+    "Puentes de hidrógeno explican el alto punto de ebullición del agua."
+   ],
+   "ejemplo": {
+    "enunciado": "Una sustancia blanca se disuelve en agua y la solución conduce electricidad; funde a 800 °C. ¿Qué tipo de enlace tiene?",
+    "pasos": [
+     "Conduce disuelta: hay iones libres.",
+     "Alto punto de fusión: red cristalina fuerte.",
+     "Características de un compuesto iónico."
+    ],
+    "respuesta": "Enlace iónico"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que todos los sólidos conducen.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Esperar que el aceite se disuelva en agua.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "reacciones_estequiometria",
+   "nivel": "subtema",
+   "que_es": "En una reacción química los átomos se reorganizan, no se crean ni destruyen (ley de conservación de la masa): la ecuación debe balancearse. Los coeficientes indican la proporción en moles. Mol: 6,02 × 10²³ partículas; su masa en gramos es la masa molar. Reactivo límite: el que se acaba primero y determina cuánto producto se forma.",
+   "para_que": "Preguntas de balanceo, cálculo de masas o moles con una ecuación, identificación del reactivo límite y tipos de reacción (síntesis, descomposición, combustión).",
+   "formulas": [
+    "Balancear: mismo número de átomos de cada elemento a ambos lados.",
+    "gramos → moles: dividir por la masa molar; moles → gramos: multiplicar.",
+    "Proporción: con la ecuación 2H₂ + O₂ → 2H₂O, 2 moles de H₂ dan 2 de H₂O.",
+    "Reactivo límite: el que, según la proporción, alcanza para menos producto."
+   ],
+   "ejemplo": {
+    "enunciado": "Según 2H₂ + O₂ → 2H₂O, ¿cuántos gramos de agua se forman con 4 g de H₂ y oxígeno de sobra? (H = 1, O = 16)",
+    "pasos": [
+     "Moles de H₂: 4 g / 2 g/mol = 2 mol.",
+     "Proporción 2:2, se forman 2 mol de H₂O.",
+     "Masa: 2 mol × 18 g/mol = 36 g."
+    ],
+    "respuesta": "36 gramos de agua"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar la proporción de la ecuación con gramos en vez de moles.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Cambiar subíndices para balancear en vez de coeficientes.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "soluciones",
+   "nivel": "subtema",
+   "que_es": "Una solución es una mezcla homogénea de soluto (lo que se disuelve) en solvente (lo que disuelve, casi siempre agua). La concentración dice cuánto soluto hay: porcentaje masa/masa, masa/volumen, molaridad (moles por litro). Solubilidad: máximo que se disuelve a una temperatura; sube con la temperatura en la mayoría de sólidos y baja en los gases.",
+   "para_que": "Preguntas de cálculo de concentración, dilución, lectura de curvas de solubilidad y preparación de soluciones.",
+   "formulas": [
+    "% m/m = masa soluto / masa solución × 100 ; % m/v = gramos soluto / 100 mL.",
+    "Molaridad M = moles de soluto / litros de solución.",
+    "Dilución: C₁V₁ = C₂V₂ (lo que se agrega es solvente, el soluto no cambia).",
+    "Saturada: no admite más soluto a esa temperatura; al enfriar una solución saturada, el exceso cristaliza."
+   ],
+   "ejemplo": {
+    "enunciado": "Se disuelven 20 g de sal en 180 g de agua. ¿Cuál es el porcentaje masa/masa?",
+    "pasos": [
+     "Masa de solución = 20 + 180 = 200 g.",
+     "% = 20 / 200 × 100 = 10 %."
+    ],
+    "respuesta": "10 % m/m"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Dividir por la masa del solvente en lugar de la masa de la solución.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Creer que la solubilidad de los gases sube con la temperatura.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "gases",
+   "nivel": "subtema",
+   "que_es": "Los gases llenan el recipiente y se describen por presión, volumen, temperatura (en kelvin) y cantidad. Boyle: a temperatura fija, P·V constante (más presión, menos volumen). Charles: a presión fija, V/T constante (más caliente, más volumen). Gay-Lussac: a volumen fijo, P/T constante. Teoría cinética: las partículas se mueven más rápido a mayor temperatura.",
+   "para_que": "Preguntas con tablas o gráficas P-V-T, globos, jeringas, ollas a presión y buceo; piden predecir cómo cambia una variable.",
+   "formulas": [
+    "P₁V₁ = P₂V₂ (T fija) ; V₁/T₁ = V₂/T₂ (P fija) ; P₁/T₁ = P₂/T₂ (V fijo).",
+    "Temperatura siempre en kelvin: K = °C + 273.",
+    "Al subir la temperatura en recipiente cerrado, la presión sube (las partículas chocan más).",
+    "A mayor altura hay menos presión atmosférica: los globos se expanden y el agua hierve a menos temperatura."
+   ],
+   "ejemplo": {
+    "enunciado": "Una jeringa tapada tiene 60 mL de aire a 1 atm. Si se empuja el émbolo hasta 20 mL sin cambiar la temperatura, ¿cuál es la presión?",
+    "pasos": [
+     "Boyle: P₁V₁ = P₂V₂.",
+     "1 × 60 = P₂ × 20 → P₂ = 3 atm."
+    ],
+    "respuesta": "3 atmósferas"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar grados Celsius en las leyes de los gases.",
+     "tipo_error": "procedimiento"
+    },
+    {
+     "texto": "Confundir relación directa (V y T) con inversa (P y V).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "acidos_bases",
+   "nivel": "subtema",
+   "que_es": "Ácidos liberan H⁺ en agua (sabor agrio, pH < 7: limón, vinagre, jugo gástrico); bases liberan OH⁻ (resbalosas, pH > 7: jabón, bicarbonato, soda cáustica). El pH mide la acidez de 0 a 14; cada unidad es diez veces más. Neutralización: ácido + base → sal + agua. Indicadores (tornasol, fenolftaleína, repollo morado) cambian de color según el pH.",
+   "para_que": "Preguntas con tablas de pH de sustancias, neutralización (antiácidos, suelos, lluvia ácida), indicadores y efectos en organismos.",
+   "formulas": [
+    "pH 7 neutro; menor, ácido; mayor, básico.",
+    "Cambio de 1 unidad de pH = 10 veces la concentración de H⁺; de 2 unidades = 100 veces.",
+    "Para subir el pH de un suelo ácido se agrega cal (base); para bajar el pH se agrega un ácido.",
+    "Neutralización: HCl + NaOH → NaCl + H₂O."
+   ],
+   "ejemplo": {
+    "enunciado": "El jugo gástrico tiene pH 2 y el agua pH 7. ¿Cuántas veces más ácido (más H⁺) es el jugo gástrico?",
+    "pasos": [
+     "Diferencia: 7 − 2 = 5 unidades.",
+     "Cada unidad es 10 veces: 10⁵."
+    ],
+    "respuesta": "100.000 veces más concentración de H⁺"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que la escala de pH es lineal (pH 2 es «el doble» de ácido que pH 4).",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir ácido fuerte con concentrado.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "fisica",
+   "nivel": "tema",
+   "que_es": "Movimiento, fuerzas, energía, ondas, electricidad, fluidos y calor. En el Saber 11 se evalúa con gráficas (posición-tiempo, velocidad-tiempo), diagramas de fuerzas, circuitos sencillos y situaciones cotidianas, con cálculos básicos.",
+   "para_que": "Las preguntas piden interpretar una gráfica o un montaje, aplicar una ley a un caso o evaluar una afirmación experimental.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Leer una gráfica posición-tiempo como si fuera el dibujo del camino."
+    },
+    {
+     "texto": "Creer que para moverse a velocidad constante hace falta una fuerza neta."
+    },
+    {
+     "texto": "Confundir calor con temperatura y masa con peso."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "cinematica",
+   "nivel": "subtema",
+   "que_es": "Describir el movimiento: posición, desplazamiento, velocidad (cambio de posición por tiempo) y aceleración (cambio de velocidad por tiempo). Movimiento uniforme (velocidad constante) y uniformemente acelerado (aceleración constante, como la caída libre con g ≈ 10 m/s²). Las gráficas resumen todo.",
+   "para_que": "Preguntas con gráficas x-t y v-t, tablas de datos de un móvil, caída libre y comparación entre dos móviles.",
+   "formulas": [
+    "v = Δx / Δt ; a = Δv / Δt",
+    "MUA: v = v₀ + a·t ; x = v₀·t + ½·a·t²",
+    "Gráfica x-t: la pendiente es la velocidad; recta horizontal = detenido. Gráfica v-t: la pendiente es la aceleración y el área bajo la curva es el desplazamiento.",
+    "Caída libre: parte del reposo, v = g·t, cae ½·g·t² (en 2 s: 20 m/s y 20 m)."
+   ],
+   "ejemplo": {
+    "enunciado": "En una gráfica velocidad-tiempo, un carro va a 20 m/s constantes durante 10 s. ¿Cuánto recorre?",
+    "pasos": [
+     "Velocidad constante: aceleración cero.",
+     "Desplazamiento = área bajo la gráfica = 20 × 10."
+    ],
+    "respuesta": "200 metros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir la gráfica x-t con la trayectoria del objeto.",
+     "tipo_error": "lectura_grafico"
+    },
+    {
+     "texto": "Creer que velocidad cero implica aceleración cero (en el punto más alto de un lanzamiento la velocidad es cero y la aceleración es g).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "fuerzas_newton",
+   "nivel": "subtema",
+   "que_es": "Una fuerza cambia el movimiento. Primera ley: sin fuerza neta, el cuerpo sigue en reposo o a velocidad constante (inercia). Segunda ley: F neta = m·a. Tercera ley: a toda acción corresponde una reacción igual y opuesta sobre otro cuerpo. Fuerzas comunes: peso (m·g), normal, fricción, tensión. Diagramas de cuerpo libre para sumar fuerzas.",
+   "para_que": "Preguntas con diagramas de fuerzas, cajas empujadas, ascensores, cuerdas, y análisis de qué pasa si cambia la masa o la fuerza.",
+   "formulas": [
+    "Peso = m·g (g ≈ 10 m/s²): una masa de 5 kg pesa 50 N.",
+    "Equilibrio: fuerza neta cero → reposo o velocidad constante.",
+    "Fricción se opone al movimiento; en superficie horizontal normal = peso.",
+    "Las fuerzas de acción y reacción actúan sobre cuerpos distintos: no se cancelan."
+   ],
+   "ejemplo": {
+    "enunciado": "Se empuja una caja de 20 kg con 100 N y la fricción es de 40 N. ¿Cuál es la aceleración?",
+    "pasos": [
+     "Fuerza neta = 100 − 40 = 60 N.",
+     "a = F/m = 60 / 20 = 3."
+    ],
+    "respuesta": "3 m/s²"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que velocidad constante requiere fuerza neta distinta de cero.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Cancelar acción y reacción como si actuaran sobre el mismo cuerpo.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir masa (kg) con peso (N).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "energia_trabajo",
+   "nivel": "subtema",
+   "que_es": "Trabajo: fuerza por distancia en su dirección (W = F·d). Energía cinética (movimiento) ½mv²; potencial gravitatoria (altura) m·g·h. La energía se conserva: se transforma entre formas y parte se disipa como calor por fricción. Potencia: trabajo por unidad de tiempo (W/t, en vatios).",
+   "para_que": "Preguntas con montañas rusas, péndulos, caídas, máquinas y recibos de energía; piden aplicar conservación o calcular potencia.",
+   "formulas": [
+    "Ec = ½·m·v² ; Ep = m·g·h ; W = F·d ; P = W/t",
+    "Sin fricción: Ec + Ep constante; lo que baja de altura se convierte en velocidad.",
+    "Con fricción, la energía mecánica disminuye: se transforma en calor.",
+    "kWh es energía (potencia × tiempo): un bombillo de 100 W en 10 h consume 1 kWh."
+   ],
+   "ejemplo": {
+    "enunciado": "Una pelota de 2 kg se suelta desde 5 m. Sin fricción, ¿con qué velocidad llega al suelo?",
+    "pasos": [
+     "Ep inicial = 2 × 10 × 5 = 100 J.",
+     "Al llegar toda es cinética: ½ × 2 × v² = 100 → v² = 100.",
+     "v = 10 m/s."
+    ],
+    "respuesta": "10 m/s"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que la energía «se gasta» en vez de transformarse.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir potencia (vatios) con energía (julios o kWh).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ondas_sonido_luz",
+   "nivel": "subtema",
+   "que_es": "Una onda transporta energía sin transportar materia. Características: longitud de onda λ, frecuencia f (ondas por segundo, Hz), amplitud (energía o intensidad) y velocidad v = λ·f. El sonido necesita medio y viaja a unos 340 m/s en el aire; la luz no necesita medio y viaja a 300.000 km/s. Fenómenos: reflexión (eco, espejos), refracción (cambio de dirección al cambiar de medio), difracción, efecto Doppler.",
+   "para_que": "Preguntas sobre gráficas de ondas, tono y volumen, velocidad del sonido (rayo y trueno), espejos y lentes, colores y espectro.",
+   "formulas": [
+    "v = λ · f ; a mayor frecuencia, menor longitud de onda (si v es fija).",
+    "Tono (agudo o grave) depende de la frecuencia; volumen, de la amplitud.",
+    "Distancia de un rayo: segundos entre rayo y trueno × 340 m.",
+    "Refracción: la luz se desvía al pasar de aire a agua; por eso una cuchara en un vaso se ve quebrada."
+   ],
+   "ejemplo": {
+    "enunciado": "Se ve un rayo y 6 segundos después se oye el trueno. ¿A qué distancia cayó?",
+    "pasos": [
+     "La luz llega casi al instante; el sonido tarda.",
+     "d = 340 m/s × 6 s = 2.040 m."
+    ],
+    "respuesta": "Unos 2 kilómetros"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que el sonido viaja en el vacío.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Confundir frecuencia (tono) con amplitud (volumen).",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "electricidad_circuitos",
+   "nivel": "subtema",
+   "que_es": "La corriente (I, amperios) es el flujo de carga impulsado por un voltaje (V, voltios) a través de una resistencia (R, ohmios): ley de Ohm V = I·R. Circuito en serie: un solo camino, misma corriente, las resistencias se suman, si uno falla todos se apagan. En paralelo: varios caminos, mismo voltaje, cada rama independiente. Potencia P = V·I.",
+   "para_que": "Preguntas con esquemas de circuitos, bombillos que se apagan, cálculos con ley de Ohm, consumo de aparatos y seguridad eléctrica.",
+   "formulas": [
+    "V = I·R ; P = V·I",
+    "Serie: R total = R₁ + R₂ ; paralelo (dos iguales): R total = R/2.",
+    "Las instalaciones de las casas van en paralelo: cada aparato recibe 110 V y funciona solo.",
+    "Conductores (metales) y aislantes (plástico, madera seca); el cuerpo humano conduce."
+   ],
+   "ejemplo": {
+    "enunciado": "Un bombillo de 110 V tiene una resistencia de 220 Ω. ¿Qué corriente circula y qué potencia consume?",
+    "pasos": [
+     "I = V/R = 110 / 220 = 0,5 A.",
+     "P = V·I = 110 × 0,5 = 55 W."
+    ],
+    "respuesta": "0,5 amperios y 55 vatios"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que en paralelo si se quema un bombillo se apagan los demás.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Sumar resistencias en paralelo como si fueran en serie.",
+     "tipo_error": "procedimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "fluidos_presion",
+   "nivel": "subtema",
+   "que_es": "Presión = fuerza / área (pascales). En un líquido la presión aumenta con la profundidad (P = ρ·g·h). Pascal: la presión aplicada a un fluido encerrado se transmite igual a todos los puntos (gatos hidráulicos). Arquímedes: un cuerpo sumergido recibe un empuje igual al peso del fluido que desplaza; flota si su densidad es menor que la del fluido.",
+   "para_que": "Preguntas sobre buceo, represas, tacones que se hunden, barcos de acero que flotan, prensas hidráulicas.",
+   "formulas": [
+    "P = F / A: menor área, mayor presión (un clavo, un tacón).",
+    "P = ρ·g·h: cada 10 m de agua agregan 1 atm.",
+    "Flota si ρ cuerpo < ρ fluido; el hielo flota porque es menos denso que el agua.",
+    "Prensa hidráulica: F₁/A₁ = F₂/A₂."
+   ],
+   "ejemplo": {
+    "enunciado": "Un barco de acero flota aunque el acero es más denso que el agua. ¿Por qué?",
+    "pasos": [
+     "Lo que importa es la densidad del barco completo, con su casco lleno de aire.",
+     "Esa densidad promedio es menor que la del agua.",
+     "El empuje iguala el peso del barco y flota."
+    ],
+    "respuesta": "Porque el casco encierra aire y la densidad total del barco es menor que la del agua"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que los objetos pesados siempre se hunden.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Olvidar que la presión en un líquido depende de la profundidad, no de la cantidad de agua.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "calor_termodinamica",
+   "nivel": "subtema",
+   "que_es": "Temperatura mide la energía promedio de las partículas; calor es la energía que pasa de lo caliente a lo frío hasta igualar temperaturas. Se transfiere por conducción (contacto), convección (fluidos en movimiento) y radiación (sin medio). Calor específico: energía para subir 1 °C a 1 g (el agua tiene uno alto). En un cambio de fase la temperatura no cambia mientras dura.",
+   "para_que": "Preguntas con gráficas de calentamiento, mezclas de agua a distintas temperaturas, aislantes, por qué el metal se siente frío, y eficiencia energética.",
+   "formulas": [
+    "Q = m · c · ΔT",
+    "El calor va del cuerpo de mayor temperatura al de menor, no del que «tiene más calor».",
+    "Gráfica de calentamiento: tramos planos = cambio de fase.",
+    "El metal se siente frío porque conduce el calor de la mano rápidamente, no porque esté más frío que la madera."
+   ],
+   "ejemplo": {
+    "enunciado": "Se mezclan 1 kg de agua a 80 °C con 1 kg a 20 °C. ¿Qué temperatura final se espera?",
+    "pasos": [
+     "Masas iguales y misma sustancia: el calor que cede una lo gana la otra.",
+     "La temperatura final es el promedio: (80 + 20) / 2."
+    ],
+    "respuesta": "50 °C"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Usar calor y temperatura como sinónimos.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Creer que el hielo «da frío» en vez de absorber calor.",
+     "tipo_error": "conocimiento"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "cts",
+   "nivel": "tema",
+   "que_es": "Cómo se produce el conocimiento científico y cómo se usa en la sociedad: diseño de experimentos y análisis de resultados, ambiente y sostenibilidad, salud y tecnología, y uso de la evidencia en decisiones públicas.",
+   "para_que": "Es el componente transversal del Saber 11: preguntas de indagación (variables, controles, conclusiones válidas) y de evaluación de argumentos científicos en debates reales.",
+   "formulas": [],
+   "ejemplo": null,
+   "errores_comunes": [
+    {
+     "texto": "Concluir más de lo que los datos permiten."
+    },
+    {
+     "texto": "Confundir correlación con causa."
+    },
+    {
+     "texto": "Evaluar una medida solo por su intención y no por la evidencia."
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "metodo_experimentos",
+   "nivel": "subtema",
+   "que_es": "Un experimento prueba una hipótesis cambiando una variable (independiente) y midiendo otra (dependiente) mientras las demás se mantienen iguales (controladas). El grupo control no recibe el tratamiento. Repetir y usar muestras grandes reduce el azar. Una conclusión válida solo habla de lo que se midió.",
+   "para_que": "Preguntas sobre qué variable es cuál, qué falla tiene un diseño, qué conclusión respaldan los datos y qué tabla o gráfica conviene.",
+   "formulas": [
+    "Independiente: la que el investigador cambia. Dependiente: la que mide. Controladas: las que mantiene fijas.",
+    "Sin grupo control no se puede atribuir el efecto al tratamiento.",
+    "Cambiar dos variables a la vez impide saber cuál causó el efecto.",
+    "Una conclusión válida: «en estas condiciones, al aumentar X aumentó Y»; no «X siempre causa Y»."
+   ],
+   "ejemplo": {
+    "enunciado": "Para probar si un abono aumenta el crecimiento, un estudiante pone 10 plantas con abono al sol y 10 sin abono a la sombra. ¿Qué falla tiene el diseño?",
+    "pasos": [
+     "Variable independiente: abono. Pero también cambió la luz.",
+     "Si las del abono crecen más, no se sabe si fue el abono o el sol.",
+     "Las demás variables deben ser iguales en los dos grupos."
+    ],
+    "respuesta": "Cambió dos variables (abono y luz) a la vez; no se puede atribuir el resultado al abono"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir la variable dependiente con la independiente.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Generalizar a partir de una sola prueba sin repetición.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ambiente_sostenibilidad",
+   "nivel": "subtema",
+   "que_es": "Problemas ambientales y sus causas: contaminación del aire (combustión, partículas), del agua (residuos, fertilizantes), de los suelos; cambio climático por gases de efecto invernadero (CO₂, metano); pérdida de biodiversidad; residuos. Soluciones: energías renovables, eficiencia, reciclaje, conservación, economía circular. Sostenibilidad: satisfacer necesidades de hoy sin comprometer las de mañana.",
+   "para_que": "Preguntas con tablas y gráficas (emisiones, calidad del aire, deforestación), evaluación de medidas (cuál ataca la causa) y análisis de conflictos ambientales.",
+   "formulas": [
+    "Efecto invernadero natural mantiene la Tierra habitable; el exceso de CO₂ y metano lo intensifica y calienta el planeta.",
+    "Eutrofización: fertilizantes llegan al agua, crecen algas, consumen oxígeno, mueren peces.",
+    "Energías renovables (sol, viento, agua) no emiten CO₂ al operar; fósiles (carbón, petróleo, gas) sí.",
+    "Medida eficaz: la que reduce la causa (menos combustión), no solo el síntoma."
+   ],
+   "ejemplo": {
+    "enunciado": "Un río recibe fertilizantes de cultivos vecinos y aparecen algas y peces muertos. ¿Cuál medida ataca la causa?",
+    "pasos": [
+     "Causa: nutrientes del fertilizante que llegan al río.",
+     "Opciones como retirar algas o reponer peces atacan el síntoma.",
+     "Reducir fertilizante y poner franjas de vegetación que lo retengan ataca la causa."
+    ],
+    "respuesta": "Reducir y controlar el uso de fertilizantes cerca del río"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Confundir la capa de ozono con el efecto invernadero.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Elegir la medida que trata el síntoma en vez de la causa.",
+     "tipo_error": "argumentacion"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "salud_tecnologia",
+   "nivel": "subtema",
+   "que_es": "Ciencia aplicada a la vida diaria: vacunas (entrenan al sistema inmune con un antígeno inofensivo), antibióticos (solo contra bacterias, no virus), nutrición (balance de energía y nutrientes, lectura de etiquetas), enfermedades transmisibles y no transmisibles, y tecnologías (celulares, transgénicos, energía) con beneficios y riesgos.",
+   "para_que": "Preguntas con etiquetas nutricionales, campañas de salud, tablas de casos de enfermedad y evaluación de afirmaciones sobre tecnologías.",
+   "formulas": [
+    "Vacuna: previene; no cura. Antibiótico: cura infecciones bacterianas; no sirve para gripa (virus) y su mal uso crea resistencia.",
+    "Inmunidad de rebaño: si la mayoría está vacunada, protege a quienes no pueden vacunarse.",
+    "Etiquetas: mirar la porción, el azúcar y el sodio por porción, no solo las calorías.",
+    "Toda tecnología tiene costos y beneficios: evaluar con datos, no con miedo ni entusiasmo."
+   ],
+   "ejemplo": {
+    "enunciado": "Una persona con gripa (virus) pide antibiótico. ¿Por qué el médico no se lo da?",
+    "pasos": [
+     "Los antibióticos actúan sobre estructuras de las bacterias.",
+     "Los virus no las tienen: el antibiótico no les hace nada.",
+     "Usarlo sin necesidad favorece bacterias resistentes."
+    ],
+    "respuesta": "Porque la gripa es viral y el antibiótico no actúa sobre virus; además, su uso innecesario genera resistencia"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Creer que las vacunas curan enfermedades.",
+     "tipo_error": "conocimiento"
+    },
+    {
+     "texto": "Juzgar un alimento solo por las calorías sin mirar la porción.",
+     "tipo_error": "lectura_tabla"
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ciencia_y_decisiones",
+   "nivel": "subtema",
+   "que_es": "Usar la evidencia científica para decidir en la vida pública: qué dicen los datos, qué tan confiable es la fuente, qué incertidumbre hay y qué otros factores (económicos, éticos, sociales) entran en la decisión. Distinguir evidencia de opinión, correlación de causa, y reconocer intereses detrás de un argumento.",
+   "para_que": "Preguntas con debates (fumigación, minería, vacunación, represas): «¿Cuál argumento está mejor sustentado?», «¿Qué dato haría falta para decidir?», «¿Qué afirmación no se sigue de los datos?».",
+   "formulas": [
+    "Un argumento científico cita datos verificables, su fuente y su método; una opinión solo valora.",
+    "Correlación no es causa: que dos cosas aumenten juntas no prueba que una cause la otra.",
+    "Falta de certeza absoluta no es falta de evidencia: se decide con la mejor evidencia disponible.",
+    "Preguntar siempre quién produce el dato y qué interés tiene."
+   ],
+   "ejemplo": {
+    "enunciado": "Un alcalde dice: «Desde que instalamos cámaras bajó el robo, así que las cámaras lo redujeron». ¿Qué le faltaría para que el argumento sea sólido?",
+    "pasos": [
+     "Hay correlación en el tiempo, pero pudo haber otras causas (más policía, cambio de temporada).",
+     "Haría falta comparar con zonas sin cámaras o con el mismo periodo de años anteriores.",
+     "Sin control, la conclusión es prematura."
+    ],
+    "respuesta": "Comparar con zonas o periodos sin cámaras y descartar otras causas del descenso"
+   },
+   "errores_comunes": [
+    {
+     "texto": "Aceptar una afirmación por venir de una autoridad sin revisar los datos.",
+     "tipo_error": "argumentacion"
+    },
+    {
+     "texto": "Tomar la correlación como prueba de causa.",
+     "tipo_error": "razonamiento"
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}
