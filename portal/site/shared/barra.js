@@ -8,7 +8,7 @@
   var activa = function (x) { return (x.host && location.hostname === x.host) || (!x.host && path.indexOf("/" + x.carpeta.replace(/\/$/, "") + "/") !== -1); };
   var enSeccion = cfg.secciones.some(activa);
   var html = '<div class="pb-in"><a class="pb-marca" href="' + root + '" aria-label="' + cfg.marca.nombre + ', ir al inicio"><img src="' + root + 'shared/logo.svg" alt="Logotipo de ' + cfg.marca.nombre + '" width="22" height="22"><span>' + cfg.marca.nombre + '</span></a><nav>' +
-    '<a' + (enSeccion ? '' : ' class="activa"') + ' href="' + root + '">Inicio</a>' +
+    '<a class="pb-inicio' + (enSeccion ? '' : ' activa') + '" href="' + root + '">Inicio</a>' +
     cfg.secciones.map(function (x) {
       var act = activa(x) ? ' class="activa"' : "";
       return '<a' + act + ' href="' + (x.url || root + x.carpeta) + '">' + x.nombre + '</a>';

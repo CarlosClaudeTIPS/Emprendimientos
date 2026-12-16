@@ -12,4 +12,14 @@
 /* Las cabeceras propias de cada sección se pegan justo debajo de la barra común (40px) */
 html.con-barra-portal .encabezado,html.con-barra-portal .site-header,html.con-barra-portal .sticky.top-0{top:44px}
 html.con-barra-portal .filtros{top:124px}
-@media (max-width:600px){#portal-barra .pb-in{gap:8px}#portal-barra a{padding:6px 8px;font-size:13px}#portal-barra .pb-marca span{display:none}}
+/* Móvil: la barra no se queda pegada (la cabecera de cada sección ya es fija), el logo hace de «Inicio»
+   y el menú se desliza con un degradado al borde derecho para que se note que sigue. */
+@media (max-width:600px){
+  #portal-barra{position:static}
+  #portal-barra .pb-in{gap:8px;min-height:40px}
+  #portal-barra a{padding:6px 8px;font-size:13px}
+  #portal-barra .pb-marca span{display:none}
+  #portal-barra a.pb-inicio{display:none}
+  #portal-barra nav{padding-right:18px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+  html.con-barra-portal .encabezado,html.con-barra-portal .site-header,html.con-barra-portal .sticky.top-0{top:0}
+}

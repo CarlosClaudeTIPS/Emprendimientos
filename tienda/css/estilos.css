@@ -564,7 +564,14 @@ html[data-tema="navidad"] .hero-caja .btn-contorno { border-color: rgba(255,255,
 .regalo-img img { width: 100%; height: 100%; object-fit: contain; }
 .regalo strong { font-size: 1.05rem; line-height: 1.3; }
 .regalo-desde { color: #166534; font-weight: 800; font-size: .92rem; }
-@media (max-width: 640px) { html[data-tema="navidad"] .logo-texto::after { content: none; } }
+@media (max-width: 640px) { html[data-tema="navidad"] .logo-texto::after { content: none; } html[data-tema="navidad"] body::before { display: none; } }
+/* Móvil (16/12/2026): menos franjas antes del contenido. La guirnalda no se muestra, la franja de envío
+   queda en una sola línea y el encabezado no se queda pegado: la barra inferior ya hace de navegación fija. */
+@media (max-width: 640px) {
+  .encabezado { position: static; }
+  .barra-aviso { padding: .32rem .6rem; font-size: .8rem; }
+  .barra-aviso .sep, .barra-aviso .sep + span { display: none; }
+}
 
 /* ---------- Categorías siempre a la vista (celular y PC) ---------- */
 .cat-rail { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding: .2rem 2px .5rem; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
