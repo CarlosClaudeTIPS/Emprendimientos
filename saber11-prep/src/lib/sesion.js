@@ -245,3 +245,22 @@ export async function cambiarPinEstudiante(estudiante, pin) {
   if (!r.ok) throw new Error(cuerpo.error ?? `No se pudo cambiar el PIN (${r.status})`)
   return cuerpo // { ok, usuario, verificado, detalle }
 }
+
+// Elimina una cuenta por completo: en la nube (función de servidor api/eliminar-usuario.js,
+// que borra la cuenta de acceso, el perfil y sus registros) y en este dispositivo.
+// Antes solo se borraba localmente y la cuenta volvía a aparecer al sincronizar.
+export async function eliminarUsuario(u) {
+  if (NUBE_DISPONIBLE && !u.demo) {
+    const { data } = await supabase.auth.getSession()
+    if (!data.session) throw new Error('Inicia sesión en la nube para eliminar cuentas')
+    let r
+    try {
+      r = await fetch('/api/eliminar-usuario', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${data.session.access_token}` }, body: JSON.stringify({ usuario_id: u.id }) })
+    } catch { throw new Error('Sin conexión: las cuentas se eliminan en línea') }
+    const cuerpo = await r.json().catch(() => ({}))
+    if (!r.ok) throw new Error(cuerpo.error ?? `No se pudo eliminar (${r.status})`)
+  }
+  await db.intentos.where('estudiante_id').equals(u.id).delete()
+  await db.sesiones.where('estudiante_id').equals(u.id).delete()
+  await db.usuarios.delete(u.id)
+}

@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react'
 import { db } from '../../lib/db'
 import { listarCiclos, guardarCiclo, estadoCiclo, programa, formatoFecha, FECHAS_REFERENCIA } from '../../lib/ciclo'
-import { crearUsuario, hashPin, cambiarPinEstudiante } from '../../lib/sesion'
 import { borrarDatosDemo } from '../../lib/demo'
 import { NUBE_DISPONIBLE } from '../../lib/supabase'
 import { Titulo, Badge, Metrica } from '../ui'
-import { ir } from '../../lib/nav'
+import Usuarios from './Usuarios'
 
 // ─── Administración ──────────────────────────────────────────────────────────
 // Usuarios, ciclos (fechas del examen), taxonomía (tipos de error), estructura
@@ -78,77 +77,6 @@ function parsearPausas(texto) {
     return m ? { inicio: m[1], fin: m[2], nombre: (m[3] ?? 'Pausa').trim() || 'Pausa' } : null
   }).filter(Boolean)
 }
-
-function Usuarios({ admin }) {
-  const [lista, setLista] = useState([])
-  const [nuevo, setNuevo] = useState(null)
-  const cargar = async () => setLista(await db.usuarios.toArray())
-  useEffect(() => { cargar() }, [])
-  const guardar = async () => {
-    try { await crearUsuario(nuevo); setNuevo(null); cargar() } catch (e) { alert(e.message) }
-  }
-  const cambiarRol = async (u, rol) => { await db.usuarios.update(u.id, { rol }); cargar() }
-  // Estudiantes: por la misma vía que el panel del docente (en la nube, función de servidor
-  // api/pin.js que cambia la contraseña real y comprueba el ingreso). Antes solo se cambiaba
-  // el hash local y el estudiante seguía sin poder entrar.
-  const resetPin = async (u) => {
-    const pin = prompt(`Nuevo PIN para ${u.nombre} (4 a 8 dígitos)`)
-    if (!pin) return
-    if (u.rol !== 'estudiante') {
-      if (NUBE_DISPONIBLE) return alert('Docentes y administradores cambian su contraseña desde «Olvidé mi contraseña» en la pantalla de ingreso.')
-      await db.usuarios.update(u.id, { pin_hash: await hashPin(pin) }); return alert('PIN actualizado')
-    }
-    try {
-      const r = await cambiarPinEstudiante(u, pin)
-      const usuarioReal = r?.usuario ?? u.usuario
-      let msg = `PIN de ${u.nombre} actualizado.\n\nEntra como ESTUDIANTE con:\n  Usuario: ${usuarioReal}\n  PIN: ${String(pin).trim()}`
-      if (r?.verificado === true) msg += '\n\n✔ Comprobado: el ingreso con estos datos funciona.'
-      else if (r?.verificado === false) msg += `\n\n✖ Atención: el ingreso de prueba falló (${r.detalle ?? 'sin detalle'}).`
-      if (usuarioReal !== u.usuario) msg += `\n\nOjo: el usuario de acceso es "${usuarioReal}", no "${u.usuario}".`
-      alert(msg)
-    } catch (err) { alert('No se cambió el PIN: ' + err.message) }
-  }
-  const eliminar = async (u) => {
-    if (u.id === admin.id) return alert('No puedes eliminar tu propia cuenta')
-    if (!confirm(`¿Eliminar a ${u.nombre} y todos sus registros? Esta acción no se puede deshacer.`)) return
-    await db.intentos.where('estudiante_id').equals(u.id).delete()
-    await db.sesiones.where('estudiante_id').equals(u.id).delete()
-    await db.usuarios.delete(u.id); cargar()
-  }
-  return (
-    <div className="space-y-3">
-      {NUBE_DISPONIBLE && <p className="text-xs text-gray-400">Con Supabase, las cuentas se crean desde el panel de Supabase (docentes) o al inscribir estudiantes en un grupo (función api/estudiantes.js).</p>}
-      <p className="text-xs text-gray-400">Los estudiantes que se registran solos quedan <b>pendientes de aprobar</b> y sin grupo: no pueden entrar hasta que los aceptes. Se aprueban y se les asigna grupo en <b>Grupos</b> (tarjeta «Solicitudes»).</p>
-      <button className="btn-secondary w-full" onClick={() => setNuevo({ nombre: '', usuario: '', pin: '', rol: 'docente' })}>Nuevo docente / admin / revisor</button>
-      {nuevo && (
-        <div className="card space-y-2">
-          <input className="input" placeholder="Nombre" value={nuevo.nombre} onChange={e => setNuevo({ ...nuevo, nombre: e.target.value })} />
-          <div className="grid grid-cols-3 gap-2">
-            <input className="input" placeholder="usuario" value={nuevo.usuario} onChange={e => setNuevo({ ...nuevo, usuario: e.target.value })} />
-            <input className="input" placeholder="PIN" value={nuevo.pin} onChange={e => setNuevo({ ...nuevo, pin: e.target.value })} />
-            <select className="input" value={nuevo.rol} onChange={e => setNuevo({ ...nuevo, rol: e.target.value })}><option value="docente">docente</option><option value="admin">admin (jefe)</option><option value="revisor">revisor (solo lectura)</option></select>
-          </div>
-          <div className="flex gap-2"><button className="btn-primary flex-1" onClick={guardar}>Crear</button><button className="btn-secondary flex-1" onClick={() => setNuevo(null)}>Cancelar</button></div>
-        </div>
-      )}
-      <div className="card p-0 divide-y divide-dark-700">
-        {lista.map(u => (
-          <div key={u.id} className="px-4 py-2 flex items-center gap-2 text-sm">
-            <div className="min-w-0 flex-1"><p className="truncate">{u.nombre} {u.demo && <Badge>demo</Badge>} {u.rol === 'estudiante' && u.estado === 'pendiente' && <Badge tono="ambar">pendiente de aprobar</Badge>}{u.rol === 'estudiante' && u.estado === 'rechazado' && <Badge tono="rojo">rechazado</Badge>}</p><p className="text-xs text-gray-500">{u.usuario}{u.curso ? ` · ${u.curso}` : u.rol === 'estudiante' ? ' · sin grupo' : ''}</p></div>
-            {u.rol === 'estudiante' && u.estado === 'pendiente' && <button className="btn-secondary !px-2 !py-1 text-xs" onClick={() => ir('inicio', { vista: 'docente' })}>Aprobar y asignar grupo</button>}
-            <select className="input !w-auto !py-1 text-xs" value={u.rol} onChange={e => cambiarRol(u, e.target.value)}><option value="estudiante">estudiante</option><option value="docente">docente</option><option value="admin">admin</option></select>
-            <button className="btn-ghost !px-2 !py-1 text-xs" onClick={() => resetPin(u)}>PIN</button>
-            <button className="btn-ghost !px-2 !py-1 text-xs text-brand-red" onClick={() => eliminar(u)}>Eliminar</button>
-          </div>
-        ))}
-      </div>
-      <p className="text-xs text-gray-500">Minimización de datos: solo se guardan nombre, usuario, curso, colegio y resultados. Eliminar una cuenta borra sus registros en este dispositivo (y en la nube al sincronizar).</p>
-    </div>
-  )
-}
-
-
-
 
 function Datos() {
   const [stats, setStats] = useState(null)
