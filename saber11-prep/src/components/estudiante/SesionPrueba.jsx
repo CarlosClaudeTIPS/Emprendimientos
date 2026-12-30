@@ -16,6 +16,8 @@ import { presentar, semillaDe, letraDe } from '../../lib/presentar'
 import Retro from '../Retro'
 import { Titulo, formatoTiempo, FilaMetrica, Metrica, Badge } from '../ui'
 import { nombrePrueba } from '../../lib/taxonomia'
+import { useSesion as useSesionCurso } from '../../curso/lib/sesion.jsx'
+import { registrarPracticaEnMiCurso, cumpleRegla, MIN_PORCENTAJE } from '../../curso/lib/puente-icfes.js'
 
 // ─── Sesión de prueba (mini-prueba o simulacro) ──────────────────────────────
 // Sin retroalimentación hasta el final. Cronómetro persistente: si se cierra
@@ -184,6 +186,7 @@ function Resultados({ sesion, preguntas, usuario }) {
     })()
   }, [sesion.id])
   const porId = Object.fromEntries(intentos.map(i => [i.pregunta_id, i]))
+  const miCurso = usarPuenteMiCurso(sesion, usuario)
   const esSesion1Completo = sesion.config?.completo_id && sesion.config.sesion_examen === 1
   const hayS2 = completo?.sesiones.some(s => s.config.sesion_examen === 2)
 
@@ -191,6 +194,7 @@ function Resultados({ sesion, preguntas, usuario }) {
     <div className="space-y-4">
       <Titulo volver sub={`${sesion.titulo}${sesion.agotado ? ' · se agotó el tiempo' : ''}${sesion.con_pausas ? ' · con pausas' : ''}`}>Resultados</Titulo>
       {sesion.config?.examen && intentos.length > 0 && <ResultadosExamen sesion={sesion} intentos={intentos} />}
+      {miCurso && <TarjetaMiCurso estado={miCurso} />}
 
       {esSesion1Completo && !hayS2 && (
         <div className="card border-brand-blue/50">
@@ -283,6 +287,41 @@ function Resultados({ sesion, preguntas, usuario }) {
 }
 
 // Puntaje estimado Nivytek de una sesión de examen de admisión, por componente y subhabilidad.
+// Puente con "Mi curso": la práctica terminada se registra como bloque ICFES del curso
+// (la regla del punto la aplica el servidor: 5+ preguntas, 70 % o más y tope semanal).
+function usarPuenteMiCurso(sesion, usuario) {
+  const { sesion: sesionCurso } = useSesionCurso()
+  const [estado, setEstado] = useState(null)
+  const aplica = usuario?.rol === 'estudiante' && !usuario.previsualizacion && sesionCurso?.rol === 'estudiante' && !!sesionCurso.token
+  useEffect(() => {
+    if (!aplica || sesion.estado !== 'terminada') return
+    let vivo = true
+    registrarPracticaEnMiCurso(sesionCurso.token, sesion)
+      .then(r => { if (vivo && r.enviado) setEstado(r.punto ? 'punto' : (cumpleRegla(r.bloque) ? 'tope' : 'sin_punto')) })
+      .catch(() => { if (vivo) setEstado('error') })
+    return () => { vivo = false }
+  }, [aplica, sesion.id, sesion.estado])
+  if (!aplica) return null
+  return estado
+}
+
+function TarjetaMiCurso({ estado }) {
+  const textos = {
+    punto: ['¡Punto para Mi curso!', `Sacaste ${MIN_PORCENTAJE} % o más en esta práctica y ganaste un punto positivo. Míralo en Mi curso → Puntos.`, 'border-emerald-500/50'],
+    tope: ['Práctica registrada en Mi curso', 'Superaste el 70 %, pero esta semana ya llegaste al tope de puntos por práctica ICFES. La próxima semana vuelve a contar.', 'border-brand-blue/50'],
+    sin_punto: ['Práctica registrada en Mi curso', `Con ${MIN_PORCENTAJE} % o más de aciertos (y al menos 5 preguntas) la próxima práctica te da un punto positivo en el curso.`, 'border-dark-700'],
+    error: ['Mi curso no respondió', 'La práctica quedó guardada aquí, pero no se pudo registrar en Mi curso. Se intentará de nuevo al volver a abrir estos resultados.', 'border-brand-amber/50'],
+  }
+  const t = textos[estado]
+  if (!t) return null
+  return (
+    <div className={`card ${t[2]}`}>
+      <p className="font-semibold">{t[0]}</p>
+      <p className="text-sm text-gray-400 mt-1">{t[1]}</p>
+    </div>
+  )
+}
+
 function ResultadosExamen({ sesion, intentos }) {
   const e = examenPorId(sesion.config.examen)
   if (!e) return null

@@ -40,6 +40,16 @@ Para la nube real, copia `.env.example` a `.env.local` con `VITE_SUPABASE_URL` y
 
 Auditoría y resultados en `docs/18-auditoria-icfes.md`. El banco ya NO va en el paquete inicial: cada archivo de `content/banco/` es un trozo que se descarga bajo demanda y se vuelca a IndexedDB en segundo plano (`src/lib/banco.js`, `vite.config.js` calcula la huella `__BANCO_VERSION__` y el conteo `__BANCO_CONTEO__`). JS inicial: 612 KB (181 KB gzip); LCP en 4G lento 2,1 s (antes 11,4 s). Guión de medición: `scratchpad/perf.mjs` (Playwright + CDP) — reproducible con `npx vite preview` y un script similar.
 
+## Mi curso ↔ práctica Saber 11 (30-dic-2026)
+
+Al terminar cualquier práctica (mini-prueba, simulacro, prueba por tiempo), el estudiante que pertenece a un grupo
+la registra automáticamente como bloque ICFES de **Mi curso** (`src/curso/lib/puente-icfes.js`, llamado desde la
+pantalla de resultados en `SesionPrueba.jsx`). La regla del punto la aplica el servidor (RPC `curso.terminar_bloque`,
+ya existente): 5 preguntas o más, 70 % o más de aciertos y el tope semanal `tope_icfes_semanal` del curso. La
+pantalla de resultados muestra una tarjeta con el desenlace (punto ganado, tope alcanzado, sin punto o error).
+Cada sesión se envía una sola vez (lista `micurso.practicas_enviadas` en localStorage; si falla la red se reintenta
+al volver a abrir los resultados). No requiere migración en Supabase. Pruebas: `src/curso/lib/puente-icfes.test.js`.
+
 ## Comandos de calidad del banco
 
 ```bash
