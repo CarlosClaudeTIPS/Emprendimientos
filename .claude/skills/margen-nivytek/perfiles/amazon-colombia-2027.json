@@ -1,0 +1,17 @@
+{
+  "_comentario": "Perfil para ../../true-margin/scripts/margin.mjs. Venta por WhatsApp en Bogotá, sin plataforma ni comisión. Montos en centavos de peso (COP × 100). Reemplazar price y purchase.gross con los de costo.mjs; _source y _checked dicen de dónde salió cada tarifa.",
+  "_source": "Ley 2646 de 2026 (IVA 19 % a envíos ≤ US$200 desde 1/1/2027, por fecha de llegada); regla de Carlos 7/12/2026 (TRM + 3 %); domicilio Bogotá $10.000 (tienda/CLAUDE.md)",
+  "_checked": "2026-12-30",
+  "currency": "COP",
+  "price": 8990000,
+  "quantity": 1,
+  "shippingCharged": 0,
+  "parcels": 1,
+  "tax": { "mode": "none" },
+  "purchase": { "gross": 5579200 },
+  "fees": [],
+  "costs": [
+    { "name": "domicilio Bogotá", "amount": 1000000, "per": "order" }
+  ],
+  "target": { "profit": 3000000 }
+}
